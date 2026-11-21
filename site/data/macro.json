@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-21T07:46:15Z",
+ "generated_at": "2026-11-21T20:07:30Z",
  "week": [
   {
    "title": "Fed Chairman Warsh Speaks",
@@ -93,18 +93,6 @@
   }
  ],
  "upcoming": [
-  {
-   "id": "korea-exports-20d",
-   "title": "韓國前 20 天出口初值",
-   "date": "2026-11-21",
-   "datetime": null,
-   "kind": "indicator",
-   "approx": false,
-   "affects": [
-    "DRAM"
-   ],
-   "note": "每月 21 日公布當月前 20 天出口"
-  },
   {
    "id": "dram-contract",
    "title": "DRAM／NAND 合約價（TrendForce）",
@@ -239,6 +227,18 @@
     "DRAM"
    ],
    "note": "每月 11 日公布當月前 10 天出口"
+  },
+  {
+   "id": "korea-exports-20d",
+   "title": "韓國前 20 天出口初值",
+   "date": "2027-01-21",
+   "datetime": null,
+   "kind": "indicator",
+   "approx": false,
+   "affects": [
+    "DRAM"
+   ],
+   "note": "每月 21 日公布當月前 20 天出口"
   }
  ],
  "errors": []
