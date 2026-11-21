@@ -1,52 +1,83 @@
 {
- "headline": "AI股崩跌，費半重挫逾10%、那指跌5%，恐慌指數飆升",
+ "headline": "AI股崩跌費半重挫逾10%，通膨升息憂慮升溫",
  "mood": "偏空",
- "mood_reason": "費半單日暴跌10.73%、VIX升至35.89，高盛預期下週仍有賣壓，但盤後出現小幅反彈",
+ "mood_reason": "費半跌10.73%、VIX升至35.89、那指期貨續跌5.54%，盤後僅小幅反彈",
  "key_points": [
   {
-   "title": "AI股殺盤、輝達重挫",
-   "detail": "費半跌10.73%、那指跌5.28%。報導指輝達跌約14%，記憶體股同步重挫，閃迪跌逾16%，SK海力士、美光跌逾13%。經濟日報歸納多項利空，包括升息預期與程式賣盤。",
+   "title": "AI股遭重殺，輝達領跌",
+   "detail": "美股全線大跌，費半重挫逾10%，輝達報跌約14%，記憶體股同步重挫，SK海力士、美光跌逾13%。市場擔憂AI吸金潮反噬。",
    "impact": "利空",
    "sources": [
     {
-     "n": 7,
+     "n": 12,
      "title": "美股崩跌五大利空齊發：AI 吸金潮反噬 輝達失速 升息與程式賣盤夾擊",
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zWE1nbG5uLUROOGhXVmIzN2J3QXZVdF9CdWdqT055cHRxNGY1aFpfd05VQjZRdnhURTlWM3I5S1Zld3VLYVhEMncyc2tIYzZidzYzYU5aWDlNVVNB0gFiQVVfeXFMT0F3azBNU0hkM29XODgxeU8zMVlmMFcyYmhHVGgwWS1XbWgyYUZmbTI1Smh2a29ubHllREZyV3UwdV95S1F1SHRodHVaSDVEcldIUU9zd2YtZ1M2V0xjWjYyTWc?oc=5",
      "source": "經濟日報"
     },
     {
-     "n": 10,
+     "n": 18,
      "title": "深夜，美股全線大跌！輝達暴跌14%，Anthropic重挫8.5%；記憶體股齊跌，閃迪跌超16%，SK海力士、美光跌超13%",
      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9xcHBfdFJpbHZhcG5FNWtTcUVyMzBuWlhob2hFN1M3cEpkd01RRjRDUEZaaWt5dUJGdTBWU09ibFRrQ3otUE9xUQ?oc=5",
      "source": "鉅亨號"
     },
     {
-     "n": 11,
+     "n": 19,
      "title": "美股殺聲隆隆、費半狂瀉逾10%！ 川普再喊黃仁勳回輝達",
-     "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOY3NyMUx6T0RPazhUaXU2NTBVMzhsODhURDVnTC1BS1czYW1QXzVvV1BRQXF2NllFZjV4bVZXcEo0MTl0RkthT1kwTXFPOEVzcDJHclc1OGp2UW5paUQ0UHhsVjV2S3Y0RnNraTRSREpsWDMxd0owc2h2OUJtUHZydkREeUxoNklpX2ZVT21wWFdpTEFYMmZ1SzNDMGoweGpEby0yVmxrUm9kb3VTaXZjSjdlaVdrdkxRZXdaaXJuczM4enpTSXZVUy1sbFNWaERhR3hXMEMyVjByV3gxaFdva3padzBxU2hqRmNYOEVncG1pV1RPYTBQVXl2UTFpVGZtYjB5Q2N4S21uX0xlSUNabnhibEpGZi1HelZjMUlOcmw3cnBESi1sMFNIQm1kb0U1Q0lxX0dyTWNjNXNxT2xTVy1oZlZ1MXRiQXUxQndxUzNteVpG?oc=5",
-     "source": "Yahoo新聞"
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ac2pJZDd4UVRaUlBuUkowZnFmem5sZ3ZHdWRsODd3b3c2UWxEa1pIbkdycFFOTVp2WWllZTJ0b2xCSUNsQXl0MElSZksxbWZCX3ltV1N3bEtDMzZsTV9xVXkwdULSAWpBVV95cUxQN0hMZlNIZHcyS0t1RjVWS3loYVhpYnhyZ3BjczBBOW5xSi1HbndpcmZfSnl1YTh5YUJzSGYxWDlCcG1IaHJjdkwxWHFqajN5cnFNTUxyNzhRT2FwWkdxZ1JvbHh1b3dnNUpB?oc=5",
+     "source": "鏡週刊Mirror Media"
     },
     {
-     "n": 25,
-     "title": "晶片股血流成河！費半暴跌近11% 美股下周能否止血看三關",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mM0pON1lmRllCSXlBWGFaZ2QxcS1zWDBDWGgxRGFzQlR6WTNMYWpjeUczakdjSUNzclFSOEdxQjZfanZaOWNoMWtXMVRuNUVvcDdDNy1mRVlqdkhL0gFiQVVfeXFMT0dPOUgzZXlucy1VZHgzc0hQSVFsSWxZTFkxbUtYNkVmaWVIZjF0Wlk2Y2E3bjJ4WW1aYTg1Z3Mxc0J0cDR3b1JoSUs3aktJbVdsSENrZHJOX1laY3Q0X253aXc?oc=5",
-     "source": "經濟日報"
+     "n": 15,
+     "title": "美股賣壓不只輝達 記憶體、供電與銅礦股同步重挫",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WeFFGY2VJcjRoR3pWY2E2cFJKaXhEMEszcF9BUHRDLVNFVzdMaWpBcGRzUkZoOTg3ai1RZ3RDeGU3eTB0S0VKdmJObV9Wb0xFalQ0THdR?oc=5",
+     "source": "優分析 UAnalyze"
     }
    ]
   },
   {
-   "title": "高盛警告下週恐再出現大規模拋售",
-   "detail": "高盛指CTA陷入愈跌愈賣的循環，預期未來一週美股可能再有一波拋售。美銀則稱標普跌破7000點可買入，但市場低估硬著陸風險。",
+   "title": "通膨與升息預期壓抑估值",
+   "detail": "報導指出新的通膨來源與升息憂慮夾擊AI股與大盤；荷蘭合作銀行稱市場已反映升息預期。密大通膨預期前值4.3%。",
    "impact": "利空",
    "sources": [
     {
-     "n": 29,
-     "title": "CTA陷「愈跌愈賣」惡性循環！高盛：未來一周美股將出現另一波大規模拋售",
-     "url": "https://news.cnyes.com/news/id/6669718",
+     "n": 2,
+     "title": "President Donald Trump's Economy and the AI-Driven Stock Market Are in Trouble, Thanks to a Newly Identified Source of Inflation",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaFpvTWlhQ3lXU3BpQ1RNSUpvMzhKRDBwVDVTV2RsbnVucVJLRE9IMUZtbkVsOFpyQ3N1by1kcFNzTTBkcTl6M29BeUNyQkZYc3dZeXh0N0ttTElZcDIwYUJJcmpfSEJpYVJXa09PTDhFT3Q4WFVvYkd2SXF4ZFpXc2NXMThNVVExZnR2UEZrWDR3VEFXbGU5VHc3VEtUZEVj?oc=5",
+     "source": "Yahoo Finance"
+    },
+    {
+     "n": 12,
+     "title": "美股崩跌五大利空齊發：AI 吸金潮反噬 輝達失速 升息與程式賣盤夾擊",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zWE1nbG5uLUROOGhXVmIzN2J3QXZVdF9CdWdqT055cHRxNGY1aFpfd05VQjZRdnhURTlWM3I5S1Zld3VLYVhEMncyc2tIYzZidzYzYU5aWDlNVVNB0gFiQVVfeXFMT0F3azBNU0hkM29XODgxeU8zMVlmMFcyYmhHVGgwWS1XbWgyYUZmbTI1Smh2a29ubHllREZyV3UwdV95S1F1SHRodHVaSDVEcldIUU9zd2YtZ1M2V0xjWjYyTWc?oc=5",
+     "source": "經濟日報"
+    },
+    {
+     "n": 40,
+     "title": "每日財經早餐 2026年11月20日：荷蘭合作銀行提醒市場已反映聯準會升息預期，歐洲央行 Santos Pereira 警告通膨風險",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOandDNUlabUVmNVJVVnhOSm4xdWJ5OHUzYXd2T3JGeTlRZzlkM3FoU3o0eHFhdVVTRTZGeTlEZHcwRzF1NDdtcjBkN29xSGl1MG9WampWcjctWDU5RVlUQU1lZGtXS21FeFRmOW1KWHhQWEJRYkR1cTFCZERaVGpJbkcxcw?oc=5",
+     "source": "www.tmgm.com"
+    },
+    {
+     "n": 17,
+     "title": "Wall Street Slides Deeper Into Turmoil As AI Optimism Fades, Inflation Fears Mount",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbXdYRGpCVVJIZnZXX2hQYWVlRkVXUG1qMm5WbjNTcl9xQXV4RG1VdGoxYjdodm9CaENqWGI2OF9uY3BMY2dMYlhXWWVUUnRNNWlEYXlQN21fcG40c3BQdmNfZmV1eG1TaTVnWnFOd05NbnprOHpBcU5EM091UU5SVmI1R1hTMElsTkpEd2RyUUNUdGRPMVg1RU1wQ05XcDFLVlZkUDgwT01ORGFyMmhlZXVmQVA2Z3huQkhyZ3hhakNiZVlfekNiQnpTSDVzSUXSAdQBQVVfeXFMTUFfcnlNMUowYUoyZUx0SEZ4cFJSMTRXQ2R3VTVNU25lZ0J2UnBfSjVBZHNoZzBpSHRzQVlYcTBWMHIybGc1NzJ5d3JPOTV4TE84RkZPTVRRZ0t0LUlBLWg0bzl3RXFOcTNHX3l4ZjUyMG01QTBaLUZiM2lKYS1SSUtmQ3FzVkRWUGdObTBkXzFIWWx2dHZhc21CZlJfUlZra2lYcGRNNWltX2M0YkY0YXBGRHQ2eHNXYUR1SVpMSTB5NTBfa1FNejNjWUYxYWhxNDZHSEY?oc=5",
+     "source": "تسنیم"
+    }
+   ]
+  },
+  {
+   "title": "避險資金湧入債市",
+   "detail": "美債殖利率連五日走低，10年期降至4.91%。美銀認為標普跌破7000點可買入，但提醒市場低估硬著陸風險。",
+   "impact": "中性",
+   "sources": [
+    {
+     "n": 11,
+     "title": "全球公債殖利率急跌！AI股重挫掀避險潮 美債連五日走低",
+     "url": "https://news.cnyes.com/news/id/6669652",
      "source": "鉅亨網"
     },
     {
-     "n": 4,
+     "n": 9,
      "title": "美銀：標普跌破7000點可買入 但市場低估「硬著陸」風險",
      "url": "https://news.cnyes.com/news/id/6669653",
      "source": "鉅亨網"
@@ -54,83 +85,58 @@
    ]
   },
   {
-   "title": "AI晶片出口管制與政策不確定性",
-   "detail": "美國收緊AI晶片出口管制，台積電周線重挫15.8%。另有報導稱川普擬禁止美企在海外建資料中心，加深半導體供應鏈疑慮。",
+   "title": "美國收緊AI晶片出口管制",
+   "detail": "美國收緊AI晶片出口管制，台積電周線重挫15.8%；另有報導指川普擬禁美企海外建資料中心，政策變數增加。",
    "impact": "利空",
    "sources": [
     {
-     "n": 9,
+     "n": 14,
      "title": "台積電周線重挫15.8%！台股創36年最慘單周紀錄、美收緊AI晶片出口管制添壓",
      "url": "https://news.cnyes.com/news/id/6669709",
      "source": "鉅亨網"
     },
     {
-     "n": 14,
-     "title": "美國公開中國AI晶片採購清單！344萬顆輝達、AMD晶片申請僅88萬顆獲准",
-     "url": "https://news.cnyes.com/news/id/6669713",
-     "source": "鉅亨網"
-    },
-    {
-     "n": 17,
+     "n": 26,
      "title": "川普擬禁美企海外建資料中心！微軟、Google在台布局添變數",
      "url": "https://news.cnyes.com/news/id/6669651",
      "source": "鉅亨網"
-    }
-   ]
-  },
-  {
-   "title": "風險資產全面去槓桿",
-   "detail": "比特幣跌破5.9萬美元，爆倉人數超29萬。輝達與閃迪相關押注也捲入清算潮。金價單日重挫近5%，市場同時擔心聯準會升息。",
-   "impact": "利空",
-   "sources": [
+    },
     {
-     "n": 3,
-     "title": "超29萬人爆倉！比特幣跌破5.9萬美元、以太坊重挫8% 「數位黃金」失靈？",
-     "url": "https://news.cnyes.com/news/id/6669708",
+     "n": 23,
+     "title": "美國公開中國AI晶片採購清單！344萬顆輝達、AMD晶片申請僅88萬顆獲准",
+     "url": "https://news.cnyes.com/news/id/6669713",
      "source": "鉅亨網"
-    },
-    {
-     "n": 19,
-     "title": "Nvidia and SanDisk Bets Joined Bitcoin in a $1.76 Billion Liquidation Wave",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA3Y3hVaUJUeV9YZUYyU3A3bnVKNlNVSi1wZ0NZZTctMG96WkptWW9CQ0ltNl9FbV94Q3k4X0xkMjF5RDlnZGp1ZFhfbDI3dTVpeTFSZjFTTGZVY0dOOGUzc191U09EelhwbVJFcWtSTG9WN0ZXcmRiSA?oc=5",
-     "source": "BeInCrypto"
-    },
-    {
-     "n": 39,
-     "title": "聯準會升息預期升溫、美元走強夾擊，紐約金價單日重挫近5%跌破3550美元",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9McTdRN0R6bWZaZU10VjdGTWk1X2x1YlZlNDBSM3RTT1lWNnpPdDBEWklNckpDS2J6R2duVTlFVVVPUVRfRk9xZFBWS19ZdXllZzlNaFBMWTBQNkc4OEsxa0w0TmN1WmdpSFB6LVFfWi0yeFhDWXdRVlJB?oc=5",
-     "source": "BigGo 財經"
     }
    ]
   },
   {
-   "title": "SK海力士收購傳聞與記憶體消息面分歧",
-   "detail": "報導稱軟銀孫正義曾考慮以1兆美元收購SK海力士。穆迪預期AI記憶體紅利明年延續，但也有報導指NAND明年恐跌價。",
+   "title": "記憶體族群：供需分歧與併購傳聞",
+   "detail": "有報導稱中國AI砍單使NAND明年恐跌價，大摩則喊供需反轉；軟銀傳出欲收購SK海力士。SK海力士ADR溢價達25.26%。",
    "impact": "中性",
    "sources": [
     {
-     "n": 2,
+     "n": 10,
+     "title": "中國AI大砍單！美國也救不了 NAND明年恐跌價",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nQ0JZNGtEMFp1Y3RndHFFWGpPN3AxakRpR2lZYVplMHVBSnBSd0h3eEo3YkRxWWxFNkdvOUJQZVR6QllvUXJZbjRyaGtLdVVRVzI5czF0QUE1VUltdE05YWtocHY?oc=5",
+     "source": "民報"
+    },
+    {
+     "n": 13,
+     "title": "記憶體血洗真的沒料了？大摩喊供需反轉、美AI禁令變數…法人仍看好4檔目標價衝刺：但要佈局先等等",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAxaURMT0UwTDhwM3FQSGUtZE1CckZHU0NCd25VejJXR20tQUJyR1liNmh6Z2ZIMmpIS3R2NEdvRFNBVVZ4MjVmRnhCbw?oc=5",
+     "source": "FTNN 新聞網"
+    },
+    {
+     "n": 7,
      "title": "軟銀欲收購SK海力士？孫正義一度考慮砸1兆美元、已接洽華爾街",
      "url": "https://news.cnyes.com/news/id/6669717",
      "source": "鉅亨網"
     },
     {
-     "n": 32,
-     "title": "SoftBank’s Son explored $1 trillion buyout of SK Hynix, the Information reports",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS2xnMjNoRWZHTm9ZTmZneE9Cb1IyQ1JxN25MSU5Wcm5oVUFfU3NETHZ6aW9lcV9WZ3hfVHdEeXQwbFlXbWVRVjJPTVJSUGZjQXBQNDdyNXpOM291U0wyc0Q1S3d6bmdzLTVSTTRVVm9abmlnWDhoWkR4ay1kdVhWaThhWm9ITDI0ZUgzWWVBa1BVNU5WaElIRFN0MEVLa2laMlNidFBWbzc0Qy1Mc2E3ZHhfanhfVTByYWtUUmpoSm1adw?oc=5",
-     "source": "Reuters"
-    },
-    {
-     "n": 21,
-     "title": "Moody's: Samsung Electronics, SK Hynix AI Memory Gains to Continue Next Year; Asia-Pacific Credit Outlook 'Stable'",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE53Y0tiS01XRk9Iam0wVEZMUzFXeS1nWmREdy1zSGExd0tWVWVodXZBT3J1cHEzVVRZWjJxLW5tOGNVY3BHSGd6UlBiVVI4ZzNrRG1hR3huMTh1Ukdwc1JrcTFTdDhmY3FYdVVGNDZwRUhWckJnbHc?oc=5",
-     "source": "BigGo Finance"
-    },
-    {
-     "n": 5,
-     "title": "中國AI大砍單！美國也救不了 NAND明年恐跌價",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nQ0JZNGtEMFp1Y3RndHFFWGpPN3AxakRpR2lZYVplMHVBSnBSd0h3eEo3YkRxWWxFNkdvOUJQZVR6QllvUXJZbjRyaGtLdVVRVzI5czF0QUE1VUltdE05YWtocHY?oc=5",
-     "source": "民報"
+     "n": 27,
+     "title": "SK hynix Sinks 21% in a Week With Micron and Sandisk. Its U.S. Premium Is an “Extra Special Case”",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONF9ZMVZsQm05alFmT2tJbGIydWYySzZtUjJFM3loSDdtTWljNk5BLVpndXl0bGFXeE55d21RVWVRanlYb0Z0eC1NMDBIQVlCQkZzTmVMV1U3QlRPNjh3eHdYcDNkWE1iRjNSTWdMT29seEtpUWlDS000UjNjWTA3eXpYMURTeUFKR0JjSERUSnA2WWdkSE5LclQwNE45emRUeHlyZ1hRSnZLdzBDMkEwUFZTT2dpMDlNZThrbUFfeF9lWEFwX19VeERZQQ?oc=5",
+     "source": "TIKR.com"
     }
    ]
   }
@@ -138,52 +144,64 @@
  "holdings": [
   {
    "symbol": "NOK",
-   "note": "收盤跌8.27%。報導稱輝達減持逾半的諾基亞持股；另有華碩專利授權消息，盤後小漲1.74%。",
+   "note": "收盤跌8.27%，輝達據報出售逾半數持股拖累；盤後小幅反彈1.74%，歐洲AI基礎建設合作為題材。",
    "sources": [
     {
      "n": 1,
+     "title": "Nokia Loses 7.4% in AI-Led Tech Selloff While Quietly Closing ASUS Patent Fight",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSS1NekNXUmFTSU4tOTlrYklFX1N5WjFmTEwxYUtuNEtxNlpuRmFScXpHaVFSQ2N5ZGpydHlXbVVwQU83QU1UbVJRd2IxbS0zMm9EVllCZDlEOUhKanQzMWgtNlV2T1hEUGdneW05Q1RQRzdSb1lWSHU3QTFHeU82eURzQ2pYc0g4OUtnblJCYUVpMXJqT2M0NEx6dF83eDYtUFdFVDIyeWxKTXV6OE8xQzNNb0hoLUFMY1J4eGZKMmN5TzRzc21JNGdzbFpSV29pZTk2UldFbGlmY3RBdW5sRjI2ekU?oc=5",
+     "source": "ad-hoc-news.de"
+    },
+    {
+     "n": 5,
+     "title": "Nvidia Sells Over Half Its Nokia Stake, Retains AI-RAN Partnership as 6G Push Continues",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUVhsN193dHp4TmZFMkd5UWFKTUZYeTQwQVZNRGprU1Y3Q3ZDdjNWWllvbFRqUkFqWnd1U0laNTlwRkNCYktlRlFvWW91SFRhVWpVRm9nbGlxR1N5dUdyZDR4b3pScHAwMFpXbWNCMGZocXQyWFR4czZXYTZsX1VleWJBR25XQS0ybmlnUEdpYkVFTy1UY2NHeXdBQzA4R0phWWFkdWZtQ0VhMGJhUlpTWjBKYTFXZU5ORmd6REgwZ1VZbVpBamFYQ1NR?oc=5",
+     "source": "Convergence Now"
+    },
+    {
+     "n": 6,
      "title": "NOK Slides After-Hours: Nvidia Dumps More Than Half Its Nokia Stake — Retail Bears Eye $5 Despite AI Push, ASUS Deal",
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeGJid1FMUDB2VHVjdUYxSGtIbnRVQ3VPZGJjdWQ3UXFQQ21FZXJDNFM5R1FJN0J6TV9CczFaTzZRbDdLWU9fTjIwMElCbE1ZcU1NVkR3Zm83OWpCTFViWFdtUDlRalJibDBPcl9ZOHJwWnEwd3BXT2hHUHZkeWlBbVpBSHd4bXc3SklyUnpLeV9lbDhVZ2YzY1FYay1PMXRER004Q1pJVmpudWlfeFl4bE91UG1KUW1fY3I1aXU0Q3ZLV2c?oc=5",
      "source": "Stocktwits"
     },
     {
-     "n": 23,
-     "title": "Nokia Signs Patent License Agreement with ASUS - Telecom / Wireless / VoIP / IPTV - Ovi / Nokia Group",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY2x6YmpDVVJ2ODhHWGpvZW1EZUJHSVpIcm5ZX1RiSzFBTXFXNnR3N21wNWpha0dub3NNeUJ2bHcydkJpR21lYl81dTJvZ3FQeWVNbDA2ek5rWjBDX0ZSd19wc1FWZGg2R2FaZUhpM3ZKWGtVXzYxTnBkUHNUckhLb2RxUkNncmg1TFpObURsUWV6bTA?oc=5",
-     "source": "NewswireToday"
+     "n": 4,
+     "title": "Nokia stock: New consortium targets European AI infrastructure",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeTVPRHR0T2c2YmE4ajFpdm1lZl9HY3JkWVpnMTVBMVRhdXZsTEJZZUY3VldDbXVYUmFqUHNNWVAtR2pjUERNQm5DTjljc1AtUWRNS05uU01mbk5tTy1tRzJRLW9VbkFXT1B2RjEyUTNNUTlUdkxPdUtrU3EtamJHZ3FQbl9zeGdUUkVQUWVYMWJHa2V2bkpXTmRTb3NMN2NFZ1gzMDIzbGgwZU1wY2Nfc09VOXVTbDNfRlpaN01hRWtKUQ?oc=5",
+     "source": "ad-hoc-news.de"
     }
    ]
   },
   {
    "symbol": "DRAM",
-   "note": "記憶體股齊挫，ETF收盤跌13.19%。SK海力士收購傳聞與NAND跌價疑慮並存，盤後反彈3.27%。",
+   "note": "記憶體股齊跌，ETF收盤跌13.19%；市場對NAND報價與供需看法分歧，盤後反彈3.27%。",
    "sources": [
     {
-     "n": 10,
+     "n": 18,
      "title": "深夜，美股全線大跌！輝達暴跌14%，Anthropic重挫8.5%；記憶體股齊跌，閃迪跌超16%，SK海力士、美光跌超13%",
      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9xcHBfdFJpbHZhcG5FNWtTcUVyMzBuWlhob2hFN1M3cEpkd01RRjRDUEZaaWt5dUJGdTBWU09ibFRrQ3otUE9xUQ?oc=5",
      "source": "鉅亨號"
     },
     {
-     "n": 2,
-     "title": "軟銀欲收購SK海力士？孫正義一度考慮砸1兆美元、已接洽華爾街",
-     "url": "https://news.cnyes.com/news/id/6669717",
-     "source": "鉅亨網"
-    },
-    {
-     "n": 5,
+     "n": 10,
      "title": "中國AI大砍單！美國也救不了 NAND明年恐跌價",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nQ0JZNGtEMFp1Y3RndHFFWGpPN3AxakRpR2lZYVplMHVBSnBSd0h3eEo3YkRxWWxFNkdvOUJQZVR6QllvUXJZbjRyaGtLdVVRVzI5czF0QUE1VUltdE05YWtocHY?oc=5",
      "source": "民報"
+    },
+    {
+     "n": 13,
+     "title": "記憶體血洗真的沒料了？大摩喊供需反轉、美AI禁令變數…法人仍看好4檔目標價衝刺：但要佈局先等等",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAxaURMT0UwTDhwM3FQSGUtZE1CckZHU0NCd25VejJXR20tQUJyR1liNmh6Z2ZIMmpIS3R2NEdvRFNBVVZ4MjVmRnhCbw?oc=5",
+     "source": "FTNN 新聞網"
     }
    ]
   },
   {
    "symbol": "QNT",
-   "note": "跌幅相對小（-0.79%）。僅有D-Wave執行長談量子競爭的新聞，另有11/30 IPO閉鎖期到期的推估日程。",
+   "note": "跌幅相對小；D-Wave執行長稱同業尚無邏輯量子位元，屬產業話題。11/30閉鎖期到期為推估。",
    "sources": [
     {
-     "n": 18,
+     "n": 21,
      "title": "D-Wave CEO: No Quantum Rival Has Produced “Even One Logical Qubit”",
      "url": "https://www.tikr.com/blog/d-wave-ceo-no-quantum-rival-has-produced-even-one-logical-qubit?ref=yahoofinance&tlnk=yf-261121-w6vfrgmw&.tsrc=rss",
      "source": "Yahoo Finance"
@@ -192,36 +210,36 @@
   },
   {
    "symbol": "SITM",
-   "note": "收盤跌10.83%，與半導體股同步重挫，盤後反彈3.83%。清單中無個股專屬新聞。",
+   "note": "收盤跌10.83%，與半導體族群同步重挫；盤後反彈3.83%，目前無個股專屬新聞。",
    "sources": [
     {
-     "n": 25,
-     "title": "晶片股血流成河！費半暴跌近11% 美股下周能否止血看三關",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mM0pON1lmRllCSXlBWGFaZ2QxcS1zWDBDWGgxRGFzQlR6WTNMYWpjeUczakdjSUNzclFSOEdxQjZfanZaOWNoMWtXMVRuNUVvcDdDNy1mRVlqdkhL0gFiQVVfeXFMT0dPOUgzZXlucy1VZHgzc0hQSVFsSWxZTFkxbUtYNkVmaWVIZjF0Wlk2Y2E3bjJ4WW1aYTg1Z3Mxc0J0cDR3b1JoSUs3aktJbVdsSENrZHJOX1laY3Q0X253aXc?oc=5",
-     "source": "經濟日報"
+     "n": 19,
+     "title": "美股殺聲隆隆、費半狂瀉逾10%！ 川普再喊黃仁勳回輝達",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ac2pJZDd4UVRaUlBuUkowZnFmem5sZ3ZHdWRsODd3b3c2UWxEa1pIbkdycFFOTVp2WWllZTJ0b2xCSUNsQXl0MElSZksxbWZCX3ltV1N3bEtDMzZsTV9xVXkwdULSAWpBVV95cUxQN0hMZlNIZHcyS0t1RjVWS3loYVhpYnhyZ3BjczBBOW5xSi1HbndpcmZfSnl1YTh5YUJzSGYxWDlCcG1IaHJjdkwxWHFqajN5cnFNTUxyNzhRT2FwWkdxZ1JvbHh1b3dnNUpB?oc=5",
+     "source": "鏡週刊Mirror Media"
     }
    ]
   }
  ],
  "watch_next": [
   {
-   "when": "11/22（週日）至11/23（週一）",
-   "what": "留意那指期貨（目前-5.54%）與亞股開盤反應，以及高盛所稱的下一波拋售是否出現"
+   "when": "11/22（週日）全天",
+   "what": "留意川普與聯準會相關談話、AI晶片出口管制後續消息"
   },
   {
-   "when": "11/23–11/24（台灣時間）",
-   "what": "關注美國AI晶片出口管制與川普海外資料中心政策的後續消息"
+   "when": "11/23（週一）早盤",
+   "what": "觀察那指期貨與亞股（台積電、SK海力士、三星）能否止穩"
   },
   {
-   "when": "11/30",
-   "what": "TrendForce DRAM／NAND合約價公布，QNT閉鎖期推估到期（超出48小時，供參考）"
+   "when": "11/23（週一）夜間",
+   "what": "美股開盤後，VIX是否回落、費半能否反彈"
   }
  ],
- "generated_at": "2026-11-21T20:07:30Z",
+ "generated_at": "2026-11-21T20:16:17Z",
  "model": "claude-sonnet-5-5",
  "news_count": 40,
  "usage": {
-  "input_tokens": 5963,
-  "output_tokens": 1354
+  "input_tokens": 5993,
+  "output_tokens": 1247
  }
 }
