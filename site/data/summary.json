@@ -1,11 +1,11 @@
 {
- "headline": "AI 股崩跌，費半重挫逾10%、VIX飆至36",
+ "headline": "AI 股崩殺，那指跌5.28%、費半重挫10.73%，VIX 升至35.89",
  "mood": "偏空",
- "mood_reason": "費半單日大跌、VIX 大升、那指期貨續跌，AI 泡沫與通膨疑慮升溫",
+ "mood_reason": "AI 泡沫疑慮、通膨與利率壓力，費半單日重挫逾一成，VIX 飆高",
  "key_points": [
   {
-   "title": "AI 泡沫疑慮引爆全面殺盤",
-   "detail": "那指跌5.28%、費半跌10.73%、VIX漲26.2%至35.89。報導指全球股市週線收黑，市場擔憂AI估值與資金缺口，馬斯克也警告2027年恐有資金短缺。",
+   "title": "AI 泡沫疑慮引爆全球股市下殺",
+   "detail": "全球股市本週收黑，市場擔憂 AI 是泡沫破裂或價格重估。VIX 升至35.89，費半單日重挫10.73%，美光一週跌23.6%，與輝達同步。",
    "impact": "利空",
    "sources": [
     {
@@ -21,84 +21,22 @@
      "source": "鉅亨網"
     },
     {
-     "n": 12,
-     "title": "Global equities suffer weekly losses amid AI rout, inflation worries",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNlJjalNuSzNBQ1llODlMeGdSWHU3ZWdaUGVGc3EtOFk4QmZCS1I0Z3Nmc09XVEVFNlRESXQ0Snp6Vmt5bDZ5Zl9QeWxzbEVNZGlSUkw5X3AtS0psa1VPZzlmWmRId0ZKV0lqc3huamEyVVhROHhqWlczSHNEWlNlYjFCR0F5T0ZnT0liZDB6dEUwTWdEWHpPOHQzbW1kQ05WWktFemhUXy13TlFjamVHZm5iY2lFOUdvRjZ6eEFOSWtvTmpEeXBwVWhn?oc=5",
-     "source": "TradingView"
-    },
-    {
-     "n": 25,
-     "title": "馬斯克警告：AI產業2027年將面臨數千億美元資金短缺危機",
-     "url": "https://news.cnyes.com/news/id/6669844",
-     "source": "鉅亨網"
-    }
-   ]
-  },
-  {
-   "title": "輝達與中國晶片銷售遭美方追問",
-   "detail": "財長貝森特表示政府已與輝達高層聯繫，仍待釐清對中國售晶片一事；另有報導指輝達面臨SEC會計調查。政策與合規不確定性加重權值股壓力。",
-   "impact": "利空",
-   "sources": [
-    {
-     "n": 27,
-     "title": "US seeks answers on Nvidia's sale of chips to China, Bessent says",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcm1fbVJENmFGZU81bGR4WXVfeDMwdWdaY0xNbmVBN3hmaXVVeVBLelJxT3dubnROYnVkM2NCRXRfcFFvMGNtZ0FlM3c5LWt1WUVGclQzY1ZJTVBCR2d2dXozSXRqN0VIM1NsV0d2YVJLRjJpRnlIcVRNSlZqeURwLWhKa1V4dUNvWDdlZmNoMnQxQ1d6WlVGalNpdjVSZm9PMXRzUA?oc=5",
-     "source": "Reuters"
-    },
-    {
-     "n": 30,
-     "title": "Bessent says Trump administration has \"been in touch\" with Nvidia leadership but still needs answers",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ3NyOHBBa1ItYzJsNVNxbUpNMTJ5V2N2aTdNcGhkd1czLWdHZDNuZjVSUy01Ri1nbjZBa2NPd1BocFluaFZiMm9Sa3dOS2pTUTlqdC1rQno1dzIwSFdveTRvaTlveERMaE1nTlVDMTFjcG5uT3B5MV9wTDAyeGxKU3NkRC1YeENETDlFVnV5U01CeW9sSzZ4T3hIMl9pR0NDcXBJdXB1cDhzMWhXN0c3LXB4U2p6N2JzUm13eTRYVi1FalR4MWZjSQ?oc=5",
-     "source": "CBS News"
-    },
-    {
-     "n": 32,
-     "title": "CPI | Nvidia Faces SEC Probe Into Potential Accounting Issues",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTDN4VWQzendVXzVJOTFQS210N2N2SHNwLTR3YkpaQS1EUWp2XzlCVE1IT3pXUzRxem14N0E4SGRrMHVILXU3eld5eTJUSWZidC1WLW9OZ19tcHZ2YXpaNWRHVFFwVXVEUmRYUmJmRjVqUDdicmVEMVJYeU5IcFhmN01zbVJ2ZkwzN1J3RXFMUHNnM2M?oc=5",
-     "source": "PYMNTS.com"
-    },
-    {
-     "n": 18,
-     "title": "Exclusive | The Alice Huang Associate Accused of Funneling Nvidia Chips to China",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE94MVRKSkVSTXVkZmRDTWYtakd3VFYtQ0VIWUhWRjVzTmlEUE9HbHh5QTZZU1pQMHRaNEpacHRjZWxad1c4VlJOdktDcFQ1c1lqRmdBR2hkZmFFVlAwNXdOamUtYVVmS3pJeFdpbVBKb05BZnYtLXktamVR?oc=5",
-     "source": "WSJ"
-    }
-   ]
-  },
-  {
-   "title": "記憶體股重挫，美光一週跌23.6%",
-   "detail": "美光週跌幅與輝達相當，SanDisk大跌，記憶體ETF DRAM重挫。韓股KOSPI跌破4,900，但券商認為超賣，SK海力士ADR溢價達25.26%。",
-   "impact": "利空",
-   "sources": [
-    {
      "n": 11,
      "title": "Micron falls 23.6% in a week, in line with Nvidia, as chip stocks sell off",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVGZ3X2RnWVRJWVBCUlMwVVlkWi1oTmF0eVBCc2JIU3pZa29WNzhiOEpZZFNSLTRTcDl0c3RSeElkRl9RSjBpUEN1cGtndjlGUlg0YmhVbzRqcXVldDFldi1sc2hSNXpXSFNWaFUwS3NYSXM4U3Bqb0o5RDBDT2lqNTEwTGRkU0phTmVZRzRheVdtYzRNejBkY0NHa1k5T3hkcFpoRzFnWVdzek0?oc=5",
      "source": "Quantisnow"
     },
     {
-     "n": 13,
-     "title": "SanDisk Tumbles as Chip Stocks Sell Off",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQ2hrazJUWTJ2T2o4UEJ0ZnE3MEJpTjl3VDdUTjEwOEhwQnVpc252V0lVRW9fUGdkbHpNbjFVU0hzVFJUYkRtSGFWdDVoZk5ZbjdJUjJrUU1DSFhSZlZUZUJHREhhNTE3N3otMXBUdW80YWZjQWVYUEZhUFgwOFI0R2NR?oc=5",
-     "source": "AskTraders.com"
-    },
-    {
-     "n": 28,
-     "title": "KOSPI Breaks Below 4,900 as AI Bubble Fears Halve Chip Stocks; Brokerages Call It 'Oversold'",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzN2llTTkzWnhfU0VOdjNjcnU1el9UTS1GZDZTQXpuQVlrcWlGVjE0MS1kUUdOU1lIWjliclN2TzdZZ3F6QjhqYnhJRS13UHphZkVzc2pKUXFsLVRmeTFnaG1oQUUtbURlMGhiQzNyeU1YRmQtQ3c?oc=5",
-     "source": "BigGo Finance"
-    },
-    {
-     "n": 36,
-     "title": "Samsung, SK hynix face AI memory doubts despite record profits as shares slide",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSHNkc3hfUV9LM0dMSmFWa3FGbndienhJUnYzOGU2SGNIRm9tLVJXaEsyS3JIRE1GNHY2dlNwSzh1VTMwZnNBY1dHNXlibldtbEwzYWo2NGhYLUJ3cmprZmVoWmc0dWFrcG04ZU1sOE80MnFOOGtVcV9KZUgzYlpPNy1JTUtLd2FodXJtQkZIN3Z6d292ZlJRSXZtc2QyMHlQQ0NkelE1bHpRZWpMTWlqTzgwbGVwU0YwRFJQaE9jeVVSc2pNUXpENFZB?oc=5",
-     "source": "Korea JoongAng Daily"
+     "n": 12,
+     "title": "Global equities suffer weekly losses amid AI rout, inflation worries",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNlJjalNuSzNBQ1llODlMeGdSWHU3ZWdaUGVGc3EtOFk4QmZCS1I0Z3Nmc09XVEVFNlRESXQ0Snp6Vmt5bDZ5Zl9QeWxzbEVNZGlSUkw5X3AtS0psa1VPZzlmWmRId0ZKV0lqc3huamEyVVhROHhqWlczSHNEWlNlYjFCR0F5T0ZnT0liZDB6dEUwTWdEWHpPOHQzbW1kQ05WWktFemhUXy13TlFjamVHZm5iY2lFOUdvRjZ6eEFOSWtvTmpEeXBwVWhn?oc=5",
+     "source": "TradingView"
     }
    ]
   },
   {
-   "title": "通膨與聯準會政策壓力",
-   "detail": "市場討論通膨疑慮與聯準會陷入政策困局，美債殖利率仍在4.91%高檔。本週核心PCE、GDP修正值是關鍵。",
+   "title": "通膨與利率壓力未解",
+   "detail": "美債10年殖利率在4.91，市場擔心通膨與聯準會政策兩難。本週 PCE、GDP 修正值是焦點，數據偏強可能加深利率疑慮。",
    "impact": "利空",
    "sources": [
     {
@@ -108,19 +46,13 @@
      "source": "鉅亨網"
     },
     {
-     "n": 12,
-     "title": "Global equities suffer weekly losses amid AI rout, inflation worries",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNlJjalNuSzNBQ1llODlMeGdSWHU3ZWdaUGVGc3EtOFk4QmZCS1I0Z3Nmc09XVEVFNlRESXQ0Snp6Vmt5bDZ5Zl9QeWxzbEVNZGlSUkw5X3AtS0psa1VPZzlmWmRId0ZKV0lqc3huamEyVVhROHhqWlczSHNEWlNlYjFCR0F5T0ZnT0liZDB6dEUwTWdEWHpPOHQzbW1kQ05WWktFemhUXy13TlFjamVHZm5iY2lFOUdvRjZ6eEFOSWtvTmpEeXBwVWhn?oc=5",
-     "source": "TradingView"
-    },
-    {
      "n": 16,
      "title": "【吳芳銘觀點】美債倒戈、美股崩跌與AI泡沫：美國聯準會陷入2018年式政策困局| 財經焦點",
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UTVk4dHY0Wm83MW5EOG5URHFjX214ZW02bFoyTlFrZm1RX19jS0RVT19yUkNVQUlJRFZJZ0dsN2JSRDRDNWtNbWdfRzhMRDU1MnFXTi1Pd2FCRXFl?oc=5",
      "source": "太報 TaiSounds"
     },
     {
-     "n": 23,
+     "n": 24,
      "title": "Trump's Economic Policies Fuel Inflation Fears As Wall Street Faces Growing Risk of Major Sell-Off",
      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWlQ3VndzZU11RVRPWl9NY3hUWVFDN0RJdDdEUE1kYklVY0RPLVlSWFFfLXdZSlVBQjZoZ3ozNnVFVWV3SFV1TjZqM2xDWkpYazZaTVBJVUlPdHZEcVY4SndVRi1MSjZmU3BLbnBnQnN6dG9pa1plcUxPYUl4NjRtV2F3NW53b05hdTd4b1BHX0R6ZWVYYW9qUFByc01fbFpYWE54Wmd1b0s1bFpvVW1XYVlNZ2ZEaDJEMmFiSDdqeThoMVZidy1NUGd6QmZoUUU0dnpPX0h0dVc1WGdoWHJmVk5kclZPZ9IB6wFBVV95cUxPUDhrN3BGNmZBQ2duZk41OE1qNUo1ZlJvTVItY21nNVVSSU9WeENZNW5HS3NzMVdwMWdVNm1vMXNDUVBlcUVqSTh2VVE3cEFnWUtKNEs4UWdjRWw2aU1GQVNXQWpndUJsZ0NHek9PVy00Z3k1VTJaNlZoN1pJOU1iMGZnZDBTTWpaUnJ5MUdlNGxvckt0X2dUMUxUR0NGX1VBRjYxSm5aTnpEVG9JQmxsc3FES0NXR29OQW9FUDZhVkVtZEtCMnUxcHM1bzVHQXJLRUNFSTVWaVBPbXhzd3JvWkhQMERBRXdvMHZv?oc=5",
      "source": "تسنیم"
@@ -128,15 +60,89 @@
    ]
   },
   {
-   "title": "政治因素牽動AI板塊",
-   "detail": "有報導稱民主黨中期選舉大勝，使AI板塊急挫。資料有限，仍待更多佐證。",
+   "title": "輝達中國晶片銷售遭調查",
+   "detail": "財政部長貝森特表示，美方仍在向輝達要答案；另有報導提到輝達面臨 SEC 會計調查。這些監管與出口爭議增添科技股不確定性。",
    "impact": "利空",
    "sources": [
     {
-     "n": 22,
+     "n": 28,
+     "title": "US seeks answers on Nvidia's sale of chips to China, Bessent says",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcm1fbVJENmFGZU81bGR4WXVfeDMwdWdaY0xNbmVBN3hmaXVVeVBLelJxT3dubnROYnVkM2NCRXRfcFFvMGNtZ0FlM3c5LWt1WUVGclQzY1ZJTVBCR2d2dXozSXRqN0VIM1NsV0d2YVJLRjJpRnlIcVRNSlZqeURwLWhKa1V4dUNvWDdlZmNoMnQxQ1d6WlVGalNpdjVSZm9PMXRzUA?oc=5",
+     "source": "Reuters"
+    },
+    {
+     "n": 31,
+     "title": "Bessent says Trump administration has \"been in touch\" with Nvidia leadership but still needs answers",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ3NyOHBBa1ItYzJsNVNxbUpNMTJ5V2N2aTdNcGhkd1czLWdHZDNuZjVSUy01Ri1nbjZBa2NPd1BocFluaFZiMm9Sa3dOS2pTUTlqdC1rQno1dzIwSFdveTRvaTlveERMaE1nTlVDMTFjcG5uT3B5MV9wTDAyeGxKU3NkRC1YeENETDlFVnV5U01CeW9sSzZ4T3hIMl9pR0NDcXBJdXB1cDhzMWhXN0c3LXB4U2p6N2JzUm13eTRYVi1FalR4MWZjSQ?oc=5",
+     "source": "CBS News"
+    },
+    {
+     "n": 33,
+     "title": "CPI | Nvidia Faces SEC Probe Into Potential Accounting Issues",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTDN4VWQzendVXzVJOTFQS210N2N2SHNwLTR3YkpaQS1EUWp2XzlCVE1IT3pXUzRxem14N0E4SGRrMHVILXU3eld5eTJUSWZidC1WLW9OZ19tcHZ2YXpaNWRHVFFwVXVEUmRYUmJmRjVqUDdicmVEMVJYeU5IcFhmN01zbVJ2ZkwzN1J3RXFMUHNnM2M?oc=5",
+     "source": "PYMNTS.com"
+    },
+    {
+     "n": 19,
+     "title": "Exclusive | The Alice Huang Associate Accused of Funneling Nvidia Chips to China",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE94MVRKSkVSTXVkZmRDTWYtakd3VFYtQ0VIWUhWRjVzTmlEUE9HbHh5QTZZU1pQMHRaNEpacHRjZWxad1c4VlJOdktDcFQ1c1lqRmdBR2hkZmFFVlAwNXdOamUtYVVmS3pJeFdpbVBKb05BZnYtLXktamVR?oc=5",
+     "source": "WSJ"
+    }
+   ]
+  },
+  {
+   "title": "記憶體股跌深，基本面訊息仍分歧",
+   "detail": "三星、SK 海力士獲利創高，但股價下滑，AI 記憶體需求遭質疑。美光2027年訂單據稱已鎖定75%，但資金缺口疑慮仍在。",
+   "impact": "中性",
+   "sources": [
+    {
+     "n": 38,
+     "title": "Samsung, SK hynix face AI memory doubts despite record profits as shares slide",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSHNkc3hfUV9LM0dMSmFWa3FGbndienhJUnYzOGU2SGNIRm9tLVJXaEsyS3JIRE1GNHY2dlNwSzh1VTMwZnNBY1dHNXlibldtbEwzYWo2NGhYLUJ3cmprZmVoWmc0dWFrcG04ZU1sOE80MnFOOGtVcV9KZUgzYlpPNy1JTUtLd2FodXJtQkZIN3Z6d292ZlJRSXZtc2QyMHlQQ0NkelE1bHpRZWpMTWlqTzgwbGVwU0YwRFJQaE9jeVVSc2pNUXpENFZB?oc=5",
+     "source": "Korea JoongAng Daily"
+    },
+    {
+     "n": 35,
+     "title": "Micron's Order Book Is 75% Locked for 2027 as Oxide Taps Its Memory and a DRAM Suit Advances",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQR2VBd3NjTFgtSEZlbmZFYWc4QWZsSElzUEpyQlBPNHJVVHE5OEs0TkMwM0tqWFdLTlVSYU5IZVpod2RGZE5zanM3Tm9zZTExSmsxNE1QYjI0aWEwQncyTW8wTDhJVl93TzNaZVBsS2hNa0ZyYXFnenFuRVhLSlNMaXFwMjVrQWhxYThwZkZyd2g0amZ1cXRVcVJLYndtdGN3cnRqMDB5M2RYY2xld0tyUjZvQXhPeGE0ZklISjVzTVBSX0dZWGlNZGxpRDBXaEhtR1ZIbmpHYjhMMkw4Sl9TUmhaSzRxWlZDNG8yYlk0SHpseEdmU3c?oc=5",
+     "source": "ad-hoc-news.de"
+    },
+    {
+     "n": 26,
+     "title": "馬斯克警告：AI產業2027年將面臨數千億美元資金短缺危機",
+     "url": "https://news.cnyes.com/news/id/6669844",
+     "source": "鉅亨網"
+    },
+    {
+     "n": 29,
+     "title": "KOSPI Breaks Below 4,900 as AI Bubble Fears Halve Chip Stocks; Brokerages Call It 'Oversold'",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzN2llTTkzWnhfU0VOdjNjcnU1el9UTS1GZDZTQXpuQVlrcWlGVjE0MS1kUUdOU1lIWjliclN2TzdZZ3F6QjhqYnhJRS13UHphZkVzc2pKUXFsLVRmeTFnaG1oQUUtbURlMGhiQzNyeU1YRmQtQ3c?oc=5",
+     "source": "BigGo Finance"
+    }
+   ]
+  },
+  {
+   "title": "政治與總經變數升溫",
+   "detail": "報導指民主黨在中期選舉大勝，AI 板塊急挫，油價下滑。聯準會主席也在評估 AI 對經濟的多種衝擊情境。",
+   "impact": "利空",
+   "sources": [
+    {
+     "n": 23,
      "title": "美股｜民主黨中期選舉大勝 美股AI板塊急挫油價下滑",
      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQaTBqWGEwdTBKMU9tcUJ5VHpvNFdLNG9DdG5xeDBlZG85N3hyTkhGTEJncVpLU2tuVFFMTThFSVJsUzZIbnpHdmd2a21yaDdYYWpKejB6c19BTFZ2ZmU5YUdlMTQ5UFV3YzVGYjY3NzFNeV9SYkdleTJybGozd1JiSVp2eXJJV3QzbVVZd0w2MEdvQXVjaDlJYjY3M01QcTRNbTRfajRZTkp5SVI2dVIyX2JaZE5OeDBQeFFaMm1xWFN3UTNKUnVBMjFqMThIZHlLcGdRWkU4TkR1bmlnbTJqay1PS1BxYUEzcUtLUHpIYm9XczRVVGhDQ1pqcndfV0VmazVUajQzaGc0TTlFZDVpRW5oSklTOVg1bDZmZWlBd0FoZnlmeVNrOFlRZXF4RHdTcVpOV3FsalF4SjJqNnhJNVJpTWNtVElHYmpvbkJlTjU1RDNmaGNEeTF1MXJwM2s?oc=5",
      "source": "Yahoo 財經"
+    },
+    {
+     "n": 30,
+     "title": "聯準會主席推演AI對經濟衝擊三大情境：造福全民還是泡沫破裂？｜加密城市 CryptoCity",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTzBOc0RNRmRLeVNMMDhIZl9Ba2pVNFhZSjZydzNnaEdiMkhwX3ZsS1lmOXI1SlhHOVZITGNqQ0FXQzhkeko5bWIyVU8zTTBYWURyVjV5bzBaeGJ4aDVLdGxqOURtS2pDeC02dEs4NzNaUUE5OThuVS1fOEs5dFRhOFZQNjA?oc=5",
+     "source": "加密城市CryptoCity"
+    },
+    {
+     "n": 34,
+     "title": "Warsh grapples with AI’s potential economic impact, steers clear of inflation risk",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FRElBX2JxczZUSC1iOGZadnZsZDNxU0JWeWlvMnRQSGpxaEYyZEttdmVKa1NJRXdiaDA5RVRzenZMQ2Z0RGFrMnFOcmJ4eE9RcXI1b2lUS2hORjFmM0lyU0Y4SW5RWnRvX2hfTGJHU3Y?oc=5",
+     "source": "The North State Journal"
     }
    ]
   }
@@ -144,7 +150,7 @@
  "holdings": [
   {
    "symbol": "NOK",
-   "note": "收跌8.27%，盤後回升1.74%。新聞提到AI訂單金額增至53億歐元，但產能是上限；另有五角大廈5G／6G合約與歐洲AI硬體合作。",
+   "note": "收跌8.27%，盤後回升1.74%。AI 訂單量增至53億歐元，但產能是上限，另有與 Semidynamics 合作消息。",
    "sources": [
     {
      "n": 3,
@@ -153,22 +159,22 @@
      "source": "ad-hoc-news.de"
     },
     {
-     "n": 5,
-     "title": "Nokia's Pentagon 5G-6G Win Sits Alongside a EUR 5.3 Billion AI Backlog and a Supply-Side Brake",
-     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNV0VZTEYzWnZiSUp5aHZibGRZUW1HNV85UWJVdHEzMlp6ejM4QlpueHVoc2ZwdWVrNHEzS3dlMWcyd2ZvVWxnM19tWTRzMWxxUWZ4b0YzNkFyV2hYWFhHYXBVNE9pYm9YbWZwbnVSbTZqajFFODlmcHM4TDlTeXBicjlXYkFlbmYxWV91WVg2a2VTczNESE90a1hUX0s0RTE0S24xN0NpZ1Bfb3V5WjY2T3BNVzRMWEFRTlNfcUVnNjdvckpodTBsUnJzM1hrUWRObUtrSTVYYWF6TG1IakROdzliZktlVDl1TEJfS3NndWY1OThLd1FZNm5R?oc=5",
-     "source": "ad-hoc-news.de"
-    },
-    {
      "n": 2,
      "title": "Nokia Ties Up With Semidynamics to Probe Homegrown European AI Hardware",
      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTXVZcEJzQWtDWWtwOVhYanhtaFRoMjNiWm1xVGcxUDZMdW9YLWYxWXpxZ0pjM0ZKbjFLaGNuVnlxell1bFpTbW1Ia1pxQ2psXzAyNXNiTHIzMl9QUnMzTVBnakRkZ3k0WF9yendkR05IQUlYV3BzRUgtY0ZYQUZJTmlDNjFpMFY1cnhTSHY3LThHQTNfYnlTUXFOUDlGMXNBVzk3RjdjUVlHNDQ3X2RyY3hzQ1IzejdMWU1vYkhHZ3VucHEydnRJc2dVbWpIVlYzR01FYURXX3BNLWc?oc=5",
+     "source": "ad-hoc-news.de"
+    },
+    {
+     "n": 5,
+     "title": "Nokia's Pentagon 5G-6G Win Sits Alongside a EUR 5.3 Billion AI Backlog and a Supply-Side Brake",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNV0VZTEYzWnZiSUp5aHZibGRZUW1HNV85UWJVdHEzMlp6ejM4QlpueHVoc2ZwdWVrNHEzS3dlMWcyd2ZvVWxnM19tWTRzMWxxUWZ4b0YzNkFyV2hYWFhHYXBVNE9pYm9YbWZwbnVSbTZqajFFODlmcHM4TDlTeXBicjlXYkFlbmYxWV91WVg2a2VTczNESE90a1hUX0s0RTE0S24xN0NpZ1Bfb3V5WjY2T3BNVzRMWEFRTlNfcUVnNjdvckpodTBsUnJzM1hrUWRObUtrSTVYYWF6TG1IakROdzliZktlVDl1TEJfS3NndWY1OThLd1FZNm5R?oc=5",
      "source": "ad-hoc-news.de"
     }
    ]
   },
   {
    "symbol": "DRAM",
-   "note": "收跌13.19%，盤後反彈3.27%。美光、SanDisk走弱，且中國記憶體擴產。三星換帥、SK海力士設備動向值得留意。",
+   "note": "記憶體 ETF 收跌13.19%，盤後反彈3.27%。美光、SanDisk 同步重挫，也有報導點出需求疑慮與供給訂單消息。",
    "sources": [
     {
      "n": 11,
@@ -183,25 +189,19 @@
      "source": "AskTraders.com"
     },
     {
-     "n": 26,
-     "title": "中國記憶體擴產月達15萬片 南韓供應鏈迎商機也遇替代危機",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45dnVVNDEzTUhaZUZfVHp2Z185RDFWUkZjWGlDbnh3Q1FKS0tEWEVybk9hZTZMRnZDLU8tYkNRaWFOTW9EYUpBSFdUeEdsQkR6cVpDV0ZvN0F0X29YakZDRXVZMlpJNEF6LXVJ?oc=5",
-     "source": "DIGITIMES"
-    },
-    {
-     "n": 19,
-     "title": "三星半導體人事震撼彈 記憶體、系統LSI與研發同步換帥",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94ZmpTbGNTbXFXVXF1TmNyX3VEbHdYTDJHRjUtOUg5dE1FVmNaQUdmcE43eThMaWNZNFU2LUtFVG1LYnJDRGhRNG1McTFIZDNMaTBUUFBuOUlQVVhHS0R1Mk1SMmJPTVduSzNR?oc=5",
-     "source": "DIGITIMES"
+     "n": 35,
+     "title": "Micron's Order Book Is 75% Locked for 2027 as Oxide Taps Its Memory and a DRAM Suit Advances",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQR2VBd3NjTFgtSEZlbmZFYWc4QWZsSElzUEpyQlBPNHJVVHE5OEs0TkMwM0tqWFdLTlVSYU5IZVpod2RGZE5zanM3Tm9zZTExSmsxNE1QYjI0aWEwQncyTW8wTDhJVl93TzNaZVBsS2hNa0ZyYXFnenFuRVhLSlNMaXFwMjVrQWhxYThwZkZyd2g0amZ1cXRVcVJLYndtdGN3cnRqMDB5M2RYY2xld0tyUjZvQXhPeGE0ZklISjVzTVBSX0dZWGlNZGxpRDBXaEhtR1ZIbmpHYjhMMkw4Sl9TUmhaSzRxWlZDNG8yYlk0SHpseEdmU3c?oc=5",
+     "source": "ad-hoc-news.de"
     }
    ]
   },
   {
    "symbol": "QNT",
-   "note": "收跌0.79%，盤後升2.20%，相對抗跌。相關新聞僅提到印度布局AI與量子運算；IPO閉鎖期推估11/30到期。",
+   "note": "收盤小跌0.79%，盤後升2.20%。新聞資料有限；11/30 前後有 IPO 閉鎖期到期的推估日程。",
    "sources": [
     {
-     "n": 20,
+     "n": 21,
      "title": "印度成為AI與量子運算布局重鎮 IBM加碼布局",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WcEZDdlB4dWo4Q1N2SHFzYm5hMktJc21WemJOajctcTFrb21SRi1aMVRWWmJualVWaHUxNzNlYzFpd0F1Qm9Cby1QLVpNaHpNanhNSzJVNEhCNlBvMW9LWVRMVDR0ci1yUHRr?oc=5",
      "source": "DIGITIMES"
@@ -210,40 +210,33 @@
   },
   {
    "symbol": "SITM",
-   "note": "收跌10.83%，盤後反彈3.83%，隨費半重挫。未見公司專屬新聞，主要受半導體族群賣壓影響。",
-   "sources": [
-    {
-     "n": 12,
-     "title": "Global equities suffer weekly losses amid AI rout, inflation worries",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNlJjalNuSzNBQ1llODlMeGdSWHU3ZWdaUGVGc3EtOFk4QmZCS1I0Z3Nmc09XVEVFNlRESXQ0Snp6Vmt5bDZ5Zl9QeWxzbEVNZGlSUkw5X3AtS0psa1VPZzlmWmRId0ZKV0lqc3huamEyVVhROHhqWlczSHNEWlNlYjFCR0F5T0ZnT0liZDB6dEUwTWdEWHpPOHQzbW1kQ05WWktFemhUXy13TlFjamVHZm5iY2lFOUdvRjZ6eEFOSWtvTmpEeXBwVWhn?oc=5",
-     "source": "TradingView"
-    }
-   ]
+   "note": "收跌10.83%，盤後升3.83%。沒有個股新聞，走勢應與半導體股同步修正。",
+   "sources": []
   }
  ],
  "watch_next": [
   {
    "when": "11/23 22:45",
-   "what": "美國製造業、服務業PMI初值，預期分別為54.5、55.6，均低於前值"
+   "what": "美國製造業與服務業 PMI 初值（預期54.5、55.6）"
   },
   {
    "when": "11/24 23:00",
-   "what": "經濟諮商會消費者信心，預期92.1"
+   "what": "經濟諮商會消費者信心（預期92.1）"
   },
   {
    "when": "11/25 21:30",
-   "what": "核心PCE月增率（預期0.3%）、GDP修正值（預期3.5%）、初領失業金"
+   "what": "核心 PCE 月增率、GDP 修正值與初領失業金"
   },
   {
    "when": "持續追蹤",
-   "what": "輝達對中國售晶片的後續說明與SEC調查進展，以及VIX與那指期貨走勢"
+   "what": "輝達中國晶片銷售調查、SEC 會計調查進展"
   }
  ],
- "generated_at": "2026-11-22T20:22:38Z",
+ "generated_at": "2026-11-22T20:30:15Z",
  "model": "claude-sonnet-5-5",
  "news_count": 40,
  "usage": {
-  "input_tokens": 5919,
-  "output_tokens": 1357
+  "input_tokens": 5909,
+  "output_tokens": 1291
  }
 }
