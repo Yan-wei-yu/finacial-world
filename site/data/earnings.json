@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-21T20:16:17Z",
+ "generated_at": "2026-11-22T07:32:22Z",
  "upcoming": [
   {
    "symbol": "AVGO",
@@ -431,18 +431,6 @@
    "eps_est": 6.5,
    "eps_actual": 4.07,
    "surprise_pct": -37.32,
-   "suspect": false
-  },
-  {
-   "symbol": "NOK",
-   "name_zh": "諾基亞",
-   "group": "holding",
-   "is_holding": true,
-   "datetime": "2026-10-22T10:00:00Z",
-   "date": "2026-10-22",
-   "eps_est": 0.07,
-   "eps_actual": 0.1,
-   "surprise_pct": 36.92,
    "suspect": false
   }
  ],
