@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-22T07:32:22Z",
+ "generated_at": "2026-11-22T20:22:38Z",
  "holdings": [
   {
    "symbol": "NOK",
@@ -3244,21 +3244,17 @@
   "TWD=X": {
    "symbol": "TWD=X",
    "name": "USD/TWD",
-   "price": 32.958,
+   "price": 32.964,
    "prev_close": 32.947,
-   "change": 0.011,
-   "change_pct": 0.03,
+   "change": 0.017,
+   "change_pct": 0.05,
    "currency": "TWD",
    "market_state": "CLOSED",
    "ext": null,
-   "as_of": "2026-11-20T22:36:29Z",
+   "as_of": "2026-11-22T19:20:10Z",
    "high_52w": 33.125,
    "low_52w": 30.652,
    "history": [
-    {
-     "d": "2026-08-21",
-     "c": 31.8383
-    },
     {
      "d": "2026-08-24",
      "c": 31.822
@@ -3518,6 +3514,10 @@
     {
      "d": "2026-11-20",
      "c": 33.0263
+    },
+    {
+     "d": "2026-11-22",
+     "c": 32.964
     }
    ],
    "source": "info",
@@ -4087,7 +4087,7 @@
    "ext": null,
    "as_of": "2026-11-20T06:30:16Z",
    "high_52w": 2987000.0,
-   "low_52w": 501000.0,
+   "low_52w": 0.0,
    "history": [
     {
      "d": "2026-08-20",
@@ -4348,14 +4348,14 @@
   "KRW=X": {
    "symbol": "KRW=X",
    "name": "USD/KRW",
-   "price": 1337.8,
+   "price": 1346.04,
    "prev_close": 1333.62,
-   "change": 4.18,
-   "change_pct": 0.31,
+   "change": 12.42,
+   "change_pct": 0.93,
    "currency": "KRW",
    "market_state": "CLOSED",
    "ext": null,
-   "as_of": "2026-11-22T03:30:31Z",
+   "as_of": "2026-11-22T17:19:57Z",
    "high_52w": 1587.7,
    "low_52w": 1319.52,
    "history": [
@@ -4621,7 +4621,7 @@
     },
     {
      "d": "2026-11-22",
-     "c": 1337.8
+     "c": 1346.04
     }
    ],
    "source": "info",
@@ -5761,10 +5761,10 @@
    "id": "adr-SKHY",
    "label": "SK 海力士 ADR 溢價",
    "note": "SKHY 相對首爾股價（1 ADR = 0.1 股）",
-   "value": 24.49,
+   "value": 25.26,
    "unit": "%",
    "adr_price": 103.57,
-   "implied_price": 83.2,
+   "implied_price": 82.69,
    "history": [
     {
      "d": "2026-10-12",
@@ -5892,10 +5892,10 @@
    "id": "adr-TSM",
    "label": "台積電 ADR 溢價",
    "note": "TSM 相對台股（1 ADR = 5 股）",
-   "value": 5.04,
+   "value": 5.06,
    "unit": "%",
    "adr_price": 318.71,
-   "implied_price": 303.42,
+   "implied_price": 303.36,
    "history": [
     {
      "d": "2026-10-08",
@@ -6021,7 +6021,7 @@
   }
  ],
  "fx": {
-  "USDTWD": 32.958
+  "USDTWD": 32.964
  },
  "errors": []
 }
