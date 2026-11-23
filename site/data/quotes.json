@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-22T20:30:15Z",
+ "generated_at": "2026-11-23T08:20:10Z",
  "holdings": [
   {
    "symbol": "NOK",
@@ -2132,14 +2132,14 @@
   "NQ=F": {
    "symbol": "NQ=F",
    "name": "Nasdaq 100 Dec 26",
-   "price": 25126.5,
+   "price": 25940.0,
    "prev_close": 25126.5,
-   "change": 0.0,
-   "change_pct": 0.0,
+   "change": 813.5,
+   "change_pct": 3.24,
    "currency": "USD",
    "market_state": "REGULAR",
    "ext": null,
-   "as_of": "2026-11-20T21:59:59Z",
+   "as_of": "2026-11-23T08:10:11Z",
    "high_52w": 31616.5,
    "low_52w": 22961.5,
    "history": [
@@ -2398,6 +2398,10 @@
     {
      "d": "2026-11-20",
      "c": 25126.5
+    },
+    {
+     "d": "2026-11-23",
+     "c": 25943.0
     }
    ],
    "source": "info",
@@ -2415,7 +2419,7 @@
    "ext": null,
    "as_of": "2026-11-20T21:15:01Z",
    "high_52w": 40.03,
-   "low_52w": 13.38,
+   "low_52w": 0.0,
    "history": [
     {
      "d": "2026-08-21",
@@ -2460,10 +2464,6 @@
     {
      "d": "2026-09-04",
      "c": 14.53
-    },
-    {
-     "d": "2026-09-07",
-     "c": 15.3
     },
     {
      "d": "2026-09-08",
@@ -2970,14 +2970,14 @@
   "DX-Y.NYB": {
    "symbol": "DX-Y.NYB",
    "name": "ICE US Dollar Index - Index - C",
-   "price": 103.84,
+   "price": 103.667,
    "prev_close": 103.807,
-   "change": 0.033,
-   "change_pct": 0.03,
+   "change": -0.14,
+   "change_pct": -0.13,
    "currency": "USD",
    "market_state": "REGULAR",
    "ext": null,
-   "as_of": "2026-11-20T21:59:59Z",
+   "as_of": "2026-11-23T08:10:09Z",
    "high_52w": 103.97,
    "low_52w": 95.55,
    "history": [
@@ -3236,6 +3236,10 @@
     {
      "d": "2026-11-20",
      "c": 103.81
+    },
+    {
+     "d": "2026-11-23",
+     "c": 103.667
     }
    ],
    "source": "info",
@@ -3244,14 +3248,14 @@
   "TWD=X": {
    "symbol": "TWD=X",
    "name": "USD/TWD",
-   "price": 32.964,
-   "prev_close": 32.947,
-   "change": 0.017,
-   "change_pct": 0.05,
+   "price": 32.847,
+   "prev_close": 32.958,
+   "change": -0.111,
+   "change_pct": -0.34,
    "currency": "TWD",
-   "market_state": "CLOSED",
+   "market_state": "REGULAR",
    "ext": null,
-   "as_of": "2026-11-22T19:20:10Z",
+   "as_of": "2026-11-23T08:20:05Z",
    "high_52w": 33.125,
    "low_52w": 30.652,
    "history": [
@@ -3516,8 +3520,8 @@
      "c": 33.0263
     },
     {
-     "d": "2026-11-22",
-     "c": 32.964
+     "d": "2026-11-23",
+     "c": 32.847
     }
    ],
    "source": "info",
@@ -3808,25 +3812,17 @@
   "2330.TW": {
    "symbol": "2330.TW",
    "name": "TAIWAN SEMICONDUCTOR MANUFACTUR",
-   "price": 2000.0,
-   "prev_close": 2100.0,
-   "change": -100.0,
-   "change_pct": -4.76,
+   "price": 2030.0,
+   "prev_close": 2000.0,
+   "change": 30.0,
+   "change_pct": 1.5,
    "currency": "TWD",
    "market_state": "CLOSED",
    "ext": null,
-   "as_of": "2026-11-20T05:30:01Z",
+   "as_of": "2026-11-23T05:30:02Z",
    "high_52w": 2590.0,
    "low_52w": 1375.0,
    "history": [
-    {
-     "d": "2026-08-20",
-     "c": 2375.0
-    },
-    {
-     "d": "2026-08-21",
-     "c": 2410.0
-    },
     {
      "d": "2026-08-24",
      "c": 2375.0
@@ -4070,6 +4066,10 @@
     {
      "d": "2026-11-20",
      "c": 2000.0
+    },
+    {
+     "d": "2026-11-23",
+     "c": 2030.0
     }
    ],
    "source": "info",
@@ -4078,25 +4078,17 @@
   "000660.KS": {
    "symbol": "000660.KS",
    "name": "SK hynix",
-   "price": 1113000.0,
-   "prev_close": 1183000.0,
-   "change": -70000.0,
-   "change_pct": -5.92,
+   "price": 1085000.0,
+   "prev_close": 1113000.0,
+   "change": -28000.0,
+   "change_pct": -2.52,
    "currency": "KRW",
-   "market_state": "CLOSED",
+   "market_state": "POST",
    "ext": null,
-   "as_of": "2026-11-20T06:30:16Z",
+   "as_of": "2026-11-23T06:30:10Z",
    "high_52w": 2987000.0,
-   "low_52w": 0.0,
+   "low_52w": 501000.0,
    "history": [
-    {
-     "d": "2026-08-20",
-     "c": 1691000.0
-    },
-    {
-     "d": "2026-08-21",
-     "c": 1730000.0
-    },
     {
      "d": "2026-08-24",
      "c": 1671000.0
@@ -4340,6 +4332,10 @@
     {
      "d": "2026-11-20",
      "c": 1113000.0
+    },
+    {
+     "d": "2026-11-23",
+     "c": 1085000.0
     }
    ],
    "source": "info",
@@ -4348,14 +4344,14 @@
   "KRW=X": {
    "symbol": "KRW=X",
    "name": "USD/KRW",
-   "price": 1346.04,
-   "prev_close": 1333.62,
-   "change": 12.42,
-   "change_pct": 0.93,
+   "price": 1344.98,
+   "prev_close": 1346.13,
+   "change": -1.15,
+   "change_pct": -0.09,
    "currency": "KRW",
-   "market_state": "CLOSED",
+   "market_state": "REGULAR",
    "ext": null,
-   "as_of": "2026-11-22T17:19:57Z",
+   "as_of": "2026-11-23T08:20:09Z",
    "high_52w": 1587.7,
    "low_52w": 1319.52,
    "history": [
@@ -4620,8 +4616,8 @@
      "c": 1334.79
     },
     {
-     "d": "2026-11-22",
-     "c": 1346.04
+     "d": "2026-11-23",
+     "c": 1344.98
     }
    ],
    "source": "info",
@@ -5761,10 +5757,10 @@
    "id": "adr-SKHY",
    "label": "SK 海力士 ADR 溢價",
    "note": "SKHY 相對首爾股價（1 ADR = 0.1 股）",
-   "value": 25.26,
+   "value": 28.39,
    "unit": "%",
    "adr_price": 103.57,
-   "implied_price": 82.69,
+   "implied_price": 80.67,
    "history": [
     {
      "d": "2026-10-12",
@@ -5892,10 +5888,10 @@
    "id": "adr-TSM",
    "label": "台積電 ADR 溢價",
    "note": "TSM 相對台股（1 ADR = 5 股）",
-   "value": 5.06,
+   "value": 3.14,
    "unit": "%",
    "adr_price": 318.71,
-   "implied_price": 303.36,
+   "implied_price": 309.01,
    "history": [
     {
      "d": "2026-10-08",
@@ -6021,7 +6017,7 @@
   }
  ],
  "fx": {
-  "USDTWD": 32.964
+  "USDTWD": 32.847
  },
  "errors": []
 }
