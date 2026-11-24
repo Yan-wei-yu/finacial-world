@@ -1,245 +1,60 @@
 {
- "headline": "黃仁勳回任輝達CEO，晶片股暴衝，費半單日大漲14%",
+ "headline": "黃仁勳回任輝達CEO，AI股暴漲，費半單日大彈",
  "mood": "偏多",
- "mood_reason": "輝達領軍反彈、恐慌指數回落，但殖利率走高且AI泡沫疑慮未除",
+ "mood_reason": "輝達換回CEO點燃反彈，但殖利率升、AI泡沫疑慮未除，波動仍大",
  "key_points": [
   {
-   "title": "黃仁勳回歸點燃全面反彈",
-   "detail": "輝達董事會恢復黃仁勳執行長職務，輝達單日大漲約31%，帶動那指與費半大漲，SK海力士、美光、閃迪漲逾20%。",
+   "title": "黃仁勳復職，輝達暴漲帶動全面反彈",
+   "detail": "輝達董事會在川普介入後讓黃仁勳復任CEO，輝達漲約31%、市值增近1兆美元，那指、費半同步大漲，費半漲14.03%。",
    "impact": "利多",
    "sources": [
     {
-     "n": 2,
-     "title": "黃仁勳回歸！美股全線暴漲，納指狂飆1600點，中國資產爆發，晶片股暴拉，SK海力士漲超22%，美光科技漲超20%，閃迪飆漲近20%",
-     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BQVR3ZGY4M2JQTmNHenJzbUhjRnNjMWZWSW84ZnczMUd6d2tId3RTSnUxM29kSHZsMzljWjNwNl9ibHV4dm5CMQ?oc=5",
-     "source": "鉅亨號"
+     "n": 28,
+     "title": "Nvidia board reinstates Jensen Huang as CEO after Trump intervenes",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NLS1tbGtuTmZwMXNKSVNlYXJCbUlNZWktcE5sWjdkSVZkbDd2Y3d5STBVaWhOczBCUF9LU1MtMjdUVkdvYzhFVmxMRnBtcjFsWkUtYmtmOWRfZFg5WDJ3S0M0TXZWOW5kc0N2cEJWWGY2MGFaRXc?oc=5",
+     "source": "MS NOW"
     },
     {
      "n": 6,
-     "title": "黃仁勳回鍋激勵輝達狂飆31%！華爾街卻喊「別急著追高」 點出3大未爆彈",
-     "url": "https://news.cnyes.com/news/id/6670399",
+     "title": "黃仁勳復職引爆AI股狂歡！輝達市值單日激增近兆美元 全球股市一夜回血",
+     "url": "https://news.cnyes.com/news/id/6670430",
      "source": "鉅亨網"
     },
-    {
-     "n": 17,
-     "title": "Wall Street soars on Huang's return to Nvidia, Treasury yields rise",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNT19OanR2X2MwY2h5cW8yV1JBWUVjaDRrLTBVUzQ3blJWSUxfbTY3cHBQaDRYZDVBMFBiTnppLTNuS1VtWFRVNlROdXFzeUxTcDNwWlhfODlMWWljRnBMUVdFYTdQc2RVc3kxX2dDWnI4UmJRaDBFeWdFMUN1dnVlYXZ2b2JEeWJEVDJwSm9LNjdfXzdRRUtsNlVmNURxaEtmd3ZnMkpRNkhZcmF3UXdQSVJqYXFqdjBfZEVyOHk5UmFxWHlPaXdSeEtSVl9fc2JHM0E?oc=5",
-     "source": "TradingView"
-    },
-    {
-     "n": 18,
-     "title": "New York Stocks Soar on Jensen Huang's Return... Nvidia Up 31%, SK Hynix ADR Jumps 20%",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zMWY2OUYxdW9YRTctcFZ3aFZIbUY2cm1tajYzYkNwdzVqZWRyTFlDQm9Od0RXaGR5UFB0LVByZENoVk95WHFpbGFna3JJQWkwdU5qWG5HYXBqbzc0TkV6XzYteVkzdDYwbE1RREtSVlgzQlhZOHc?oc=5",
-     "source": "BigGo Finance"
-    }
-   ]
-  },
-  {
-   "title": "記憶體股受惠分析師喊超跌",
-   "detail": "花旗認為美光與SanDisk的賣壓過度，AI記憶體需求仍在，並喊美光上看1300美元。美光另有大額庫藏股授權。",
-   "impact": "利多",
-   "sources": [
     {
      "n": 7,
-     "title": "記憶體股絕地大反攻！花旗喊美光上看1300美元、SanDisk潛在漲幅逾兩倍",
-     "url": "https://news.cnyes.com/news/id/6670387",
-     "source": "鉅亨網"
-    },
-    {
-     "n": 23,
-     "title": "Citi Says Micron and SanDisk Selloff Is Overdone as AI Memory Demand Holds Up",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQ1BfQnlXN19YYTdsTGRuVDZyd29haENFWm1ObXNrWHUwSF9sdGtubXhYN3NtX0M5bnpNVzVWQktWbWtwaVdNRlpOVFR1RS1xT1RObWJaamxzTjltVmRxN3NVWWxWZFB5R2ZCRnlHLVhLdEZBUk1id0ZPbDNXVkJCQWlCMGFxUHFwVWxIYXgwMm9Ka2NZN2o4OEZhbHV6MTZtZC1Vb29JSmhWYTZpZ3pBQ3prUHFETHVHWlFOR25kWTlWWFBDOHcySk5MOUNFTWQtc3BV?oc=5",
-     "source": "TradingView"
-    },
-    {
-     "n": 31,
-     "title": "美光 12月9日將迎《晶片法案》兩週年！史上最大 351.16 億美元庫藏股授權啟動，能撐起 AI 記憶體股價嗎？｜美股觀察",
-     "url": "https://news.google.com/rss/articles/CBMi-gRBVV95cUxOX3dyanpIM3A2Q3NFZFFhNGYwOHJvckI3eHlJUFk1WjlGOHotSXpiNTk4WG5tOGVaMWFwUGNsWmtjZFFIVndhM0drc2l2dlBZNGJBeGxwakdKQTZvaW5PVjVRbl81UWl2QWZQQVctd0xoLVROZkQ4cjU2OTI3NG1mSjlHNTU2czVWN0tkdHM2dTFTVEY1TWdWc05jX0NxQTZYdzkzYnFIM1lrdzRVbVBPVXpfblZMYWM4TndGY2pYQ3N0WktsUjVvSWF1NEJxcERVOXY3MHhya3BaRnAtdFpQZGdVSGp2TGYtQ2FfMHEyS1l3Zk5fX1VfbUktbGRIRVhlNDBYUVloWDVOSEJndDlwTFhCTi1vdWhHbGNRU1B1d0h5RTV6UjNWcXZqX0tkSjAtZXlkNlhMZDREdE11Vkw5eWYwT2dLQmdWUmFfUk5LeHFhSVFPeXI0N3pQMDRFOEU4cnRoalJQYlUyZFZzdEJWYnh3VXZoRDk1OWhEbFBRTFdTX0dVMGVtOGFkXzM4RjJNODJhYlhKVDl1Y3VZMHBwM0NYMzV3WGU1WFhuRXptQnpJUmtRcmtqMUk4NDc0UDJzLXlVV1FLUEtudHlZWW1ZTGRjbFpBUkJPcktfVExSODZsaFRhZFZ3Qlg2ZjJidXRHbmM2VHZnSXd5SzRMRlNvNDBOMUdRMWFHN2VaUmZvMkVYdVFqZGtvQS00bWNKT0xfMUY0OVNjaldqWmNLS1p3dDlwNmRiOFNmcGhvSjVoSXpraktUOUIxMDBfODNIWThPTkpYdUVXdHZ0RFIxSF9TYlJOM3dzTmJ5YlFKdjg5UWhGNGZBQk5scldR?oc=5",
-     "source": "永豐金證券"
-    }
-   ]
-  },
-  {
-   "title": "殖利率回升、美元走強",
-   "detail": "美債10年殖利率升至4.92%，美元升至近20個月新高。市場下修聯準會升息預期，但利率仍是科技股的壓力。",
-   "impact": "利空",
-   "sources": [
-    {
-     "n": 8,
-     "title": "〈紐約匯市〉美元升至近20個月新高 AI投資熱潮再度點燃、帶動經濟展望",
-     "url": "https://news.cnyes.com/news/id/6670185",
-     "source": "鉅亨網"
-    },
-    {
-     "n": 16,
-     "title": "《美債》黃仁勳重掌輝達美股強彈殖利率回升- 新聞",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOUozQzd6WVlfUFRlOGZ2bmFLeHZBTVBTNjRySzRncXNfWGdCNFpITW5NTFRDUFI2OFVHNGpyT3NOUFhEd0xVSmFSTHFrbXdPc0htZE5lRkYtS1lvNHBRM2RwWFhCaXBGQ3h1d2wxMDBKQ1JYNzlXS1JadmlST2dHd2tRUW1WSVk3ekVuNUNNTUh1QQ?oc=5",
-     "source": "MoneyDJ"
-    },
-    {
-     "n": 35,
-     "title": "Treasury Yields Rise After Huang Returns as Nvidia CEO; European Bond Yields Slip",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ01XVnNSdmRPYmYxOWNxejJQZ3Zsa3Ywa21rWWNDSi0ydnk5N0RjZ1BNQS1BRnNuSlZDcXpkUkZ4QkQ0V25rLUQ1MjRMa2hsRWlOQy1HOVRadlBZcG5TT3NIZ0duRDJvb0JGVHc4ZFE4dlVQSDBQcDhuMTFsdkRuRGQ4djl3bDE4c3lpMjEzU0dZWHo1dlNRTWo5LThIMHZtVk9iVjhoWGR1azJKUEE?oc=5",
-     "source": "WSJ"
-    },
-    {
-     "n": 40,
-     "title": "Nvidia執行長回歸，市場下修聯準會升息預期，金價反彈站上3,600美元",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSS1pR25iWndpenZXc2Nib2IwRXF6T3JfamNTVC1Uc09iR01aOVB2M1lwZHR0WWJZQjhRR1NreTVxQTVuSFlqY2tlTUNVdVcybDI2Q3FJRFd5ZGc2UVNuSk5wamtGNkdwcm5ZNzNZZEdOaHdvYThLV0ZyTDVSbHFocWw2amdJRTRRN19DSEt1Y3EzNXBYMlNZdXN6N2laOHoyZ1N3eVlMQXNUQkxZajVaOGc3bWxRQTI4eHRBRFRVUFVoQmpxVVdFNllRdlV2YnltWVM5Z2dWOA?oc=5",
-     "source": "www.tmgm.com"
-    }
-   ]
-  },
-  {
-   "title": "AI泡沫與記憶體景氣疑慮仍在",
-   "detail": "高盛預警2028年DRAM、NAND、HBM價格可能下跌兩成。華爾街也提醒別急著追高，並點出三大未爆彈。",
-   "impact": "利空",
-   "sources": [
-    {
-     "n": 6,
      "title": "黃仁勳回鍋激勵輝達狂飆31%！華爾街卻喊「別急著追高」 點出3大未爆彈",
      "url": "https://news.cnyes.com/news/id/6670399",
      "source": "鉅亨網"
     },
     {
-     "n": 33,
-     "title": "AI泡沫警報響起！SK海力士2028年利潤恐暴跌86% 三星卻被搶單到2031年",
-     "url": "https://news.cnyes.com/news/id/6670120",
-     "source": "鉅亨網"
-    },
-    {
-     "n": 34,
-     "title": "記憶體超級循環迎轉折？高盛預警2028年DRAM、NAND、HBM價格恐全面下跌兩成",
-     "url": "https://news.cnyes.com/news/id/6670391",
-     "source": "鉅亨網"
-    },
-    {
-     "n": 36,
-     "title": "Neocloud融資暫時轉緊 GPU成長壓力較ASIC、記憶體更沉重",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZmJhSlFIN3pQc2d6NHFGaHhoelQ4MlpaT0xkWTNvN25FYlpSSVhsX1A1SnNpXzdEZW8xRkZscTJaM1lLWFNkUnZWNmhNM0pmVl9tQWMxajlsQjgtTVdCaF9oWEhNVUQ4SkZwRjNpVkNpRDJsY3VWQS1obGNMTWFiMkh0d1JoU2RsWmptbV9n?oc=5",
-     "source": "DIGITIMES"
-    }
-   ]
-  },
-  {
-   "title": "市場築底條件仍待確認",
-   "detail": "高盛與美銀指出，築底需要AI貨幣化、聯準會轉鴿、利率見頂等條件。本次反彈尚未確認這些條件都已出現。",
-   "impact": "中性",
-   "sources": [
-    {
-     "n": 32,
-     "title": "高盛談美股“見底”三大條件：AI貨幣化、聯準會轉鴿與機構倉位下降",
-     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB4Q1E2N25lTG1EV3JXUzR4N1lFc25mekR0OGpRYWZpR3dWcFlHWERMc3Q2M1ZJUGduS1F5R1JlaVR0NjVyYWpJNg?oc=5",
-     "source": "鉅亨號"
-    },
-    {
-     "n": 38,
-     "title": "美銀：判斷晶片股落底四大訊號 首先需要「利率見頂」",
-     "url": "https://news.cnyes.com/news/id/6670123",
+     "n": 12,
+     "title": "輝達市值暴增近1兆美元！川普：沒人能像黃仁勳讓股價起死回生",
+     "url": "https://news.cnyes.com/news/id/6670395",
      "source": "鉅亨網"
     }
    ]
   }
  ],
- "holdings": [
-  {
-   "symbol": "NOK",
-   "note": "收盤大漲9.74%。新聞提到諾基亞與輝達合作AI-RAN，但Orange技術長對此提出警告，另有輝達減持其股份的消息。",
-   "sources": [
-    {
-     "n": 4,
-     "title": "Nokia tie-up with Nvidia on AI-RAN gets warning from Orange CTO",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNLUM0ZUw1RGdFcU1sVmplbV8zR0x1YWl5dkhYa0wwUXowZGhMT1k5VXZDTkQ5TXlxMTRZNGhLUGRmcGpoX2FWNFJ4dXRyZXV0RllFSjZOVWJPZC1Zb2RUOFVaV3lHM0ZCcEF6R0lYVzBYODVLOWVXQ1NYOHZJc2o4Vk9zeU1IQ3RIUFpZcjltRWs2RENYQTRrMm0xcw?oc=5",
-     "source": "Light Reading"
-    },
-    {
-     "n": 5,
-     "title": "Nokia's Contract Momentum Outpaces a Nvidia Stake Trim and a Global Tech Slide",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZl9tZW9waFVzRnI0cks3OHNZRlZVOE85RUZqeWlabmRpNlNtMmtPZmpZMWlhVGowX0tWT2xKOVFzbXh6c0dhUlFmVGluRTBmTlp0am1LVDZtelJSSDhTSmNoWW8yV2tldjllcXh4ZklESVlQUG9fckFmOFJ1WjNPR2pFUmpyNUNuUVpNelA0ekIyaTlnb2R1OUY0WHN5WlRwWlpHbnR3bXU5U0VmY2lma3Q2VzY5Rzc0ZU03amlGTUYyTHdmM2ZScEhlMk5YTFpQWENLSm5UUEhuWnRGT1duRDk4UDU?oc=5",
-     "source": "ad-hoc-news.de"
-    }
-   ]
-  },
-  {
-   "symbol": "DRAM",
-   "note": "記憶體股強彈，ETF收盤大漲18.62%，盤後小跌0.51%。花旗喊超跌，但高盛警告2028年價格風險。",
-   "sources": [
-    {
-     "n": 2,
-     "title": "黃仁勳回歸！美股全線暴漲，納指狂飆1600點，中國資產爆發，晶片股暴拉，SK海力士漲超22%，美光科技漲超20%，閃迪飆漲近20%",
-     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BQVR3ZGY4M2JQTmNHenJzbUhjRnNjMWZWSW84ZnczMUd6d2tId3RTSnUxM29kSHZsMzljWjNwNl9ibHV4dm5CMQ?oc=5",
-     "source": "鉅亨號"
-    },
-    {
-     "n": 23,
-     "title": "Citi Says Micron and SanDisk Selloff Is Overdone as AI Memory Demand Holds Up",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQ1BfQnlXN19YYTdsTGRuVDZyd29haENFWm1ObXNrWHUwSF9sdGtubXhYN3NtX0M5bnpNVzVWQktWbWtwaVdNRlpOVFR1RS1xT1RObWJaamxzTjltVmRxN3NVWWxWZFB5R2ZCRnlHLVhLdEZBUk1id0ZPbDNXVkJCQWlCMGFxUHFwVWxIYXgwMm9Ka2NZN2o4OEZhbHV6MTZtZC1Vb29JSmhWYTZpZ3pBQ3prUHFETHVHWlFOR25kWTlWWFBDOHcySk5MOUNFTWQtc3BV?oc=5",
-     "source": "TradingView"
-    },
-    {
-     "n": 34,
-     "title": "記憶體超級循環迎轉折？高盛預警2028年DRAM、NAND、HBM價格恐全面下跌兩成",
-     "url": "https://news.cnyes.com/news/id/6670391",
-     "source": "鉅亨網"
-    }
-   ]
-  },
-  {
-   "symbol": "QNT",
-   "note": "收盤漲8.15%。新聞僅提到量子股面臨2026年重整，另有IPO閉鎖期預估11/30到期，沒有其他直接消息。",
-   "sources": [
-    {
-     "n": 13,
-     "title": "Quantum Stocks Face a 2026 Reset: 2 Picks to Consider for 2027",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/quantum-stocks-face-2026-reset-190000979.html?.tsrc=rss",
-     "source": "Yahoo Finance"
-    }
-   ]
-  },
-  {
-   "symbol": "SITM",
-   "note": "隨晶片股大漲21.48%。新聞提到財報強勁、AI需求及評等調升，盤後小跌0.41%。",
-   "sources": [
-    {
-     "n": 1,
-     "title": "SiTime Jumps 17.7% as Chip Stocks Rally on Nvidia CEO Return on Monday",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/sitime-jumps-17-7-chip-170320038.html?.tsrc=rss",
-     "source": "Yahoo Finance"
-    },
-    {
-     "n": 3,
-     "title": "SiTime rallies as strong results, AI timing demand, and a bullish rating change lift sentiment",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWExqN3NPdjl6MTZnV2JqSmVLcjJNNExualBzZWNxMWtHeGliT2ljZEtsSXBybkE0M3hzOE1sa1VjQWRqNkx4S1ExdFZfZXZ1VWYteGYxU2tWRVMtMi1MQzl6azhxb3ZFMzc2NkhJUEJDUE52eXduYXlSdVpDLXE3ZXVWVzB1ZWtiRV9RWl9veG9oOWE5N0xiSjFtSUVyWkVBaTIwQkdyMHRveXhPMWI5Q3VGcWVVaVNRNEpQZEV3cWJ5OFVIcG0yZENkWQ?oc=5",
-     "source": "Quiver Quantitative"
-    },
-    {
-     "n": 22,
-     "title": "SiTime advances 19% as tech rallies (SITM:NASDAQ)",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YV0JhSkJNSTA3bEY2Q1Z0Z3RSS2JMdmU3ZkdlaUtqeExJWHpPU190Wk1Qazd4VVF0bnBzNl8zc0lJNzllQnczWFlXZVQtX1doTzV2cEdueTFjSmFKbU5TSTdqbXA3Q2lVMjR4UTVtem5GSXdZMlk0SHVSZE0?oc=5",
-     "source": "Seeking Alpha"
-    }
-   ]
-  }
- ],
+ "holdings": [],
  "watch_next": [
   {
    "when": "11/24 23:00",
-   "what": "經濟諮商會消費者信心（預期92.4，前值91.7）"
+   "what": "經濟諮商會消費者信心"
   },
   {
    "when": "11/25 21:30",
-   "what": "核心PCE月增率（預期0.3%）與GDP修正值（預期3.5%）"
+   "what": "核心PCE、GDP修正值"
   },
   {
    "when": "11/30",
-   "what": "TrendForce DRAM／NAND合約價，同日預估QNT IPO閉鎖期到期"
+   "what": "TrendForce DRAM/NAND合約價；QNT閉鎖期推估到期"
   }
  ],
- "generated_at": "2026-11-24T00:53:10Z",
+ "generated_at": "2026-11-24T01:16:26Z",
  "model": "claude-sonnet-5-5",
  "news_count": 40,
  "usage": {
-  "input_tokens": 5939,
-  "output_tokens": 1236
+  "input_tokens": 5944,
+  "output_tokens": 442
  }
 }

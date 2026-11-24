@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-24T00:53:10Z",
+ "generated_at": "2026-11-24T01:16:26Z",
  "categories": {
   "holdings": "我的持股",
   "semis": "半導體／AI",
@@ -8,6 +8,156 @@
   "market": "美股大盤"
  },
  "items": [
+  {
+   "id": "0070d69430c3ee74",
+   "title": "黃仁勳復職引爆AI股狂歡！輝達市值單日激增近兆美元 全球股市一夜回血",
+   "url": "https://news.cnyes.com/news/id/6670430",
+   "source": "鉅亨網",
+   "published": "2026-11-24T01:10:03Z",
+   "summary": "黃仁勳復職為輝達與AI股反彈催化劑，輝達23日大漲31.48%，市值增約9520億美元至3.98兆美元 那斯達克漲6.5%、標普500漲4.7%、道瓊漲3%，AI相關的CoreWeave、美光、甲骨文等齊揚 輝達稱與黃仁勳多次討論並聽取美國政府高層意見，認為回任不構成國安風險；加州檢方調查仍在進行",
+   "lang": "zh",
+   "feed": "cnyes-us",
+   "categories": [
+    "holdings",
+    "semis",
+    "market"
+   ],
+   "symbols": [
+    "DRAM"
+   ],
+   "base_score": 7.5,
+   "source_bonus": 1.0,
+   "score": 8.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-11-24T01:16:26Z"
+  },
+  {
+   "id": "4fe1aae2b554482f",
+   "title": "Nvidia Board Decides on Immediate Return of CEO Huang; Semiconductor Stocks Flooded With Buybacks",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ad3dBazM4NkxIY25FdXRQN21pSWVVRDFaMzhJV2pGMFFNOXdvczg1NVRmMGRRUVlVNWc2anh2M3FjUmtJeU5iMDRULWtMV2VVUkMzNnplVVBfVzFZaXZJR19IUEhBajRiTFd5WDNCN19mVGlvRmc?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-11-24T01:05:00Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-semis",
+   "categories": [
+    "semis",
+    "market"
+   ],
+   "symbols": [],
+   "base_score": 4.5,
+   "source_bonus": 0.0,
+   "score": 4.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-11-24T01:16:26Z"
+  },
+  {
+   "id": "5f97047e80338b19",
+   "title": "魔幻大反轉！黃仁勳光速回歸 環時前總編輯：中國人必須清醒",
+   "url": "https://news.cnyes.com/news/id/6670417",
+   "source": "鉅亨網",
+   "published": "2026-11-24T01:04:32Z",
+   "summary": "輝達董事會決定恢復黃仁勳的總裁、執行長及董事職務。 胡錫進說，全球金融市場會因黃仁勳復職受到正面刺激，但中國人必須清醒，這決非意味著中國AI行業同等佳音。 經此一折騰，美國對輝達出口晶片的控制已經加強，而這種控制的最大目標，就是卡住對中國AI晶片出口。",
+   "lang": "zh",
+   "feed": "cnyes-us",
+   "categories": [
+    "semis",
+    "world"
+   ],
+   "symbols": [],
+   "base_score": 5.5,
+   "source_bonus": 1.0,
+   "score": 6.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-11-24T01:16:26Z"
+  },
+  {
+   "id": "d4a0f096c87dda9a",
+   "title": "Samsung Electronics Rewards Semiconductor Performance Behind 'Record-High Earnings'… Positions AI and Robotics Talent for the Future",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LcXVaR2lWWWJ1SVNHUHgzWW9jTFZBc3JBWHRVN3QxQldINFpOODgyMk5rY2FJU2VlNk1JRU5KeE5QWnFKZ1dybzB2bERnc180dVNfdzl6ZXZsOUdhZW5qbGFReW9BWFhzR05NWjFvQUg?oc=5",
+   "source": "머니투데이",
+   "published": "2026-11-24T00:57:21Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-memory",
+   "categories": [
+    "holdings",
+    "semis"
+   ],
+   "symbols": [
+    "DRAM"
+   ],
+   "base_score": 6.0,
+   "source_bonus": 0.0,
+   "score": 6.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-11-24T01:16:26Z"
+  },
+  {
+   "id": "c6d4869c07afa27b",
+   "title": "Gold edges up on bargain buying after selloff; US inflation data awaited",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX2lLRXdXdmpCM0FsdHVpNkdYTWttMDRZd294U3VSZGtqczloSEN5N1VfTzBpbjJLZGYwWm55RDlXSmY0b2tod0tBUl9lbkl4TW13VDBuWEVDYjgxamc4anBNdGhtWTdvUUNiYUp5MDlJVU81Sl9qa283bUIzTUNCU0lZZ1VBdXo2UW5hQmoyT191dFpWODY2aldnOVJmRzVaaV9tZDF2U0hKbmRubUg0TllIendaRzg?oc=5",
+   "source": "Reuters",
+   "published": "2026-11-24T00:57:00Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-macro",
+   "categories": [
+    "macro",
+    "market"
+   ],
+   "symbols": [],
+   "base_score": 4.5,
+   "source_bonus": 1.0,
+   "score": 5.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-11-24T01:16:26Z"
+  },
+  {
+   "id": "4325d9040979e90e",
+   "title": "跳空V轉 ，Jason回歸只是起點，關注五道關卡決定台股與費半反彈高度｜豐雲學堂2026 年 11 月",
+   "url": "https://news.google.com/rss/articles/CBMizwNBVV95cUxQWmxjXzNPLTQzaXptM3FWa2ZZRHJaMWpvVVVnQU53TmtUa19UeVlvQUdLMFVsMzRma05GVXcyUkRwSjduUWZaRUltU2VkS0MyU0YzZmxicjNtN2hnNnVvTUlXTnBMT0s0eUM4eU9fMUtUU3NUWHFRaUdLeWlSUHR2OG5tRldlWGZIdHBXVUxia1lxVng2U1dmSE81ZnhsRFVyakRwM0p3dFZRYVlwblNnYVd6N2RId29YNkVPaDJWTTFEblg3bWs5WktCTHZ4VG0wUnpOa1VHMElocmRwTUhQNmtpU2FVbjhJSEVrUU9IWll1Rk8zbmRPeWdab2pJYXR2LUNsUG9iR1VHMEQ4bnpXZWkyQ3pCMTlBR0pPT1VhcndvemRQeGdIYWtWeTNXamFncFN4TmlVMUtQeFRoZXVaeDNFbGRZc1NXTWttdTl6d2FlbUFxS2pETHlaaGhWVXd4bWVTbVdUY0x5ZFRINWtXOHpCeVZNSVhnVjdwU1RxTVRFM2UwcDQ2eFhwYmt1cVNJSTFRVjZfUzR5UUdUM0dGUzY5ajk0eWpxRkd1RzRpWjFJRTNfbEZHVE1xd0dHSlU1LU00RzYzRmN1aUs5S1hj?oc=5",
+   "source": "永豐金證券",
+   "published": "2026-11-24T00:56:03Z",
+   "summary": "",
+   "lang": "zh",
+   "feed": "gn-zh-semis",
+   "categories": [
+    "semis"
+   ],
+   "symbols": [],
+   "base_score": 3.0,
+   "source_bonus": 0.0,
+   "score": 3.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-11-24T01:16:26Z"
+  },
+  {
+   "id": "c732aaa3b214eb5b",
+   "title": "Anthropic 登陸那斯達克，BingX 上線其股票現貨與永續合約交易",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTTZoaURfcEhfcGJMYmxxYU1zZ2tfZWlWakhoRmdEcGtpeE1sVllfajB6ZkFXcEhKYng5bTFnZ1M3dE5KTkhveXpXdFlWZlpWbWM5ZzlES2pPNktvaE5qNHR6NEZvcE5KTzZIRkZtSGlLTmdWNzl0TGxIVUNIZi1LT0xLQmhiOWE0S2N2ZFdMOE9WMHNBQ1NxT0VTbjZnQU4xUnJ2Qg?oc=5",
+   "source": "DIGITIMES",
+   "published": "2026-11-24T00:53:00Z",
+   "summary": "",
+   "lang": "zh",
+   "feed": "gn-zh-market",
+   "categories": [
+    "market"
+   ],
+   "symbols": [],
+   "base_score": 1.5,
+   "source_bonus": 1.0,
+   "score": 2.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-11-24T01:16:26Z"
+  },
   {
    "id": "3be21c82b0b6b9a8",
    "title": "Markets soar as Huang returns as Nvidia CEO",
@@ -27,6 +177,68 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-11-24T00:53:10Z"
+  },
+  {
+   "id": "fac3160fb42f90f9",
+   "title": "US Sanctions Iranian Financial Networks Across Four Markets",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TNHdNZmF1UW1aUFp2U096Q3Z1VVVlS215Z3JaUmVrbGp4WjFiNlNvWU5tRGYyYVJFNmNoX2xVaGpLLVlUc3ZuY3prSUNFSkFxTTQ5S2NpMGlTNGxYbTIwekczQ0d0V1FqQnBWb0Z0RDQyNFZqOFE?oc=5",
+   "source": "Demokratis.co.id",
+   "published": "2026-11-24T00:51:59Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-world",
+   "categories": [
+    "world"
+   ],
+   "symbols": [],
+   "base_score": 2.5,
+   "source_bonus": 0.0,
+   "score": 2.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-11-24T01:16:26Z"
+  },
+  {
+   "id": "7bfa1e103880f818",
+   "title": "《美股掃瞄》黃仁勳回歸 費半暴漲14% 韓股飆到暫停程式交易",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOX3NlRDFUUXE0ckZCZVZiZ0hERWhqQjdRSDRHNUxEckRPU3FydmRWbmdueWhUdWhvQk9mdkxtNnBhc0QzOTRSODlXNl9JWE93aDZOem1HdksxNUhFS19LOW9feEhvOWJRSHJDSVRFVzBqR0wxUWMzS0VQdTlsYTB4dFlVR1pteTJS?oc=5",
+   "source": "富聯網",
+   "published": "2026-11-24T00:51:00Z",
+   "summary": "",
+   "lang": "zh",
+   "feed": "gn-zh-semis",
+   "categories": [
+    "semis",
+    "market"
+   ],
+   "symbols": [],
+   "base_score": 4.5,
+   "source_bonus": 0.0,
+   "score": 4.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-11-24T01:16:26Z"
+  },
+  {
+   "id": "d904b61ec1e52635",
+   "title": "【即時新聞】川普親自出手讓黃仁勳回鍋輝達(NVDA)執行長，股價狂飆逾31%迎爆發",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBiVWstdGJYR1BpbGpMM2dab0dfbTlKYjZRLWdrVURSNDB4QlkyOTBuTTNuMmRJZlRnaEZJT09vNHM2XzF2YW0yOENtZVhycHlRbXpnRlU5TjU?oc=5",
+   "source": "CMoney",
+   "published": "2026-11-24T00:50:31Z",
+   "summary": "",
+   "lang": "zh",
+   "feed": "gn-zh-semis",
+   "categories": [
+    "semis",
+    "world"
+   ],
+   "symbols": [],
+   "base_score": 5.5,
+   "source_bonus": 0.0,
+   "score": 5.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-11-24T01:16:26Z"
   },
   {
    "id": "38d22254b4957669",
@@ -579,9 +791,14 @@
    "symbols": [],
    "base_score": 3.0,
    "source_bonus": 0.0,
-   "score": 3.0,
-   "coverage": 1,
-   "also": [],
+   "score": 3.5,
+   "coverage": 2,
+   "also": [
+    {
+     "source": "Yahoo股市",
+     "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPbzdjbTNXUzNOZHJtaFd1dmtfWmVDcFRITWRwalliRjBYSFUzb1d3MXd2LWNRVVk0d05ZM1RGVWpHWDYydmk2SzZVZW16VWRCUnhMbWc3eFlZRGw0X3RETURrYlFfZ0FWaTU0R0VaZmhuVTJtUzJNeUptZV80T0x6bXZwMGFGZG1ZMkpRcUY1RzF1ODhIZVV0Si10Q3JkalVEZmx5Yjg4ZXF4ZVM3XzRnQ21OZjM4UXFPT2xFVFRfT1VRNzFQdDhQVnV3aklmN2tlYV9LMUlyckxUTzR2ZnNYbGRrYzBDWHNSRjYtNkpwSldYOHFic2ttUS1oMk5VSXc3U1ZGRUo1a3phSGlXSGxkX2J4anNpdDVkSDA3cHZWemhkQzByeFVnZGhTUVlzNW1uTlJKVlZ2aDBNc1FXbkRENUcyYTg2cHF2QTZB?oc=5"
+    }
+   ],
    "first_seen": "2026-11-24T00:53:10Z"
   },
   {
@@ -712,26 +929,6 @@
    "first_seen": "2026-11-24T00:53:10Z"
   },
   {
-   "id": "0fac39e7e536ecc9",
-   "title": "黃仁勳回歸內幕4／川普背書就有免死金牌？ 12月國會聽證還有兩關要過",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82Q1YwbUl0cEpXOE1zRDVzUFBIdUlNWmMzZ0VMX1lHVHhRMWJ6bE9NMjZhNVNxMnRZTVRfdEIwdUJqNENoOE1scEpUWjBIanNadFpRR0Z5TTlZTHc?oc=5",
-   "source": "鏡週刊Mirror Media",
-   "published": "2026-11-24T00:05:00Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-world",
-   "categories": [
-    "world"
-   ],
-   "symbols": [],
-   "base_score": 2.5,
-   "source_bonus": 0.0,
-   "score": 2.5,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-11-24T00:53:10Z"
-  },
-  {
    "id": "0532487b8063008a",
    "title": "黃仁勳閃電回鍋輝達執行長，費半飆逾14%，台指期夜盤漲3,170點",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nbUtGWk9Wc1dFRjdIY05ySWRKOEN5UmJNU0pVWkFUZWQzakNHYmZRd3JjaE9QWGwtZmE2QnVRSVQ5UjV6TVh6ZnBucWt4MWVlSGtPMDdoSTVfNFVMeGhpY09R?oc=5",
@@ -793,6 +990,29 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-11-24T00:53:10Z"
+  },
+  {
+   "id": "45b1d55092a93ef1",
+   "title": "News - A dram come true: Iain celebrates opening of Chinese whisky distillery",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdUttYkp6aE5Ha3V6WHg1R3kxc05ZaGVna1BQd0gxMjFidV9sZFQ2d09VQmZrbGxFUkN1YUtxVWNiNHRpY0lRZTBvcFVLQ2pxYjlxZUtLWFNEWFRlTDVrMk9MUnRNUlJOVEFFSE9LdWpNN3ZRQlA3T3ZKRTVzNVQ0UnNEY3FaalMzVmpBbl9qWkpiMUluUzdzYkdOdnZ5bEN2dktUNktZWmhLT2c?oc=5",
+   "source": "West Coast Today",
+   "published": "2026-11-24T00:00:00Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-memory",
+   "categories": [
+    "holdings",
+    "world"
+   ],
+   "symbols": [
+    "DRAM"
+   ],
+   "base_score": 5.5,
+   "source_bonus": 0.0,
+   "score": 5.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-11-24T01:16:26Z"
   },
   {
    "id": "372f2e0be5e8892f",
@@ -1302,6 +1522,26 @@
    "first_seen": "2026-11-24T00:53:10Z"
   },
   {
+   "id": "2e34b198714b1ae5",
+   "title": "Employees at Eric Trump-backed robot startup lose health benefits as company's cash crunch deepens",
+   "url": "https://www.cnbc.com/2026/11/22/foundation-future-industries-health-benefits-payroll-base-group.html",
+   "source": "CNBC",
+   "published": "2026-11-23T23:28:19Z",
+   "summary": "Foundation is pursuing an emergency bridge loan and has been in talks with VC firms as it waits for a $150 million investment from South Korea's Base Group.",
+   "lang": "en",
+   "feed": "cnbc-tech",
+   "categories": [
+    "world"
+   ],
+   "symbols": [],
+   "base_score": 2.5,
+   "source_bonus": 1.0,
+   "score": 3.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-11-24T01:16:26Z"
+  },
+  {
    "id": "4bedc0e6aea1d8d3",
    "title": "黃仁勳重返輝達股價暴漲31%! 美股費半飆漲1179點、台積電ADR勁揚14%",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UTzQ2Z2hUekpWOUNvVTBWOU93V21oc00temxkdkw1SHVKbGhlZ3FoSW1sam41TEJZNmh4RHNGajB6b1pfMWZBcWkyQUhDR0c1WEtqMU5YMy12U1U?oc=5",
@@ -1348,46 +1588,6 @@
    "first_seen": "2026-11-24T00:53:10Z"
   },
   {
-   "id": "ef24eff18f0d12a4",
-   "title": "華爾街賺逾5億美元也得吞怨氣！Anthropic、SpaceX聯手改寫IPO承銷規則",
-   "url": "https://news.cnyes.com/news/id/6670404",
-   "source": "鉅亨網",
-   "published": "2026-11-23T23:20:03Z",
-   "summary": "Anthropic上周以935億美元募資完成史上最大IPO，22家承銷銀行賺逾5億美元，但抱怨流程打破慣例 該司要求銀行家限4人、簽保密與排他條款，且S-1A修訂文件一度因律所誤寄而延誤 大型科技公司憑募資規模主導承銷條件；Anthropic股價上周五跌8.5%，SpaceX上市後也曾跌破IPO價",
-   "lang": "zh",
-   "feed": "cnyes-us",
-   "categories": [
-    "market"
-   ],
-   "symbols": [],
-   "base_score": 1.5,
-   "source_bonus": 1.0,
-   "score": 2.5,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-11-24T00:53:10Z"
-  },
-  {
-   "id": "dfa52e91da5c4f82",
-   "title": "11／24盤前｜黃仁勳鳳還巢、美股強漲、台指期夜盤井噴、台股今直攻年線？",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VZ0ZBMWFfRnFFMGFuTWJmRE5kLU5WUEQtTFFMRWY5WmVoSHUyeEZiX2ZOTHE1V2FHU0Y0N1h4amFuSjJDT1NRMkdJWUZ0cHN3YjBUY1ZfRGs5VC1aVkF3?oc=5",
-   "source": "工商時報",
-   "published": "2026-11-23T23:19:00Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-market",
-   "categories": [
-    "market"
-   ],
-   "symbols": [],
-   "base_score": 1.5,
-   "source_bonus": 1.0,
-   "score": 2.5,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-11-24T00:53:10Z"
-  },
-  {
    "id": "ac09f34ccfecf080",
    "title": "Republicans Break With Trump Over Jensen Huang’s Reinstatement at Nvidia",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTXpwNDNib3dtQTRHQ0tVX1NtN2ZJNFM1VWs0WnFRNmZKcHJBcW9WOFI4WU50SGE2X1lDOElmQUFGVGVnWV9DMm9zZHo0ZHI3TEhCUE05czlpcjkxTEw4TExhNzhrZjBTaFpxc054c0dSMW5YOVlHUW1vMW1KemJEWHNOYV9VUHU4R2diRGVuSENrdw?oc=5",
@@ -1404,26 +1604,6 @@
    "base_score": 5.5,
    "source_bonus": 0.0,
    "score": 5.5,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-11-24T00:53:10Z"
-  },
-  {
-   "id": "eca751c3cc22cec7",
-   "title": "The newest addition to the S&P 500 is a maker of viral ice-cream machines",
-   "url": "https://www.marketwatch.com/story/the-newest-addition-to-the-s-p-500-is-a-maker-of-viral-ice-cream-machines-5c6e209a?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-11-23T23:18:00Z",
-   "summary": "SharkNinja will join the S&P 500, replacing AES.",
-   "lang": "en",
-   "feed": "mw-top",
-   "categories": [
-    "market"
-   ],
-   "symbols": [],
-   "base_score": 1.5,
-   "source_bonus": 1.0,
-   "score": 2.5,
    "coverage": 1,
    "also": [],
    "first_seen": "2026-11-24T00:53:10Z"
@@ -1759,6 +1939,28 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-11-24T00:53:10Z"
+  },
+  {
+   "id": "8974d13819d08c51",
+   "title": "Quantum Computing Could Accelerate the Energy Transition",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQXFRQXhLYi1VNjhFQUNMbXhyVmM5ZUphMENnd0ZMSGFvX0E0OFBxdFZhRnVqS0x4aFlJampjVm9uM1BSUFAyem0tOGNPT0swc1R5ZDIyeTJDN1FkQkl6VGpRUjUxb0d4TGRENkY0NXhhUmhyRzlfQW9TalluRHpZZGVwazh3a0NEZUNPRnFpZl9BNTFkQ0U0RDN4UDlYZ1lQQkxqZFZXY2wyU2hK0gGsAUFVX3lxTFBBcVFBeEtiLVU2OEVBQ0xteHJWYzllSmEwQ2d3RkxIYW9fQTQ4UHF0VmFGdWpLTHhoWUlqamNWb24zUFJQUDJ6bS04Y09PSzBzVHlkMjJ5MkM3UWRCSXpUalFSNTFvR3hMZEQ2RjQ1eGFSaHJHOV9Bb1NqWW5EellkZXBrOHdrQ0RlQ09GcWlmX0E1MWRDRTREM3hQOVhnWVBCTGpkVldjbDJTaEo?oc=5",
+   "source": "Crude Oil Prices Today | OilPrice.com",
+   "published": "2026-11-23T23:00:00Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-qnt",
+   "categories": [
+    "holdings"
+   ],
+   "symbols": [
+    "QNT"
+   ],
+   "base_score": 3.0,
+   "source_bonus": 0.0,
+   "score": 3.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-11-24T01:16:26Z"
   },
   {
    "id": "3aa2680010b67c39",
@@ -3097,6 +3299,28 @@
    "first_seen": "2026-11-24T00:53:10Z"
   },
   {
+   "id": "a02e601359d114c6",
+   "title": "Amazon cuts MacBook Neo to $599 as memory makers raise DRAM prices",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYmswSVV5SWZJQUJOYXVnakNkXzRQQ2EtZklNVHFoOUxsTmVmVFVxYWt3R3Y3WHo0N3NwUzBKODlKQ2ZYaVg1RlMyYlVPR2dXNkhpRTdjUHdFUmtYR1pMYTNjQzZ0eXZyTjhJMnQ4aGd2ZkcydDBUYkJHNktkRVVXcXVQSnZsQ1BjTzFBU2YydElNYjg1MGZBUEZn?oc=5",
+   "source": "news.lavx.hu",
+   "published": "2026-11-23T21:39:15Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-memory",
+   "categories": [
+    "holdings"
+   ],
+   "symbols": [
+    "DRAM"
+   ],
+   "base_score": 3.0,
+   "source_bonus": 0.0,
+   "score": 3.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-11-24T01:16:26Z"
+  },
+  {
    "id": "9a84b315466371f2",
    "title": "Fed’s Williams: \"Must act\" on inflation, sees 2% target only in 2028",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR042MFpoUHYtbEFEU1UtZ3pXY0M3TlB6RllTNnhzZEJ1cWNpdEw2YnNwUlFsajM4ZXBhLW02dXpzVmFqYW1EektWWV9veUxqdWN5T2lSdW5iRFU5N2diWC1JX3ViMzNFSF9Ba29xakhOZFdHSTdHNXRUMVM0ZVhWNHRodDJvVlpzWUkwWmlpNE83cVpRODRpcmRHZ2xvdVoyVDY5dEd4NHc?oc=5",
@@ -3654,12 +3878,16 @@
    ],
    "base_score": 7.5,
    "source_bonus": 0.0,
-   "score": 8.0,
-   "coverage": 2,
+   "score": 8.5,
+   "coverage": 3,
    "also": [
     {
      "source": "TMCnet",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSU9EbjQydnNwWkNmb0hyTlVUeHZnYXNJV3FtU2hvRHhxcy1OUW02dHRTejdqVkkzWmdrcHRvVHBRQUdSS01saTNyOVFieHNvZC1obVc5elN0c2psdkRqNHJYRnpmcjNpYVg0VENXdlVxcVVCZ1Y5Z0tJdHAtNmdfSGFZazJiUDRMcmFzc0dseXlUNUZxQjAzdml6WV9IRnRMUkM2MGkxcEE?oc=5"
+    },
+    {
+     "source": "01net",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObHRyU19vMnpMM0dlZzN2cS1VRUhYcmliM0J4U3ZkVnhmR2RGTGJ1NmNFbHFWVmdkNnFwTTdFODlKQzFmUXBSeVlOdDhlbS1LdC1YRFktUXNvaHQ1czdfdXlmWFBVSXVTdC1hY2xmazhKZ2VEclA3SEhSYnhEYkJSQWN3?oc=5"
     }
    ],
    "first_seen": "2026-11-24T00:53:10Z"
@@ -4488,46 +4716,6 @@
    "first_seen": "2026-11-24T00:53:10Z"
   },
   {
-   "id": "3fab0334352cf7ee",
-   "title": "Texas jobs up 1.1% in 2026, says Federal Reserve Bank of Dallas",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY2VPaWZtLTRGTHJjanU0aE1rX2RzS0s3NzFaM1lZMjV3M29mOE9hV1RzVG9TYXR6WGZOenQydHlEXzF2WU8zanY0UGlkTTVNNVZCbGRQNnF3WFVjQWVWQ2pJTDZrTGU5eXhtU2lyX0dLYXBzd0VXaTNvWlJ1NjRDYjgtOF93ZnpsZ3RtSTRDQ3MwbEhFWU5pM3RKY09xQWZnUFgxcURDYjM0T2dicFU4?oc=5",
-   "source": "Texas Public Radio | TPR",
-   "published": "2026-11-23T19:06:48Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-macro",
-   "categories": [
-    "macro"
-   ],
-   "symbols": [],
-   "base_score": 3.0,
-   "source_bonus": 0.0,
-   "score": 3.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-11-24T00:53:10Z"
-  },
-  {
-   "id": "fe3046bb6995b609",
-   "title": "EU export control list update: New semiconductor controls and revised industrial thresholds",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcThDbDY1Rm5xMHQtWGRwMEJ0NENWNmVaY21Xd3ZrM3NfM0QzbVBYSUI1dS1UVTF4YkxMWkFmQWlGUHdpY1VSTjhieThPZUU4OXVNcnh0Wm1pZ2hpWjNCaTV1aFlNRVVlaU12MmlEVVREMHFDXzJEcWM5Tmh2ajFQMGdkUnoyYk9KZ2pPUE84OHZBNENFM3lZZXBDVWFqY19XdV85VjM5NzY2MllXMzRabGdR0gG3AUFVX3lxTE9VLXBSV0U2RjZUa04ybzc5c2ljbm1oQ1ZvXzFSd2FHbk5saVlMU1lvOXlnRGl2UjFycGtyN1BsVG1lc3NISzh4czB2S2VuVm9xSjFycGs2SDF4blkwdTlqUHlsRFpjbXNRSDdTMEtUMjU3aG5YcWhySnYxOWpDLUtqYVhONmRRd2g2RFJkX1NPT200V1J0YTVGMnFYRWVhSkY0M2l5ZkxEc1NoV1pkTG5UZmNnLUY1Yw?oc=5",
-   "source": "The National Law Review",
-   "published": "2026-11-23T19:02:41Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-semis",
-   "categories": [
-    "semis"
-   ],
-   "symbols": [],
-   "base_score": 3.0,
-   "source_bonus": 0.0,
-   "score": 3.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-11-24T00:53:10Z"
-  },
-  {
    "id": "5cc49f2fe265b636",
    "title": "急跌後抄底多數能賺！歷史數據顯示 標普500暴跌10%後 91%機率會漲回來",
    "url": "https://news.cnyes.com/news/id/6670341",
@@ -4708,46 +4896,6 @@
    "first_seen": "2026-11-24T00:53:10Z"
   },
   {
-   "id": "234ae913147cf3ce",
-   "title": "California DREAMS and Northwest AI Hub Unite to Form Expanded Microelectronics Commons Hub",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONEpVU0VGcFBmbnRQWG84cUo5MkQ2a0h0OVhSXzhfU2JHTWNzeDJUT25sWXU0RlVCN1BaY095Um95ZUpMSzNGMC05Si05YTBFTTFwU0ZnNXo1VUJzUjJlaHdRd2xjekhpZUhYZ282QzZMMmdpc0l6M25ETG5KS053TGx6QkM4U3NQYnh5TFNwTVkwRHRSR2J5aG9WZXlkbHp4REFOOEkxSnkzREpILTVEMHVBZ3pkRVU2cXE3WC1wT0gydkpLVExVZ25uOVBzQ0k?oc=5",
-   "source": "USC Viterbi School of Engineering",
-   "published": "2026-11-23T18:47:59Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-semis",
-   "categories": [
-    "semis"
-   ],
-   "symbols": [],
-   "base_score": 3.0,
-   "source_bonus": 0.0,
-   "score": 3.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-11-24T00:53:10Z"
-  },
-  {
-   "id": "02d2e62afc92afcc",
-   "title": "Fed升息預期持續增溫美元指數站上104大關| 全球財經| 全球",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9JRDdES2JQYjVSX1V6MWtxTWZQRi1pZC1pNzIyVkZCU29odkFTckpScDRRN2wtbmR3Q29tZ1JseEkxQWtucl9xeXZiQkhWMnFK?oc=5",
-   "source": "UDN",
-   "published": "2026-11-23T18:46:56Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-macro",
-   "categories": [
-    "macro"
-   ],
-   "symbols": [],
-   "base_score": 3.0,
-   "source_bonus": 0.0,
-   "score": 3.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-11-24T00:53:10Z"
-  },
-  {
    "id": "0f6e0202ae3876cd",
    "title": "美國晶片出口管制助攻印度安巴尼、阿達尼搶建AI算力| 全球財經| 全球",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBRN0g0Q3FCTmQ2U1N6d3doU1RfUTB5aFo1X1dseFpIT2pnNUxBSy1zcEhXOWlGcDJMQ0dqeTQtWGpJNnAzRGlhdk1KSEFQTlo5bUtQTHdtdGo0N2FrcFh1bFppOUpFcTE4R2dKVjZGT1huUQ?oc=5",
@@ -4786,26 +4934,6 @@
    "base_score": 7.0,
    "source_bonus": 0.0,
    "score": 7.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-11-24T00:53:10Z"
-  },
-  {
-   "id": "f5c257e46cb6893b",
-   "title": "Why iShares Semiconductor ETF (SOXX) Is Up Today",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMkJIVXF2YjFqT3F3QzN1c1hGS3VTMFhfYWRnWTdfeXFsX0RtSWZTQXBTTzNIanFMbm5RdVZzbmdpNUZwa1NBelJfTk1pdFg5dGhidkhpN2k5MnNtUGp0STE2Wks2VmNEYnl4WUEwUUpNTEI3aE5UaXV4SklqaFRraHhvcm1LaEx2VFNNVmMwT2tlcmx0NXZUUTEwWVV3b3Jq?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-11-23T18:35:02Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-semis",
-   "categories": [
-    "semis"
-   ],
-   "symbols": [],
-   "base_score": 3.0,
-   "source_bonus": 0.0,
-   "score": 3.0,
    "coverage": 1,
    "also": [],
    "first_seen": "2026-11-24T00:53:10Z"
@@ -4897,6 +5025,27 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-11-24T00:53:10Z"
+  },
+  {
+   "id": "946550a39fb0ef51",
+   "title": "Billionaire Ray Dalio Is Going All-In on AI and Chip Stocks: Top 5 Holdings",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUnpIcFdyQUVRYjc2QlVQaTV3UjFPT3NtWjJWSnFxRlFFeGZDeEp5UEgzUzJWanFfSnJuT1FhYjNnSy1ISUdhcW12S25zV0pNMTlLOTM4QUxhSDN1T1J3amRFR2o4ekR5eTU4VXVsS3JsTzZUSGk5U3BHN0dwYWZJX3pvaWdhQ2xNSEJNb0oyUVJuRnM5cVVtanpB?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-11-23T18:18:40Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-semis",
+   "categories": [
+    "semis",
+    "market"
+   ],
+   "symbols": [],
+   "base_score": 4.5,
+   "source_bonus": 0.0,
+   "score": 4.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-11-24T01:16:26Z"
   },
   {
    "id": "e832151635bdd05f",
@@ -5003,6 +5152,29 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-11-24T00:53:10Z"
+  },
+  {
+   "id": "53dcd7829699f4a3",
+   "title": "SK hynix Stocks Fall 2.52% in Seoul Despite an 80% Operating Margin Quarter",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUkRuYnFXajMxZ0hSNW0ta25yc2liNzlMMzh5TmRTVk5oODdXOWpQOVJ3NnFrRHlJa3pvbE5yaVdOemNMUm1PZVcwcGgtTmY1TDRYOThqVE9od2s0V19xemdiYmsxMDJrNzhpRF93VEtmZUdHbG5Sbnp0V3dRVl8yVGtBZHBaSTFMTjdReXlweUJ1WjRaYWpvSXNLZ0RqU21FQzNxY3N3TkZkTTBLUTctSFJyU2RjOVZidW5JTDVYRVBGeXRrenB3RDBEOXd4dw?oc=5",
+   "source": "TradingView",
+   "published": "2026-11-23T17:54:41Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-hynix",
+   "categories": [
+    "holdings",
+    "market"
+   ],
+   "symbols": [
+    "DRAM"
+   ],
+   "base_score": 4.5,
+   "source_bonus": 0.0,
+   "score": 4.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-11-24T01:16:26Z"
   },
   {
    "id": "f27dd0c8ea87b579",
@@ -5640,33 +5812,6 @@
    "first_seen": "2026-11-24T00:53:10Z"
   },
   {
-   "id": "892a9abd5560768e",
-   "title": "SoftBank's Masayoshi explored $1T buyout of SK Hynix - The Information",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRmxyT1hEaTNVTWhMQlp1amp2SFRTV0I1OVZyYm9JT2N1NXkyQ0ZJNERTLUFnVVFIVTNPZDQxSlhJay16Z1UtZjJLRzB3ZFktZEVxTEgyRkNqZ3NkNHVIa1l0bmRfcjg2ODd6dFp3QnBhbjBPRmlabHpIc1RTTDM1TFN4bEFSZS05cXlEdV90c0FUVmxVblVINEVQSE4tU21qZDlxUjF3ZXVqaWdRTHgwZmEyLWRWaFcxUzhzZmNIbEVPWWE5VmxRRC1B?oc=5",
-   "source": "TradingView",
-   "published": "2026-11-23T15:23:47Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-hynix",
-   "categories": [
-    "holdings"
-   ],
-   "symbols": [
-    "DRAM"
-   ],
-   "base_score": 3.0,
-   "source_bonus": 0.0,
-   "score": 3.5,
-   "coverage": 2,
-   "also": [
-    {
-     "source": "Seeking Alpha",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaVFtbzhjaE1yWkc0Z1BiUGVuc1h3aFpIeFFGaG9aMGRURXRpWjlRNGZyNlZ0VkU4VUZyY0ZQVklvOUVDZGZ6LWkwWlpsZTktRUpCd3lJYjJhaExRcF9sNjJuUWZEc2hKSkNOS1JwT21uV0ZGWG5XZFJqb2F6M1JYUDduQ0VRcGNDNGlBVWxfdkFUTVJfeWpnR0M5UFRUem5xRWhjM3lPSFl6dw?oc=5"
-    }
-   ],
-   "first_seen": "2026-11-24T00:53:10Z"
-  },
-  {
    "id": "a0efade6a9502ecc",
    "title": "黃仁勳重掌輝達 AI概念股應聲飆漲、費半大漲14%",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4clRmVVZCSUJxclpxcTBTSEx4WTRZakpqUVZfOThUMklmY3RDR25pcWlvS2c5dUlIVG5mNnRWYjdvN2dDWGQtNmlOZENybGhwZl9aeUZXcXlTX0I3RVE?oc=5",
@@ -5724,26 +5869,6 @@
    "base_score": 5.5,
    "source_bonus": 1.0,
    "score": 6.5,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-11-24T00:53:10Z"
-  },
-  {
-   "id": "ea80480d61eb1bbb",
-   "title": "UK raises concerns with India over high Scotch tariffs, commerce secretary says",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcE93VGNneHBaNDlDUHVlb1poMG5CbGtWZVM2OEpXVVBzSUlHdXpETVRqRFNVSS1TV3VwUUxoVTM1bndvWlMwb1NkNFRsSE4tUmJTVndoeHNuRngwekl3V0poeW9CS1l4cGpjSmRCd1RzWFBRMWVfODlYMEhIWDd0Z3V2TEhOV0g5MFljUVVvU0thQkZUeFNnVzVwUTQ5UkVJaFotZXVteTEyV1VqdUdkRUdDQldlUFlSUWJWby05ZW05YlBE?oc=5",
-   "source": "Reuters",
-   "published": "2026-11-23T15:01:08Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-world",
-   "categories": [
-    "world"
-   ],
-   "symbols": [],
-   "base_score": 2.5,
-   "source_bonus": 1.0,
-   "score": 3.5,
    "coverage": 1,
    "also": [],
    "first_seen": "2026-11-24T00:53:10Z"
@@ -5854,11 +5979,11 @@
    "first_seen": "2026-11-24T00:53:10Z"
   },
   {
-   "id": "215b6a21b2b16ded",
+   "id": "b223813f6459f371",
    "title": "快訊／黃仁勳回歸輝達暴漲25％！美股4大全開紅盤 費半大漲1033點",
-   "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxQSFlNR0Z0TVJSSXFyVmRhU2hWQXlCQzJudXRiTGhLZDRxaXdDbW1LY1haWEpOR3ozSlE3VHlFdWhxWXlBZG5mXzFzWHludjZqWWdzVmk5bEcycG1POHNxbzJjRU1FN015TTM5SjBHZjU5UnJBLXBjZTRRTmxGY0NXSndHS0Noenc2amtUYUxJcHdXNUlRYjFaMEhCNUF3b282QUVwbUxlUnRVZW5saHlzQVR6aDBzZEotd2loUDluY1dOUURQXzNDb3p1dzhBR1JOazhRR3I5SzQxMlpLbWZyOWdPUnczVHdET2tsb0J4ZnZrUjN4Skh1U1VkZm4xRGNSUmlkZkw1bmJUYkQydEJRVTB5RzRYcGtMdHlTYzJkT09OZ1RuU0xDZTRremptUnlFZlR0ejNaWDFRR0JLUmxMbDFZbUtlUlNKQVVSYUQ4NlVMUEJwb0lWeEdhRW1UWDBfalpaTkVoSjZxU3YyMzNHSmk5V3Q?oc=5",
-   "source": "Yahoo新聞",
-   "published": "2026-11-23T14:47:00Z",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9hRXJlSmdZSFhLNmFES3pkX0pKNmN1Z09Fb1hNdFdOQlRCRjVMWDZOaEhnc1lZRy1tZlhRbHhtS1BBTk1Kdzh4dNIBTEFVX3lxTE9VdmVTUkdYaDVySlBXaXd6SU0zOFdSSUZOak5Nckd1b183MUlXdW1TakVhY0pTa0dHQl9zWlhEbkRqRVRIbHQ1dGswdTQ?oc=5",
+   "source": "三立新聞",
+   "published": "2026-11-23T14:42:00Z",
    "summary": "",
    "lang": "zh",
    "feed": "gn-zh-semis",
@@ -5869,10 +5994,35 @@
    "symbols": [],
    "base_score": 4.5,
    "source_bonus": 0.0,
-   "score": 4.5,
+   "score": 5.0,
+   "coverage": 2,
+   "also": [
+    {
+     "source": "Yahoo新聞",
+     "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxQSFlNR0Z0TVJSSXFyVmRhU2hWQXlCQzJudXRiTGhLZDRxaXdDbW1LY1haWEpOR3ozSlE3VHlFdWhxWXlBZG5mXzFzWHludjZqWWdzVmk5bEcycG1POHNxbzJjRU1FN015TTM5SjBHZjU5UnJBLXBjZTRRTmxGY0NXSndHS0Noenc2amtUYUxJcHdXNUlRYjFaMEhCNUF3b282QUVwbUxlUnRVZW5saHlzQVR6aDBzZEotd2loUDluY1dOUURQXzNDb3p1dzhBR1JOazhRR3I5SzQxMlpLbWZyOWdPUnczVHdET2tsb0J4ZnZrUjN4Skh1U1VkZm4xRGNSUmlkZkw1bmJUYkQydEJRVTB5RzRYcGtMdHlTYzJkT09OZ1RuU0xDZTRremptUnlFZlR0ejNaWDFRR0JLUmxMbDFZbUtlUlNKQVVSYUQ4NlVMUEJwb0lWeEdhRW1UWDBfalpaTkVoSjZxU3YyMzNHSmk5V3Q?oc=5"
+    }
+   ],
+   "first_seen": "2026-11-24T00:53:10Z"
+  },
+  {
+   "id": "129a26de9a1dabbc",
+   "title": "U.S. probes Megaspeed, Alice Huang as new figure emerges in Nvidia chip case",
+   "url": "https://www.cnbc.com/2026/11/23/nvidia-megaspeed-chipmaker-us.html",
+   "source": "CNBC",
+   "published": "2026-11-23T14:40:11Z",
+   "summary": "The U.S. is investigating Megaspeed and Alice Huang after it emerged a former associate of hers was reportedly \"deeply involved\" in the firm's activities",
+   "lang": "en",
+   "feed": "cnbc-tech",
+   "categories": [
+    "semis"
+   ],
+   "symbols": [],
+   "base_score": 3.0,
+   "source_bonus": 1.0,
+   "score": 4.0,
    "coverage": 1,
    "also": [],
-   "first_seen": "2026-11-24T00:53:10Z"
+   "first_seen": "2026-11-24T01:16:26Z"
   },
   {
    "id": "ba1b45bdbbeb71d8",
@@ -6237,6 +6387,27 @@
    "first_seen": "2026-11-24T00:53:10Z"
   },
   {
+   "id": "d1f3ebb6b8ac6f07",
+   "title": "費半創25年最慘跌幅！泡沫爆破VS⽜市調整？防守股炒貴無處可逃？買港股對沖真係得？｜李少陽 Vincent【美股FocUS】",
+   "url": "https://news.google.com/rss/articles/CBMihgVBVV95cUxNU2Q5VGs4aFpaY3YwYVFWaUpaaFdmOGp1WHZ5bnc5TzFsem9qYXFHTWRKVVdKTTNBTl8xWi11T1h0NGlhdVJ5VGFzam5uOW1ya3hkZXBRRmdLSXNYVl9HcWxObm1lNGFiTjhZNUxmb0J1T3o4S3FubzVDU3FOaHktX0c3WTJ0MVpxTGxMSk1FT29NblFucmVDUUl3aVB5aVZMTXpMVFdKWHNlWkZDVkVIdlJreHctbzFodWxOVnF5cVBXUDByMHZVVzJyYklEdVJhRTZJdTdFaTNJdEZDdFhYMEpLd3kzTlBBV0MyLWRXdWRBYjVHVndwQzQ3NlhCd1o4eVVma3BUc2hORDQ0Rnl1OFlaWkdFazh1enZWZ0NnWU9hSXlTUGJHZkpXcVdnZlp3YjJhMHdSY29FUWFfVUpPNXpJbkZicXBMVzhJX2dBMWdFdFBCNFFZSEE2cUdvWDNIM1Y4MmdDRXA2WjRQZmZVeEVwZ1FwYUFXWVBQb1B3dWxNb0Z1bGZ4T0lKaTROUG0yQ0l4cGp4UEpoRk9EOElMMUZkSnBkQXNVYnlyeEgybEdYOWt2UkowNmU1Z0hWM3B2TFI3c29wbzdfV0tueTFoWlpFeWk4ZmNtbG1tZV9YOVlzVXNXWGdmOFZpM2VHZnhtZkxXbTF0ZHhCZW1oVnJvNUswLVAtd2MtNW1mN3d4RndWVkhDQk5Na0c1WUpFcXNsWk96ZnpHSXN4dUEtaDFhOWNjd1gxV09TV3FVLUhlM0Q4ckxzNzczSG1mbk1ZOEpIU1ZaV19haVprTUV4U2hEUXFXZ0VCb3FXMU1sX2NaZS1PSElDOU5pS1JMdWNUcVV0WHVmU3NB?oc=5",
+   "source": "香港經濟日報HKET",
+   "published": "2026-11-23T12:30:00Z",
+   "summary": "",
+   "lang": "zh",
+   "feed": "gn-zh-semis",
+   "categories": [
+    "semis",
+    "market"
+   ],
+   "symbols": [],
+   "base_score": 4.5,
+   "source_bonus": 0.0,
+   "score": 4.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-11-24T01:16:26Z"
+  },
+  {
    "id": "6ae68d5be56ad3a5",
    "title": "鉅亨速報- Factset 最新調查：Hudbay Minerals Inc.(HBM-US)EPS預估下修至1.45元，預估目標價為37.00元",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwMnZVZVQyNjE4SGVWdG1ZZk14YUdPcXp5eVNJSE5kbmJVRWUxbUU3NzRReklRZ1RTWUlYZTRyR0lQSkk1OWRTTDBIWDloZkRYcnlMU1QwcW0zZ2t5Ykh0UTA2WV8?oc=5",
@@ -6296,26 +6467,6 @@
    "base_score": 4.0,
    "source_bonus": 1.0,
    "score": 5.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-11-24T00:53:10Z"
-  },
-  {
-   "id": "eae1a94e0c750746",
-   "title": "Inflation-Linked Bonds Face Extinction in Canada as Prices Spike",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWHdTZjVkclV5cTh4dWx5MnZlUE1IR3U2RHJGb0d0MHVUZUszQWRaQV9MUG9IaE9INExSeXBkSUFCY2YwSWRvbHVWQ3dGWElBRUhyRk52VVpVVXNkNEE1NHZqbjYwZmxiRlpGYlpfM0JRR1NiZU04MzV2cERVLTRsZWhqcDlzZklDMWVMWldUeXFtZVk1VTkyZFduRHNVMHdmRlliLVhHMFNoRDBzVDZhX2JzSUFIZw?oc=5",
-   "source": "Bloomberg.com",
-   "published": "2026-11-23T12:00:00Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-macro",
-   "categories": [
-    "macro"
-   ],
-   "symbols": [],
-   "base_score": 3.0,
-   "source_bonus": 1.0,
-   "score": 4.0,
    "coverage": 1,
    "also": [],
    "first_seen": "2026-11-24T00:53:10Z"
@@ -6777,6 +6928,29 @@
    "first_seen": "2026-11-24T00:53:10Z"
   },
   {
+   "id": "1109c2024395d465",
+   "title": "AI investment concerns unsettle DRAM prices, putting Samsung and SK hynix's supercycle at a turning point",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40dnFNSU1MWGtQY00tcFZCOHp1bHZ3cU9UcjltSGdvXzgxaWlOWFBkT1ZkV2c0Y3dtSGo3X1J3QUZFZURvQXVUMEkxZ1hEU0dYSzFCakZTaEtvY0llVjRPRk9paGhBZ2VSS2NEbjV6dG8?oc=5",
+   "source": "머니투데이",
+   "published": "2026-11-23T08:30:00Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-memory",
+   "categories": [
+    "holdings",
+    "semis"
+   ],
+   "symbols": [
+    "DRAM"
+   ],
+   "base_score": 6.0,
+   "source_bonus": 0.0,
+   "score": 6.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-11-24T01:16:26Z"
+  },
+  {
    "id": "81df2746fef60a14",
    "title": "AI前景疑慮 台股估值大修正 低本益比記憶體股抄底機會",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wbjJDNF80SFIyalA0Q1EtbXlBNFl2MGozS3p2bjJUczE1aDJIVkdudTVlY0JvaEtSTzQ4SFEtSmc1MDQyRWV6ckxFaTZqOGFwTTBYNGUtUEpYbEJKazNxUl9JTm5QRjhLSU5RSFQyZw?oc=5",
@@ -6868,27 +7042,6 @@
    "first_seen": "2026-11-23T08:20:10Z"
   },
   {
-   "id": "9bcff01a01a3879a",
-   "title": "Nasdaq 100: AI Valuation Fears Meet Thanksgiving Seasonality",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZjZvaVEyQzNwNF9Mc0d3VXNTMkVWdGlxTktDWFpNNnZvMnQ1RUoyRmk0U3VUSGJCRmJXTVJMcnBCQVEtYll3YWplSDRpdzZQem5UVGpQai02TmlVV3RYck9vX0NXTnZDRmFxa0U0YUNicHIzUXFHTW9VOUU3ckIySXBXTnlveGp0MkNieE9FMFhhcW5TZ2NIdXBTRjdKQ2cwamI1N0xhcFlGVUxOXzJBYzg2YXo3ZEtoalE?oc=5",
-   "source": "StoneX",
-   "published": "2026-11-23T08:11:32Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-market",
-   "categories": [
-    "semis",
-    "market"
-   ],
-   "symbols": [],
-   "base_score": 4.5,
-   "source_bonus": 0.0,
-   "score": 4.5,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-11-23T08:20:10Z"
-  },
-  {
    "id": "1320787f3344ea7a",
    "title": "Korean Semiconductor Stocks After The Selloff With Samsung Electronics In Focus",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMzg5RElLN1Uyci04TWxJY0NwT2NSZkRlb0p3S1k0NnRDdTBvblF1VFVlM0J4MWJLdkFMVVIzdmJjLTI5Si1FNmF5aGpMT0FTMk1feXNHOUJfendxYTRLcm1NUnhaa1ZVRFR4aUVZM0drMDRjX2NkVm45cERtOWk1RVg3NEhjQko4cC1uZkcxanc1eklQT2RPSkpSTGJYU1hxS2JNX1ZZSHF5LXpO?oc=5",
@@ -6911,27 +7064,6 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-11-24T00:53:10Z"
-  },
-  {
-   "id": "d6663712ee4d7056",
-   "title": "《美股主題週報》ASIC與GPU的競合—NVDA、MSFT、AMD",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVHhEQmxsaUNzQzlWZ3JnVjV3UlQ3b2g0ZDRwczlOSV9IekhHV01FNmhpT01VLUJPSXBoWW45QS00MVVTb1l1TmtKbXFzWmQ1NXRnNlM3ZG12cTd5MXNfNWdHNURSeVVFN1lZUmdxR3F5SldQaXotUWpNaW1lUzc4U1BIZTRzMUZsbzV1MXVseGpNUQ?oc=5",
-   "source": "台視全球資訊網",
-   "published": "2026-11-23T08:06:40Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-market",
-   "categories": [
-    "semis",
-    "market"
-   ],
-   "symbols": [],
-   "base_score": 4.5,
-   "source_bonus": 0.0,
-   "score": 4.5,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-11-23T08:20:10Z"
   },
   {
    "id": "50037045d41d4cec",
@@ -8167,29 +8299,6 @@
    "first_seen": "2026-11-23T08:20:10Z"
   },
   {
-   "id": "8e407c7c3aa7b461",
-   "title": "AI股災拖累記憶體崩跌！現是撿便宜時機？花旗這麼說",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jWmxiS1Jyam9ETXVUdjVDbU8xTk96YjhVcl9xeERvYWd3RUIzWko1Nnc0MmFQanBjYjdGYW43U3hGX1V1d1pTVmZpMm5EVkZDU1FmMVNGWG8wYTdFbFNn0gFkQVVfeXFMTzVuWGZqMERZMGVFelR2SEp4T3ZlMFVKcFptOFVfSGNubk5TNmxlZ1pOZlN4UWZxdlRuZ0d6bjN0UjNjekhNSTAwTnlBTEJ2WW02MWNUdGN2TUFzenVjaGNRRHh3Rg?oc=5",
-   "source": "自由財經",
-   "published": "2026-11-23T01:29:22Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-memory",
-   "categories": [
-    "holdings",
-    "semis"
-   ],
-   "symbols": [
-    "DRAM"
-   ],
-   "base_score": 6.0,
-   "source_bonus": 0.0,
-   "score": 6.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-11-23T08:20:10Z"
-  },
-  {
    "id": "32fbfd7416a3aebb",
    "title": "1兆美元收購SK海力士喊卡？ 孫正義AI版圖卡在融資與南韓審查兩大關",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83OGVvY3BhcGZ6QWIyNlQ0MXI5VVlvR3BieDZoQkEzeHJrY3hXdEh5c2hXaDVxZWd3RkZNX0ZIQlpJdlduNFd2emEtQjZXdWZOMVI5Y09fMVVlcF93YlMydW13a2FBczFZNkFV?oc=5",
@@ -8232,49 +8341,6 @@
    "base_score": 7.5,
    "source_bonus": 0.0,
    "score": 7.5,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-11-23T08:20:10Z"
-  },
-  {
-   "id": "a21c957bbf82689b",
-   "title": "Nokia vs. AT&T: Which Telecom Stock Is a Better Buy for 2027?",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOFUyc05ZcGEwdnd2bUYwV3Z1am92NUpJdWxnRFVLazRPaEFhcm9WYjhfQlFwVUVVd1BQLVhvbGs1Z3Q3M0pGMU9kSkVXWkhxcUU3b1RiMHBqZWwyODhBeE1zRGNIX2VCdGNYY3owVjhFcFlFUWphX1pxaGdURHlhcXhSZWs2bWZYMWEzT251eDFtcVU?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-11-23T01:23:00Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-nok",
-   "categories": [
-    "holdings"
-   ],
-   "symbols": [
-    "NOK"
-   ],
-   "base_score": 6.0,
-   "source_bonus": 0.0,
-   "score": 6.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-11-23T08:20:10Z"
-  },
-  {
-   "id": "b0c3240f19ad1a98",
-   "title": "費半創25年最慘週線自峰頂急瀉逾42%，感恩節前聚焦核心PCE與戴爾財報",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWlRvbzE4ekRQZVdSN0djZW1vSnJXbGdSbEdudzhQaUtOekhQdzBOdlg2andsb2tQSjBXSzhoQlY0TlY3RHp6NjV6MDJTOUozaG44TnQ4N1c0YXcwZWFwUHNJbkNYWG5zRWVvSWFBa3dlSkpkNldqclFhSXlMNkV3aDVfSV9KQQ?oc=5",
-   "source": "富聯網",
-   "published": "2026-11-23T01:19:01Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-semis",
-   "categories": [
-    "semis",
-    "macro"
-   ],
-   "symbols": [],
-   "base_score": 6.0,
-   "source_bonus": 0.0,
-   "score": 6.0,
    "coverage": 1,
    "also": [],
    "first_seen": "2026-11-23T08:20:10Z"
@@ -8343,28 +8409,6 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-11-23T08:20:10Z"
-  },
-  {
-   "id": "c4f09b05aced5dd1",
-   "title": "Compare Nokia N73 vs itel A100C 128GB",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Ub0gzZFVmQzg4c0lnQjlEX0dBcXA0OVVoVExKOVhhRDBIdm84TUpLZ05VZDBWaE9TMDFFaEstMjVLUGFjV3pJMklSNnU0OEdIRVlvSWMzR2p4RzFBMVFBYWg3RGYzeF9HVldV?oc=5",
-   "source": "WhatMobile",
-   "published": "2026-11-23T00:36:34Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-nok",
-   "categories": [
-    "holdings"
-   ],
-   "symbols": [
-    "NOK"
-   ],
-   "base_score": 6.0,
-   "source_bonus": 0.0,
-   "score": 6.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-11-24T00:53:10Z"
   },
   {
    "id": "c1f51df6b24a89c4",
@@ -8653,29 +8697,6 @@
    "first_seen": "2026-11-22T20:22:38Z"
   },
   {
-   "id": "04a20639c8058d57",
-   "title": "Nokia's AI Order Intake Triples to EUR 5.3 Billion, but Factory Capacity Sets the Ceiling",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNR1lrS050TGNZRkhDSk5Xam5lZE1TamVReEQ3aTdLQWtUZXpVUlpxRDg2dG5kUXdCeEJrM2NzMGtRbnUwSjh3dU1jZzI0YmN1Vk5fZHlYbkR0YzZyeDNucjFKdG9FOXppZnBxTkZ2Mm9YbmUwTlpEdnJEcjlPVng4S09pdjJiRENNODRsa3kxejRtaVlMMlVFaGd1YThubDZqWmpOdC1BWVktenhpM0JXNmFYQ0JzTHM4elBad3BkYjEyVmludmlISWR1emZhTDlyaGVxbzJRTk5McmFnMTFQV19pLVEwcV9ORFZtSVhEUjMzdw?oc=5",
-   "source": "ad-hoc-news.de",
-   "published": "2026-11-22T14:32:38Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-nok",
-   "categories": [
-    "holdings",
-    "semis"
-   ],
-   "symbols": [
-    "NOK"
-   ],
-   "base_score": 9.0,
-   "source_bonus": 0.0,
-   "score": 9.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-11-22T20:22:38Z"
-  },
-  {
    "id": "f3a5a6f89b6dcb58",
    "title": "本週操盤筆記：美國10月PCE、Q3 GDP修正值及南韓央行利率決議",
    "url": "https://news.cnyes.com/news/id/6669829",
@@ -8698,5 +8719,11 @@
    "first_seen": "2026-11-22T20:22:38Z"
   }
  ],
- "feed_errors": {}
+ "feed_errors": {
+  "gn-en-market": "HTTP 429",
+  "gn-en-ai": "HTTP 429",
+  "gn-en-nok": "HTTP 429",
+  "gn-zh-world": "HTTP 429",
+  "gn-zh-memory": "HTTP 429"
+ }
 }
