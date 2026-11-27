@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-26T22:38:43Z",
+ "generated_at": "2026-11-27T09:10:03Z",
  "upcoming": [
   {
    "symbol": "AVGO",
@@ -447,18 +447,6 @@
    "eps_est": 3.01,
    "eps_actual": 2.12,
    "surprise_pct": -29.54,
-   "suspect": false
-  },
-  {
-   "symbol": "SKHY",
-   "name_zh": "SK 海力士",
-   "group": "memory",
-   "is_holding": false,
-   "datetime": "2026-10-28T00:00:00Z",
-   "date": "2026-10-27",
-   "eps_est": 6.5,
-   "eps_actual": 4.07,
-   "surprise_pct": -37.32,
    "suspect": false
   }
  ],
