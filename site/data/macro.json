@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T08:30:24Z",
+ "generated_at": "2026-11-28T20:56:25Z",
  "week": [
   {
    "title": "Flash Manufacturing PMI",
@@ -209,6 +209,19 @@
     "DRAM"
    ],
    "note": "每月 21 日公布當月前 20 天出口"
+  },
+  {
+   "id": "fomc-2027-01-27",
+   "title": "FOMC 利率決議",
+   "date": "2027-01-28",
+   "datetime": "2027-01-27T19:00:00Z",
+   "kind": "fomc",
+   "approx": false,
+   "affects": [
+    "NASDAQ",
+    "SOX"
+   ],
+   "note": "聲明公布後 30 分鐘主席召開記者會"
   }
  ],
  "errors": []

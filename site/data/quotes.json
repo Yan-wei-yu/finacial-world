@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T08:30:24Z",
+ "generated_at": "2026-11-28T20:56:25Z",
  "holdings": [
   {
    "symbol": "NOK",
@@ -183,7 +183,7 @@
    },
    "as_of": "2026-11-27T18:00:02Z",
    "high_52w": 17.45,
-   "low_52w": 6.03,
+   "low_52w": 6.05,
    "history": [
     {
      "d": "2026-08-28",
@@ -1837,7 +1837,7 @@
    "currency": "USD",
    "market_state": "CLOSED",
    "ext": null,
-   "as_of": "2026-11-27T21:00:00Z",
+   "as_of": "2026-11-27T18:38:39Z",
    "high_52w": 7844.52,
    "low_52w": 6316.91,
    "history": [
@@ -2938,10 +2938,10 @@
   "DX-Y.NYB": {
    "symbol": "DX-Y.NYB",
    "name": "ICE US Dollar Index - Index - C",
-   "price": 104.014,
+   "price": 104.035,
    "prev_close": 104.014,
-   "change": 0.0,
-   "change_pct": 0.0,
+   "change": 0.021,
+   "change_pct": 0.02,
    "currency": "USD",
    "market_state": "CLOSED",
    "ext": null,
@@ -3221,7 +3221,7 @@
    "ext": null,
    "as_of": "2026-11-27T22:09:01Z",
    "high_52w": 33.299,
-   "low_52w": 30.652,
+   "low_52w": 31.077,
    "history": [
     {
      "d": "2026-08-28",
@@ -4319,7 +4319,7 @@
    "currency": "KRW",
    "market_state": "CLOSED",
    "ext": null,
-   "as_of": "2026-11-28T03:30:50Z",
+   "as_of": "2026-11-28T03:30:31Z",
    "high_52w": 1587.7,
    "low_52w": 1319.52,
    "history": [
