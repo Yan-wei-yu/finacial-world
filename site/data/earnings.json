@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-27T22:23:07Z",
+ "generated_at": "2026-11-28T08:30:24Z",
  "upcoming": [
   {
    "symbol": "AVGO",
@@ -81,7 +81,7 @@
    "eps_est": 16616.555,
    "eps_low": 15008.783,
    "eps_high": 18498.37,
-   "rev_est": 223743501420000.0,
+   "rev_est": 224881596660000.0,
    "rev_currency": "KRW",
    "is_holding": false
   },
@@ -266,6 +266,20 @@
    "rev_est": 244980536200.0,
    "rev_currency": "USD",
    "is_holding": false
+  },
+  {
+   "symbol": "AMAT",
+   "name_zh": "應用材料",
+   "group": "semis",
+   "date": "2027-02-11",
+   "datetime": "2027-02-11T21:00:00Z",
+   "session": "盤後",
+   "eps_est": 4.37039,
+   "eps_low": 4.24,
+   "eps_high": 4.52,
+   "rev_est": 11125347500.0,
+   "rev_currency": "USD",
+   "is_holding": false
   }
  ],
  "recent": [
@@ -411,42 +425,6 @@
    "eps_est": 1.96,
    "eps_actual": 1.89,
    "surprise_pct": -3.47,
-   "suspect": false
-  },
-  {
-   "symbol": "005930.KS",
-   "name_zh": "三星電子",
-   "group": "memory",
-   "is_holding": false,
-   "datetime": "2026-10-29T02:00:00Z",
-   "date": "2026-10-28",
-   "eps_est": 13710.03,
-   "eps_actual": 11462.0,
-   "surprise_pct": -16.4,
-   "suspect": false
-  },
-  {
-   "symbol": "MSFT",
-   "name_zh": "微軟",
-   "group": "capex",
-   "is_holding": false,
-   "datetime": "2026-10-28T20:00:00Z",
-   "date": "2026-10-28",
-   "eps_est": 4.72,
-   "eps_actual": 4.89,
-   "surprise_pct": 3.59,
-   "suspect": false
-  },
-  {
-   "symbol": "GOOGL",
-   "name_zh": "Alphabet",
-   "group": "capex",
-   "is_holding": false,
-   "datetime": "2026-10-28T20:00:00Z",
-   "date": "2026-10-28",
-   "eps_est": 3.01,
-   "eps_actual": 2.12,
-   "surprise_pct": -29.54,
    "suspect": false
   }
  ],

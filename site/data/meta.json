@@ -1,30 +1,30 @@
 {
- "last_full_run": "2026-11-27T22:23:07Z",
+ "last_full_run": "2026-11-28T08:30:24Z",
  "stages": {
   "quotes": {
    "ok": true,
    "message": "20/20 symbols updated",
-   "at": "2026-11-27T22:23:07Z"
+   "at": "2026-11-28T08:30:24Z"
   },
   "news": {
    "ok": true,
-   "message": "698 relevant of 797 fetched, 400 kept",
-   "at": "2026-11-27T22:23:07Z"
+   "message": "680 relevant of 771 fetched, 400 kept",
+   "at": "2026-11-28T08:30:24Z"
   },
   "earnings": {
    "ok": true,
-   "message": "19 upcoming, 15 recent",
-   "at": "2026-11-27T22:23:07Z"
+   "message": "20 upcoming, 12 recent",
+   "at": "2026-11-28T08:30:24Z"
   },
   "macro": {
    "ok": true,
    "message": "6 events this week, 12 upcoming",
-   "at": "2026-11-27T22:23:07Z"
+   "at": "2026-11-28T08:30:24Z"
   },
   "summary": {
    "ok": false,
    "message": "error: Claude Code exit 1: You've hit your weekly limit · resets Nov 29, 1pm (UTC)",
-   "at": "2026-11-27T22:23:07Z"
+   "at": "2026-11-28T08:30:24Z"
   }
  }
 }
