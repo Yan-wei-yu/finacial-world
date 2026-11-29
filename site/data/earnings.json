@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T21:25:58Z",
+ "generated_at": "2026-11-29T07:59:50Z",
  "upcoming": [
   {
    "symbol": "AVGO",
@@ -389,42 +389,6 @@
    "eps_est": 1.95,
    "eps_actual": 2.09,
    "surprise_pct": 7.44,
-   "suspect": false
-  },
-  {
-   "symbol": "SNDK",
-   "name_zh": "SanDisk",
-   "group": "memory",
-   "is_holding": false,
-   "datetime": "2026-10-29T20:00:00Z",
-   "date": "2026-10-29",
-   "eps_est": 5.8,
-   "eps_actual": 6.19,
-   "surprise_pct": 6.69,
-   "suspect": false
-  },
-  {
-   "symbol": "INTC",
-   "name_zh": "英特爾",
-   "group": "semis",
-   "is_holding": false,
-   "datetime": "2026-10-29T20:00:00Z",
-   "date": "2026-10-29",
-   "eps_est": 0.4,
-   "eps_actual": 0.52,
-   "surprise_pct": 30.29,
-   "suspect": false
-  },
-  {
-   "symbol": "AMZN",
-   "name_zh": "亞馬遜",
-   "group": "capex",
-   "is_holding": false,
-   "datetime": "2026-10-29T20:00:00Z",
-   "date": "2026-10-29",
-   "eps_est": 1.96,
-   "eps_actual": 1.89,
-   "surprise_pct": -3.47,
    "suspect": false
   }
  ],
