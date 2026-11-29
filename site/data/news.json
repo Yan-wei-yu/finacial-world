@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T21:18:57Z",
+ "generated_at": "2026-11-29T21:28:58Z",
  "categories": {
   "holdings": "我的持股",
   "semis": "半導體／AI",
@@ -8,6 +8,47 @@
   "market": "美股大盤"
  },
  "items": [
+  {
+   "id": "e7eec20a5e37b9ea",
+   "title": "Nvidia CEO's comeback fuels debate over misogyny and impunity for the rich and powerful",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSlQtV25kRDFjdlphRVJzck9WM2VlaFJ0RzNWN1lSdTYwZ1dRUzZnMTdOVl80TkpmNFhWOHRIQ0dOdTdBVkxIaUhQaUpGNm1naGlVNkVSa2RmZW5abnFZLUJKUmQ3aHluZzlQdGNMbEowUGxrbFI3X1ZwSnVOZHMyeXBpX2lpbEMxa1FhN1BtSExGTFgtekw5RjBpNF9Kd01mbXZjbTVJdDY4UUNrYzAxalljN05TM1RVWG9uMXZvX18taV9Qc2d6SDVqQ1N4QU11endr?oc=5",
+   "source": "Japan Today",
+   "published": "2026-11-29T21:24:45Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-ai",
+   "categories": [
+    "semis"
+   ],
+   "symbols": [],
+   "base_score": 3.0,
+   "source_bonus": 0.0,
+   "score": 3.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-11-29T21:28:58Z"
+  },
+  {
+   "id": "57b30bc1a41fd951",
+   "title": "Stock Futures Poised to Trade Ahead of Jobs Report, Huang’s Capitol Hill Trip",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TaWRVZk5iU2I1TllfNGh2Y2lXeS1NZ3lVaHp4MDNJUWNEejgyRUJ5dTc2c05GdWRGclZGb3F5c0JwVG5XRVh2WnhVVHBna3ZINXpmQV82ZjdYa0d0RHZieUZTQVc5S3lWRUczYTdPNV9vY2Mta00wcmx3?oc=5",
+   "source": "Barron's",
+   "published": "2026-11-29T21:24:00Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-macro",
+   "categories": [
+    "macro",
+    "market"
+   ],
+   "symbols": [],
+   "base_score": 4.5,
+   "source_bonus": 1.0,
+   "score": 5.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-11-29T21:28:58Z"
+  },
   {
    "id": "ffc6360eaf592187",
    "title": "Jensen Huang to face week of Congressional grilling over NVIDIA chips & China",
@@ -28,6 +69,26 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-11-29T21:18:57Z"
+  },
+  {
+   "id": "3b89593774e9a11d",
+   "title": "CoreWeave (NASDAQ: CRWV) Credit Default Swaps Signal 68% Default Risk Even As High-Profile Investors Double Down",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMndxc2lhcGNrVXY5SGhxcGpZUEpIT1Vqamc1M3YtOEZxQkJmX3B0TnBzRXhKQjc2WVlxQlZTdDctR1FpcEJqdUI2bHBEVWpWS0xtZmdXVTg5YnNTWjdZUXN5a2R3bjJVTTF3SXI3eVhCVG9Md3B2RkpiWjQzWTNCMW15bUxFRnhBakkwNUd0MHlEYWdJaXZSdDVRbWEwZlI1T3pQR2dvSUFvc2M5TDFvRi02YVlLbHJGanF2MENJVHc3N2ZYTk8tTFZubHpNSU9lREM2bnYySzJ3c0R6bWp4elJLb3lEcXlDckxRcE1B?oc=5",
+   "source": "Foreign Policy Journal",
+   "published": "2026-11-29T21:02:00Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-market",
+   "categories": [
+    "market"
+   ],
+   "symbols": [],
+   "base_score": 1.5,
+   "source_bonus": 0.0,
+   "score": 1.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-11-29T21:28:58Z"
   },
   {
    "id": "5c2de5be41f4aa91",
@@ -69,32 +130,6 @@
    "score": 3.0,
    "coverage": 1,
    "also": [],
-   "first_seen": "2026-11-29T21:18:57Z"
-  },
-  {
-   "id": "36b085c1db4f0231",
-   "title": "White House downplays security risk of Jensen Huang's affair as the Nvidia CEO heads to Capitol Hill",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNa1FHdWl2WEhNdHRYNnotMzZyU1MweUJnSDVEenUtZGRZVkhLYjZ6MFByX0tMVTNpRll6SDUyR0ZlbFhCVkdFakhDMlJ5VXdXX2xOTzJZaGZJVlJrQTlhaVA1SUVVS1czdFlYSHV0UXZwc2tQRzBHNUFsUE92QTFqSERIcWp6MDAxS0I4eElKdUVEcGVUSzY3LUdtMnFHa2VtQlp5dmJyTjFqSHhNZFhObEd6NklQZGQtWEx3cXpSSnZteVNqR0N6Q1U1UDctS3A4bTZfTm43RTgwUjhpbWk0bHZWZndpQQ?oc=5",
-   "source": "ClickOnDetroit | WDIV Local 4",
-   "published": "2026-11-29T20:58:17Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-ai",
-   "categories": [
-    "semis",
-    "world"
-   ],
-   "symbols": [],
-   "base_score": 5.5,
-   "source_bonus": 0.0,
-   "score": 6.0,
-   "coverage": 2,
-   "also": [
-    {
-     "source": "News-Press NOW",
-     "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQa2FvY1pmSWpTc1dXYm9mVW54cVlvSjg4b0MwTXI1UzhVV3hLS2NxTmJuMHg0YnJKb3EwQkszYW9SM1BJTmYzR1BlTWNBZU5jTGFKcUZFSEN3TC1lZ1A0blN0b2NHOUw3R1VzZmE4U2FYcXFGZFJKeWsyNDAtNzVWNUNlVnozS183MmE3d0QteGZaSzIyeGdTc3hwUHZCLUJTV3NXbGFydzNEVGxXQ3FnZDRVSmtKZmk5Vlp2ZUJld2l3bzBiUnZnYnBoaEZFcS1pSFh4elJnQktPQmRpTlpWSFNDMm9pXzZsT3pFSVpPeHZRVHp3Nlpaam9rdmJxa250SDcwRm04b2dyRDRfOE1WM0twa29mVWpSbGJ1X0V3?oc=5"
-    }
-   ],
    "first_seen": "2026-11-29T21:18:57Z"
   },
   {
@@ -220,6 +255,47 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-11-29T21:18:57Z"
+  },
+  {
+   "id": "70d100b4c1398535",
+   "title": "VP Vance joins President Trump for a rare round of golf in Florida ahead of a week focused on Nvidia",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBXYjZLRUdya0c2RWRsVTd0LWJ3RUpPdHZqbHQ1bXZtOGdmZW05eE1sM1FDN1RmQlZGanNaazhzeFVHSXBLUmRBTWJ0ckRPdm5idW9IdXE1U08xSDJMYUxEMGNtdGRQYWpTOHhpUTJDZjlkbldlUEl6M0lyUndfUQ?oc=5",
+   "source": "KOCO",
+   "published": "2026-11-29T20:37:00Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-ai",
+   "categories": [
+    "semis",
+    "world"
+   ],
+   "symbols": [],
+   "base_score": 5.5,
+   "source_bonus": 0.0,
+   "score": 5.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-11-29T21:28:58Z"
+  },
+  {
+   "id": "468ef675d69c045c",
+   "title": "Tokenized Stocks vs. Traditional Brokers: Is Wall Street About to Be Disrupted?",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSjBJbGIzRFdIVWppdFlDVE1VM3A4anYwek5PMEU0bXotZVpCYjQ2YVItV2tJLVBySF82YVB3Xy1NZVpLUmQ2aVZveHJZR1JUSEpFamIxMVVURlM0VmxXbEtFMGxRVVgxbkx6YzBiRXdhMTJvWXR3MnVuWXNLemtuVXZObHlCdm9hejdremZ4ZjdxWk5HTUtTMEpyU1RJc3Z3QmUwZQ?oc=5",
+   "source": "CryptoPotato",
+   "published": "2026-11-29T20:37:00Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-market",
+   "categories": [
+    "market"
+   ],
+   "symbols": [],
+   "base_score": 1.5,
+   "source_bonus": 0.0,
+   "score": 1.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-11-29T21:28:58Z"
   },
   {
    "id": "9c8c2037a23ed166",
@@ -572,26 +648,6 @@
    "first_seen": "2026-11-29T21:18:57Z"
   },
   {
-   "id": "245fb8a992b50570",
-   "title": "Nasdaq to expand trading hours. What does that mean?",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORkkta2tGQnpUVVYzR1VPMXgxRjRHXzdZLThiN0hDRTc0X0xxeFE2ZFJycGJDcWd5cWFkQmVMUF9qeENWVFBIMGFRSnhfWm0tZFdEMW5IN2V5aFlmOEozSFFhN2dOSGhpeDk0SXJEMTdwajY5LUgweEJYMTZzU2Z6d2piWGpWYzdSdlHSAY8BQVVfeXFMTWdRN29SelpSXzZlaHBsM0dtbkRVUE1LZE1oc0RGOG5mZWNLMlAzTl80NDBRR2tlU3FBZC1mWnp2VVR2MTJNY1I2VnVEOVVnSURMVG1OeHJrLUJnU2J4bTRYLXNvdzFBRXdNOEtmV2Y1bmFFTlZSamxrTnZ1b3h1aWs2Um04Q1g2MTNaVlc4MXc?oc=5",
-   "source": "NewsNation",
-   "published": "2026-11-29T19:52:47Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-market",
-   "categories": [
-    "market"
-   ],
-   "symbols": [],
-   "base_score": 1.5,
-   "source_bonus": 0.0,
-   "score": 1.5,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-11-29T21:18:57Z"
-  },
-  {
    "id": "eaab43567f81d752",
    "title": "U.S. should tighten access to AI chips if they’re in ‘bad hands,’ Trump adviser says",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaDUwMElBc2FzcmhZNXdrUmdjTWlvb0I4eFZMLUdIaXBrRGQ4aWRMamRvZ0g3NV9OSmN3TC1YbHR3MzRNc003RjkxS3VfUXZReXk5eXF0WjRIUURYZDNCS09xbDJ0TlZaTlhodGRmUzFyS01qY2F5QUhjWE0xcjRZeUxLelZSMDd6ekp4dFJnMW50X1RFc01TVE1TZTM0THI5aFdpbVRUNGFMcVhJelgyLXNoN0tWVEpBQTBTbTJyM3l3UQ?oc=5",
@@ -634,44 +690,25 @@
    "first_seen": "2026-11-29T21:18:57Z"
   },
   {
-   "id": "9bb506707f7c4790",
-   "title": "Shareholders who lost money in shares of EyePoint, Inc. (NASDAQ: EYPT) should contact Wolf Haldenstein",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQald5Wm1Mbkh5MGtsUUhSNFZTU01ZUnd0MzhjZU1hcnhIa1NZYzRyRzlrZEhnQnlKM0xBanA4ZWE5eUxMc3RCbVBSVXdIWm1NazRuZFFwLV8zeFRacWdqZmtCa2RVanZZWUdpSjRxSUZsMk96OWRZNFRSOVM5WkxwV0U1dnJFLWRLTzhMN3k3WnpTMGc2b3JWNlZVMU03b1pXUk4wamRyLWhWV2JEVHI2T2FPT3NFZmhpOUVPT25ndUdnMFE2Y3cxRXctV19sQnMxVy02djJ5U1VxN1FIQlAzUUhiUGE4YXBxNExUajdFNA?oc=5",
-   "source": "Morningstar",
-   "published": "2026-11-29T19:36:00Z",
+   "id": "d97f3d8f36e3eb54",
+   "title": "Nvidia (NASDAQ: NVDA) Could Return 177% By End Of 2027 While Palantir (NASDAQ: PLTR) Faces A Steep Valuation Cliff",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPejZob1QxWDZGQWEwRVlldE1SX1lqRFdScGRrVGFxblBoMjVpT3I3WUJicUtkTUhKUXFyN2hJMTJ5Qk1wMjRRWnJxS0hac280R093Q2U3dHlxcHhTTFVrYUNQa3A1aUZuZExDM19nb0NFV01Ub3lidjdFUkROV3FSR1JBVElGYWRFWS15M3RwWXdiODRFWkZ6WWEzMDNrWjBaRmxrbUN5ajR4S1FjVkN5ei1HOTJLeEhabVhRbGFlRUltSWZUVlJXOVd5ZlQ4RWE0LVpnNTF2R0FKdmY5OXpyb05VZUNibFl1M2hoZA?oc=5",
+   "source": "Foreign Policy Journal",
+   "published": "2026-11-29T19:37:00Z",
    "summary": "",
    "lang": "en",
    "feed": "gn-en-market",
    "categories": [
+    "semis",
     "market"
    ],
    "symbols": [],
-   "base_score": 1.5,
+   "base_score": 4.5,
    "source_bonus": 0.0,
-   "score": 1.5,
+   "score": 4.5,
    "coverage": 1,
    "also": [],
-   "first_seen": "2026-11-29T21:18:57Z"
-  },
-  {
-   "id": "061beacb42d199ae",
-   "title": "ROCQ: Built For A Sideways Nasdaq, But The Cushion Is Thin",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNS1E3WEY1cGVuXzJRTUoxVnJZbUJDSjlIRVJqckFFNnB1eEtLaFAzWV8xNGVhMGNzNTR6eXVnWDlnZ2d3amFEZ2twVl8xMlpkenpVT0N6VG94WGpzU3RBQ0ZYUWJzOGdHS2cwRWZod2FfUzJVRWdZWU1KRjd3ZE5rSEVOQ3J2Qm1vWm5zdE15ZmZMQzJBNFJGX2dXMDB6Zw?oc=5",
-   "source": "Seeking Alpha",
-   "published": "2026-11-29T19:31:39Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-market",
-   "categories": [
-    "market"
-   ],
-   "symbols": [],
-   "base_score": 1.5,
-   "source_bonus": 0.0,
-   "score": 1.5,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-11-29T21:18:57Z"
+   "first_seen": "2026-11-29T21:28:58Z"
   },
   {
    "id": "df7daa86aa0bb650",
@@ -690,26 +727,6 @@
    "base_score": 5.5,
    "source_bonus": 0.0,
    "score": 5.5,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-11-29T21:18:57Z"
-  },
-  {
-   "id": "7acf826b57717592",
-   "title": "美股標普500跌入修正區間，歷史經驗顯示平均反彈18%",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5fNFJtSHZxMUhpZUFvNmJPbGlDX2c5bTNidGJjLXNFSkNMTW9Cb29KekpHdzN1M0ZBalFYTTRzZG5FdmxnQmg1cFhFcG5mdVplQjMyUnhySTZpcFpzSFpreHFzUktkcXBjaDlmY2VYeWQ4VGJiQ0pLSWhB?oc=5",
-   "source": "BigGo 財經",
-   "published": "2026-11-29T19:25:00Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-market",
-   "categories": [
-    "market"
-   ],
-   "symbols": [],
-   "base_score": 1.5,
-   "source_bonus": 0.0,
-   "score": 1.5,
    "coverage": 1,
    "also": [],
    "first_seen": "2026-11-29T21:18:57Z"
@@ -1073,9 +1090,14 @@
    "symbols": [],
    "base_score": 5.5,
    "source_bonus": 0.0,
-   "score": 5.5,
-   "coverage": 1,
-   "also": [],
+   "score": 6.0,
+   "coverage": 2,
+   "also": [
+    {
+     "source": "Yahoo股市",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNjM5MjFEd01DeWpsdnVOckZlUkQ0T3hFNGVkNUtCdHgzRjR6WTJSVGRUQ2Rwb3lwYU5HWUR4WkN6T1hYYXM0WmFkU2RFb3YtSDZ3X2FJTGxuSFpna0MxakdJa1lDMFZLTWZNc1Zrd0FfTkZRSkU5V3ZhYmlPa3NhUmFXT3JWWXZIVWdhenRkTWllR1h1YVRXNHNONllzZTJJclVrM0VrODR3UQ?oc=5"
+    }
+   ],
    "first_seen": "2026-11-29T21:18:57Z"
   },
   {
@@ -1375,6 +1397,46 @@
    "first_seen": "2026-11-29T21:18:57Z"
   },
   {
+   "id": "bdc28555a3ed95b2",
+   "title": "US Tariffs Jolt Bangladesh Despite Big Business Deals",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQanhvNW5PTEtzaDRNRDB5ZG5TSDBMcXE4SnpjNEVtTWNROHZ6ZnRXUWN1VGp1TnN1M1VzWUdlZ3hseFpFdHdQWU42eUhYWVFGQmdSSkVWV3FySjlhSjNfVGRHVUk0TWdRWHZvYWVfTllSVjl4a3E4WjJwVG5ZZ1ZyOUVsUGZtek5kY3F3dnZjbjd2aDJFMlE?oc=5",
+   "source": "https://dailyasianage.com/",
+   "published": "2026-11-29T18:07:00Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-world",
+   "categories": [
+    "world"
+   ],
+   "symbols": [],
+   "base_score": 2.5,
+   "source_bonus": 0.0,
+   "score": 2.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-11-29T21:28:58Z"
+  },
+  {
+   "id": "4a881e6fe054e803",
+   "title": "Rising US Tariffs Demand Urgent Diplomacy Efforts",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5lNlItUVZoV1EtNXc5S1ZjTlpLN3ZXVmFHYU5DU1RiX1pSQmNXc1h2X1EweTA4dFZGQTQxdGlNdlllYTZQYzU2WWZTVmZ4b2s?oc=5",
+   "source": "The New Nation",
+   "published": "2026-11-29T18:06:39Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-world",
+   "categories": [
+    "world"
+   ],
+   "symbols": [],
+   "base_score": 2.5,
+   "source_bonus": 0.0,
+   "score": 2.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-11-29T21:28:58Z"
+  },
+  {
    "id": "ac36dacce42f4d0f",
    "title": "老美狂買美股 投資額攀高 年輕人借錢也要進場",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1oQW80MWtTMnk4M0EyQ2pQWktjR0d1eVdjMzRHN3ZHUV9MZm9ZOVdhOFBTR1VIcHJvMTZhUHVVUXV4Vjc3cWVJbmZDc0pac1RkTnVCNlpRTE5sNUpVcFcxYjN30gFiQVVfeXFMTWhBbzQxa1MyeTgzQTJDalBaS2NHR3V5V2MzNEc3dkdRX0xmb1k5V2E4UFNHVUhwcm8xNmFQdVVRdXhWNzdxZUluZkNzSlpzVGROdUI2WlFMTmw1SlVwVzFiM3c?oc=5",
@@ -1462,12 +1524,16 @@
    "symbols": [],
    "base_score": 3.0,
    "source_bonus": 1.0,
-   "score": 4.5,
-   "coverage": 2,
+   "score": 5.0,
+   "coverage": 3,
    "also": [
     {
      "source": "Bloomberg Law News",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMzZ0WVhTUzN2dmxmZExDcEE3VDYxeUlnQldOLVdSQ2lPZU1QblNRdUdOTTcyQzRtVnBFOTQ2dWpOc0IzWVlHMUVaSVJfNG9iSWVibWllTHJFZmJDNVAzVzdOdkJXNW83ajlFS3ZHcllLeDl0NEFPc29UT19vUjg1a0JVbDlrZlBpR2tRaWtIaUFvZnhOTVp6cGc5bVZ6XzNXV1N3Q3VWdlRWcHl5RVVjam45blN0Zw?oc=5"
+    },
+    {
+     "source": "Bloomberg Government News",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa0l0cEVocENSMUNPNjVZS1A0M0lMcWxseUd0cGI3WnBpSDBXSnZLemFIZlRSRW52LVlQRW9Eb2FWazJURUlueGxSWVBkenlScFZRX0VuZ1hWZFBYS3FzTU5kX3BjTG5TQ1BzWlM1UGxHVHVSZWNUd2txM1VjWWV4SjBXSi1LSlI2TzRBN3BhRDNRbFR6U0NKdlBleTR4cjZtZFpYcWdVTTAtSXc?oc=5"
     }
    ],
    "first_seen": "2026-11-29T21:18:57Z"
@@ -1512,6 +1578,36 @@
    "score": 3.0,
    "coverage": 1,
    "also": [],
+   "first_seen": "2026-11-29T21:18:57Z"
+  },
+  {
+   "id": "e8c786080dc34761",
+   "title": "White House downplays security risk of Jensen Huang's affair as the Nvidia CEO heads to Capitol Hill",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPY0RFODFLMjJfTTNXYWsyNFpydzdPbENfVHVXWlBqM3piZjdwOWZ4am9TNkQ1TkhIczlIZmhjTGJ5LXVJQ3hmRDdhN3MxRWxSMkt2ekFnWllCbDBHRkhRT3FUdWVTdG9lTTFEZEpYMi1FLXBiamdLRFpMLXJGN2ZvMndLQy1XbnJ0QkgyeHlpQ0pqRU01N0VsdG4yM0VIX2pQTGRaeVFHaXJvY3JKQkh4ZWt1dVJjYVJ6Z3diekVOQldPR1BZQnh1MGR6eTc?oc=5",
+   "source": "Seymour Tribune",
+   "published": "2026-11-29T17:58:17Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-ai",
+   "categories": [
+    "semis",
+    "world"
+   ],
+   "symbols": [],
+   "base_score": 5.5,
+   "source_bonus": 0.0,
+   "score": 6.5,
+   "coverage": 3,
+   "also": [
+    {
+     "source": "ClickOnDetroit | WDIV Local 4",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNa1FHdWl2WEhNdHRYNnotMzZyU1MweUJnSDVEenUtZGRZVkhLYjZ6MFByX0tMVTNpRll6SDUyR0ZlbFhCVkdFakhDMlJ5VXdXX2xOTzJZaGZJVlJrQTlhaVA1SUVVS1czdFlYSHV0UXZwc2tQRzBHNUFsUE92QTFqSERIcWp6MDAxS0I4eElKdUVEcGVUSzY3LUdtMnFHa2VtQlp5dmJyTjFqSHhNZFhObEd6NklQZGQtWEx3cXpSSnZteVNqR0N6Q1U1UDctS3A4bTZfTm43RTgwUjhpbWk0bHZWZndpQQ?oc=5"
+    },
+    {
+     "source": "News-Press NOW",
+     "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQa2FvY1pmSWpTc1dXYm9mVW54cVlvSjg4b0MwTXI1UzhVV3hLS2NxTmJuMHg0YnJKb3EwQkszYW9SM1BJTmYzR1BlTWNBZU5jTGFKcUZFSEN3TC1lZ1A0blN0b2NHOUw3R1VzZmE4U2FYcXFGZFJKeWsyNDAtNzVWNUNlVnozS183MmE3d0QteGZaSzIyeGdTc3hwUHZCLUJTV3NXbGFydzNEVGxXQ3FnZDRVSmtKZmk5Vlp2ZUJld2l3bzBiUnZnYnBoaEZFcS1pSFh4elJnQktPQmRpTlpWSFNDMm9pXzZsT3pFSVpPeHZRVHp3Nlpaam9rdmJxa250SDcwRm04b2dyRDRfOE1WM0twa29mVWpSbGJ1X0V3?oc=5"
+    }
+   ],
    "first_seen": "2026-11-29T21:18:57Z"
   },
   {
@@ -1596,14 +1692,14 @@
    "first_seen": "2026-11-29T21:18:57Z"
   },
   {
-   "id": "0904ff72d123ee95",
-   "title": "川普經濟顧問：若先進AI晶片真流入中國 將加強出口管制",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92OTQwNFJRVnZwUkpYRUJOQ1F6LTJMVWRUUG5lTjVZbWVFYUIxMWRKX0N3WC02dDJuaW16ZlhYVThraUJlWEJId1d5dHlfWlZvcm82Q29SdUllSkItVXhTa3VfMlE3TW_SAWdBVV95cUxPdjk0MDRSUVZ2cFJKWEVCTkNRei0yTFVkVFBuZU41WW1lRWFCMTFkSl9Dd1gtNnQybmltemZYWFU4a2lCZVhCSHdXeXR5X1pWb3JvNkNvUnVJZUpCLVV4U2t1XzJRN01v?oc=5",
-   "source": "世界新聞網",
-   "published": "2026-11-29T17:21:25Z",
+   "id": "797809a4bae0e0cb",
+   "title": "Why did Nvidia chips turn up in China? The discourse begins. | CNN Politics",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcGlGQ1o3R3BYdjB2UkxVVU1TSHFmR0kzOURLLVpLaTRVbEUwM3JmWUFhdDZiZUpjeU5OYjdsOE5VeWMtblgzQzZveXZVZmJiRzQwSlhrdjJTWjZNODBTYkZiNE1jQmdCSGpFSklsOTZuUlFWZnhUN3hTUlk4VEhFY201UHVZb3ROTGpLQ3BRZ2RUc05TWjRKSi1GbVRHRWhZeXVLMXJTVQ?oc=5",
+   "source": "CNN",
+   "published": "2026-11-29T17:18:00Z",
    "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-world",
+   "lang": "en",
+   "feed": "gn-en-ai",
    "categories": [
     "semis",
     "world"
@@ -1611,15 +1707,10 @@
    "symbols": [],
    "base_score": 5.5,
    "source_bonus": 0.0,
-   "score": 6.0,
-   "coverage": 2,
-   "also": [
-    {
-     "source": "UDN",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAyZDE4cGVjSlRaeXJ5MVNXcWVDWGYwYk9jVG8zZkFlLVZzczFjYnVZTHlaNGl3NTByZDAxalVlR01UcURNSlNyU1ZWT2R6aFNQR3dZ?oc=5"
-    }
-   ],
-   "first_seen": "2026-11-29T21:18:57Z"
+   "score": 5.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-11-29T21:28:58Z"
   },
   {
    "id": "504be3105a196b15",
@@ -1861,6 +1952,26 @@
    "first_seen": "2026-11-29T21:18:57Z"
   },
   {
+   "id": "d2031cd5bd76c080",
+   "title": "Nvidia's Jensen Huang Faces Capitol Hill",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE16VnplRWpfSWNER01LY3ZjcXdyRDY5RUZFdWFqX1Jncy1jLVBLRWF4c2Q1ZEZENGVVVkxfRlZ6TXFCRGYwMVlRVkJSbm5lWFpicG1QZzZ6bHdyelFSdWwydkdsSElEc0liMUNMejljZ2hSMG8zbTBYVA?oc=5",
+   "source": "Tech Policy Press",
+   "published": "2026-11-29T16:52:16Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-ai",
+   "categories": [
+    "semis"
+   ],
+   "symbols": [],
+   "base_score": 3.0,
+   "source_bonus": 0.0,
+   "score": 3.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-11-29T21:28:58Z"
+  },
+  {
    "id": "6c6f41ab7bc74600",
    "title": "Nvidia Stock Fell Nearly 33% Without Jensen Huang, Then Jumped 35% on His Return",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcUN2TWNqM0s1X1dpVkpYbnVlS2EzTGZzQ0p4c2thZmdiSkhnMU4xaFpxR3hJdG55aHgtdWV6LU15NnR0cDlnVTQ4VEdZcWlEaEhHeVdjMDJHTi1TZEZveEU2dGFrMmpSQmxfYjEzQzJDbTFRME5Va0M3emk3amRwelNvMTVpdFhfWkVaal9IbWtLbzYxa3J3?oc=5",
@@ -1942,6 +2053,32 @@
    "first_seen": "2026-11-29T21:18:57Z"
   },
   {
+   "id": "2a3d97b7dd14fa4f",
+   "title": "川普經濟顧問：若先進AI晶片真流入中國將加強出口管制| 黃仁勳回歸輝達| 全球",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAyZDE4cGVjSlRaeXJ5MVNXcWVDWGYwYk9jVG8zZkFlLVZzczFjYnVZTHlaNGl3NTByZDAxalVlR01UcURNSlNyU1ZWT2R6aFNQR3dZ?oc=5",
+   "source": "UDN",
+   "published": "2026-11-29T16:19:47Z",
+   "summary": "",
+   "lang": "zh",
+   "feed": "gn-zh-world",
+   "categories": [
+    "semis",
+    "world"
+   ],
+   "symbols": [],
+   "base_score": 5.5,
+   "source_bonus": 0.0,
+   "score": 6.0,
+   "coverage": 2,
+   "also": [
+    {
+     "source": "世界新聞網",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92OTQwNFJRVnZwUkpYRUJOQ1F6LTJMVWRUUG5lTjVZbWVFYUIxMWRKX0N3WC02dDJuaW16ZlhYVThraUJlWEJId1d5dHlfWlZvcm82Q29SdUllSkItVXhTa3VfMlE3TW_SAWdBVV95cUxPdjk0MDRSUVZ2cFJKWEVCTkNRei0yTFVkVFBuZU41WW1lRWFCMTFkSl9Dd1gtNnQybmltemZYWFU4a2lCZVhCSHdXeXR5X1pWb3JvNkNvUnVJZUpCLVV4U2t1XzJRN01v?oc=5"
+    }
+   ],
+   "first_seen": "2026-11-29T21:18:57Z"
+  },
+  {
    "id": "fafbe2c1c41cb071",
    "title": "Himes questions whether Trump’s Nvidia holdings played a role in Huang’s return",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLclJqWlRIdDd4VUt5RVFTV2QzeDVIRTdkTS16bEkyY0VfejFfQTh1bWNlZUZDVUN6S0lveXVWSjNMeDZ0cEtaQXZMUS1mdk1GOUVFakQzVUczejA4N1pfSTV5WVJSWEw1amIyRWQwSE9DQVlKZTFhU1BQSGXSAYIBQVVfeXFMUDRPblhMZDQ4YzhkUFZwVDFOU1cyU1ZuXzhZVmlEalY3UkNJVkF4NXJkTjhULVdWdFN2dFRMNDVrTzFZa2RPdlktMHNtX0cxN09QdzAwTjFYUll1ZjFJaWljWVI0amVfa0Y2Nmp1N245bFJpRW9NNTNrS0NBczZwemFadw?oc=5",
@@ -2001,6 +2138,26 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-11-29T21:18:57Z"
+  },
+  {
+   "id": "9de4a0b890ac27e3",
+   "title": "Ro Khanna on what he plans to ask Nvidia’s Jensen Huang: Full interview",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeUZ4Si1JTWR4OVVEbzFTNG5NODN0VDllNnRXRnRCaW1DOXAtSzBmWGtHc1VuV0JvTjc4QVduNXNic3ZPd2ZnUGU2a0pNY2ZuVDlBWk8wWWIwaFJnTm1LQmtPRmhDSmVVc3RmZm1nS1Q0YUNvUUFZeTlmQ2tLQnhCamgwb29FNC1vTTZkRUh0SlhOU0pnUE16Ujd6WjBzaXpSaUVVY2JYQ1pxazNPVklTSDBqVWlSam8wYzlCTTNSMkczS1lMbVRr?oc=5",
+   "source": "NBC News",
+   "published": "2026-11-29T15:58:35Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-ai",
+   "categories": [
+    "semis"
+   ],
+   "symbols": [],
+   "base_score": 3.0,
+   "source_bonus": 0.0,
+   "score": 3.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-11-29T21:28:58Z"
   },
   {
    "id": "986be8f547a769e4",
@@ -2183,26 +2340,6 @@
    "feed": "gn-en-ai",
    "categories": [
     "semis"
-   ],
-   "symbols": [],
-   "base_score": 3.0,
-   "source_bonus": 0.0,
-   "score": 3.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-11-29T21:18:57Z"
-  },
-  {
-   "id": "20ec79327c09b980",
-   "title": "TWA00 加權指數- 美國聯準會11月金融穩定報告中關注七大科技巨頭巨額表外債務亞... - 股市爆料同學會",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53amlUTmlLUUhRMm1JbjdHQTQxeGoyVnFZeEQ0RkdzMTdCMnFjZ0ppcDB6LXNmbXktdUJFSW50TjB0SndCdUdKRWhRZTNuQ2dpZWlrRnhHaGM?oc=5",
-   "source": "CMoney",
-   "published": "2026-11-29T15:08:10Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-macro",
-   "categories": [
-    "macro"
    ],
    "symbols": [],
    "base_score": 3.0,
@@ -2673,6 +2810,26 @@
    "first_seen": "2026-11-29T21:18:57Z"
   },
   {
+   "id": "4356376518b84a4e",
+   "title": "Republicans rethink tariffs, giving Democrats an opening to challenge Trump",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZWpiaWFfMlFaRm0wbWdQNGRyY0g3WmdublpxREhkS0FnSkZIQk5lbDV6cFhjblM2a2RrLVVyNUdqaWNIVFBKcWJPODIyNXdoeVRrR2ViZVNmcmIxd0lFTWNPbXJ3Mzh4WGVESkdYZlk3eDBXdXNaU3hoUTd4ZlhWUFJqNWFpX2hCaDNJelRVdm9MeWx0aG1NZmtxd2dJWWdfc1M5Q1dYSHNZc3hrS0NLWHBVcWlySGhF0gG-AUFVX3lxTE9mOFgxejN3S3J1WVA5ZFFZdHhCYnJUall5aGktMkdPamFLUmRGNTdwdjZtbnlkS21DRGpzcW1FcHpEYU8wTFpYbU1zaXFhcXJwS0xPYzF5QmRLLVI4b1h1QzBkbHNndkF6LW9CNlhiRjhUdllWR3dFOGhwUV9qUGZqNTQ0NWNBSXFCOHNxY3VUSkM3aG5TQUlqMnYyVUV3VnhrWG95MmYxSGZBc29QY3N1Y1E1RTdxeW5YUUQxZHc?oc=5",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "published": "2026-11-29T13:53:08Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-world",
+   "categories": [
+    "world"
+   ],
+   "symbols": [],
+   "base_score": 2.5,
+   "source_bonus": 0.0,
+   "score": 2.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-11-29T21:28:58Z"
+  },
+  {
    "id": "6da20fff0c91f5ed",
    "title": "Iran’s currency hits grim new milestone of 3 million rials to the dollar",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRUV5SHVqTkd5WmZyakgxOVFpQ21HdndRVVc0NGtwSDhzaGxXWG1vUkEtV0dKSG91WDlPRm9odHRQenFLQUJHYnBuTEt6T2VXaHgwa3VMX0N4cm1SNHpJbmZTMV9TRXhzTHc1VHlyZTZITFpFWUdlbVNLaWdxRGJ3NVZXbTJ5S05obzZmd3RxZDI0NGdRaGFnQXdhNUZSX19KUWhwYjNwY1FJSXZEZVFRam56Ylplb0HSAbwBQVVfeXFMUHJ2b0lacmFTNWJrQXotWkdSVlVrVUxlZkRLZkxxOEtoSldqZlNnSlZ2YVN0MjBmN2ZUZWs4bmlMa2xBYkpiLTg2TU00cHczdjV5cUJUYmhwbmNCT1pzSjl1MkVHa2MyaEJSblBJd2ZEdTBGMkZsN2pIeTNvRmN4eXJYZVpfbHJIU0J5NGN6U2tQV3hNTVZuSndKTHpidnkzd3RVeGNXV2tOSmN5OGhacExkbFJkSzFScmZCRzE?oc=5",
@@ -2812,6 +2969,26 @@
    "first_seen": "2026-11-29T21:18:57Z"
   },
   {
+   "id": "a372b6d89038f307",
+   "title": "OCBC Sees Crude Oil Prices Declining To US$75 By End 2027 As Middle East Tension Eases",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQWRLSDB5YjBJeUQ4UlBBZE05ckZmdlhvaFE0bDVHSTJtUDF5ZVFRR3NLdTYyMTY2bTVzWWl4STBsdkZ6WVU2cFZlcng0bkZNYWF4WUxTNWVwTU1EWjZsTnd1UWJ0Vzg0RHk5bkVMcWR2TWc0cFRvczZUYzhZZktjNXVKZDFjRVRYVHp4QjczMVIzRXBSc1UyU3pDTVZYZEo3SzNiQnpFOWdRZnNjelRpSEpTVU5qNWJON3dJYmZ5ZldTa1RWSnY4UHJB?oc=5",
+   "source": "BusinessToday Malaysia",
+   "published": "2026-11-29T13:29:45Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-world",
+   "categories": [
+    "world"
+   ],
+   "symbols": [],
+   "base_score": 2.5,
+   "source_bonus": 0.0,
+   "score": 2.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-11-29T21:28:58Z"
+  },
+  {
    "id": "52b85da4f12497a2",
    "title": "Apple’s Non-Memory Suppliers Have Begun Holding Their Ground, Refusing Price Cut Demands As Company Becomes Desperate To Offset DRAM Costs",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbUl2cG1XRm51bGVNUmE2QkNRQVFLeXRKZWFYdEE2R3VMVG9QblpZWXV2R1dtYkxaT01HV1duUnlpa0ZLRUU5S1B0RGNHbEZ6TTNKdC13WW1VNFFzRi16NGR2dzA2NWwzMzJ0UWJsd0NiZnY4eDc2TWYyTTh3NnZXMU5hNHpYVUZack1fRWd6TdIBlAFBVV95cUxPYXBISkVMSTl3YlpQWVdDTXdUMG9FcDRIRDRMM1NrTkhTSmJmMXhXdXRybllMRk5PVjZhSXJJUGViSEhMWjR0WDROLThYTHI0cFN5czVyZFozOVpYeW5kUFk2SmRlMWhNcUlweGZWelpiV2huYjZ5Y0hHU2tmSE9fZHM2UTdLazMyNkE5VEhkaVBkbFpC?oc=5",
@@ -2895,6 +3072,26 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-11-29T21:18:57Z"
+  },
+  {
+   "id": "3a291db8837cd05c",
+   "title": "TEMPORARY DEAL - US Eases Russia Oil Sanctions to Tame Price Surge, Riling European Allies",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZEwteXNCcjlLa1dveThnYmJJMnFFdWNySXl3T19HZThyeUw1Rk52ay1Vak55WFhYNmp4Mk4tbVBjMDBDdUVEVFR0dzFmTmc4MjFKY0NjQXo1eFBicmptSF8tR1NLRUlYQTVjTFZ3UjJSUTdxNExiYUdLNy1tX2pHQS1aS19UUTdVdXF3c3RiU0JmdU9nR1NNb0FycmlxYlZsU2Jhck5WeklVWmRQQjlnT2o0ZmJDQlVv?oc=5",
+   "source": "EnergyNow",
+   "published": "2026-11-29T13:08:32Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-world",
+   "categories": [
+    "world"
+   ],
+   "symbols": [],
+   "base_score": 2.5,
+   "source_bonus": 0.0,
+   "score": 2.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-11-29T21:28:58Z"
   },
   {
    "id": "908c44534c7511d9",
@@ -3274,6 +3471,33 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-11-29T21:18:57Z"
+  },
+  {
+   "id": "241ce6dceb16d344",
+   "title": "DRAM Nov 2026 34.000 call (DRAM261130C00034000) interactive stock chart",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45eEIzRFlPTnlBUGJVR0FsTk5VU3BFM0EyeHNYN0hCdEJlZmx4QTFEMTFidjB6U09tRmUyUm16d0NpU1ZaeEctdHV3QXgtV1RkQkVxa0NUeVFJclRhdHlkMVRoRDdGRlgzS1VxTml3?oc=5",
+   "source": "Yahoo Finance Australia",
+   "published": "2026-11-29T11:43:59Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-memory",
+   "categories": [
+    "holdings"
+   ],
+   "symbols": [
+    "DRAM"
+   ],
+   "base_score": 3.0,
+   "source_bonus": 0.0,
+   "score": 3.5,
+   "coverage": 2,
+   "also": [
+    {
+     "source": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QLUZaY1RoTnp6Ml9RZ0ptd3R2a2F3Mlpjc0I1M1pPdEc2bFdzUEZyZW96QWF1TlUzYk5VSDIwZFYzbDhxOXgtZjA1VWVQcmlLUHliSklQaVFXb1BXd3RjYQ?oc=5"
+    }
+   ],
+   "first_seen": "2026-11-29T21:28:58Z"
   },
   {
    "id": "996878b72b54490e",
@@ -3760,6 +3984,49 @@
    "first_seen": "2026-11-29T21:18:57Z"
   },
   {
+   "id": "7e376730ba3096da",
+   "title": "Nvidia CEO Jensen Huang to testify on AI chip export controls before Senate Banking Committee on December 3",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORUw3MHhpTmVKdXE2eXNCWk9MSGRfRHVmbk9TNU9kektZem9SdjRhQ2Vlbl9uMjhvV3NFSXYyaEVXeHhycmRSLW1ZU2N1ODUtUHBwNEo4NGpRMkJXVUlqTGZEU1FpTDY0akstdmVSN1lUbG82bERLYldUYVNLUkhpeDN3cjJKZVVCMW1lSzB5MFNUbzZBTEQ4UzAxQjdJTURSY3ZIUWFoODJzSE0?oc=5",
+   "source": "PrimeXBT",
+   "published": "2026-11-29T10:02:05Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-world",
+   "categories": [
+    "semis",
+    "world"
+   ],
+   "symbols": [],
+   "base_score": 4.0,
+   "source_bonus": 0.0,
+   "score": 4.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-11-29T21:28:58Z"
+  },
+  {
+   "id": "9e50194e7496d02a",
+   "title": "記憶體價格暴漲 500%，中小電子廠翻遍 eBay、聯繫數百家掮客找貨 | 科技新報",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nS2RlTWMyNDdNVlZDNVRCZnlmX3JNUTdYT2dPQXo3M2d6cDJ2OGVnV1EwdFRfdm1fOG1uMWdRd3BGRnUwR3FLLVluOE9jZ3hqSGNDWEV3?oc=5",
+   "source": "LINE TODAY",
+   "published": "2026-11-29T09:42:31Z",
+   "summary": "",
+   "lang": "zh",
+   "feed": "gn-zh-memory",
+   "categories": [
+    "holdings"
+   ],
+   "symbols": [
+    "DRAM"
+   ],
+   "base_score": 3.0,
+   "source_bonus": 0.0,
+   "score": 3.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-11-29T21:28:58Z"
+  },
+  {
    "id": "3abba741299365b8",
    "title": "AI將應川普要求正式改稱「超級智慧」？傳SEC擬強制上市公司統一用語",
    "url": "https://news.cnyes.com/news/id/6674741",
@@ -3973,6 +4240,27 @@
    "first_seen": "2026-11-29T21:18:57Z"
   },
   {
+   "id": "8175fa75eb9b64b8",
+   "title": "討論牆 | 關稅雜音再起台股重挫 009827手握歐美電力大廠 另佈局獲利出口",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MRDlGRlZwVnR0THZkNnhmRXRJVUdEUWdjXzluYmU3cnVJWEtsekxGVUUzbURlT3FjNGd5TkhrTFoxekJSWFBOM2FFTVVJOXlzME5XNzBCT1R0YzFraC1hWjFydVQ?oc=5",
+   "source": "LINE TODAY",
+   "published": "2026-11-29T08:14:12Z",
+   "summary": "",
+   "lang": "zh",
+   "feed": "gn-zh-world",
+   "categories": [
+    "world",
+    "market"
+   ],
+   "symbols": [],
+   "base_score": 4.0,
+   "source_bonus": 0.0,
+   "score": 4.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-11-29T21:28:58Z"
+  },
+  {
    "id": "473b617b541dbaf5",
    "title": "川普關稅戰恐難退場！ING示警美國貿易保護主義難逆轉",
    "url": "https://news.cnyes.com/news/id/6674590",
@@ -4055,6 +4343,29 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-11-29T21:18:57Z"
+  },
+  {
+   "id": "c04080e17229a690",
+   "title": "AI Boom Drives Up Memory Chip Prices, Smartphone Demand Faces Pressure in India",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUVZZdFdTZ1loS0xnOVQzZlMwTzhEdTBLTnZfMmxtNkVoZ2hCbFFjUVZRNnh2cnR6alQxSV9YNmJmY0FobnV5cjFNaWItMXZYdk1GOXNieFpRZFVyZ0QwV3ZoRkI3NUtOZmFCNFhsREdsSEhDemZzTzNnUmM5aE5xRURnOW93dXpsWWFqNzdfQzRQVlRQNWF2Wk5lVmtlOEhFc0xMUWw1a0V6ZV9zcThz?oc=5",
+   "source": "boldnewsonline.com",
+   "published": "2026-11-29T08:02:10Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-memory",
+   "categories": [
+    "holdings",
+    "semis"
+   ],
+   "symbols": [
+    "DRAM"
+   ],
+   "base_score": 6.0,
+   "source_bonus": 0.0,
+   "score": 6.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-11-29T21:28:58Z"
   },
   {
    "id": "0e980ef7978da5ec",
@@ -4400,6 +4711,26 @@
    "first_seen": "2026-11-29T07:59:50Z"
   },
   {
+   "id": "6f53e83265380eb7",
+   "title": "Iran Beyond the Dollar: China and the Limits of U.S. Financial Sanctions",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONUlBQUIteDJEb05mV1dvZDVxeGhZRUE5M0NoVnJCMFowSW1CZVQwbV9wNEhkLXZ4VERuQWpxeGtYT09rT2kzbGlrbjBUSkRQWU02WjJlTm1YQTZXVXRoMllVaEMtZUtNd0RWb0Ezc29hUHNKZVBMb1lfM2U4aVktcnZYRmtDYmhFNWZhN1BKLTdVX0l4YTBadXNDLVNQSjJieXFISE5OUTZ3bWpEMHc?oc=5",
+   "source": "Modern Diplomacy",
+   "published": "2026-11-29T07:00:18Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-world",
+   "categories": [
+    "world"
+   ],
+   "symbols": [],
+   "base_score": 2.5,
+   "source_bonus": 0.0,
+   "score": 2.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-11-29T21:28:58Z"
+  },
+  {
    "id": "b55f3056bf2bd99d",
    "title": "5 lightning-quick cartoons about Nvidia reinstating Jensen Huang",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNN01Fb3p3cEZweF91a04ydlBxMHYtcmx0VklHd08ySHljTUU4TWxwVmotaEhOMHVRbk5OeTZ6NXk2bTI4Nkd0ZFFkRW5QOS0xdXVpQUxxYzB6MFU5NnlUVVExUGRCd0sxOEVkeTR0eG9MX0g4RVJmSk1lX2Fma3NlcXVUYTlMcW50UTNJMDB2bHFSTDh6V2Q2Mw?oc=5",
@@ -4654,26 +4985,6 @@
    "first_seen": "2026-11-29T07:59:50Z"
   },
   {
-   "id": "dec1a6e32eb72129",
-   "title": "美國301產能過剩調查出爐：台灣關稅上限15%，不疊加最惠國稅率",
-   "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxQVFE3MV9jVTRpMGZ6Rzh6N1BHWTBxN3VJRjJUNXV5ay1neXBodmVfblRaeEhKUmJMTVFBeXBDUlh0U2lrTV9ZSXl1VzQtZlRFT3hOam05NUxyTWxTUzVsZHdLc3pZTGVHYUF1Y3dYSE5zanp5a2RPZ2JtV0szUFVNZlRzS3Y2bkE4Q1Q2TGhabTNzTm9qemRyZXFVcllqVFI4OGYtVENmcEZSZlpEemZzOWRIREd6UnptMGg0Q1FjYzdBMTR2RE9BekdSWUxWUm9TeFdiVlRGVUZzYkpldWlfSW5tWlVNeWozSVpINU93U0NnOGtkYlhjRGE4dXkxRXQxQW10NlJTUkM0bVlYdVZWVkVGbVdNZjh4RmhjVGIzaEVTQ084OVkwLS1sZklWMFhyUXlNWkhzT1ZZQ05ILW0tYnpocF9CVU1QZzNYYjAzSlJKd0F1ZzYyMFFfQkRlV1JiLUtjazk2eVZKUnNnVXVHTjBvdTR2dmZ4WEkwa3dlYlRqUEJY?oc=5",
-   "source": "Yahoo股市",
-   "published": "2026-11-29T06:07:02Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-world",
-   "categories": [
-    "world"
-   ],
-   "symbols": [],
-   "base_score": 2.5,
-   "source_bonus": 0.0,
-   "score": 2.5,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-11-29T07:59:50Z"
-  },
-  {
    "id": "bfab4fcbfbbed4c1",
    "title": "SK海力士員工今年人均獎金或達400萬元",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1SNU8zYmM1LTFvdW1DYVY0Q0JBMmRDR3lJdzBfck0yOXBicUFxbmVZRkxobl9NNnNLVnpZX1QwSlUzUzdicERjdWVsQW1MbWM?oc=5",
@@ -4716,26 +5027,6 @@
    "first_seen": "2026-11-29T07:59:50Z"
   },
   {
-   "id": "ecbe354b711cf6df",
-   "title": "折扣難抵通膨! 黑五購物節\"網購熱 門市冷\"",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAxNEVEbVU4eFY1QXpZZGZJR0Z5SXF0OUVZZGYwZ1o4OFpNTmlabEhGX1lfa01xWWlHWmdIb2U3cVRsZC16N3F2ZFRFWVN2b2I5U2M0bFJMejhuaXN3a0pfQk1YMjU3MzA3Q3RsUDIyWnh5VjJpQlR2T1R5VQ?oc=5",
-   "source": "非凡新聞台",
-   "published": "2026-11-29T05:54:57Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-macro",
-   "categories": [
-    "macro"
-   ],
-   "symbols": [],
-   "base_score": 3.0,
-   "source_bonus": 0.0,
-   "score": 3.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-11-29T07:59:50Z"
-  },
-  {
    "id": "05adcce61433b70c",
    "title": "Gold Bends, Doesn’t Break at $3500 After Inflation Beat",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTm9Wcm1EUFpxYXFaWV9ac2hMLWR0QzB2U2ZwZkpRZTNuLXVSNnBmU0NmeWhnQURaMFozbFVSM1V4Mkk1ZTBYSWEweU8zSzNqb1h3a1N6SG1VbUVrd18tYUN2VmtlQWQzSVp0NnNSSXF4anRpamlGc1p5QXBneHdBdDZqYzVYZXdFYjJUYWhzcXllWTBpSVRMS0hqT2Y2cWR2UDc4?oc=5",
@@ -4772,26 +5063,6 @@
    "base_score": 4.2,
    "source_bonus": 0.0,
    "score": 4.2,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-11-29T07:59:50Z"
-  },
-  {
-   "id": "176146660c59ecd9",
-   "title": "美製車零關稅何時上路？11月26日最新進度，17.5%進口關稅降幅怎麼看",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0UzBJbDJ1eVdWdFdwZTVNMjhDUlMyRXk3eHctVFdTYm9XazRJODh1eEhWQWxyVzFZZ1dBcGc1eVdPYWQxLVVxMTBoaDUzQ0FheExkQmlJYVV3NFpscXdOZnlVdVNMZ19uRDZFbDNxUWtwOUk?oc=5",
-   "source": "車潮誌",
-   "published": "2026-11-29T05:38:36Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-world",
-   "categories": [
-    "world"
-   ],
-   "symbols": [],
-   "base_score": 2.5,
-   "source_bonus": 0.0,
-   "score": 2.5,
    "coverage": 1,
    "also": [],
    "first_seen": "2026-11-29T07:59:50Z"
@@ -5038,6 +5309,28 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-11-29T07:59:50Z"
+  },
+  {
+   "id": "6145a111ef6451cd",
+   "title": "SK Hynix Inc (HY9.HM) cash flow",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ja190OWNNVk9VNEpUTmk1Y1BKNUhPLUJqNy10XzY5LWc5ekVDRHNEOVRJSlYwZFYzV2h2ZGx1aXVERXNJVUk5X1Jobk40alVLSEZZaUJVREw5ZXJITVpraGh3?oc=5",
+   "source": "Yahoo Finance UK",
+   "published": "2026-11-29T04:13:24Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-hynix",
+   "categories": [
+    "holdings"
+   ],
+   "symbols": [
+    "DRAM"
+   ],
+   "base_score": 3.0,
+   "source_bonus": 0.0,
+   "score": 3.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-11-29T21:28:58Z"
   },
   {
    "id": "07806596ead258b7",
@@ -5791,86 +6084,6 @@
    "first_seen": "2026-11-29T07:59:50Z"
   },
   {
-   "id": "f7a12322dc0285e6",
-   "title": "OECD tips ways for Vietnam to move beyond chip assembly",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdjdmQWtTUkdYd2JtTFpKbmZ3Z052UDFycGNkNmZ0dlVnZUtIMlJES0loeUZQMjdkOXA0Tk1ta2RNam9ycGZyY0xuZG9FZmZYX0xXS3NlM2ZhdV9ReGFUaWtWRjZFaDVtWWF6WTNhOGF6cnQ1Y3lRQzhQQ0JFM3liRlkzaTE5Ul95YlhkQm5vZmo4ZWJF?oc=5",
-   "source": "Theinvestor",
-   "published": "2026-11-29T01:50:17Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-semis",
-   "categories": [
-    "semis"
-   ],
-   "symbols": [],
-   "base_score": 3.0,
-   "source_bonus": 0.0,
-   "score": 3.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-11-29T07:59:50Z"
-  },
-  {
-   "id": "d9265e317267fa88",
-   "title": "TSMC Sees Most Chipmakers Bypassing A16 on the Way to A14",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMUozVHBQUlpOUDZlNUFMdDdRM1ZmRVVUR0JPQlgxd2xFdlJFOFliOXUwRjF3WHFOWmtsdnFSUnhfWnY5UFd2TjFXOWRGWGFvR251S1hTTW12MTlLb25PalB5VmhVYXFnOTdpTmU2SDJ3b0hjalN3aGdiNzBLUGJhVGtfZXR1ZVhrd1FTV3RzaGlCNDFYeEVr0gGcAUFVX3lxTE0ydW9FN1Y5ZGt3YzBQYzdkWWRYczNFZnZaMHRQUVNiTnNidlpmR2s4bXdzTzlFTU1HZGZxZ3pjeTY1OTEtc3JqU183UHg4TkdvY0FlNmFucFJTRW53eVAzUjVVOEMyTElVR1R4bkhHUGpBbGp0b2N3a3U2R3RCc1NaMkFfbllrV3RObUR3eDJZWWZRRWtFWmR3SmJGNA?oc=5",
-   "source": "TechPowerUp",
-   "published": "2026-11-29T01:45:07Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-ai",
-   "categories": [
-    "semis"
-   ],
-   "symbols": [],
-   "base_score": 3.0,
-   "source_bonus": 0.0,
-   "score": 3.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-11-29T07:59:50Z"
-  },
-  {
-   "id": "976eb1c9c88aeb08",
-   "title": "‘Stench of Treason’: The Growing Controversy Surrounding Nvidia’s Jensen Huang | Backscroll",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVU9qdVVQaEw3bDZ1dHJuRVAzUHpoeHoxcGpGWnVDQXBDMTc1M1ZxUlNtZi1xamgxc25qSVcwRDNVakVIWjV1UzQ0VklmYkxLWFR0Z3ltc0lMSzdjVXFVRW5QLVhLODQyZ2lwSGVJeGs4RGg1dFFDN3pYSVVfcUZVZ1ZYXzE2bU1EOHFRQWFrd1FKcDlicTYxOEVUbmt4WjUxcERidy0tOUZmUHhyeWlnbG5vWGIxZExUYW9VYjdxeDJxaTZYYklVc0pIOGxkRHlLZlhSTnpPS3rSAd4BQVVfeXFMTjhwaTBXY2FHWXlUSXQ4XzBOUFY1Y1JtanlNSm14cF9Ea1NBSlh1clppVTRMQmtMRHA2RFJxajh6bE5PaWlIcXR5TzVxcWdONy1BUE1Ud0tBVXk3dW43NDkxOWZWd0pkT0tiN1RTTXd1Vk9KcHpzRlBqdEdtMDVydndIOU9WUWs2SHJTakVkSmR2ZE9DSTBtVi1Edm1zY2c5MGVfLU9fbXd2NjJVWFAzSk5JMFZweUhNVjFWT2x5UkFYVWxmTHp2b2RneGhXMHpqRmt3aUZjbGxmV2dMYm1R?oc=5",
-   "source": "NewsNation",
-   "published": "2026-11-29T01:40:19Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-ai",
-   "categories": [
-    "semis"
-   ],
-   "symbols": [],
-   "base_score": 3.0,
-   "source_bonus": 0.0,
-   "score": 3.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-11-29T07:59:50Z"
-  },
-  {
-   "id": "eb1e8f031f15c686",
-   "title": "Jensen Huang Is Back at NVIDIA, and the Internet Has Thoughts and T-Shirts",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdG8xRnF5cS10bTk3LXFSZFRTVl9sdnhaMm5obGxMbGZ6V2NScW1NQ09JQVZMWG90TzJYWV9hazdwTmdhR2E4Ykx5WHFEZW1hUHRGZllBQ1g4dlJDcGxPdGxaU1RWb2h6NTZ0bjRuLVVGSjQ5ZzZXOHpRZVFtWTZHZEd1LV9qVjNqUERWT3VKR2czRXN5eV9kQkhR?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-11-29T01:37:00Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-ai",
-   "categories": [
-    "semis"
-   ],
-   "symbols": [],
-   "base_score": 3.0,
-   "source_bonus": 0.0,
-   "score": 3.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-11-29T07:59:50Z"
-  },
-  {
    "id": "1aaf0afd983c70a7",
    "title": "Qualcomm (NASDAQ: QCOM) CEO Pay Deal Demands A 179% Stock Surge - But The Fundamentals Tell A Different Story",
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNanJOa3JHemJkc0dma3U2ZmtwaXNiR25POS1JV3NQT1JHNmF5N3IyeUtxTHRSWDY4V3lPN0xSa2llOXRIMTdGcHJNNks2LTdITE1WT1FhNnJMekVMQmNXMkdjLXk5SDNmNENnZk91VFMyQXR1YW5ETUR6RUVkWDhqR29ERFFUeTY2d0lQUjlCeU9md3p5MHp5N1JxQkt2QU45bnBFdHVjakM4QnZjVUlXYl9PdzdsTkJzRlJyeFFQUG94em1oYmdfTEc0TzJFd28wQm5sb1RWLUt4OFFqR2MxNFljQXFmMlU?oc=5",
@@ -5887,26 +6100,6 @@
    "base_score": 4.5,
    "source_bonus": 0.0,
    "score": 4.5,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-11-29T07:59:50Z"
-  },
-  {
-   "id": "697222fa51717546",
-   "title": "TWA00 加權指數- 選後變數落地、費半強彈近5%，下週台股重返四萬點的三大觀察- 股市爆料同學會",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40M1h4Q0szbUVadFBTcXo2YnZtbWRVcXVEQXBKZ0lkNkxGVERZdHlWdkpnWE9YWjM4Z3F2WVFiYi1TN3ZBNlpkMy1TSi1RQVMtZnBPUTZMQmI?oc=5",
-   "source": "CMoney",
-   "published": "2026-11-29T01:25:55Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-semis",
-   "categories": [
-    "semis"
-   ],
-   "symbols": [],
-   "base_score": 3.0,
-   "source_bonus": 0.0,
-   "score": 3.0,
    "coverage": 1,
    "also": [],
    "first_seen": "2026-11-29T07:59:50Z"
@@ -5937,28 +6130,6 @@
    "first_seen": "2026-11-29T07:59:50Z"
   },
   {
-   "id": "94a492bf8b90f505",
-   "title": "記憶體缺貨連馬斯克都碰壁！法人卻示警供過於求",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9pcWRYOXJOSlZnRThQODdmTGRtRVdpQ3pFUGhyT2dMZ0QzUUx4VVZnZ1FkYjBvNlhERmNJZzl4bjhlS3pYQnB4cjNiZ3c?oc=5",
-   "source": "聚財網",
-   "published": "2026-11-29T01:16:16Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-memory",
-   "categories": [
-    "holdings"
-   ],
-   "symbols": [
-    "DRAM"
-   ],
-   "base_score": 3.0,
-   "source_bonus": 0.0,
-   "score": 3.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-11-29T07:59:50Z"
-  },
-  {
    "id": "437d9e180f56d655",
    "title": "美股異動｜高盛大幅上修27/28年光模塊需求，光通信概念股普升，AXT升超9%",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CTldNWWJXZWhXTndIQU8yVm1NYVBsYXpiZktpTUJ1WWZROW1GM21tX3F6XzlMTmV6VTB1XzJJVVM3Ykh1TEpTNjR1cEFEMHRmZkJDcnZiN2dYWGFLeVd2dDM2N3JTUGlKeUE?oc=5",
@@ -5982,26 +6153,25 @@
    "first_seen": "2026-11-29T21:18:57Z"
   },
   {
-   "id": "0781282a2e302c9c",
-   "title": "TrendForce: DRAM Prices Could Fall in 2028, or by Late 2027",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSWpoVTI0OGRIM01sTWlzZGZpZV9BM1U4VlZqT040dTVOcGwtTlBQT1NDX0F0ZXU5S0FrQ0NTaTBoOHdKbmZrLU1OSW0wdzZXc3NFX1hQNG9PRmxDMnIzWlFqcVB6UXIyeXdKZTVaT1ZyQmlEWDhMS3lxclhGMVRxTU54YUd6cFNEb0VaWjFR?oc=5",
-   "source": "FourWeekMBA",
-   "published": "2026-11-29T01:07:03Z",
+   "id": "41b531331c931c24",
+   "title": "Trump to visit groundbreaking for semiconductor manufacturer that supplies Nvidia: Reports",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWFNpaG9JUkw0RVp3SFM1RWd4dC1NcE01TVUtRkpfczU1YmFvUE5pOXJVaUV5Z0JFeGxWMjZNVFFNYkxTV1NiVk8zT3Q5NUxMQUM1Mk1fLUUyR29VRFpqZ2hSZDlxYU1YWUJ2Q2JWTU9kbVBmVTJYX1A5SDBJM193SHlOdVBMQ25oUVVnMjdiVnNpTTQ0MzBPYU5rZHN3RG80dFZCZUxPZWRIQjVPVnBLaTdyX1VHa3d3aWZFd04xWXdQZzTSAcgBQVVfeXFMTno2am92S1BMVGVmbHNoeHM5aXVJY0NscWNScVVFN3gwWUs1SXFtTVppSm9WUGpWLThDUWZMVC04dGtGbUxvaE9kaHZNeEpCZG53djJOdzRCNEVkZUxsQ2xsSko4ZVItenZFOUlabHJfdUhNYjVQTFFDWEVmU3hVNEhiRllKZUZtNG95Q1pUUnl5dW56ejRoc21zT1EwUTJYU0pjckZhSGhCSU8tTTRZeXBpMVl3QmlPbVQ5YWxfd3ZnU3RmVm5NeVk?oc=5",
+   "source": "WATE 6 On Your Side",
+   "published": "2026-11-29T01:08:23Z",
    "summary": "",
    "lang": "en",
-   "feed": "gn-en-memory",
+   "feed": "gn-en-semis",
    "categories": [
-    "holdings"
+    "semis",
+    "world"
    ],
-   "symbols": [
-    "DRAM"
-   ],
-   "base_score": 3.0,
+   "symbols": [],
+   "base_score": 5.5,
    "source_bonus": 0.0,
-   "score": 3.0,
+   "score": 5.5,
    "coverage": 1,
    "also": [],
-   "first_seen": "2026-11-29T21:18:57Z"
+   "first_seen": "2026-11-29T21:28:58Z"
   },
   {
    "id": "be0a39732cf8e771",
@@ -6066,26 +6236,6 @@
    "base_score": 5.0,
    "source_bonus": 0.0,
    "score": 5.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-11-29T07:59:50Z"
-  },
-  {
-   "id": "683a421774d8e384",
-   "title": "聯準會這次開會，少了哪一份關鍵報告？",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1fTzBvUGVHYkx6Z25XV3FYbFZtUmxHOXdOQ2FmUUVCWll5VDVVYTgxWEp3aHI2UTNzWlBCdUxQQjQ3RHNyMFBldg?oc=5",
-   "source": "鉅亨號",
-   "published": "2026-11-29T00:52:25Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-macro",
-   "categories": [
-    "macro"
-   ],
-   "symbols": [],
-   "base_score": 3.0,
-   "source_bonus": 0.0,
-   "score": 3.0,
    "coverage": 1,
    "also": [],
    "first_seen": "2026-11-29T07:59:50Z"
@@ -6510,6 +6660,28 @@
    "first_seen": "2026-11-29T07:59:50Z"
   },
   {
+   "id": "1a4295a22656e5de",
+   "title": "Quantinuum Tokenized bStocks QNTB (QNTB-USD) Live Price, News, Chart and Price History",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1uUVdsM241Q0ZfbzVXZlpOSElJSmJMVTJpYUVsMUxrR2t3NHVoVDIxYkZtQzBObllaWl92V0NucFNjcE1nbEloRmZFcGxqNzV4OGlabElMOA?oc=5",
+   "source": "Yahoo Finance Singapore",
+   "published": "2026-11-28T22:57:28Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-qnt",
+   "categories": [
+    "holdings"
+   ],
+   "symbols": [
+    "QNT"
+   ],
+   "base_score": 6.0,
+   "source_bonus": 0.0,
+   "score": 6.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-11-29T21:28:58Z"
+  },
+  {
    "id": "79d775f974f82fc4",
    "title": "Zelenskyy urges U.S. to pressure Putin, questions Trump calling Russian the president a 'friend'",
    "url": "https://www.cnbc.com/2026/11/28/zelenskyy-trump-putin-war.html",
@@ -6686,26 +6858,6 @@
    "first_seen": "2026-11-29T07:59:50Z"
   },
   {
-   "id": "ea9e26ff630fe22f",
-   "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
-   "url": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
-   "source": "CNBC",
-   "published": "2026-11-28T21:25:53Z",
-   "summary": "A cryptocurrency tied to the Trump family-backed World Liberty Financial has lost more than half of its value over the past day.",
-   "lang": "en",
-   "feed": "cnbc-top",
-   "categories": [
-    "world"
-   ],
-   "symbols": [],
-   "base_score": 2.5,
-   "source_bonus": 1.0,
-   "score": 3.5,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-11-29T07:59:50Z"
-  },
-  {
    "id": "b2037301749e5914",
    "title": "Global Energy Security Under Threat – How Geopolitical Conflicts Affect Growth And Inflation",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVUxqUVJFQS14NXJmX3NRNXZ1cXVCaUR2MmgyS2Z6bzVGb08xbTlVS2E3X1g4NS11UWNtRTBsX01UcEtXb0ozaFYzMFBhS05zNXo0NnlEb1BaTXZ2ZWY5Sm53bkYzMlhFXy1lUy16U3BqMjNsRzBfQVAtNEN6Z0JFTHpUOGxSQXdYUDlDRmRNZ0FPOEx2ejhSdzJRcXRpTWVwZTMweU0zNTNGWGdpX1hsalg1ZUw5ZWMtQ2Qw?oc=5",
@@ -6808,6 +6960,27 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-11-28T20:56:25Z"
+  },
+  {
+   "id": "c91dfbd3f106ba15",
+   "title": "AAPL 蘋果 - 黑色星期五線上消費創新高！通膨推高金額但非唯一動能，實體客流下滑仍見需求韌性- 股市爆料同學會",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FNWJheG9PYmdCMUgwaFhnaWUxcmpDLUN4T0trQTVnekh4aENmclgyM2tnY012RUZ2a3JNTlJRX2xKc2J1TEFUZ2lzaTV2cW1ubllFYlplVFc?oc=5",
+   "source": "CMoney",
+   "published": "2026-11-28T20:32:23Z",
+   "summary": "",
+   "lang": "zh",
+   "feed": "gn-zh-macro",
+   "categories": [
+    "macro",
+    "market"
+   ],
+   "symbols": [],
+   "base_score": 4.5,
+   "source_bonus": 0.0,
+   "score": 4.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-11-29T21:28:58Z"
   },
   {
    "id": "a45ed62e74b85b48",
@@ -7077,6 +7250,27 @@
    "first_seen": "2026-11-28T20:56:25Z"
   },
   {
+   "id": "71b43d8157d3f54f",
+   "title": "Trump Just Proposed Another Round of Tariffs. Why the Timing Couldn't Be Worse for Wall Street.",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaXI0TVdrT1k2V2NXWkRBY2xRcWlQOVVfYXdaQk5rOGRYd2ZOajhVTzk0WWpfOGQxSW1qQkZWSVBrNlNlOGRRNWFmaEp4eWxBYV8wendwQnJZcnhfb2pWYWh3M1I3c21oR3I2dVlaUE5pMWlDLXhvenB6RjRUeHU5VW1kN2hHYUhNTnR6WWc2azQtbGFNdnZDeFppVGNNRGc?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-11-28T19:32:17Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-world",
+   "categories": [
+    "world",
+    "market"
+   ],
+   "symbols": [],
+   "base_score": 4.0,
+   "source_bonus": 0.0,
+   "score": 4.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-11-29T21:28:58Z"
+  },
+  {
    "id": "b463dfc3a8fff500",
    "title": "Federal Reserve flags more than $3 trillion in Big Tech AI commitments",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BbFNHZ3FXZXg0Rml1WmtEMmV3YWtmWjNsRXMwU0tWWHR6UGFfd1otaDc1a3hhVWk1SkN6OVhaZDExSkgzd3N4aXVvTUNuY3BTcWdQRXVnSkZNdDByRUdiUWdnYm1Fb0xWUWItcUc0a3FjOUpNaFE?oc=5",
@@ -7218,26 +7412,6 @@
     }
    ],
    "first_seen": "2026-11-28T20:56:25Z"
-  },
-  {
-   "id": "37ef541c6f6378f9",
-   "title": "A New Figure Emerges in the Nvidia Chip-Smuggling Saga",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUlhNXzR5WjJQLVh5WHE1dW1mdFE4MmZreUtrNHRhOVh1NEd5d2p5cjNkSlZRYzY0eU9wZUlfNms4NXM2Z1VnUDdUdnZkR20tekRUX1B4Mm01ZEJTVmFyMWdEdnFjVWFiMkFNZm5tTWtPVmJZV3ktMmdjQjdKQWY0blA1V210MGl3Q0ExTnRsZHpiakQyNWEw?oc=5",
-   "source": "WSJ",
-   "published": "2026-11-28T18:04:34Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-ai",
-   "categories": [
-    "semis"
-   ],
-   "symbols": [],
-   "base_score": 3.0,
-   "source_bonus": 1.0,
-   "score": 4.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-11-28T21:25:58Z"
   },
   {
    "id": "c462bbcef7fb59a7",
@@ -7495,27 +7669,6 @@
    "first_seen": "2026-11-28T20:56:25Z"
   },
   {
-   "id": "a693efeeef6ab3e2",
-   "title": "美股陷修正科技股摔入熊市 輝達重挫38%成震央",
-   "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPLW9uWjNKLU55MGd4UkFrU0hpYldqalhSY2g2ZWx1UWJ1OVpxOUtjYUFNWExZWVpOSUZrQU81SVpDaS14WVllTmJaYmdsTG1rUVVZbjhzZW45VTFYWFJyMTVwc2lFMFpJN1BnOXBHY0Jxd0pPRE5QZENaMkFVbjY3eTBIalZTNUNpOHBOTTEzU1BqSE1XbXhRNkpTaWI5eVJqX0tMelVSREd2b0kzYk5FVHBSZF9RV3EzZF9zMVprVC00cS1aTlhjWTJKaDgydlJjQmxJdXRaeVJrSUJnM1IzYW53U1BuMVVSTTNjQXRLQ0FEZjYwRkFIQmhqbWxXOGZqZWtiUFE3YmZOdEZucE8tRzBCTzROLWxTLXYxS0dpYUdNMUs4ckoyME13OEJkXzRLMDFSRklqTU1tS3E2OElBMDA4Mnlsblg5ZFZGbVhn?oc=5",
-   "source": "商傳媒",
-   "published": "2026-11-28T15:23:35Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-market",
-   "categories": [
-    "semis",
-    "market"
-   ],
-   "symbols": [],
-   "base_score": 4.5,
-   "source_bonus": 0.0,
-   "score": 4.5,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-11-28T20:56:25Z"
-  },
-  {
    "id": "e98618a7d3d166fb",
    "title": "台股盤前／油價狂飆5%費半重挫！台指夜盤跌271點 台股4萬5攻堅恐受阻",
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1wWFpkVkJodEU5ekU5QXlXWGE4Z2Q2Z2toZDhSLU5NbkRDdnVfem02anpIVzF0T2R3Vld1LVk5NTJib0h3VHNwRtIBTEFVX3lxTE5wMU9UV3YtV0J0RHEzVWlMODFRbWVpM2xkWWFwMkhaa0pQdUZhTWdRa001c09FZjMwR2JROGxBZG5kMF9uaU1xSWo0V2M?oc=5",
@@ -7578,27 +7731,6 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-11-28T20:56:25Z"
-  },
-  {
-   "id": "fe2d92ac74ac33c3",
-   "title": "美股金融股輪動：簽約AI中心催生漲勢，Visa、Mastercard領軍；位元幣回調拖累加密礦商",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02eFVwbFlpQm1LVE0yYTJPU0N0d3lsSS13U2lxVHhra0xxUG5kZzA0RUlYMnhDVGRyOHZLb3AwU25fY2I4dlMta19PSlVwSWJyck14cXM2MFA?oc=5",
-   "source": "CMoney",
-   "published": "2026-11-28T15:17:58Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-market",
-   "categories": [
-    "semis",
-    "market"
-   ],
-   "symbols": [],
-   "base_score": 4.5,
-   "source_bonus": 0.0,
-   "score": 4.5,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-11-28T21:25:58Z"
   },
   {
    "id": "3f74e1902bcb2d18",
@@ -8074,29 +8206,6 @@
    "first_seen": "2026-11-28T20:56:25Z"
   },
   {
-   "id": "67988e2a46628701",
-   "title": "南韓京畿道串聯量子與半導體供應鏈扶植新創研發成果亮相- 科技新聞",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNW9JeEhORUFFbVBrNXFWSEVWdEIydlBjUThaVWMydHcwTnpDU2w1dTVyWlpPaHJhUk95a2g1ZjA3VUFoSDR3eDl0WkprY2llZTZWRzdXNmgxN1dzQzNKUHdGX3pkRWdxUURlTXV4LWRiR0lCSUhfR1N2QnlYU05vUmVobW9XVDRhc2xWQQ?oc=5",
-   "source": "PChome Online新聞",
-   "published": "2026-11-28T11:51:38Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-quantum",
-   "categories": [
-    "holdings",
-    "semis"
-   ],
-   "symbols": [
-    "QNT"
-   ],
-   "base_score": 5.0,
-   "source_bonus": 0.0,
-   "score": 5.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-11-29T07:59:50Z"
-  },
-  {
    "id": "d1cdac1cf2ce9709",
    "title": "Kioxia 攜手 NVIDIA！利用 144 顆 SSD 擴充 GPU 可存取資料容量，規模上看 1.1 PB",
    "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOVS1ERDRZcEZ6Nkx1ZDk1Q011eEU5VXMtUkVKX3V2ZVp0bkMzOWpJaHU3YlBRTVBiX3R1bHYzMjZJTnlsdHNuUTZ5QkNqajNEcGowSlNDd3R4UlRvUVBENWM2SEJiR0hTZHZOaTFiX3F1TEdycWxOQzhmdXBSbnNpM1lGZkV6UFlYR0MyT1YzUy1xOV93WFozbC01VzkxaE5yeVVwb01lbzVOSm1RNjdpMVN0bXZ0V1RSNmcxU2F5U3F1R2JiYlptX25CVTVFQjh5ZHZlYmdSYWFfcHpvXzhHc21xUld2Nk1fd3gteGZ3MHVnSllrN3laeGtFSEhTMlFmSnFxNVkzSGFkTjZ5ajl3Wjl3dlhpVmozN0lvaXlyc1dISXIwaUIxSnptT3FDa0xWNXVUMDZWdEd3SFFKS0V1cG9SbmhodmhsdDdEMQ?oc=5",
@@ -8227,32 +8336,6 @@
    "score": 9.0,
    "coverage": 1,
    "also": [],
-   "first_seen": "2026-11-28T20:56:25Z"
-  },
-  {
-   "id": "236a44017a49e89b",
-   "title": "瑞銀稱美國出口管制衝擊有限！看好AI晶片供應鏈：台積電、鴻海等6檔獲買進評級",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VQnJKdXprTXJFX014eHlrQ3l6TEtMc3Vhcnk5dFVoeG04NDI1dHVnRXk3Q3p5YVpYTVZ3aTlQNUxSS0dWYjhYUXVlMDZHbFE?oc=5",
-   "source": "鉅亨網",
-   "published": "2026-11-28T10:10:05Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-world",
-   "categories": [
-    "semis",
-    "world"
-   ],
-   "symbols": [],
-   "base_score": 4.0,
-   "source_bonus": 1.0,
-   "score": 5.5,
-   "coverage": 2,
-   "also": [
-    {
-     "source": "CMoney",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5weGdhY0ttWHZxT1ZRTTJ3WnNGZnktaEpPQ1VMaDdjaVVXSWVvTTB6NmdoaWxzS2NzbUhjbTZBQmd4bjVNMFJtWWJwTHlab1huZl9PNVYxd00?oc=5"
-    }
-   ],
    "first_seen": "2026-11-28T20:56:25Z"
   },
   {
@@ -8439,29 +8522,6 @@
    "first_seen": "2026-11-28T20:56:25Z"
   },
   {
-   "id": "a91b19ab5c752026",
-   "title": "Samsung's Lee rebuffed Musk's long-term memory chip offers as AI shortage hands suppliers the upper hand, WSJ reports",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMFJzTmpKdWluT0JPVXppSkRtdUNVMDJTaF9XVTlGcVZKeHl2U25uNUtTMTZBdk9HYTB3LVhuN1Z1TG9aa1Fvbl9ySElZOHhpU0dSbURnNmxKTTdJODZvb2hIYnRiMWNlMkdFZ1NuOXJKMTE2SGllRWN1QW9Hd0F0ZzFJSnpIdm9tV0lraGZjeXpzZElGZjg5dHhTMEgzYWE3dEZqdDZxdDZDcXYtcllmWjdkM3lHeEFVbm5qUmFYSUxRYzhrWjh3Q3FhWm5NOVBiSFAwZEJVVFN3ODEyaExwRm1MU18?oc=5",
-   "source": "Dealroom",
-   "published": "2026-11-28T07:14:17Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-hynix",
-   "categories": [
-    "holdings",
-    "semis"
-   ],
-   "symbols": [
-    "DRAM"
-   ],
-   "base_score": 6.0,
-   "source_bonus": 0.0,
-   "score": 6.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-11-28T08:30:24Z"
-  },
-  {
    "id": "d4f62addb1d9f3ad",
    "title": "TWA00 加權指數- 美股費半大漲記憶體狂噴，台指夜盤卻一度翻黑？ 週六滑一下昨晚... - 股市爆料同學會",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZM05kQzNnZGpYODJlc19Xcjh1RmtUQ29HU0JlRFdfMmprSVFUUXFFTHA3al9scTdCOUtpS1hfazF4ZVJlSU1WMnRZNGFpbnhHeGVJUk9ERHE?oc=5",
@@ -8509,29 +8569,6 @@
    "first_seen": "2026-11-28T08:30:24Z"
   },
   {
-   "id": "b1eec6319575c650",
-   "title": "週末新聞速寫：NVIDIA Blackwell疑流入上海資料中心︳SK海力士員工單季獎金逾2億韓元︳OpenAI反告蘋果竊取機密",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xVXdFbjd5YU12ZE93MDhUV1VsVkx4QWpQWTZVUG1EZy01bW9Rb0llckRqbXA5XzgtMDNuaVM4cVVxLUF6bDFNSDkwVnRMaWZ3b1V1UVBQWmhRbUJWaDZFTVFVQkhjOGpQRk9N?oc=5",
-   "source": "DIGITIMES",
-   "published": "2026-11-28T02:54:00Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-memory",
-   "categories": [
-    "holdings",
-    "semis"
-   ],
-   "symbols": [
-    "DRAM"
-   ],
-   "base_score": 6.0,
-   "source_bonus": 1.0,
-   "score": 7.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-11-28T08:30:24Z"
-  },
-  {
    "id": "2e9edece4d5908fd",
    "title": "前高盛策略師警告：風險資產將全面崩跌 逼得Fed 12月放棄升息",
    "url": "https://news.cnyes.com/news/id/6673731",
@@ -8554,28 +8591,27 @@
    "first_seen": "2026-11-28T08:30:24Z"
   },
   {
-   "id": "a58d0067273fbb28",
-   "title": "The Mad Dash for Memory Chips—and the Pain It’s Causing Holiday Shoppers",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNV3lzWDNiMFhrQzZ2alpLdlZEMW1wM3oycmhQUFllTGgyMVlqdlNxejY0WWZvOC1DcUkyaUREQm8xZUIxbmNYMjZtZ2UtVWxEUlpQSDFBOTQ1WVdVb1lHOU1ydGhFbFFUWl9YQU0xbWVsMHhXdFI3Tnhkb1FKSEhfaGZR?oc=5",
-   "source": "WSJ",
-   "published": "2026-11-28T01:01:32Z",
+   "id": "a65b67e079bf60ae",
+   "title": "Quantinuum Chip Prepares Low-temperature Quantum States With Fewer Layers",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObzB6OERFeWI3NWZwTloweTZQeV9lSGNqNGxGVUR1UzBSQmhwdFF0MzdLdldXWEZMOGtnSlVqaWF6NW8tcFYxQmx2b053ZXo1YVlvWWhtbFJPZFJkYTVXVkVrVW9DbTNXNFd2SmZkdGJTQjBic01vanZmaHdjbUllYUlVQQ?oc=5",
+   "source": "Quantum Zeitgeist",
+   "published": "2026-11-28T01:40:05Z",
    "summary": "",
    "lang": "en",
-   "feed": "gn-en-market",
+   "feed": "gn-en-qnt",
    "categories": [
     "holdings",
-    "semis",
-    "market"
+    "semis"
    ],
    "symbols": [
-    "DRAM"
+    "QNT"
    ],
-   "base_score": 6.6,
-   "source_bonus": 1.0,
-   "score": 7.6,
+   "base_score": 9.0,
+   "source_bonus": 0.0,
+   "score": 9.0,
    "coverage": 1,
    "also": [],
-   "first_seen": "2026-11-28T08:30:24Z"
+   "first_seen": "2026-11-29T21:28:58Z"
   },
   {
    "id": "56831ba43e3bd21d",
@@ -8621,29 +8657,6 @@
    "base_score": 10.5,
    "source_bonus": 1.0,
    "score": 11.5,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-11-27T21:59:01Z"
-  },
-  {
-   "id": "f0108e321748b093",
-   "title": "〈美股早盤〉AI買盤回流主要指數走揚 標普500拚4月以來最佳單周表現",
-   "url": "https://news.cnyes.com/news/id/6674170",
-   "source": "鉅亨網",
-   "published": "2026-11-27T15:32:52Z",
-   "summary": "美股感恩節後重啟交易開高，道瓊漲近330點、那指漲逾230點，AI股買盤回流帶動費半漲近1.6%。 道瓊朝2025年4月來最佳單周邁進，標普500也可望寫4月來最大周漲幅。 風險偏好回升壓低美債避險需求，10年期殖利率跌至4.9%，銅價反彈、油價走高，黃金與美元指數變動分歧。",
-   "lang": "zh",
-   "feed": "cnyes-us",
-   "categories": [
-    "semis",
-    "macro",
-    "world",
-    "market"
-   ],
-   "symbols": [],
-   "base_score": 10.0,
-   "source_bonus": 1.0,
-   "score": 11.0,
    "coverage": 1,
    "also": [],
    "first_seen": "2026-11-27T21:59:01Z"
