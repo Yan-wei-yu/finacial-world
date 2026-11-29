@@ -1,154 +1,136 @@
 {
- "headline": "美股收跌但期貨大漲，AI鏈夜盤反彈，關稅與記憶體疑慮仍在",
- "mood": "中性",
- "mood_reason": "期貨與盤前大漲、亞股反彈，但記憶體價格預期下修與關稅、升息疑慮壓抑追價",
+ "headline": "美股強彈、費半大漲4.69%，但殖利率與監管風險仍在",
+ "mood": "偏多",
+ "mood_reason": "費半漲4.69%、VIX 大降，但10年債殖利率4.94%且政策與記憶體價格有雜音",
  "key_points": [
   {
-   "title": "AI鏈夜盤反彈，亞股跟漲",
-   "detail": "夜盤AI鏈走強，三倍做多半導體ETF漲逾17%，美光、邁威爾漲逾7%；日經大漲1,211點，韓股、陸股同步反彈。那指期貨+2.81%，但與現貨收盤落差大，須留意能否延續。",
+   "title": "記憶體榮景：毛利率逼近80%",
+   "detail": "美光與SK海力士毛利率皆約80%，AI記憶體短缺加深。美光日本社長稱2027年供需比今年更吃緊，買家只拿到需求一半。",
    "impact": "利多",
    "sources": [
     {
-     "n": 9,
-     "title": "美股夜盤AI鏈全線狂飆！三倍做多半導體ETF暴漲超17%，閃迪漲超10%，美光、邁威爾漲超7%",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdHNna2tQRnBqdEp2empzVkJUcEMxeUxJY0hZdWNmMTNkYWxRcVExaVBwZzRNLWNIZnZFcDNvZ2RqRmJXaDlZSUh3dmxsV19OR1AySjA3N1VzRnZGeFp1aXZCM3JuTE80ZGsxV2hJUXJpaVJlVm5DcXdfSUs3bk1YeHN6M2dGMnp1ZkE?oc=5",
-     "source": "AAstocks"
-    },
-    {
-     "n": 10,
-     "title": "Japan's Nikkei Stock Average Jumps 1,211 Points on AI, Semiconductor Rally; Kioxia Surges on Index Adjustment",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aNVZLWTEyaFVjcUpaRnlBR1pGalJ2TkNqeEg5ZU5jWDJfYk5lMTlaOVlxRUtPNWJUY2ZMeHI4bGhKUVRyTlFtVldPeEF2em96cXo4bU9IbEdVV1d1aktHeGRFaC1KY0hxRHBYY2x5MTBtT2VLV2c?oc=5",
-     "source": "BigGo Finance"
-    },
-    {
-     "n": 16,
-     "title": "AI Stock Crash Over? Samsung & SK Hynix Lead Asian Chip Stock Rally",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWGJMTEp4bUV0WmVGTUpkZU8tZ0RNYVY4WXQ5d3lqQVY0MVlSMHI0QUkzS0dfZzZBOWZqYm1KX1RMTm1Ea3Y1NDVob0JnUmwtU3Y1SFllUzM4eldsSVlvNGl5MEVmY2p6emZDRzRtZ3k2RWx3Q1h5OUFEQ0hkZUdINGZTSm9BVWxqRUNlaVh1NE9SVXNVekdTd0l2eDkxQ1ZjQUh4WWJ3c3N4cEFENno1d0ZPdko?oc=5",
-     "source": "Coinpaper"
-    },
-    {
-     "n": 22,
-     "title": "亞洲股市暴衝！美股期貨領漲、AI買盤回歸與中國利潤跳增撐盤",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QdVYtV0lBYTRBT25KZ2xseXBLNXlfZ0MxNmgxZHBiN3NTZlZ3WVNCSnRzUTA2YTZCRVUyMDZ6ckQyUDM5ckxrUGpUdHhHYkNmWnljb2FQX1I0RFVLa3JJVGhMQTlMdlU?oc=5",
-     "source": "CMoney"
-    }
-   ]
-  },
-  {
-   "title": "記憶體景氣預期轉保守",
-   "detail": "研調指2028年DRAM合約價有走跌風險，TrendForce下修2027年記憶體預測，美光前一日跌4.53%；NAND 2027年首季合約價預期跌0-5%，現貨已跌逾兩成。",
-   "impact": "利空",
-   "sources": [
-    {
      "n": 1,
-     "title": "研調：需求能見度低、供應鏈轉趨保守 2028年DRAM合約價走跌風險升溫",
-     "url": "https://news.cnyes.com/news/id/6673880",
-     "source": "鉅亨網"
+     "title": "美光、SK海力士毛利率同登80%，本益比卻差了57%",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90SEdXZHZPZm91Sm9HVGdYa3BUWDYtRmF1Y3NtTC0xYy1qNkpoc1FtQXdZcjFkNjhHYzVXWllKNmF3WHhJM2NSaFhmSTRFdjZVbmhSSmg4ZEhBNUU2YXdMQ3QtWncyallmVEJXYVh4ajZyWFE3T3AwdmJB?oc=5",
+     "source": "BigGo 財經"
     },
     {
-     "n": 15,
-     "title": "Micron Stocks Fall 4.53% as TrendForce Cuts 2027 Memory Forecasts",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVmstZl8tUGhsdjVuRFlQaUw4LWdZQkVJX19iZlhQZlZmX3FDZERCSDU4QURTdmpkd3NMNk9jTnlLMnUzdDBjcHJzanoxd1huaHNoSExWTGpwd1htSWxkVXU1Y2lvNERYSTFQYk41c0RzOEI2dUp5RURUdHExckRBazB5TnlZY1F4dUVmM1NkQi1PSUZJRC1MQkNOTjBTcTJjSkFOWldKOU8zUlRlcTRwVlRuOUJQSy1EeUxFS0sxRkxYQQ?oc=5",
-     "source": "TradingView"
-    },
-    {
-     "n": 35,
-     "title": "砍單潮+消費端降規格！NAND需求遭雙殺 2027年首季合約價轉跌0-5% 現貨已跌逾兩成",
-     "url": "https://news.cnyes.com/news/id/6673556",
-     "source": "鉅亨網"
-    },
-    {
-     "n": 39,
-     "title": "Bank of Korea flags risks to memory chip boom",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQmpSSnRPYTY2bGZlRXlhU2xpRjI2VU9MZFBtWEVRd2p2NFZTTVNkVU1lV2pkcEtEa0RnOFRxeTFzTVBVa0VKeXZESHFrbi1jU1VCS1NfMzh4QWNCSHJIMXpmeXBEMU11U1dKTmd3RDdsdkhHT2F0bUM0N0VSak1ydUZrN2dOaFpnTTNEWFpmbXptU2c2Z3haVWtFYjh0VlJJYWlpbG9aWQ?oc=5",
-     "source": "digitimes"
-    }
-   ]
-  },
-  {
-   "title": "韓國半導體關稅風險",
-   "detail": "美方點名韓國光州-全羅半導體聚落，關稅恐升至25%，三星、SK海力士擴產受影響；國會審議MATCH Act，記憶體股成焦點。",
-   "impact": "利空",
-   "sources": [
-    {
-     "n": 2,
-     "title": "關稅恐跳至25%！美點名韓光州-全羅半導體聚落 三星、海力士擴產踩雷",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56Rm03dnlPUTFYdmM3QmVMckZZdWZzOHYzV05GY2UwRFh3NVZjLVhYTUYxclA1VTdvRjZERzVOMjI4MTEyWlduSGRJVEh3OGM?oc=5",
-     "source": "鉅亨網"
-    },
-    {
-     "n": 11,
-     "title": "U.S. Flags Gwangju Semiconductor Cluster; South Korean Tariffs Could Reach 25%",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jc3VVY3NNRWstT1FJYl9Lc2c0azlnN1JJM1I0X2R6SUlnd0lPYnlvd1ZVTDdxTzM0SUZkVW8zRTFiNmFEcnBOV1k0ZWFYOHhZNjVuNEtWaHhMUWprd2FTWGxQR1gwS1ZmRFd2R3BpN2ZyRXgxbkE?oc=5",
-     "source": "BigGo Finance"
-    },
-    {
-     "n": 12,
-     "title": "Memory Chip Stocks in Focus as Congress Weighs MATCH Act",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBaZ0RvdnlOaDA5eTh6bWNIU2k2SThPSWVCS3Z0R2duaGdxd2o2NllwOVNhQmxQUlFXQ25BaFNCd3hSM0dmdGU1QW4zWXg5QnRTSVpieXhqQk1RRlUyeWJDOTIwUEhVbFQ0OG15TFBON0FFUEdvbTBXeQ?oc=5",
-     "source": "Gotrade"
-    }
-   ]
-  },
-  {
-   "title": "聯準會升息疑慮與全球利率",
-   "detail": "Fed傳聲筒稱AI股重挫拉高升息門檻、政策陷兩難；東京通膨升溫增加日銀升息可能，南韓已升息。12/10 FOMC為關鍵。",
-   "impact": "利空",
-   "sources": [
-    {
-     "n": 13,
-     "title": "聯準會傳聲筒：AI股重挫衝擊市場Fed陷升息兩難| 國際",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9SbjM2LU9Wcl9XOFQ4TUttcGRibGk1SHRTcTNNZ3IwNW03eDFOa3gyTkk4cXc2bktZc3ZfdTNLX2ljdUEyR1BOYWthLTNNcE1nemhqaDVtMG1TOFlBSW0ycA?oc=5",
-     "source": "非凡新聞台"
-    },
-    {
-     "n": 18,
-     "title": "別指望聯準會出手救市？Fed傳聲筒：AI股暴跌拉高升息門檻 華許陷政策兩難",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAzZlZOZDRCNnRUczg2cVlFRzhrTDJDTHpERHZpUHJEekQ5azVUYlhFQl9RWkNSdS1ueU1ZTWRhNllTVXlTUjNUR1QzdnZSSFU?oc=5",
-     "source": "鉅亨網"
-    },
-    {
-     "n": 28,
-     "title": "Tokyo’s Faster Pace of Inflation Backs Case for BOJ Rate Hike",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcC1BOTk5RDl4MEhDRXl4a1J6VktNMlVWWWx4WnZoMzdEdHRfM1hoS2RmZWdfUFNzMk9JVlBJYTAxMzRMdzlPMXE5WHZUaHg5TVhYUWlhTlI4blpWazdfTG9nTjhnbGVrM3FWMjF2YjhhZG56SWtid0Z6YmFWMkJlejNwdzU1cnVJTl9jZm1aV2g3M0lXVnRtWENUVDJZLVdQNThfRDZTdE1VSmtWd29ibC1TZw?oc=5",
-     "source": "Bloomberg.com"
-    },
-    {
-     "n": 29,
-     "title": "半導體榮景副作用！南韓升息1碼 基準利率調高至3.25% 壓制通膨氣焰",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OWThROS10UzY5cHcwZGh0X2xUdWpRa2RON1RTakY2T3kxZFhkdkVDME5STG5yZFNORkRaQ05fQ05sczh0OXRVc21uVi1oS1o1SThCemhFeGJFd9IBX0FVX3lxTE56XzE5YVFMUEl6SWNnbDlzZks3NnNnT1ZjZUotSjQxMGlJcU82UXpCZV93VVRyZjFhT3U4VUxTVHJLaXJoaHYweVB6bWpCRlFtWkM3aUF1NHFIbVZHd0hN?oc=5",
-     "source": "經濟日報"
-    }
-   ]
-  },
-  {
-   "title": "華為HBM挑戰韓廠",
-   "detail": "華為自研HBM預計明年2月亮相，頻寬規格受關注，陸股設備材料股大漲；但量產與良率仍有挑戰，屬長期競爭話題。",
-   "impact": "中性",
-   "sources": [
-    {
-     "n": 20,
-     "title": "Watch Huawei Teases AI Chip to Rival Giants SK Hynix, Samsung",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOU0RIYVZZa3RkTWdlSEJSR1F2bnhvU0IySVF4MWQ2UG0xaEhSMEdBQlRBdWszejdwQnBjYUtvUGwzSjh0X2Q1TnBSdm5ZMi00S3czUUVfWDZEa0pYT25mR2x5aHM4UTd0Mm42cUVCMTNVbll6MTlEeHVzZHZ3cGpXRWg1RlE5bms?oc=5",
-     "source": "Bloomberg.com"
-    },
-    {
-     "n": 23,
-     "title": "分析：華為或透過擴大HBM通道寬度繞開EUV瓶頸，但晶圓級混合鍵合面臨良率挑戰",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBiMGVNSExPcUF3QVc5NGVZaEU3MFpDVEh5c0lfY0kweEszTlBfQjg3TGxFTkF3M3VZU3R4aVZheExrNG03TVlvZ2VxbEVYY0k?oc=5",
-     "source": "鉅亨網"
-    },
-    {
-     "n": 27,
-     "title": "China semiconductor materials and equipment stocks rally over 4% on Huawei memory news",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBDaXhrSVBSbFpfWW1XaU9ha21LQ3g5X2xjVTMzSXhmRWpobW9yTWE0U3o5TkUxX2FoUmp0TDBKRHVSRmRCSGhEU2lzOE02d2ZLbDRNZEhHXzN0bnloeU9hME1QRkJmaE4ydzRqUXpoYmc3M3NBNy1xOTU4bw?oc=5",
+     "n": 17,
+     "title": "Micron and SK Hynix post roughly 80% margins as AI memory shortage deepens",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE03MkZHTktlU3g3TUxua1NYdXJqQ2tEZFJHQ2psSURPdWZxb1pTd25hdUQ5VS1fSTdOSDdGWFhOcFpWTDVYWVJYc1UxcS1PTEpJQl8xTjBXcHk5ME9CUmcwaVlhWmR0bHppUVRrUHFBcElrdF9rNUIyNC1za3A?oc=5",
      "source": "Crypto Briefing"
     },
     {
-     "n": 30,
-     "title": "華為攻 HBM 晶片 叫陣韓廠 明年新一款高頻寬記憶體產品將亮相",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kUUl6bVkybEpDSzFiS3FveFhIN1dvVlFwY00wbnUwVzhaZS0yVmYzbThxRFR0NFRJcTZWZ3hXYUQyZHlrZGJENk5SZmF6N0hKQjNlZ3ZscWNwTi1ZYm1uWTkzVHVWeWxqaF9LSHZ2WS1mM3pScXfSAV9BVV95cUxNcGl4TmJJaXkwa1ZqVjZZT21TMWRYVjNiUHU3UkJET3BhRmFJS0djaVE5bDZad0RQYS1EQVlPY0xkZnhGd0tQNE9US2FuWHJtcVY4aEJWWGV3azZIQmtrSQ?oc=5",
-     "source": "經濟日報"
+     "n": 26,
+     "title": "DRAM 缺貨恐延續至 2028 年！美光日本社長：2027 年供需將比今年更加吃緊",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1iNjhDN2trQjJ6UXBmWThxMjUxdUROZXp1YU9rNFFwa2xmVUVxaUFLclpMeGNmUlh3Z1U3OTVNWEJDN1REM1Vfb0R4dkRkQ0JjRDdCR1daVQ?oc=5",
+     "source": "鏈新聞 ABMedia"
+    },
+    {
+     "n": 27,
+     "title": "Micron Japan Chief: DRAM Buyers Get Only Half What They Want",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUXQ5Q3ZVNVRuUHJOcjJZUWhqZzZiMERpYmJNdlVoa3gyakFZeTJKVDRuWE5LTGtPYlI5aFBvQUQ4ZXRVejlmQkk3aWh6eDBUOGFaeUtiamdORi04dURmWGp4NmVmbWNyNXEyZTBGTzBwY3gxZktGRzZNRHdoRlIxN2dpWXdhTDdPODlxczR6V04?oc=5",
+     "source": "FourWeekMBA"
+    }
+   ]
+  },
+  {
+   "title": "輝達聽證會與晶片管制",
+   "detail": "黃仁勳回任執行長後面臨國會聽證，白宮釋出收緊晶片管制訊號。川普顧問稱若先進AI晶片流入中國將加強管制，中國議題仍有不確定性。",
+   "impact": "利空",
+   "sources": [
+    {
+     "n": 10,
+     "title": "Nvidia faces congressional scrutiny as Huang returns, China chip questions persist (NVDA:NASDAQ)",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPckh2Z1J1aURRUzFPcGJybVVfUUUzNXdqXzAwYnc0cUE3MGVueWI3YnFpMnNHQ0lCM1Iwc3JsSk5wbmZ1M18wa053czF0MmNoTnFLaThyaEptOWlCSEpRZHh6OVlXZEtPMXdfa3UzRFh3UU5ib3RRRFlYM3pZcVBUazdGNnJlTUtpUEN4dWh6S25CZTFjUHh3NEFReXJ6dXljemdQV1lVcU9FdmRQMUdMcE9XN3ZzSXZtbl8w?oc=5",
+     "source": "Seeking Alpha"
+    },
+    {
+     "n": 13,
+     "title": "White House signals tighter chip controls as Nvidia faces congressional scrutiny (NVDA:NASDAQ)",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSU5HemNYUTZMa1ZjTHpERlB5R0c0RkxWbWxkZzF4Sm9GRlBmTmxlelVvTy1wRERlX1FCQVNYQ3A0M0hsYWZRaW95Zm11ZHB0VHQybmtaSlBJZGFHR3BmaHY3azJ1VWRLODd4UHpjbEJBM3ltVFdyYlo3RkNjcEtHU1dqSTdmbzlvQm55d01jcUN5ZHBMRy1fQmNvb2thR1ZfZGxRY3owV2RWc3AyWTFnZzF6MEgyaW5jSnc?oc=5",
+     "source": "Seeking Alpha"
+    },
+    {
+     "n": 20,
+     "title": "White House downplays security risk of Jensen Huang's affair as the Nvidia CEO heads to Capitol Hill",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNa1FHdWl2WEhNdHRYNnotMzZyU1MweUJnSDVEenUtZGRZVkhLYjZ6MFByX0tMVTNpRll6SDUyR0ZlbFhCVkdFakhDMlJ5VXdXX2xOTzJZaGZJVlJrQTlhaVA1SUVVS1czdFlYSHV0UXZwc2tQRzBHNUFsUE92QTFqSERIcWp6MDAxS0I4eElKdUVEcGVUSzY3LUdtMnFHa2VtQlp5dmJyTjFqSHhNZFhObEd6NklQZGQtWEx3cXpSSnZteVNqR0N6Q1U1UDctS3A4bTZfTm43RTgwUjhpbWk0bHZWZndpQQ?oc=5",
+     "source": "ClickOnDetroit | WDIV Local 4"
+    },
+    {
+     "n": 25,
+     "title": "川普經濟顧問：若先進AI晶片真流入中國 將加強出口管制",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92OTQwNFJRVnZwUkpYRUJOQ1F6LTJMVWRUUG5lTjVZbWVFYUIxMWRKX0N3WC02dDJuaW16ZlhYVThraUJlWEJId1d5dHlfWlZvcm82Q29SdUllSkItVXhTa3VfMlE3TW_SAWdBVV95cUxPdjk0MDRSUVZ2cFJKWEVCTkNRei0yTFVkVFBuZU41WW1lRWFCMTFkSl9Dd1gtNnQybmltemZYWFU4a2lCZVhCSHdXeXR5X1pWb3JvNkNvUnVJZUpCLVV4U2t1XzJRN01v?oc=5",
+     "source": "世界新聞網"
+    }
+   ]
+  },
+  {
+   "title": "殖利率與升息疑慮",
+   "detail": "美債10年期殖利率4.94%，WSJ指黃仁勳回任後殖利率上升。市場也討論升息賭注與高通膨，12/4非農與12/10 FOMC是關鍵。",
+   "impact": "利空",
+   "sources": [
+    {
+     "n": 5,
+     "title": "【2026-11-30】《商傳媒｜美財經一週大事》美股強彈難掩高通膨與AI過度集中硬傷",
+     "url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxQNW14NkJLRjRNcnd5QnJ3M2pkNTBoUTdZN3VVa0R1bDd1UE1qWmM5ZDFtYmcyQi1ONmpJYk5ydGFDdVZHUkRycnRzVWl4SUdoWnFHbF9oRGxkUmVuV1VyaVBhUDJDQklCRnZNM2t2azY3TlRHX05MUHptT29KSGNtWmEzWXVsTVJmaV9WSU5rVFlNM0UyUV92Z3Iwd21keVlhOVNKZVE2Uk1yUGljMGJrb1JUdHVZWk1IalJXbG9hNzVzR0RlNGotZjJjamhXYjQtX1g0NWdOVEU2SWdrbDJkVHBBRk9ZS2R5Sy1rcnEtWlVVdFg4Mm5RTVJERTJZTExtUFpLUXliN3RyTjlPMFMtNjFDV1ZXaVFUNkZycmItaGlPRlJPZUhKeGRZNG1MUHdZN3RlT2s0dGgxOXdjZ0dhSGNWdjdnV1ZSU0R6dDZmZmZ2enk0MVdMMUhHUjY5YU5EODBPd0o2TEFwYl93M1E5TDNYWXE5Wm9PbW1wcG16bXNDOWlmQ0lZWDEtckhkbW1Ucjl3UEtJY2R5THRTdmRoU1ZuVjhmNnNwUTJQcHVQMVFCcVU1YjFISnV0aW53dV9EVXVpLTlFU2Y4MjlKMmVXeUpWT0l2ZHl3YnFR?oc=5",
+     "source": "商傳媒"
+    },
+    {
+     "n": 16,
+     "title": "Treasury Yields Rise After Huang Returns as Nvidia CEO; European Bond Yields Slip",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ01XVnNSdmRPYmYxOWNxejJQZ3Zsa3Ywa21rWWNDSi0ydnk5N0RjZ1BNQS1BRnNuSlZDcXpkUkZ4QkQ0V25rLUQ1MjRMa2hsRWlOQy1HOVRadlBZcG5TT3NIZ0duRDJvb0JGVHc4ZFE4dlVQSDBQcDhuMTFsdkRuRGQ4djl3bDE4c3lpMjEzU0dZWHo1dlNRTWo5LThIMHZtVk9iVjhoWGR1azJKUEE?oc=5",
+     "source": "WSJ"
+    },
+    {
+     "n": 24,
+     "title": "Rate Hike Bets, Nvidia Testimony and Other Key Things to Watch this Week",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcUJpcDBnLWUwTzZ6TzlicW11a3psMEFOVXVLZTVnVW1DZERaNXJUWFFUeHFrbUxwZzhwQjhhOV9Yei0wYVM2bVNDQWpNUHJmM2dSTUU4T2t2UFdJNTZWUnRTN1MySVp6a1VidEVxYmVfMUZvSkMwb3NNMmR2VF9CdXllclM0TVNQcDNKTWlvckRkZmlFekR0QkdLekxQMXVzZ1JVZkdFY01JVmRhY1UwN0pMYnBNUQ?oc=5",
+     "source": "Barchart.com"
+    }
+   ]
+  },
+  {
+   "title": "DRAM價格見頂疑慮",
+   "detail": "格羅方德預警2027年DRAM價格可能下調，另有外商對美光目標價砍半。韓股也有三星、SK海力士獲利了結的報導。",
+   "impact": "利空",
+   "sources": [
+    {
+     "n": 7,
+     "title": "South Korea stocks tumble as Samsung and SK Hynix unwind AI-driven gains",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tR0VhSVB1RkFxUXRDM1UzbWRrWlp6Z3ZUVDBsNnd1NDV4N2pxQVVlT1BaT0pjeGJEb1JDQ29yR2lfeGtvSjZUY3FvU210NFc4M0x4WE11VjJFLWZMYWVmSTF1dEpveFVRdE4zWkJiT0NzaXhLb0ZoY1BmYkYzd2M?oc=5",
+     "source": "Traders Union"
+    },
+    {
+     "n": 8,
+     "title": "格羅方德預警2027年DRAM價格下調且「死亡交叉」臨近，美光科技股價面臨風險",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBPODI4eE16UFAzTEZ2OXNpcmY1X2hINk5ZbVAtenVaQXlhZno0Tk5YU3BVTk8yVWp0UWtoV1dIRFF2clZjWUVSaA?oc=5",
+     "source": "鉅亨號"
+    },
+    {
+     "n": 36,
+     "title": "外商撤資雪上加霜！ 美光「供過於求」目標價再腰斬 | 財經 | CTWANT",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aY3o4aDhVb0dPMjlzVWNUbWVfeHZYUkE0WVBpMGg5eU1reER5Y1hNMUJJMVg0Nks4U2VxNlNDbEhTWUFKYXFyZ1JGMVhrMjVobUgxWdIBVEFVX3lxTE9aY3o4aDhVb0dPMjlzVWNUbWVfeHZYUkE0WVBpMGg5eU1reER5Y1hNMUJJMVg0Nks4U2VxNlNDbEhTWUFKYXFyZ1JGMVhrMjVobUgxWQ?oc=5",
+     "source": "CTWANT"
+    }
+   ]
+  },
+  {
+   "title": "三星HBM與長約",
+   "detail": "三星再與10家客戶談記憶體長約，明年HBM傳全數售罄，並推客製化HBM方案，顯示需求能見度高。",
+   "impact": "利多",
+   "sources": [
+    {
+     "n": 11,
+     "title": "客製化HBM需求擴大 三星以全數位PHY結合一站式產能應戰",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSHh1TkNWRVpONEVKcGNhNkh6ZDRLQURITE1LNXZPNjdRQkcwT08xLWU3czNsOEFQbDZwWmdoaDItM1NlVGVfZndCbUFXLTlDSnNBVU5fLS10YlhPSDFlek5JZ3hheGUwclgydl9NN19yVE9YTFVpLUpBRkp4SkZocklEcUlnTGxVZzhESHZn?oc=5",
+     "source": "DIGITIMES"
+    },
+    {
+     "n": 12,
+     "title": "【Amy & Dr. Chip】三星再與10家客戶談記憶體長約 HBM明年全賣光",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ2VXM2dOc3g0enRlcllHMVBIbENoNmFHYzVKek5OUi0yT0xPX19PWFhiSUxuNnlwZlYxVDFTM3lWNUtXaEN5TElYZUdldWhYMVl0N2ZNeXVORUhNTkJ4aTExWFpSV3pveHpfWWU1ODBPQURyM21Qc3YtclZpbmhKOE1zLVNNSFMydmdGR3Fn?oc=5",
+     "source": "DIGITIMES"
     }
    ]
   }
@@ -156,83 +138,81 @@
  "holdings": [
   {
    "symbol": "NOK",
-   "note": "AI訂單簿增至53億歐元，但Orange對輝達架構無線電有疑慮；盤前+3.29%。",
+   "note": "收盤漲3.84%，有報導稱AI需求強勁並上調展望，盤後小跌0.79%。",
    "sources": [
     {
-     "n": 3,
-     "title": "Nokia's AI Order Book Swells to EUR 5.3 Billion as Orange Balks at Nvidia-Based Radio",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMVV2RGQ1cFZlOF9qOUN5c1FIWk1URWFvU3dFV3V5cDdCc01KckFuV3NTV20zcWVCRVp5bkItcFA2MUJDZnZ0Wjk2U3o1cXU5VHJkMjZHMk1laVo2NXNtanNvazFMQS14bk5pakctc1dvcXF3WWlBVjhDVmlEQ2JHcVZWZmhBc05MOGNqR3F1djN3QURRcm9lcWZia2NvSGlud3A4dEFRMkk1bHoxMEo5UU5iNjdnNzk2N01uVjdBREtIUDZldnVDRDBUSzlUWkZVbW12WTdyU0xjSHdlRHpoTnd1cTlXdXdCbVc2UTN3?oc=5",
-     "source": "ad-hoc-news.de"
+     "n": 2,
+     "title": "Nokia shares rise to $10.63 on strong AI demand and raised outlook",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRHZDbTVXSEFpOVQ1QlFpbWhXRG1OUnVUeFVMMG9lSkgxUFNZclBvUUhSSE5vdm85R3V0SFNvN2c4cHQ1Q1dQTFhZcHJWRlVyQkVoX3BzS3lGNWdZenlEOUx4c2VSNll4b0d1dGJ2WmI0OFliWE81UWRNSU1oYTBFaHBiRnVjNGtDSU1xcVBPSlpqSG9uUUtVcHFDU2NvLTh4TjAxZmdjTVJfeTEyWDl1R19VNA?oc=5",
+     "source": "scanx.trade"
     }
    ]
   },
   {
    "symbol": "DRAM",
-   "note": "收盤-3.03%、盤前+7.41%，受夜盤反彈帶動，但合約價預期下修與韓國關稅、華為HBM消息仍是變數。",
+   "note": "收盤大漲7.87%，受惠記憶體短缺與高毛利題材，但DRAM價格見頂與2027年降價疑慮是風險。",
    "sources": [
     {
-     "n": 1,
-     "title": "研調：需求能見度低、供應鏈轉趨保守 2028年DRAM合約價走跌風險升溫",
-     "url": "https://news.cnyes.com/news/id/6673880",
-     "source": "鉅亨網"
+     "n": 17,
+     "title": "Micron and SK Hynix post roughly 80% margins as AI memory shortage deepens",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE03MkZHTktlU3g3TUxua1NYdXJqQ2tEZFJHQ2psSURPdWZxb1pTd25hdUQ5VS1fSTdOSDdGWFhOcFpWTDVYWVJYc1UxcS1PTEpJQl8xTjBXcHk5ME9CUmcwaVlhWmR0bHppUVRrUHFBcElrdF9rNUIyNC1za3A?oc=5",
+     "source": "Crypto Briefing"
     },
     {
-     "n": 9,
-     "title": "美股夜盤AI鏈全線狂飆！三倍做多半導體ETF暴漲超17%，閃迪漲超10%，美光、邁威爾漲超7%",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdHNna2tQRnBqdEp2empzVkJUcEMxeUxJY0hZdWNmMTNkYWxRcVExaVBwZzRNLWNIZnZFcDNvZ2RqRmJXaDlZSUh3dmxsV19OR1AySjA3N1VzRnZGeFp1aXZCM3JuTE80ZGsxV2hJUXJpaVJlVm5DcXdfSUs3bk1YeHN6M2dGMnp1ZkE?oc=5",
-     "source": "AAstocks"
+     "n": 26,
+     "title": "DRAM 缺貨恐延續至 2028 年！美光日本社長：2027 年供需將比今年更加吃緊",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1iNjhDN2trQjJ6UXBmWThxMjUxdUROZXp1YU9rNFFwa2xmVUVxaUFLclpMeGNmUlh3Z1U3OTVNWEJDN1REM1Vfb0R4dkRkQ0JjRDdCR1daVQ?oc=5",
+     "source": "鏈新聞 ABMedia"
     },
     {
-     "n": 11,
-     "title": "U.S. Flags Gwangju Semiconductor Cluster; South Korean Tariffs Could Reach 25%",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jc3VVY3NNRWstT1FJYl9Lc2c0azlnN1JJM1I0X2R6SUlnd0lPYnlvd1ZVTDdxTzM0SUZkVW8zRTFiNmFEcnBOV1k0ZWFYOHhZNjVuNEtWaHhMUWprd2FTWGxQR1gwS1ZmRFd2R3BpN2ZyRXgxbkE?oc=5",
-     "source": "BigGo Finance"
-    },
-    {
-     "n": 15,
-     "title": "Micron Stocks Fall 4.53% as TrendForce Cuts 2027 Memory Forecasts",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVmstZl8tUGhsdjVuRFlQaUw4LWdZQkVJX19iZlhQZlZmX3FDZERCSDU4QURTdmpkd3NMNk9jTnlLMnUzdDBjcHJzanoxd1huaHNoSExWTGpwd1htSWxkVXU1Y2lvNERYSTFQYk41c0RzOEI2dUp5RURUdHExckRBazB5TnlZY1F4dUVmM1NkQi1PSUZJRC1MQkNOTjBTcTJjSkFOWldKOU8zUlRlcTRwVlRuOUJQSy1EeUxFS0sxRkxYQQ?oc=5",
-     "source": "TradingView"
+     "n": 8,
+     "title": "格羅方德預警2027年DRAM價格下調且「死亡交叉」臨近，美光科技股價面臨風險",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBPODI4eE16UFAzTEZ2OXNpcmY1X2hINk5ZbVAtenVaQXlhZno0Tk5YU3BVTk8yVWp0UWtoV1dIRFF2clZjWUVSaA?oc=5",
+     "source": "鉅亨號"
     }
    ]
   },
   {
    "symbol": "QNT",
-   "note": "收盤+7.12%；11/30為IPO閉鎖期推估到期日，另有量子電腦微縮相關研究新聞。",
-   "sources": [
-    {
-     "n": 40,
-     "title": "哈佛開發微型紫外光晶片，輸出功率提升 120 倍、助量子電腦微縮",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1JaXYwNFBPMnhEZGUzTFJBVksxbHQzOFNqbG1SNHNsWHNHby1mV0piZXM5VmJ0a1ZLQl8waUZCNkd0eFRRRklHcDMxQ09nZXAzWGhqWWxadVRHc2lpQ0RXXzJaVQ?oc=5",
-     "source": "TechNews 科技新報"
-    }
-   ]
+   "note": "提供的新聞中無直接消息；日程列有IPO閉鎖期到期（推估）11/30，可能影響籌碼。",
+   "sources": []
   },
   {
    "symbol": "SITM",
-   "note": "本次新聞無直接相關消息，盤前+5.77%應是隨AI半導體族群反彈。",
-   "sources": []
+   "note": "收盤漲7.04%；有報導提到估值偏高警示，需留意波動。",
+   "sources": [
+    {
+     "n": 31,
+     "title": "SiTime stock fell 48% after InvestingPro flagged it as overvalued By Investing.com",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOXV0ajljMjBRODYzX0VSdG9FZ1p2UERULWoxa0Z0VU5XVjllLUtyZ0o2ZVdqU3pHTzc0NWhsODhsem8wVlFoelFQRG96WXRZMm9Xc08ySzhsYWxLaDkweFhPMWxQUERQal9EdklVQzNtS09hWGdRc0VnanFvejJoQmNMTHBVem1NSlhmRW5RMV9ad1ctbXM4N1play1QUDA0OTNjRkJ6YmRKNnJyVnIxV0dVOE5kU01TRTU1Ynd5TnZYS1k?oc=5",
+     "source": "Investing.com"
+    }
+   ]
   }
  ],
  "watch_next": [
   {
-   "when": "11/27 22:30起",
-   "what": "美股盤前與開盤，觀察夜盤反彈能否延續"
+   "when": "11/30 09:05",
+   "what": "日本央行總裁植田和男談話"
   },
   {
    "when": "11/30（週一）",
-   "what": "TrendForce DRAM/NAND合約價；QNT IPO閉鎖期推估到期"
+   "what": "TrendForce DRAM／NAND合約價；QNT IPO閉鎖期到期（推估）"
   },
   {
-   "when": "12/1（週二）",
+   "when": "12/01",
    "what": "韓國11月出口數據（含半導體）"
+  },
+  {
+   "when": "12/01 23:00",
+   "what": "ISM製造業PMI（預期55.2）與JOLTS職缺（預期7.49M）"
   }
  ],
- "generated_at": "2026-11-27T09:10:03Z",
+ "generated_at": "2026-11-29T21:18:57Z",
  "model": "claude-sonnet-5-5",
  "news_count": 40,
  "usage": {
-  "input_tokens": 15748,
-  "output_tokens": 2589
+  "input_tokens": 5854,
+  "output_tokens": 1210
  }
 }
