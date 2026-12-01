@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T13:53:06Z",
+ "generated_at": "2026-12-01T03:46:39Z",
  "upcoming": [
   {
    "symbol": "AVGO",
@@ -36,10 +36,10 @@
    "date": "2026-12-17",
    "datetime": "2026-12-17T21:00:00Z",
    "session": "盤後",
-   "eps_est": 38.24639,
+   "eps_est": 38.25305,
    "eps_low": 35.85,
    "eps_high": 40.2,
-   "rev_est": 61756168190.0,
+   "rev_est": 61757870260.0,
    "rev_currency": "USD",
    "is_holding": false
   },
@@ -137,7 +137,7 @@
    "eps_est": 4.85492,
    "eps_low": 4.82,
    "eps_high": 4.97073,
-   "rev_est": 96702371680.0,
+   "rev_est": 96700125050.0,
    "rev_currency": "USD",
    "is_holding": false
   },
@@ -151,7 +151,7 @@
    "eps_est": 8.68396,
    "eps_low": 8.21087,
    "eps_high": 8.961,
-   "rev_est": 130774074240000.0,
+   "rev_est": 130747788530000.0,
    "rev_currency": "KRW",
    "is_holding": false
   },
@@ -218,10 +218,10 @@
    "date": "2027-02-03",
    "datetime": "2027-02-03T21:00:00Z",
    "session": "盤後",
-   "eps_est": 3.25666,
+   "eps_est": 3.25312,
    "eps_low": 2.89611,
    "eps_high": 3.72,
-   "rev_est": 142328462120.0,
+   "rev_est": 142292541110.0,
    "rev_currency": "USD",
    "is_holding": false
   },
@@ -240,20 +240,6 @@
    "is_holding": false
   },
   {
-   "symbol": "SITM",
-   "name_zh": "SiTime",
-   "group": "holding",
-   "date": "2027-02-03",
-   "datetime": "2027-02-03T21:00:00Z",
-   "session": "盤後",
-   "eps_est": 4.7725,
-   "eps_low": 4.75,
-   "eps_high": 4.85406,
-   "rev_est": 336579800.0,
-   "rev_currency": "USD",
-   "is_holding": true
-  },
-  {
    "symbol": "AMZN",
    "name_zh": "亞馬遜",
    "group": "capex",
@@ -264,6 +250,20 @@
    "eps_low": 2.36,
    "eps_high": 2.8,
    "rev_est": 244980536200.0,
+   "rev_currency": "USD",
+   "is_holding": false
+  },
+  {
+   "symbol": "SNDK",
+   "name_zh": "SanDisk",
+   "group": "memory",
+   "date": "2027-02-10",
+   "datetime": "2027-02-10T21:00:00Z",
+   "session": "盤後",
+   "eps_est": 7.14168,
+   "eps_low": 7.0,
+   "eps_high": 7.51,
+   "rev_est": 12489783110.0,
    "rev_currency": "USD",
    "is_holding": false
   },
@@ -341,18 +341,6 @@
    "eps_est": -0.77,
    "eps_actual": 1.35,
    "surprise_pct": 274.42,
-   "suspect": false
-  },
-  {
-   "symbol": "SITM",
-   "name_zh": "SiTime",
-   "group": "holding",
-   "is_holding": true,
-   "datetime": "2026-11-04T21:00:00Z",
-   "date": "2026-11-04",
-   "eps_est": 3.56,
-   "eps_actual": 4.01,
-   "surprise_pct": 12.65,
    "suspect": false
   },
   {
@@ -442,40 +430,6 @@
     "eps_est": -0.26,
     "eps_actual": -0.28,
     "surprise_pct": -8.21,
-    "suspect": false
-   }
-  ],
-  "SITM": [
-   {
-    "datetime": "2026-11-04T21:00:00Z",
-    "date": "2026-11-04",
-    "eps_est": 3.56,
-    "eps_actual": 4.01,
-    "surprise_pct": 12.65,
-    "suspect": false
-   },
-   {
-    "datetime": "2026-08-05T20:00:00Z",
-    "date": "2026-08-05",
-    "eps_est": 1.95,
-    "eps_actual": 2.34,
-    "surprise_pct": 19.74,
-    "suspect": false
-   },
-   {
-    "datetime": "2026-05-06T20:00:00Z",
-    "date": "2026-05-06",
-    "eps_est": 1.16,
-    "eps_actual": 1.44,
-    "surprise_pct": 24.44,
-    "suspect": false
-   },
-   {
-    "datetime": "2026-02-04T21:00:00Z",
-    "date": "2026-02-04",
-    "eps_est": 1.21,
-    "eps_actual": 1.53,
-    "surprise_pct": 26.6,
     "suspect": false
    }
   ]
