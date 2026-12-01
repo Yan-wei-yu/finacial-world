@@ -7,7 +7,7 @@
 
 | 區塊 | 內容 |
 | --- | --- |
-| 我的持股 | 總市值（美元／約當台幣）、今日損益、盤前／盤後估算、持股比重；可在「設定」輸入成本價看未實現損益 |
+| 我的持股 | 在「設定」輸入股數後顯示總市值（美元／約當台幣）、今日損益、盤前／盤後估算、持股比重；再輸入成本價可看未實現損益 |
 | 持股明細 | 每檔價格、漲跌、盤前盤後價、市值、近 3 個月走勢；點開看觀察重點、52 週區間、歷次 EPS |
 | AI 盤勢摘要 | Claude 依最新新聞整理影響那指／費半的重點、對持股的影響、接下來要注意的事件（可用 Claude Pro／Max 訂閱，不必另買 API key） |
 | 新聞 | Google News（中英文）、CNBC、MarketWatch、Yahoo Finance、鉅亨網，自動分成我的持股／半導體 AI／總經 Fed／世界大事／美股大盤，可依持股、語言篩選，標示「上次造訪後新增」 |
@@ -30,9 +30,10 @@ GitHub 的排程常會延遲，忙碌時可能晚好幾個小時甚至被略過�
 
 ## 常見調整
 
-**修改持股**：在 GitHub 網頁打開 [`config/portfolio.json`](config/portfolio.json)，按鉛筆圖示修改 `shares`（股數），Commit 後約 2 分鐘網站就會更新。新增股票就複製一段 `holdings` 裡的設定，改 `symbol`、`name_zh`、`tv_symbol` 等欄位。
+**股數與成本價**：在網頁右上角「設定」輸入，只存在這台裝置的瀏覽器，不會上傳到 GitHub；換手機或電腦要另外輸入，清除瀏覽器資料後也要重新輸入。
+（`portfolio.json` 的 `shares`、`cost` 仍可填，但 repo 與網站是公開的，任何人都看得到，建議留空。）
 
-**成本價**：在網頁右上角「設定」輸入，只存在你自己的瀏覽器，不會上傳。也可以寫進 `portfolio.json` 的 `cost`（repo 是公開的，任何人都看得到）。
+**新增或移除股票**：在 GitHub 網頁打開 [`config/portfolio.json`](config/portfolio.json)，按鉛筆圖示編輯，Commit 後約 2 分鐘網站就會更新。新增股票就複製一段 `holdings` 裡的設定，改 `symbol`、`name_zh`、`tv_symbol` 等欄位。
 
 **新聞來源與關鍵字**：[`config/news.json`](config/news.json)；**財報追蹤名單、TradingView 代號**：[`config/watchlist.json`](config/watchlist.json)；**FOMC 與固定指標日期**：[`config/events.json`](config/events.json)。
 

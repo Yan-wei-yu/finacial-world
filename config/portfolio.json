@@ -2,7 +2,6 @@
   "holdings": [
     {
       "symbol": "NOK",
-      "shares": 902.0258,
       "cost": null,
       "name": "Nokia",
       "name_zh": "諾基亞",
@@ -20,7 +19,6 @@
     },
     {
       "symbol": "DRAM",
-      "shares": 80,
       "cost": null,
       "name": "Roundhill Memory ETF",
       "name_zh": "Roundhill 記憶體 ETF",
@@ -38,7 +36,6 @@
     },
     {
       "symbol": "QNT",
-      "shares": 40,
       "cost": null,
       "name": "Quantinuum",
       "name_zh": "Quantinuum 量子運算",

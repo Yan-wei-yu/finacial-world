@@ -55,7 +55,8 @@ def test_build_prompt_contains_numbered_news_and_context(ctx, now):
     assert "[1] " in prompt and "Headline 0" in prompt
     assert "Headline 2" not in prompt  # outside the time window
     assert "台灣時間" in prompt
-    assert "NOK" in prompt and "902.0258" in prompt
+    assert "NOK" in prompt and "收盤 9.40" in prompt
+    assert "股，" not in prompt and "None" not in prompt  # share counts never reach the model or the brief
     assert "費城半導體" in prompt
     assert "核心 PPI 月增率" in prompt
     assert "諾基亞" in prompt

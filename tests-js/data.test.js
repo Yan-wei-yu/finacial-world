@@ -31,8 +31,8 @@ test('normalizeNews tolerates a missing document', () => {
 });
 
 test('normalizeQuotes guarantees holdings and quotes containers', () => {
-  const doc = normalizeQuotes({ holdings: [{ symbol: 'NOK', shares: 820 }, { symbol: 7 }], quotes: null });
-  assert.deepEqual(doc.holdings.map((h) => h.symbol), ['NOK']);
+  const doc = normalizeQuotes({ holdings: [{ symbol: 'NOK', shares: 820 }, { symbol: 'QNT' }, { symbol: 7 }], quotes: null });
+  assert.deepEqual(doc.holdings.map((h) => [h.symbol, h.shares]), [['NOK', 820], ['QNT', null]]);
   assert.deepEqual(doc.quotes, {});
   assert.deepEqual(doc.market, []);
   assert.deepEqual(normalizeQuotes(undefined).holdings, []);

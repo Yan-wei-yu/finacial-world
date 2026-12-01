@@ -27,7 +27,7 @@ class ConfigError(ValueError):
 @dataclass(frozen=True)
 class Holding:
     symbol: str
-    shares: float
+    shares: float | None  # usually None: share counts are entered in the browser, not published
     name: str
     name_zh: str
     kind: str
@@ -107,7 +107,9 @@ def _str_list(value: Any, where: str) -> tuple[str, ...]:
     return tuple(v.strip() for v in value)
 
 
-def _shares(value: Any, where: str) -> float:
+def _shares(value: Any, where: str) -> float | None:
+    if value is None:
+        return None
     shares = num(value)
     if shares is None or shares < 0:
         raise ConfigError(f"{where}: shares must be a number >= 0")

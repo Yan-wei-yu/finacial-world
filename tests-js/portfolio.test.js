@@ -31,6 +31,38 @@ test('a local cost basis overrides the config value', () => {
   assert.equal(nok.cost, 8);
 });
 
+test('share counts from this browser override the published ones', () => {
+  const [nok, skhy] = buildPositions(holdings, quotes, {}, { NOK: 100.5 });
+  assert.equal(nok.shares, 100.5);
+  near(nok.value, 944.7);
+  assert.equal(skhy.shares, 3);
+});
+
+test('a holding without a share count is shown but left out of totals', () => {
+  const unpublished = holdings.map(({ shares, ...rest }) => rest);
+  const positions = buildPositions(unpublished, quotes, { SKHY: 120 }, { SKHY: 3 });
+  const [nok, skhy] = positions;
+  assert.equal(nok.shares, null);
+  assert.equal(nok.value, null);
+  assert.equal(nok.dayChange, null);
+  assert.equal(nok.extValue, null);
+  assert.equal(nok.price, 9.4);
+  near(skhy.pnl, 82.65);
+
+  const summary = summarize(positions);
+  near(summary.total, 442.65);
+  assert.equal(summary.sharesCount, 1);
+  assert.equal(summary.pricedCount, 1);
+  assert.equal(summary.weights[0].weight, 0);
+});
+
+test('no share counts at all gives an empty, safe summary', () => {
+  const summary = summarize(buildPositions([{ symbol: 'NOK' }], quotes, {}, {}));
+  assert.equal(summary.sharesCount, 0);
+  assert.equal(summary.total, 0);
+  assert.equal(summary.dayChangePct, null);
+});
+
 test('positions do not mutate their inputs', () => {
   const frozen = Object.freeze(holdings.map((h) => Object.freeze({ ...h })));
   assert.doesNotThrow(() => buildPositions(frozen, quotes, {}));
