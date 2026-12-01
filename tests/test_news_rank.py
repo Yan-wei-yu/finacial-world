@@ -55,10 +55,10 @@ def test_jaccard_bounds():
 
 
 def test_classify_holding_alias_scores_highest(rules):
-    result = classify("SiTime shares jump on data center timing demand", "", [], [], rules)
+    result = classify("Nokia shares jump on data center networking demand", "", [], [], rules)
 
     assert "holdings" in result["categories"]
-    assert result["symbols"][0] == "SITM"
+    assert result["symbols"][0] == "NOK"
     assert result["score"] >= 6
 
 

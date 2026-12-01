@@ -2,7 +2,7 @@
   "holdings": [
     {
       "symbol": "NOK",
-      "shares": 850,
+      "shares": 902.0258,
       "cost": null,
       "name": "Nokia",
       "name_zh": "諾基亞",
@@ -52,24 +52,6 @@
         "政府與企業合約、營收規模（目前仍虧損）",
         "IPO 閉鎖期約 2026/11/30–12/01 到期，內部人可能賣股",
         "量子類股情緒：IONQ、RGTI、QBTS；Honeywell 持股動向"
-      ]
-    },
-    {
-      "symbol": "SITM",
-      "shares": 1,
-      "cost": null,
-      "name": "SiTime",
-      "name_zh": "SiTime 時脈晶片",
-      "kind": "Stock",
-      "exchange": "NASDAQ",
-      "tv_symbol": "NASDAQ:SITM",
-      "aliases": ["SiTime"],
-      "topics": ["MEMS timing", "MEMS oscillator", "MEMS oscillators", "timing chip", "timing chips", "時脈晶片", "MEMS 時脈"],
-      "drivers": [
-        "AI 資料中心需求：光通訊模組、交換器、伺服器用的高精度時脈元件（通訊、企業與資料中心部門）",
-        "MEMS 時脈取代傳統石英元件的滲透率，對手包含石英元件廠與 TI、Microchip",
-        "季報營收、毛利率與下季財測；另兩個部門為手機／物聯網／消費性、工業／車用／航太",
-        "高本益比成長股，股價對 AI 類股情緒與利率變化敏感"
       ]
     }
   ]
