@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T03:54:13Z",
+ "generated_at": "2026-12-01T04:16:41Z",
  "holdings": [
   {
    "symbol": "NOK",
@@ -1786,14 +1786,14 @@
   "NQ=F": {
    "symbol": "NQ=F",
    "name": "Nasdaq 100 Dec 26",
-   "price": 27188.0,
+   "price": 27181.5,
    "prev_close": 27100.5,
-   "change": 87.5,
-   "change_pct": 0.32,
+   "change": 81.0,
+   "change_pct": 0.3,
    "currency": "USD",
    "market_state": "REGULAR",
    "ext": null,
-   "as_of": "2026-12-01T03:44:14Z",
+   "as_of": "2026-12-01T04:06:40Z",
    "high_52w": 31616.5,
    "low_52w": 22961.5,
    "history": [
@@ -2051,7 +2051,7 @@
     },
     {
      "d": "2026-11-30",
-     "c": 27189.0
+     "c": 27181.5
     }
    ],
    "source": "info",
@@ -2623,7 +2623,7 @@
    "currency": "USD",
    "market_state": "REGULAR",
    "ext": null,
-   "as_of": "2026-12-01T03:44:13Z",
+   "as_of": "2026-12-01T04:06:37Z",
    "high_52w": 104.59,
    "low_52w": 95.55,
    "history": [
@@ -2881,7 +2881,7 @@
     },
     {
      "d": "2026-11-30",
-     "c": 104.353
+     "c": 104.352
     }
    ],
    "source": "info",
@@ -2890,14 +2890,14 @@
   "TWD=X": {
    "symbol": "TWD=X",
    "name": "USD/TWD",
-   "price": 32.861,
+   "price": 32.852,
    "prev_close": 32.874,
-   "change": -0.013,
-   "change_pct": -0.04,
+   "change": -0.022,
+   "change_pct": -0.07,
    "currency": "TWD",
    "market_state": "REGULAR",
    "ext": null,
-   "as_of": "2026-12-01T03:54:14Z",
+   "as_of": "2026-12-01T04:16:37Z",
    "high_52w": 33.299,
    "low_52w": 31.077,
    "history": [
@@ -3163,7 +3163,7 @@
     },
     {
      "d": "2026-12-01",
-     "c": 32.863
+     "c": 32.852
     }
    ],
    "source": "info",
@@ -3446,14 +3446,14 @@
   "2330.TW": {
    "symbol": "2330.TW",
    "name": "TAIWAN SEMICONDUCTOR MANUFACTUR",
-   "price": 2300.0,
+   "price": 2305.0,
    "prev_close": 2280.0,
-   "change": 20.0,
-   "change_pct": 0.88,
+   "change": 25.0,
+   "change_pct": 1.1,
    "currency": "TWD",
    "market_state": "REGULAR",
    "ext": null,
-   "as_of": "2026-12-01T03:34:12Z",
+   "as_of": "2026-12-01T03:56:41Z",
    "high_52w": 2590.0,
    "low_52w": 1410.0,
    "history": [
@@ -3703,7 +3703,7 @@
     },
     {
      "d": "2026-12-01",
-     "c": 2300.0
+     "c": 2305.0
     }
    ],
    "source": "info",
@@ -3712,14 +3712,14 @@
   "000660.KS": {
    "symbol": "000660.KS",
    "name": "SK hynix",
-   "price": 1303000.0,
+   "price": 1300000.0,
    "prev_close": 1237000.0,
-   "change": 66000.0,
-   "change_pct": 5.34,
+   "change": 63000.0,
+   "change_pct": 5.09,
    "currency": "KRW",
    "market_state": "REGULAR",
    "ext": null,
-   "as_of": "2026-12-01T03:34:14Z",
+   "as_of": "2026-12-01T03:56:43Z",
    "high_52w": 2987000.0,
    "low_52w": 525000.0,
    "history": [
@@ -3969,7 +3969,7 @@
     },
     {
      "d": "2026-12-01",
-     "c": 1303000.0
+     "c": 1300000.0
     }
    ],
    "source": "info",
@@ -3978,14 +3978,14 @@
   "KRW=X": {
    "symbol": "KRW=X",
    "name": "USD/KRW",
-   "price": 1323.88,
+   "price": 1323.68,
    "prev_close": 1325.41,
-   "change": -1.53,
-   "change_pct": -0.12,
+   "change": -1.73,
+   "change_pct": -0.13,
    "currency": "KRW",
    "market_state": "REGULAR",
    "ext": null,
-   "as_of": "2026-12-01T03:54:08Z",
+   "as_of": "2026-12-01T04:16:36Z",
    "high_52w": 1587.7,
    "low_52w": 1319.52,
    "history": [
@@ -4251,7 +4251,7 @@
     },
     {
      "d": "2026-12-01",
-     "c": 1323.88
+     "c": 1323.6801
     }
    ],
    "source": "info",
@@ -5359,10 +5359,10 @@
    "id": "adr-SKHY",
    "label": "SK 海力士 ADR 溢價",
    "note": "SKHY 相對首爾股價（1 ADR = 0.1 股）",
-   "value": 29.5,
+   "value": 29.78,
    "unit": "%",
    "adr_price": 127.46,
-   "implied_price": 98.42,
+   "implied_price": 98.21,
    "history": [
     {
      "d": "2026-10-19",
@@ -5490,10 +5490,10 @@
    "id": "adr-TSM",
    "label": "台積電 ADR 溢價",
    "note": "TSM 相對台股（1 ADR = 5 股）",
-   "value": 4.4,
+   "value": 4.15,
    "unit": "%",
    "adr_price": 365.37,
-   "implied_price": 349.96,
+   "implied_price": 350.82,
    "history": [
     {
      "d": "2026-10-16",
@@ -5619,7 +5619,7 @@
   }
  ],
  "fx": {
-  "USDTWD": 32.861
+  "USDTWD": 32.852
  },
  "errors": []
 }
