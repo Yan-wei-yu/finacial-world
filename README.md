@@ -3,9 +3,7 @@
 個人美股儀表板：隨時看持股（NOK、DRAM、QNT、SITM）、影響那斯達克與費城半導體的新聞、法說會（財報）與總經指標。
 網站放在 GitHub Pages，資料由 GitHub Actions 定時抓取，不需要自己的伺服器。
 
-**網址：<https://yan-wei-yu.github.io/finacial-world/>**
 
-![儀表板截圖](docs/screenshot.png)
 
 ## 功能
 
