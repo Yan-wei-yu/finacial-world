@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T03:49:09Z",
+ "generated_at": "2026-12-01T03:54:13Z",
  "holdings": [
   {
    "symbol": "NOK",
@@ -1786,14 +1786,14 @@
   "NQ=F": {
    "symbol": "NQ=F",
    "name": "Nasdaq 100 Dec 26",
-   "price": 27165.75,
+   "price": 27188.0,
    "prev_close": 27100.5,
-   "change": 65.25,
-   "change_pct": 0.24,
+   "change": 87.5,
+   "change_pct": 0.32,
    "currency": "USD",
    "market_state": "REGULAR",
    "ext": null,
-   "as_of": "2026-12-01T03:39:09Z",
+   "as_of": "2026-12-01T03:44:14Z",
    "high_52w": 31616.5,
    "low_52w": 22961.5,
    "history": [
@@ -2051,7 +2051,7 @@
     },
     {
      "d": "2026-11-30",
-     "c": 27165.75
+     "c": 27189.0
     }
    ],
    "source": "info",
@@ -2616,14 +2616,14 @@
   "DX-Y.NYB": {
    "symbol": "DX-Y.NYB",
    "name": "ICE US Dollar Index - Index - C",
-   "price": 104.346,
+   "price": 104.352,
    "prev_close": 104.388,
-   "change": -0.042,
-   "change_pct": -0.04,
+   "change": -0.036,
+   "change_pct": -0.03,
    "currency": "USD",
    "market_state": "REGULAR",
    "ext": null,
-   "as_of": "2026-12-01T03:39:09Z",
+   "as_of": "2026-12-01T03:44:13Z",
    "high_52w": 104.59,
    "low_52w": 95.55,
    "history": [
@@ -2881,7 +2881,7 @@
     },
     {
      "d": "2026-11-30",
-     "c": 104.346
+     "c": 104.353
     }
    ],
    "source": "info",
@@ -2890,14 +2890,14 @@
   "TWD=X": {
    "symbol": "TWD=X",
    "name": "USD/TWD",
-   "price": 32.918,
+   "price": 32.861,
    "prev_close": 32.874,
-   "change": 0.044,
-   "change_pct": 0.13,
+   "change": -0.013,
+   "change_pct": -0.04,
    "currency": "TWD",
    "market_state": "REGULAR",
    "ext": null,
-   "as_of": "2026-12-01T03:49:04Z",
+   "as_of": "2026-12-01T03:54:14Z",
    "high_52w": 33.299,
    "low_52w": 31.077,
    "history": [
@@ -3163,7 +3163,7 @@
     },
     {
      "d": "2026-12-01",
-     "c": 32.918
+     "c": 32.863
     }
    ],
    "source": "info",
@@ -3446,14 +3446,14 @@
   "2330.TW": {
    "symbol": "2330.TW",
    "name": "TAIWAN SEMICONDUCTOR MANUFACTUR",
-   "price": 2310.0,
+   "price": 2300.0,
    "prev_close": 2280.0,
-   "change": 30.0,
-   "change_pct": 1.32,
+   "change": 20.0,
+   "change_pct": 0.88,
    "currency": "TWD",
    "market_state": "REGULAR",
    "ext": null,
-   "as_of": "2026-12-01T03:29:05Z",
+   "as_of": "2026-12-01T03:34:12Z",
    "high_52w": 2590.0,
    "low_52w": 1410.0,
    "history": [
@@ -3703,7 +3703,7 @@
     },
     {
      "d": "2026-12-01",
-     "c": 2310.0
+     "c": 2300.0
     }
    ],
    "source": "info",
@@ -3712,14 +3712,14 @@
   "000660.KS": {
    "symbol": "000660.KS",
    "name": "SK hynix",
-   "price": 1311000.0,
+   "price": 1303000.0,
    "prev_close": 1237000.0,
-   "change": 74000.0,
-   "change_pct": 5.98,
+   "change": 66000.0,
+   "change_pct": 5.34,
    "currency": "KRW",
    "market_state": "REGULAR",
    "ext": null,
-   "as_of": "2026-12-01T03:29:10Z",
+   "as_of": "2026-12-01T03:34:14Z",
    "high_52w": 2987000.0,
    "low_52w": 525000.0,
    "history": [
@@ -3969,7 +3969,7 @@
     },
     {
      "d": "2026-12-01",
-     "c": 1311000.0
+     "c": 1303000.0
     }
    ],
    "source": "info",
@@ -3978,14 +3978,14 @@
   "KRW=X": {
    "symbol": "KRW=X",
    "name": "USD/KRW",
-   "price": 1323.36,
+   "price": 1323.88,
    "prev_close": 1325.41,
-   "change": -2.05,
-   "change_pct": -0.15,
+   "change": -1.53,
+   "change_pct": -0.12,
    "currency": "KRW",
    "market_state": "REGULAR",
    "ext": null,
-   "as_of": "2026-12-01T03:49:09Z",
+   "as_of": "2026-12-01T03:54:08Z",
    "high_52w": 1587.7,
    "low_52w": 1319.52,
    "history": [
@@ -4251,7 +4251,7 @@
     },
     {
      "d": "2026-12-01",
-     "c": 1323.36
+     "c": 1323.88
     }
    ],
    "source": "info",
@@ -5359,10 +5359,10 @@
    "id": "adr-SKHY",
    "label": "SK 海力士 ADR 溢價",
    "note": "SKHY 相對首爾股價（1 ADR = 0.1 股）",
-   "value": 28.66,
+   "value": 29.5,
    "unit": "%",
    "adr_price": 127.46,
-   "implied_price": 99.07,
+   "implied_price": 98.42,
    "history": [
     {
      "d": "2026-10-19",
@@ -5490,10 +5490,10 @@
    "id": "adr-TSM",
    "label": "台積電 ADR 溢價",
    "note": "TSM 相對台股（1 ADR = 5 股）",
-   "value": 4.13,
+   "value": 4.4,
    "unit": "%",
    "adr_price": 365.37,
-   "implied_price": 350.87,
+   "implied_price": 349.96,
    "history": [
     {
      "d": "2026-10-16",
@@ -5619,7 +5619,7 @@
   }
  ],
  "fx": {
-  "USDTWD": 32.918
+  "USDTWD": 32.861
  },
  "errors": []
 }

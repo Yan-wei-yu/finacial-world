@@ -1,11 +1,11 @@
 {
- "headline": "記憶體股領軍反彈，費半大漲2.74%，AI泡沫與Fed疑慮仍在",
+ "headline": "記憶體股領軍反彈，費半大漲2.74%，AI泡沫與Fed疑慮未散",
  "mood": "偏多",
- "mood_reason": "記憶體股帶動費半反彈、VIX回落，但AI泡沫與Fed疑慮未散",
+ "mood_reason": "費半漲2.74%、VIX回落、期貨續漲，但黃仁勳聽證與Fed疑慮仍在",
  "key_points": [
   {
-   "title": "記憶體股連二日大漲領軍",
-   "detail": "費半漲近3%，美光漲6.5%、閃迪漲逾10%，SK海力士盤中也大漲。市場聚焦黃仁勳國會聽證。",
+   "title": "記憶體股連兩日領漲費半",
+   "detail": "費半收漲2.74%，美光漲6.5%、閃迪漲逾10%，SK海力士盤中大漲，記憶體族群帶動反彈；韓國晶片出口創高，KOSPI漲逾2%。",
    "impact": "利多",
    "sources": [
     {
@@ -15,10 +15,10 @@
      "source": "AAstocks"
     },
     {
-     "n": 20,
-     "title": "Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Nvidia's Huang hearings",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcGdKaDhXcENXUUVoT20yT05OZmhreVlkcTFqSFpzeFRpenI2WkFzaGIzYXZIVUw5SUptemFlOVU3ZVYxYm10eXpVbTE1ZW9Cb1hVMGh6M21tLUItVlliSnNKRThOdi16RE1tSE94RF9IWkhhc29uVjhEd0ROVnJUMEdPVElYa3hsYmxzYVhKSVpTSllQTmNlaHBUQmR5M3JsSjBFWVNjcTllcGJlQk9XSDhyLTV0eTlmZ2VSbF9XWEFCRVdwWnpNUEp3b3IxTVFzRXd6NVRhTTBNaWJWd2cwdHJEX0V2cU1GUnc?oc=5",
-     "source": "Yahoo Finance"
+     "n": 17,
+     "title": "《韓股》HBM賣爆 晶片出口狂增2.6倍創新高！KOSPI大漲逾2%",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVnR5TFU4cTRjNUxWMm9NT1Vxa20ybldLUktuTTJPUjU4R3ZZeEJqVGxjZ3E1RmRpREstZUdUUC1GSS1GVnRsNU1nSFAxT2pudjJxZl9DMjV4SVlPQTRJTUNGbnBhUW1jVU55bElObFMwLTdaMFYyNjV5RDVXZHBqSTNTb0xCaHFU?oc=5",
+     "source": "富聯網"
     },
     {
      "n": 22,
@@ -27,23 +27,29 @@
      "source": "BigGo Finance"
     },
     {
-     "n": 24,
-     "title": "市場聚焦黃仁勳聽證！美股四指仍開高「費半漲近3%」 記憶體股持續回溫、台積電ADR漲逾4%",
-     "url": "https://news.google.com/rss/articles/CBMi8wNBVV95cUxPeWkwQnFxa1Q1MmhVXzQyMnF5RmZOSndHUW9uWWpheVZySEJlVnUzSlJqbGFIT3Z6c3gwVXp0bDlEMFBkSnVSYzkxamswMS1oMjB2TDU4WTMtTmhuRkJBVmM0OFBtb29IWTVpXzVGRTA0MFRRWUNNUU1VTXUwV21NMlBwNWh6aEFXM0xNLUpsT0lmemVhVnNZaTRMczRzQ01lanhzSGYxWVNQaTJ4b2VpQS1GY05mZVBXT0s0cUtUY24zcnpxTXFIVDNzdng0OU9TRk1XQlFTenlnUGRodm1temVfaW01TGJaVG1PdWdsUUc3Q2hrZ1BKUXowM01fajRJYmtuS1Jjd0w0MDRZcWtWZnh5OGxqaG9nS2RPd3pOU3IzOWdJT2VUUnZyb0Q5WmFscEgwbDF2dFQ5Y0hHTUgtcmZjc0xwQXd4TWFKbWR1WldXWmxsTjNmazRadkhONjBKeG1NVzFLUUtEMTJxY2dxWDI5ZHpfSWxVTXJ4NzBTX1JtYXUyWXdnY2ZfcjI2bm5NcXg3QmUtYmV0RmVaV1hPUDEyZUhvMkVoQlA0QmthaWUtSUtOS01oVGJkQ2pYckZWTnhhZjloQmtyVVJjR1c2bkFUMWdGN1pJVGZuYm9mR3hoWVkwWUlMLXdubEZ4Ml9LTm5r?oc=5",
-     "source": "Yahoo股市"
+     "n": 21,
+     "title": "US Stocks Open Higher as All Four Major Indexes Rise; Memory Chip Stocks Lead Gains, SK Hynix Surges Nearly 6%",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qV2t2SWtNaFp0Skc0eUVTWFRzcDI0MGFCc0xDNTFSbVRiZ3F1VGtIeEJaQkFvMHJGd1NKckJRR1VVMEpmazhXcUpiQzgydm5LLVVRdVgxSC1Mb3B4R0pEZE5hTmxXaFBaZkFIanktUUhJU0lqbkE?oc=5",
+     "source": "BigGo Finance"
     }
    ]
   },
   {
-   "title": "HBM需求強勁，韓國出口創高",
-   "detail": "韓股報導晶片出口暴增2.6倍創新高，KOSPI大漲逾2%。全球記憶體市場今年估大增330%。",
-   "impact": "利多",
+   "title": "美光財報與庫藏股成催化劑",
+   "detail": "美光11月重挫22%，350億美元庫藏股12月解禁，12/17財報被視為反彈催化劑；也有報導憂心記憶體超級週期恐提前觸頂。",
+   "impact": "中性",
    "sources": [
     {
-     "n": 17,
-     "title": "《韓股》HBM賣爆 晶片出口狂增2.6倍創新高！KOSPI大漲逾2%",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVnR5TFU4cTRjNUxWMm9NT1Vxa20ybldLUktuTTJPUjU4R3ZZeEJqVGxjZ3E1RmRpREstZUdUUC1GSS1GVnRsNU1nSFAxT2pudjJxZl9DMjV4SVlPQTRJTUNGbnBhUW1jVU55bElObFMwLTdaMFYyNjV5RDVXZHBqSTNTb0xCaHFU?oc=5",
-     "source": "富聯網"
+     "n": 11,
+     "title": "美光11月重挫22% 350億美元庫藏股12月解禁、財報成反彈催化劑",
+     "url": "https://news.cnyes.com/news/id/6676371",
+     "source": "鉅亨網"
+    },
+    {
+     "n": 8,
+     "title": "記憶體超級週期恐提前觸頂？AI伺服器需求成關鍵變數",
+     "url": "https://news.cnyes.com/news/id/6676486",
+     "source": "鉅亨網"
     },
     {
      "n": 7,
@@ -54,27 +60,33 @@
    ]
   },
   {
-   "title": "超級週期見頂疑慮",
-   "detail": "市場擔心記憶體週期提前觸頂；一般型DRAM處於修正，HBM與企業級SSD仍短缺。",
-   "impact": "利空",
+   "title": "黃仁勳國會聽證添變數",
+   "detail": "市場聚焦黃仁勳赴美國國會作證，輝達盤前一度走低，資金偏向記憶體股。聽證結果可能影響晶片類股情緒。",
+   "impact": "中性",
    "sources": [
     {
-     "n": 8,
-     "title": "記憶體超級週期恐提前觸頂？AI伺服器需求成關鍵變數",
-     "url": "https://news.cnyes.com/news/id/6676486",
+     "n": 35,
+     "title": "川普力挺也拉不動！輝達盤前走低 市場擔心黃仁勳作證再爆變數",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1QTFVsSWc2WTJ3ODhHMlNsY25vU3EyZzZ1M19NZzBhWjFnT3dMbjhTYk10REM0THZSZnRINU5uai10YWR1TVFuWkpXTGkya28?oc=5",
      "source": "鉅亨網"
     },
     {
-     "n": 33,
-     "title": "AI Splits Memory Market in Two: HBM and Enterprise SSDs in Short Supply, Commodity DRAM in Correction",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBVVndzbTJLZkViQWxwdHNHZjZub1VwOUw0MkdiZ3lqOTR3cDVwOTRkTDRfTVRDQWVQWXpWWlNCZERud2NZald6bFEzYWpRN0VHeEhBdXNqQjFESmhoMWpSTFUxandIR0M3ajY1NlNZUFloV1QtZnc?oc=5",
-     "source": "BigGo Finance"
+     "n": 20,
+     "title": "Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Nvidia's Huang hearings",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcGdKaDhXcENXUUVoT20yT05OZmhreVlkcTFqSFpzeFRpenI2WkFzaGIzYXZIVUw5SUptemFlOVU3ZVYxYm10eXpVbTE1ZW9Cb1hVMGh6M21tLUItVlliSnNKRThOdi16RE1tSE94RF9IWkhhc29uVjhEd0ROVnJUMEdPVElYa3hsYmxzYVhKSVpTSllQTmNlaHBUQmR5M3JsSjBFWVNjcTllcGJlQk9XSDhyLTV0eTlmZ2VSbF9XWEFCRVdwWnpNUEp3b3IxTVFzRXd6NVRhTTBNaWJWd2cwdHJEX0V2cU1GUnc?oc=5",
+     "source": "Yahoo Finance"
+    },
+    {
+     "n": 9,
+     "title": "華爾街掃貨晶片股！輝達為何被留在貨架上？",
+     "url": "https://news.cnyes.com/news/id/6676360",
+     "source": "鉅亨網"
     }
    ]
   },
   {
-   "title": "AI泡沫、Fed與關稅疑慮未退",
-   "detail": "美股剛走完2008年來最慘11月，關稅與通膨變數使震盪加劇；標普500恐現1928年來首見12月連三跌。",
+   "title": "AI泡沫與Fed疑慮仍在",
+   "detail": "美股走出2008年來最慘11月後反彈，但AI泡沫、關稅與通膨變數未散；標普500恐現12月連三跌。大摩、摩根大通則仍看多。",
    "impact": "利空",
    "sources": [
     {
@@ -96,37 +108,67 @@
      "source": "鉅亨網"
     },
     {
+     "n": 5,
+     "title": "大摩喊買美股：牛市下一階段展開 趁Fed政策明朗前進場",
+     "url": "https://news.cnyes.com/news/id/6675706",
+     "source": "鉅亨網"
+    }
+   ]
+  },
+  {
+   "title": "本週數據與日本央行升息預期",
+   "detail": "今晚ISM製造業與JOLTS、12/4非農將左右降息預期；日本央行總裁植田再放鷹，12月升息預期升溫，需留意日圓套利交易風險。",
+   "impact": "中性",
+   "sources": [
+    {
+     "n": 27,
+     "title": "美股前瞻 | 三大股指期貨齊漲 全球風險偏好回暖 非農、黃仁勛聽證與AI軟件財報本週密集登場",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQTdNSTZmQ1V2YXpJbTNKWk91RGJVeE1xUldQak1HclZmaDZqNkxZWWJCTUF4cE96WVpHV0pKOEUzcDR5NXBBTF9DajRBelQ0U2NmTzhLRGlYR19NLWRQbzVuN2RoN3pQSDlvTnRwTjRVZnkyMmxKMElTYjJkNE90X2p4SFQ2Q1pZSHo3Vg?oc=5",
+     "source": "AAstocks"
+    },
+    {
+     "n": 40,
+     "title": "日本央行總裁植田和男再放鷹！12 月升息預期升溫，日圓套息交易恐再掀風暴？",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5DX19hTFRfU1draTF3Wk9NY3pYZkx6MWRyWEE5YUNqOVREQVBLemstaXdoZGd1RlpqVmF2bzZNM0d4OHppc29XYW01TQ?oc=5",
+     "source": "鉅亨網"
+    },
+    {
      "n": 39,
      "title": "Timing of Trump’s Tariffs Tests Fed, Congress on Inflation Tolerance",
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8xSEsycmdtNHdMakljUmFuSVU4dHE1bW5RVEhDWTJZcGZsdGxvd0pNUk1LSUU0eUhPYVVhajEzYkZUTXZrbUJTdGNXdzVWZDFKc0UwUnVLcC1Ib2poMVdwbU53OXZWODNsdmNjRFd1WnE2Q0pSX3l3ZWZycXpUUQ?oc=5",
      "source": "Bloomberg.com"
     }
    ]
-  },
-  {
-   "title": "華爾街機構仍看多",
-   "detail": "大摩稱牛市下一階段展開；摩根大通認為AI需求被低估，估標普500明年底達8200點。",
-   "impact": "利多",
-   "sources": [
-    {
-     "n": 5,
-     "title": "大摩喊買美股：牛市下一階段展開 趁Fed政策明朗前進場",
-     "url": "https://news.cnyes.com/news/id/6675706",
-     "source": "鉅亨網"
-    },
-    {
-     "n": 13,
-     "title": "摩根大通稱AI需求遭低估！滿足「3大條件」估標普500明年底衝8200點",
-     "url": "https://news.cnyes.com/news/id/6675286",
-     "source": "鉅亨網"
-    }
-   ]
   }
  ],
  "holdings": [
   {
+   "symbol": "DRAM",
+   "note": "收盤大漲8.94%、盤後再漲1.07%，受惠記憶體股連兩日走強；但市場也討論週期是否觸頂。",
+   "sources": [
+    {
+     "n": 15,
+     "title": "美股異動｜費半大漲3%，存儲芯片股集體走強，閃迪漲超10%，美光漲6.5%",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeEFReDBuZVpNVnU3NXpNb1BqRDQyQ1c2OGM4Q3d3NUFHLW5TLXlNRDBlc1ZXV0pPUmdMR0o5Y2hyc05Sb0NLU29LRjRRMjNqMUVNUTFRSmoxT1lLSElSSHBmazZiU29VLWEzTThfV3l2TWxzMGJmcG5ZZ1o0cUtpcDFZQkFQQzlhbnc?oc=5",
+     "source": "AAstocks"
+    },
+    {
+     "n": 8,
+     "title": "記憶體超級週期恐提前觸頂？AI伺服器需求成關鍵變數",
+     "url": "https://news.cnyes.com/news/id/6676486",
+     "source": "鉅亨網"
+    },
+    {
+     "n": 37,
+     "title": "Final Trades: Amazon, Meta, Valero Energy and Roundhill Memory ETF",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWVlKTFZvblRNQUFMaUlhaVJSTjREOVY0UFFra3VxdkFVZDczM29lMkdfT3RtRDBPOEhOWFhkMEx2V2tUWXNMcjVuaEJxOVhiYmxlYWFGN3FKZS1WVzhBLVpkdTV5Y0UtYWFHc0otVEs0ckIyd21MWkwtalUwMWNiNXFnVTJvN2s5NlozZjI2bTd6LVNiNlR6d2lpZHNiWkVfUmxVag?oc=5",
+     "source": "CNBC"
+    }
+   ]
+  },
+  {
    "symbol": "NOK",
-   "note": "諾基亞收盤漲4.35%，新聞提到荷蘭智慧電表合約，與AI題材屬不同題材。",
+   "note": "收盤漲4.35%，盤後持平；有新聞提到荷蘭智慧電表合約，與AI題材不同調。",
    "sources": [
     {
      "n": 4,
@@ -143,32 +185,8 @@
    ]
   },
   {
-   "symbol": "DRAM",
-   "note": "記憶體ETF收盤大漲8.94%，受記憶體股連漲帶動；美光11月重挫22%，庫藏股12月解禁、財報（12/17）為反彈催化劑。",
-   "sources": [
-    {
-     "n": 11,
-     "title": "美光11月重挫22% 350億美元庫藏股12月解禁、財報成反彈催化劑",
-     "url": "https://news.cnyes.com/news/id/6676371",
-     "source": "鉅亨網"
-    },
-    {
-     "n": 15,
-     "title": "美股異動｜費半大漲3%，存儲芯片股集體走強，閃迪漲超10%，美光漲6.5%",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeEFReDBuZVpNVnU3NXpNb1BqRDQyQ1c2OGM4Q3d3NUFHLW5TLXlNRDBlc1ZXV0pPUmdMR0o5Y2hyc05Sb0NLU29LRjRRMjNqMUVNUTFRSmoxT1lLSElSSHBmazZiU29VLWEzTThfV3l2TWxzMGJmcG5ZZ1o0cUtpcDFZQkFQQzlhbnc?oc=5",
-     "source": "AAstocks"
-    },
-    {
-     "n": 22,
-     "title": "Memory Chip Stocks Surge for Second Day as Micron, Sandisk, SK Hynix Climb Ahead of Huang's Congressional Testimony",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaSWVaSm1LbGc0WHJSS19IeVl6a2hUMXBZQUFyZFdGWk8yb1JzcWpGdm00UHFCMHZreUp6ejhSeDBJQVFCaldzaWdBM0hqdmpBZjhaYWhqMWVDdEVqMzBGYzlldnpUbVlNNFIteVR3LVFIdHF1Smc?oc=5",
-     "source": "BigGo Finance"
-    }
-   ]
-  },
-  {
    "symbol": "QNT",
-   "note": "Quantinuum將出席UBS科技與AI大會；分析師預期上漲空間逾106%，屬第三方預測。",
+   "note": "收盤漲8.61%，盤後小跌0.27%；Quantinuum將參加UBS科技與AI大會，分析師目標價有逾106%上行空間之說。",
    "sources": [
     {
      "n": 1,
@@ -188,11 +206,11 @@
  "watch_next": [
   {
    "when": "12/01 23:00",
-   "what": "美國ISM製造業PMI（預期55.0）與JOLTS職缺（預期7.44M）"
+   "what": "ISM製造業PMI（預期55.0）與JOLTS職缺數（預期7.44M）"
   },
   {
-   "when": "12/01～12/02（美東時段）",
-   "what": "黃仁勳國會聽證，留意輝達與晶片股反應"
+   "when": "12/02 起（台灣時間，時間待確認）",
+   "what": "黃仁勳國會聽證結果與輝達股價反應"
   },
   {
    "when": "12/03 23:00",
@@ -200,14 +218,14 @@
   },
   {
    "when": "12/04 21:30",
-   "what": "非農就業（預期94K，前值165K）與失業率"
+   "what": "11月非農（預期94K）、失業率（預期4.1%）與時薪"
   }
  ],
- "generated_at": "2026-12-01T03:49:09Z",
+ "generated_at": "2026-12-01T03:54:13Z",
  "model": "claude-sonnet-5-5",
  "news_count": 40,
  "usage": {
-  "input_tokens": 6059,
-  "output_tokens": 1115
+  "input_tokens": 6057,
+  "output_tokens": 1239
  }
 }
