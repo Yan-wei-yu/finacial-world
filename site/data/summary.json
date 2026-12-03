@@ -1,219 +1,235 @@
 {
- "headline": "費半大漲4.7%，但殖利率5%、升息疑慮與期貨走弱壓抑追價",
- "mood": "中性",
- "mood_reason": "費半強彈、AI交易回溫，但那指期貨-0.66%、美債10年5.05%、升息預期升溫",
+ "headline": "殖利率逾5%壓抑科技股，費半重挫2.59%，今晚非農前觀望",
+ "mood": "偏空",
+ "mood_reason": "費半跌2.59%、VIX大漲17%、10年債5.08%，那指期貨跌1.07%",
  "key_points": [
   {
-   "title": "AI交易反彈，費半強漲4.7%",
-   "detail": "工商時報指川普政府傳入股輝達提振AI交易，費半漲4.71%、台積電ADR漲3.5%。不過盤前AAstocks提到黃仁勛國會聽證風波仍是變數。",
-   "impact": "利多",
-   "sources": [
-    {
-     "n": 25,
-     "title": "美股｜川普政府傳入股輝達 AI交易獲提振 費半強漲4.7％ 台積電ADR勁揚3.5％",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxVkQxZTRqSlMxdDdkWjYtby1uYk9XYVU0b0FCWnJSWWlMMzBZQTYwM1Z0OVBfYUYzTEdzWl9pR2hMQkFkYV8xeU9BbkdtMnNmUWRJc19obF9COW5SNkE0?oc=5",
-     "source": "工商時報"
-    },
-    {
-     "n": 24,
-     "title": "美股盤前要點｜黃仁勛國會聽證風波衝擊AI交易！“小非農”就業數據公佈在即；OpenAI推出GPT-6.2 Cyber",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQXVDNEZEZ2VGdnBiN1cwY1czLV8xVWVpRzBaOVRQd1MyZTMtZ1d5X25XV0w1OHEtUjhuaE9xbjNIVDY2Zk9Vb3g2bTVrWW4yV1p5bVhPQkVzVEw2alNsVjlYamlGZjctZ19sclB4Q04xTWxuVW9PSmV2TXp0OTFES3VIdERveFZ3VlE?oc=5",
-     "source": "AAstocks"
-    }
-   ]
-  },
-  {
-   "title": "殖利率重返5%、升息疑慮升溫",
-   "detail": "美債10年殖利率5.05%，鉅亨網報導93名經濟學家押聯準會下周升息，明年恐再升。通膨與油價上揚也讓高估值科技股承壓。",
+   "title": "殖利率升破5%，壓抑AI估值",
+   "detail": "美債10年期殖利率5.08%。高盛示警利率脈衝轉向壓抑AI行情；也有分析師警告市場低估聯準會後續緊縮空間，實質利率接近零。",
    "impact": "利空",
    "sources": [
     {
-     "n": 22,
-     "title": "10年期美債殖利率重返5% 美股照樣走揚",
-     "url": "https://news.cnyes.com/news/id/6677739",
-     "source": "鉅亨網"
-    },
-    {
      "n": 40,
-     "title": "利率還沒到頂？93名經濟學家全押Fed下周升息 明年恐再升",
-     "url": "https://news.cnyes.com/news/id/6678517",
-     "source": "鉅亨網"
-    },
-    {
-     "n": 36,
-     "title": "油價飆漲只是開始？通膨、升息恐再來襲！美股、美債投資布局一次看",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Bc2FlczlndHdhVTR5N0VKeXM1S0k2aklmLUZQcWdWMGtfOElvUWlld0RRNEc0N1JmSk5wVlcwVnN2TnZkVVBVdjAyU2hzZDNHWUVScHBsNHUtOEl0STlr?oc=5",
-     "source": "今周刊"
-    },
-    {
-     "n": 28,
-     "title": "Fed may raise rates as inflation persists, AI-driven stock market at risk",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPR1JuRzd2cDR1N205blRFbEt1RS1OYi1xUTVUVjlBLW50NlM3NVRlU3lqZFMyY2FoV0pfOXlHanM5dUtXSjF4OFo0dTNDUWhOUUNpU0xmRGQ2TGRtMlBicVhYYlExVTMzYlNuVFZmVURDUTczWmJrdjhmWmFEM3dONmZ0NGY3ZGNzM0g1bzlGOG5JQy00NHBGQVctZ2tJWjFkcXc?oc=5",
-     "source": "Crypto Briefing"
-    }
-   ]
-  },
-  {
-   "title": "記憶體：長線供不應求，現貨轉弱",
-   "detail": "報導指記憶體庫存跌破10天、三星HBM 2027年價格傳漲150%，NAND營收創高；但DDR4現貨單週跌2.66%、NAND晶圓跌8.18%。",
-   "impact": "中性",
-   "sources": [
-    {
-     "n": 30,
-     "title": "AI帶動HBM狂潮！韓媒：記憶體庫存跌破10天 三星HBM價格2027年飆漲150%",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HaWQwaHlQdlJEY19mSDhvOGxUMHNlV1BLMmROSHdnbzdzUXlLWEI5N3JBc21GdzN0NTZldllGakZNWXMwVXdfY044UmducEE?oc=5",
-     "source": "鉅亨網"
-    },
-    {
-     "n": 32,
-     "title": "AI 帶動企業級 SSD 需求，NAND 快閃記憶體 2026 年第三季營收季增 23% 創新高",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTDJSNHFKZ0R6ZzNzX25icDhpVmV2bmNtTGFUU1Rwd21xRHg3bEhGcVpoNGxLZUM5N3l1eW1oT3VBaTdweWxpcjJsMFZmZXZVcXBaUnNPRDhDVGl2bGtjQWpLUHA3U2dFRzdZeGdLbWlJOE5HV1d1YzM0c0MyYzRVdTc3MEFjcGdUVnF5ajFOZW9PQVhhQmlZYVdlUUZOUHpRWkFRajVUY09lMUpvOEtz?oc=5",
-     "source": "TechNews 科技新報"
-    },
-    {
-     "n": 29,
-     "title": "記憶體多頭熄火！DDR4現貨單週跌2.66%、NAND晶圓重挫8.18%",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1saWZxTzBNM1lwaDBBV1Exdl9CaFVPRTIzUXNwS1poVmJ6My11Nnl3NmdYSVhpdV94TDJfT0FWVmRVaDYtSnp0WWl6Vl9YR05NVTlTTkdkd3V5ak5HNFZoSGJ1SDJRZXFpY0J3UVdOY1I3WGotX3pxYjZB?oc=5",
+     "title": "高盛示警：十年期美債殖利率重登5% 利率脈衝轉向壓抑AI行情",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5VMmNTMi1sTDBsLVJjVko0SzVlTjdJbTg5SlVuWE5MdjU1UFB0THJHeWN5bWM1dHRfd3hZWVJuNGdoc2ZIZ2VhTFZqOUozWFJJdk14MlcxM1RsY3RnSDltVm9VaEhYdGx3akVWeF9PTmtmb3oxcWRGRlpR?oc=5",
      "source": "BigGo 財經"
-    }
-   ]
-  },
-  {
-   "title": "中國記憶體追趕與美光說法",
-   "detail": "美光稱中國DRAM仍落後2至3個世代，AI需求使供應吃緊至2028年；韓國警告三星、SK海力士領先窗口僅剩1至2年。",
-   "impact": "中性",
-   "sources": [
-    {
-     "n": 19,
-     "title": "Micron Says China Still 2-3 DRAM Nodes Behind as AI Demand Tightens Supply Through 2028",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01MjlpczUwRnlpQWZJYktRZWd6SHJMejFzekFXcEt0anBzMGR1NXBrd2ZaaWMwOTdtc3Z3TGRnZWtqd2Nad2VoSENSVjh5ODN2N0hpaXFRZkxzUVB2dHFlRkhWUHpOV1NOUkNUWTd1Z0NzRWJOb1E?oc=5",
-     "source": "BigGo Finance"
     },
     {
      "n": 23,
-     "title": "[News] Micron Echoes Analyst’s View of 2–3-Node DRAM Lead Over China; Construction to Near Half of FY27 CapEx",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZzVaZWd5T2xjTWZEX2Z5aTlWNUVKYUhGUENFNzc3cjBkNjVkVmNSU0JHWlFrNXl4YnRnbmpjR0pBVEFCd2NscmJVaHZ6enBJYkhIZG5WVV9ydkk3ejFkd3lKRlphczV5TU4wRm4tQ19TNGNsVEMwNmFLcEMwZ2Q0VkNid0JzajNOWVVwelVvZUVFZzhQaS1GTTJDU0RkQ3NLdDN1WjFmS1lncWZWaFBfa0g3MURKcEQxb1B6UjZxYWowa1B3MDExZExjbTZyWG12MHlKa3hJM000OXhKc2NrUFNaYXc?oc=5",
-     "source": "TrendForce"
+     "title": "美實質利率接近零！分析師警告：市場低估Fed後續緊縮空間 AI牛市面臨折現壓力",
+     "url": "https://news.cnyes.com/news/id/6678882",
+     "source": "鉅亨網"
     },
     {
-     "n": 18,
-     "title": "中國存儲芯片持續追趕！韓國警告：三星、SK海力士僅剩1至2年領先窗口",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1lNkZzSW45NERpTC1kbVJ2OXByeVY0dlhTeC1wcUZTcHB3X0dCRFBBOHYyVVUyVVJBcm5CWU94R2t3QkFtWV9mUjUxT2NkcmlXaDdLZDlVUVVxUnQ4LWo1cTQxbFNEYTM3SDFkMG03MmpRbl9i?oc=5",
-     "source": "風火輪傳媒有限公司"
-    },
-    {
-     "n": 2,
-     "title": "China Is Claiming More of the Memory Market. What That Means for Micron Stock.",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQTE2OVctNTRHTUQzOFF6c1BycngxbTlzNGpUVFRtQmhjUVhXZWp5eHVVNWRTbUE2ODZVZ3ZjVEdIT1RqNmFVenRTQW5yS3lYS2tjdE11QmZQa3JFWjJENWRsWkFwLWJkT3o3TG5DZTZZYzF2N18yNmtoZ2w3TjhwM0NXby1MUQ?oc=5",
-     "source": "Barron's"
+     "n": 20,
+     "title": "Stocks try to shrug off November’s AI scare — but bonds are still stressed out",
+     "url": "https://www.marketwatch.com/story/stocks-are-shrugging-off-novembers-ai-scare-but-bonds-are-still-stressed-out-6cd81fb3?mod=mw_rss_topstories",
+     "source": "MarketWatch"
     }
    ]
   },
   {
-   "title": "非農前夕，期貨偏弱",
-   "detail": "那指期貨-0.66%，市場等待小非農與週五非農（預期92K，前值165K）。就業數據會影響升息預期。",
+   "title": "費半領跌，記憶體與晶片股承壓",
+   "detail": "費半重挫2.59%，遠大於那指的跌幅。美光跌至719美元，另有DRAM訴訟與NAND降價疑慮，SanDisk單月跌35%。",
+   "impact": "利空",
+   "sources": [
+    {
+     "n": 28,
+     "title": "Micron falls to $719 as chip selloff and a DRAM lawsuit weigh on the shares",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd1ZoZzljdXFvX2FBdFctSHRaZmpWZXRDQlBsalFMTzA0X3p6UENqei1pa3pfRWVDNzhybUpiS1pneUtWRXN6aTI4Z2hTYU9iYTE4YlRZZmdJd1NoaGFTcnJtX01adHFTajg3VDBrQVZFNC03V0NBenJFd01EQzFOdV8ycS1Eb1dzRkNWY3FPRVp1S0NwdFdCcjhEZE14WlAtNHl6aQ?oc=5",
+     "source": "Startup Fortune"
+    },
+    {
+     "n": 22,
+     "title": "NAND降價疑慮 SanDisk單月股價暴跌35% 分析師仍看好後市大漲",
+     "url": "https://news.cnyes.com/news/id/6679530",
+     "source": "鉅亨網"
+    },
+    {
+     "n": 20,
+     "title": "Stocks try to shrug off November’s AI scare — but bonds are still stressed out",
+     "url": "https://www.marketwatch.com/story/stocks-are-shrugging-off-novembers-ai-scare-but-bonds-are-still-stressed-out-6cd81fb3?mod=mw_rss_topstories",
+     "source": "MarketWatch"
+    }
+   ]
+  },
+  {
+   "title": "就業與升息預期牽動followed聯準會",
+   "detail": "花旗預期聯準會連續升息。11月ADP低於預期，但JOLTS職缺創逾兩年新高。今晚21:30公布非農，預期9.2萬人，前值16.5萬人。",
    "impact": "中性",
    "sources": [
     {
-     "n": 24,
-     "title": "美股盤前要點｜黃仁勛國會聽證風波衝擊AI交易！“小非農”就業數據公佈在即；OpenAI推出GPT-6.2 Cyber",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQXVDNEZEZ2VGdnBiN1cwY1czLV8xVWVpRzBaOVRQd1MyZTMtZ1d5X25XV0w1OHEtUjhuaE9xbjNIVDY2Zk9Vb3g2bTVrWW4yV1p5bVhPQkVzVEw2alNsVjlYamlGZjctZ19sclB4Q04xTWxuVW9PSmV2TXp0OTFES3VIdERveFZ3VlE?oc=5",
-     "source": "AAstocks"
+     "n": 36,
+     "title": "花旗料Fed連續升息！美11月私部門新增就業低於預期 JOLTS職缺卻創逾兩年新高",
+     "url": "https://news.cnyes.com/news/id/6679022",
+     "source": "鉅亨網"
+    },
+    {
+     "n": 34,
+     "title": "Morning Call Sheet: Nvidia scrutiny, Fed rate outlook and AI risks",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ3prUHRyckVwNU1Yc0k1aTlWU1c3R3BuVkRLam5XSzgxU3FtQkQtLU5xTW02WDNTV2VmcURPeUdQdmhQM2hSOHMtSDE3Z0RaRmVXYlF5WFdZMlN3d01HSjBPVlI4dFllQlQzcE9VSG0temstUHpqek9Mc3BvX0RUZ0lManNaN2RoZ3hKbjB6TnRkRWY0MF9Tc3k0WFZnQVV5eVE0MEhZWVV3c1E?oc=5",
+     "source": "CNBC"
+    }
+   ]
+  },
+  {
+   "title": "韓國出口創高，外資回流韓股",
+   "detail": "韓國晶片出口創紀錄的630億美元，SK海力士上漲2.46%。外資連四日回流韓股4.6億美元。但中國科技大廠將輝達預算轉向本土晶片，是SK海力士的隱憂。",
+   "impact": "利多",
+   "sources": [
+    {
+     "n": 26,
+     "title": "SK hynix Stocks Rise 2.46% as Korea's Chip Exports Hit Record $63 Billion",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVmpwNHM2RnJxYklRN1J4ZWY5azhLQ2FzamM0Wl9Ma3NhbFJ2Tnp0QmJEOTAzZ00teDBrWlNDLVJoc0JjZHg4QV9xdTFjUGVaRU1lRzg4T1NUZXdYRGxDWFFuWjREZTZ4WURWd2FFYThNMjh0dkZuX3d5RUtEM1JKS0k2Q0RnaHBiaVkwNkhEQ3ZNdUNCcnFZUjhwcFNTMHFzaGRVN19icmhWNzBLdi1obXRlQU9YZDY0Y1hraVlBR1dHRWZyc0pCZWpIRQ?oc=5",
+     "source": "TradingView"
+    },
+    {
+     "n": 5,
+     "title": "外資連四日回流韓股4.6億美元 半導體雙雄狂攬七成六資金",
+     "url": "https://news.cnyes.com/news/id/6679558",
+     "source": "鉅亨網"
+    },
+    {
+     "n": 21,
+     "title": "China’s Tech Giants Are Shifting Nvidia Budgets to Local Chips. SK Hynix Has a Problem",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUmxNbHB6Vy1reUlZQjh2OFRDQzJJcTZobnlPejFhNnhWVG4tWnpKcEw0U1llV1lBbEZScmVJM2cxSnZGaXI5Z0s0TVJWVzExUlFJS1Q5ZW5DN0FrM0JLMlVpWXVWX1BtMWJQWWE1NTBTbjJKMVpBclNEcVlMeERHT3ZwMHpEVkpXVGFLSENXQkpaNmp6RU5rUW1Ba1pVbF9DeWhlNkxLOVhtcFRvbWRRQzRhWDhraWIyZ2pkSWJiNHBwWXczRXl4RDltQlFhZ2VfU3p2c0Y1c1lMRFB0dldNSFBWSTBGVUFNZjZvSENQMlp6T0E?oc=5",
+     "source": "TIKR.com"
+    }
+   ]
+  },
+  {
+   "title": "量子運算題材：Quantinuum大漲，比特幣重挫",
+   "detail": "Quantinuum以輝達GPU做即時錯誤解碼，股價大漲逾12%。但量子安全疑慮使比特幣重挫13%。",
+   "impact": "中性",
+   "sources": [
+    {
+     "n": 7,
+     "title": "Quantinuum Soars 12% on Real-Time GPU Decoding Breakthrough: “The Quantum Industry’s First”",
+     "url": "https://www.tikr.com/blog/quantinuum-soars-12-on-real-time-gpu-decoding-breakthrough-the-quantum-industrys-first?ref=yahoofinance&tlnk=yf-261202-m8m7qfhj&.tsrc=rss",
+     "source": "Yahoo Finance"
+    },
+    {
+     "n": 4,
+     "title": "Quantinuum uses an NVIDIA GPU to guide error correction during quantum computation",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSmcwZDZPQ0duUGY2YWhzcmExc0U4VVhXWmQ0cmJIMWd5S1RtVEFXall0WTFwZ2FtalhHMlhic21QSkNrTUM1c0VMNl9fN25UUEZVLWNNeUQ5RERWVG10VzFfUmJzLVJiNWtjTjZORTFhR0NZZzdCNy1adkxjM1pvN3llZ2c5TWxQNmtJYXl0dkd3U1ZqR3BFSm9UM2FSVmVJWHBlZUxfVHl0cXF4eFZjT1FIRkQyLVE?oc=5",
+     "source": "Superpower Daily"
+    },
+    {
+     "n": 33,
+     "title": "Bitcoin plunges 13% as quantum security worries grow",
+     "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+     "source": "CNBC"
     }
    ]
   }
  ],
  "holdings": [
   {
-   "symbol": "NOK",
-   "note": "與輝達、T-Mobile、Bell、Neysa的AI-RAN及AI網路合作消息密集，支撐股價；盤前-2.58%，顯示短線有回吐。",
+   "symbol": "QNT",
+   "note": "因GPU即時解碼突破收盤大漲12.19%，盤前再漲12.22%。估值已成市場焦點，且量子安全疑慮拖累比特幣。",
    "sources": [
     {
-     "n": 3,
-     "title": "Bell and Nokia bring AI-powered network technology to Bell's commercial 5G network",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5yLXhZb3d0bUFUb0lCdDhMNjRzS3J2UG9xdmNPc3BIQmZLejNab3J5Z1ZsWXpYSGl6QWZTTUpmcTdqNlQyNVpqQ3J3cnJFYVRrcmx0U0o1dnBOZmdIRWtpTllxSUUyc0p3MFNrSEh2eEVlT1hBN0RtR0E5enZGdw?oc=5",
+     "n": 7,
+     "title": "Quantinuum Soars 12% on Real-Time GPU Decoding Breakthrough: “The Quantum Industry’s First”",
+     "url": "https://www.tikr.com/blog/quantinuum-soars-12-on-real-time-gpu-decoding-breakthrough-the-quantum-industrys-first?ref=yahoofinance&tlnk=yf-261202-m8m7qfhj&.tsrc=rss",
      "source": "Yahoo Finance"
     },
     {
-     "n": 4,
-     "title": "Nokia, T-Mobile and Nvidia trial AI-powered stadium technology",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iUHd4NC01QklEaTRBZzV0bUVtMktCM19CN25wNHFCaDdZa1RwZWJ1ZzN2d19VRy1uQjJ4bk5mb21adU1xVXhSd1I5aDQ5ZEhZTE4zanNmSU9rbWoxbUhqb1dOQ0tyVTg?oc=5",
-     "source": "Mobile Europe"
+     "n": 11,
+     "title": "Quantinuum (QNT) Puts Valuation Back In Focus On Quantum Computing Breakthrough",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/quantinuum-qnt-puts-valuation-back-071429863.html?.tsrc=rss",
+     "source": "Yahoo Finance"
     },
     {
-     "n": 5,
-     "title": "Nokia and Nvidia Demonstrate How AI-RAN Could Power Physical AI and Shape Future 6G Networks",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPS3pQbGhidUdNUXBMM0E2V2JDRVo5OG5IUjFRb3VZTDlKaTg3WjNNZnhkSjFVeDdjQnlLWEZxd2E2ZnYwbTdvYVA4a2F2Q1J0bENqR0l0dTZRcFc4ZzMtREhRN2RpVy1TTGU0R2dfU051NVo5eW9ONkpnR0tEU1luaGotaVRVWXBCcktCMTZsQ2puY0NkbmNyWWlVX1UwOXpOeDVlSm83Vkd6aERxTEtBMGNxRC0yOHBySURnRmRCc2hwX0h3YlhQQzFVMExvS2c2a3c?oc=5",
-     "source": "Convergence Now"
-    },
-    {
-     "n": 8,
-     "title": "Nokia, Nvidia and T-Mobile Take AI-RAN From Lab to Stadium as NOK Stock Gains",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BX3ZydWIwRHh2VjRjWVZCamhzNUwtWnV0MkRoX3RiYTZNWjl6cDNhRVJlX1lSaDlkam1uUHRiVjJOYkRpMzE3OE9ySHY0bU5NcE9ZN1B4VVRFSVE1MGVDSkVHeFE5NlRMLWhaVUFwT2d5MHFEcVE?oc=5",
-     "source": "BigGo Finance"
+     "n": 33,
+     "title": "Bitcoin plunges 13% as quantum security worries grow",
+     "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+     "source": "CNBC"
     }
    ]
   },
   {
    "symbol": "DRAM",
-   "note": "記憶體ETF收盤+4.76%，盤前-3.10%。長線供需偏緊，但現貨價走弱、中國追趕議題並存。",
+   "note": "收盤跌2.15%。美光走弱、NAND降價疑慮與DRAM訴訟拖累，但韓國出口創高、記憶體荒預期延續到2030年。",
    "sources": [
     {
-     "n": 29,
-     "title": "記憶體多頭熄火！DDR4現貨單週跌2.66%、NAND晶圓重挫8.18%",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1saWZxTzBNM1lwaDBBV1Exdl9CaFVPRTIzUXNwS1poVmJ6My11Nnl3NmdYSVhpdV94TDJfT0FWVmRVaDYtSnp0WWl6Vl9YR05NVTlTTkdkd3V5ak5HNFZoSGJ1SDJRZXFpY0J3UVdOY1I3WGotX3pxYjZB?oc=5",
-     "source": "BigGo 財經"
+     "n": 28,
+     "title": "Micron falls to $719 as chip selloff and a DRAM lawsuit weigh on the shares",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd1ZoZzljdXFvX2FBdFctSHRaZmpWZXRDQlBsalFMTzA0X3p6UENqei1pa3pfRWVDNzhybUpiS1pneUtWRXN6aTI4Z2hTYU9iYTE4YlRZZmdJd1NoaGFTcnJtX01adHFTajg3VDBrQVZFNC03V0NBenJFd01EQzFOdV8ycS1Eb1dzRkNWY3FPRVp1S0NwdFdCcjhEZE14WlAtNHl6aQ?oc=5",
+     "source": "Startup Fortune"
     },
     {
-     "n": 30,
-     "title": "AI帶動HBM狂潮！韓媒：記憶體庫存跌破10天 三星HBM價格2027年飆漲150%",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HaWQwaHlQdlJEY19mSDhvOGxUMHNlV1BLMmROSHdnbzdzUXlLWEI5N3JBc21GdzN0NTZldllGakZNWXMwVXdfY044UmducEE?oc=5",
+     "n": 22,
+     "title": "NAND降價疑慮 SanDisk單月股價暴跌35% 分析師仍看好後市大漲",
+     "url": "https://news.cnyes.com/news/id/6679530",
      "source": "鉅亨網"
     },
     {
-     "n": 19,
-     "title": "Micron Says China Still 2-3 DRAM Nodes Behind as AI Demand Tightens Supply Through 2028",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01MjlpczUwRnlpQWZJYktRZWd6SHJMejFzekFXcEt0anBzMGR1NXBrd2ZaaWMwOTdtc3Z3TGRnZWtqd2Nad2VoSENSVjh5ODN2N0hpaXFRZkxzUVB2dHFlRkhWUHpOV1NOUkNUWTd1Z0NzRWJOb1E?oc=5",
-     "source": "BigGo Finance"
+     "n": 26,
+     "title": "SK hynix Stocks Rise 2.46% as Korea's Chip Exports Hit Record $63 Billion",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVmpwNHM2RnJxYklRN1J4ZWY5azhLQ2FzamM0Wl9Ma3NhbFJ2Tnp0QmJEOTAzZ00teDBrWlNDLVJoc0JjZHg4QV9xdTFjUGVaRU1lRzg4T1NUZXdYRGxDWFFuWjREZTZ4WURWd2FFYThNMjh0dkZuX3d5RUtEM1JKS0k2Q0RnaHBiaVkwNkhEQ3ZNdUNCcnFZUjhwcFNTMHFzaGRVN19icmhWNzBLdi1obXRlQU9YZDY0Y1hraVlBR1dHRWZyc0pCZWpIRQ?oc=5",
+     "source": "TradingView"
+    },
+    {
+     "n": 27,
+     "title": "分析師：AI記憶體荒將持續至2030年 輝達與Google合占七成以上需求",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0zeVdkMGh1a2NSMHVwSGN3RGEwQlZhTm9LWWpGZXgzbFlMMWtWWVZHUDBuZ09nRV8yUTN3YlNVb2F2UHlQYmFkQ202WUJudzg?oc=5",
+     "source": "鉅亨網"
     }
    ]
   },
   {
-   "symbol": "QNT",
-   "note": "Quantinuum發表以GPU即時解碼完成首次容錯量子運算，消息面偏正向；盤前-2.78%。",
+   "symbol": "NOK",
+   "note": "收盤跌1.97%。AI-RAN測試與印度Neysa合作等消息偏正面，但單日跌幅未見明確新聞原因。",
    "sources": [
     {
-     "n": 1,
-     "title": "Quantinuum Demonstrates First Fault-Tolerant Quantum Computation Enabled by Real-Time GPU Decoding",
-     "url": "https://finance.yahoo.com/technology/ai/articles/quantinuum-demonstrates-first-fault-tolerant-130000990.html?.tsrc=rss",
-     "source": "Yahoo Finance"
+     "n": 12,
+     "title": "Bell Canada and Nokia complete AI-RAN 5G call on commercial network",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWFJuYjFOeXo5d1lPbk5UTEZsZHRuNm1yal9YSko2MFlraVhrOXV1a2plenktb2dncDFxdjdIRHhsUnczNDBGV284OWpOWjMtT2VjdXA1c1BSZnB4bEQyS2tOcmpCOVpmaFREX2hKMVZ1dWFsTEVHWktpOGtFNFBkeEVrQlZub0JaSy02V1lwNG5YUWxhRUpRUE4wcnM5R3ZiMVdVT0xpYy14c19SbTNF?oc=5",
+     "source": "Telecompaper"
+    },
+    {
+     "n": 13,
+     "title": "Nokia selected by Neysa to scale AI infrastructure in India",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMEZUYWxPZmJub0pvTEhLVEo0RWJQTGVPVGR5c2h4cmZHUzlIVG5aeS10dVQ1QkpLd3hxMmE2dFZ2MWxvMVBHbS1EMmlITHJ4RnZETjhxdjFqUjVjR2Fya2g0N2VQeGdBcGNDRXZoNlp1Z3QyQ0U3bmJJV3F2amJDTUlzTFgzRVlaSUdQUm9hN3pDV2gtcElhLTgyZ05KY1phOUhtQQ?oc=5",
+     "source": "Cyprus Shipping News"
+    },
+    {
+     "n": 15,
+     "title": "Nokia, NVIDIA and T-Mobile Demonstrate Edge AI-RAN Capabilities for Stadium Operations",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOanRQY1huTXp0V3diMEtONlp0VUlJS2xHOGxJXy12WVBoN0tCTVN4QzZFN0o3YVZ5QmlJU1JJMjRJUmd4UWJHclVoUEx5blAtOEtid3dDdlh5R3JKbHBFLUp2eVdnQVJNTEpRNWJvLTNDOXYtNE1JWmdlNmgzUnNuLUxIbHJJYkg3RWVWYVp2enlveXBOTGd0bXBKZFBLRjdJWnZod1dtY0lreVZhQ1hIQTkyOUlCWjJ1THhBYURQM2xSQ2JrSmNTYjZOS25JdWwzOTR0TkktMA?oc=5",
+     "source": "The Fast Mode"
     }
    ]
   }
  ],
  "watch_next": [
   {
-   "when": "12/02 22:15 前後",
-   "what": "小非農（ADP）就業數據公布"
-  },
-  {
-   "when": "12/03 23:00",
+   "when": "今晚23:00",
    "what": "ISM服務業PMI（預期54.6，前值54.5）"
   },
   {
-   "when": "12/04 21:30",
-   "what": "非農就業（預期92K）、失業率與時薪"
+   "when": "12/04（週五）21:30",
+   "what": "11月非農、失業率、平均時薪"
   },
   {
-   "when": "12/04 23:00",
+   "when": "12/04（週五）23:00",
    "what": "密大消費者信心與通膨預期初值"
+  },
+  {
+   "when": "12/10（週四）",
+   "what": "聯準會利率決議與點陣圖；台積電月營收；Ciena財報"
+  },
+  {
+   "when": "12/10（週四）早上",
+   "what": "博通財報（12/9盤後，台灣時間12/10清晨）"
   }
  ],
- "generated_at": "2026-12-02T13:12:49Z",
+ "generated_at": "2026-12-03T13:14:02Z",
  "model": "claude-sonnet-5-5",
  "news_count": 40,
  "usage": {
-  "input_tokens": 5984,
-  "output_tokens": 1187
+  "input_tokens": 5876,
+  "output_tokens": 1294
  }
 }

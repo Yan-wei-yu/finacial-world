@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T13:12:49Z",
+ "generated_at": "2026-12-03T13:14:02Z",
  "week": [
   {
    "title": "BOJ Gov Ueda Speaks",
@@ -228,7 +228,21 @@
     "DRAM"
    ],
    "note": "約在月底公布當月合約價，觀察記憶體報價趨勢"
+  },
+  {
+   "id": "korea-exports",
+   "title": "韓國出口數據（含半導體）",
+   "date": "2027-02-01",
+   "datetime": null,
+   "kind": "indicator",
+   "approx": false,
+   "affects": [
+    "DRAM"
+   ],
+   "note": "每月 1 日公布上月出口，記憶體景氣的領先指標"
   }
  ],
- "errors": []
+ "errors": [
+  "ForexFactory calendar: HTTPError: 429 Client Error: Too Many Requests for url: https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+ ]
 }

@@ -1,30 +1,30 @@
 {
- "last_full_run": "2026-12-02T13:12:49Z",
+ "last_full_run": "2026-12-03T13:14:02Z",
  "stages": {
   "quotes": {
    "ok": true,
    "message": "19/19 symbols updated",
-   "at": "2026-12-02T13:12:49Z"
+   "at": "2026-12-03T13:14:02Z"
   },
   "news": {
    "ok": true,
-   "message": "691 relevant of 791 fetched, 400 kept",
-   "at": "2026-12-02T13:12:49Z"
+   "message": "694 relevant of 808 fetched, 400 kept",
+   "at": "2026-12-03T13:14:02Z"
   },
   "earnings": {
    "ok": true,
    "message": "20 upcoming, 8 recent",
-   "at": "2026-12-02T13:12:49Z"
+   "at": "2026-12-03T13:14:02Z"
   },
   "macro": {
-   "ok": true,
-   "message": "9 events this week, 11 upcoming",
-   "at": "2026-12-02T13:12:49Z"
+   "ok": false,
+   "message": "9 events this week, 12 upcoming; ForexFactory calendar: HTTPError: 429 Client Error: Too Many Requests for url: https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+   "at": "2026-12-03T13:14:02Z"
   },
   "summary": {
    "ok": true,
    "message": "ok",
-   "at": "2026-12-02T13:12:49Z"
+   "at": "2026-12-03T13:14:02Z"
   }
  }
 }
