@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T13:14:02Z",
+ "generated_at": "2026-12-03T15:53:50Z",
  "week": [
   {
    "title": "BOJ Gov Ueda Speaks",
@@ -242,7 +242,5 @@
    "note": "每月 1 日公布上月出口，記憶體景氣的領先指標"
   }
  ],
- "errors": [
-  "ForexFactory calendar: HTTPError: 429 Client Error: Too Many Requests for url: https://nfs.faireconomy.media/ff_calendar_thisweek.json"
- ]
+ "errors": []
 }
