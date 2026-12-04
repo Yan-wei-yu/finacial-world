@@ -1,13 +1,19 @@
 {
- "headline": "費半昨強彈重返萬點，今晚非農前OpenAI憂慮壓抑期貨",
+ "headline": "OpenAI營收疑慮加輝達風波，AI股重挫費半崩6.4%",
  "mood": "偏空",
- "mood_reason": "那指期貨跌1.58%、VIX升、10年債5.08%，OpenAI營收疑慮加非農待公布",
+ "mood_reason": "費半大跌6.4%、VIX大升，那指期貨續跌2.68%，升息預期未退。",
  "key_points": [
   {
-   "title": "OpenAI營收疑慮壓抑AI與記憶體股",
-   "detail": "報導指OpenAI營收放緩，那指期貨跌1.58%，記憶體股盤前集體走低，SK海力士盤前跌逾6%。前一交易日費半大漲3.90%，波動恐放大。",
+   "title": "OpenAI營收不如預期，AI股遭拋售",
+   "detail": "報導指OpenAI營收失速，甲骨文違約保障成本創高、2036年債殖利率逼近9%，AI信用風險升溫，記憶體與晶片股同步重挫。",
    "impact": "利空",
    "sources": [
+    {
+     "n": 11,
+     "title": "OpenAI營收不如預期甲骨文違約保障成本創高，2036年債殖利率逼近9%",
+     "url": "https://news.cnyes.com/news/id/6680990",
+     "source": "鉅亨網"
+    },
     {
      "n": 16,
      "title": "Watch Stocks Fall After OpenAI Slowdown Report; Huang's Bruising Testimony; Jobs Report",
@@ -15,30 +21,36 @@
      "source": "Bloomberg.com"
     },
     {
-     "n": 24,
-     "title": "Nasdaq 100 and S&P500: Chip Stocks Tumble Ahead of Non-Farm Payrolls Report",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUE5RcUczbzRCVEllUDhOWXE2THE2QnEzMFdLRDZOU2FNdlB6cThNQmlvbThmRjRKdjU2c1pweURkUWhxZHlUYzVadVpjNG1lUDF3am5zWjV5Y2xYTXZPWVRVX2JrdTRQWlc4MVpBUUl3TlRIaVNHMmFFY3p6RzRHcjRETDFOSGNNSDFVd0ptbEwtQ2x4SVgyUm93Qko3VFdnc3JiVjR1c0FwMElBU3VIeG1CRjJRUkF3dk1la3dRWFZLQQ?oc=5",
-     "source": "FXEmpire"
+     "n": 25,
+     "title": "SK hynix Stocks Fall 6.28% as Early Rally Fades on OpenAI Revenue Report",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaHcwV21GM09QTEZWVFJZS0VxMGRlUGhSTUxzVU9iTWcxQzVJYjNsbzFqNmp3MmlEMUZQd1pyM2l4VGxkei0yY2s4a1lqbW03Y3V4a1NzWEN6Q2FqdVNsS00tRXdKYTRmY3FEbnpONGtqbzAySnVJcW81WHJ6N1lXZGFIaVdHYTVoZ0RYNnN4dm4?oc=5",
+     "source": "Yahoo Finance"
     },
     {
-     "n": 25,
+     "n": 31,
      "title": "美股前瞻 | 三大股指期貨漲跌不一 OpenAI營收失速引爆AI股崩跌 非農今晚來襲",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYUFRVm42SHVJRHJ1V3pxNlBxWWRBZFd0VzhkTVIwcXlyTEdXcTduSGJ0Um1JVU5tZjVicHgxZ0ExckhBNHpTUTdPZElfUWkzdnFDUGFmTlZ5clpWXy1UUXVZeTE1NXNaWUVBVmtoSmpsQTBVc3VkMGowdngtOS1kSDU0ZUF6c2NUNXQ3dQ?oc=5",
-     "source": "AAstocks"
-    },
-    {
-     "n": 26,
-     "title": "美股異動丨OpenAI營收增長乏力，存儲股盤前集體下跌，SK海力士跌超6%",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTGdpSkQwNHB5dFExeTdZYnBtd21PSlRsYUpwMTA5blEyanpsN21qR3dMM1RBMGtUeDQ4RHV6cDBNUlg1ZUxkYzRSMU5POFRlV0xlaW5ybTVNZDBGNFNIVEt4OHZpbmNPZkpQOGVEdmVDdGtFNjJHZ2NQTnJ4bkxxWGdZTndkeVZVclE?oc=5",
      "source": "AAstocks"
     }
    ]
   },
   {
-   "title": "非農數據今晚21:30公布",
-   "detail": "預期新增9.2萬人、失業率4.1%、時薪月增0.3%。市場擔心數據偏強會推升升息預期，使科技股承壓。",
+   "title": "輝達傳延交季報、黃仁勳風波",
+   "detail": "傳輝達延後提交季報，股價重挫逾7%，黃仁勳遭兩黨質詢。川普表態力挺，但短線賣壓未解。",
    "impact": "利空",
    "sources": [
+    {
+     "n": 13,
+     "title": "〈美股早盤〉非農爆冷也難止跌！輝達傳延交季報 AI股賣壓延燒",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAtUk04LTdnSE9sME9TUTJhX0JJZnFyVjdlR3JhQUg4ZXRVVkdpU2pLZnh4ejZzOFF6ZFo1SEVsb04tUGpWRUZfU2RpV25CYTg?oc=5",
+     "source": "鉅亨網"
+    },
+    {
+     "n": 23,
+     "title": "黃仁勳風波持續延燒！輝達傳延交季報 股價重挫逾7%",
+     "url": "https://news.cnyes.com/news/id/6680872",
+     "source": "鉅亨網"
+    },
     {
      "n": 18,
      "title": "Jensen Huang was in the hot seat. Why a strong jobs report could make Wall Street sweat.",
@@ -46,80 +58,49 @@
      "source": "MarketWatch"
     },
     {
-     "n": 16,
-     "title": "Watch Stocks Fall After OpenAI Slowdown Report; Huang's Bruising Testimony; Jobs Report",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObHUyZDhNc2NJcGxlSVFNMXRQcXhvZ3V3TmZnZDFnYXJrQVVsR0lNNjRsVFREcEViOWJjN3c2SThWZEhuVS1nOEtYTmJDTmtlYTBxOUVFRjZNUU02MC1LZG05WExXVjktZTgtenA3WkRJX3RKNE9LcmRNTVVPem5BNTh0MDIydVlI?oc=5",
-     "source": "Bloomberg.com"
+     "n": 40,
+     "title": "Trump backs Nvidia's Jensen Huang despite bipartisan grilling",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT3VzTkgwMHBnLUxQUWFjc1MtczRKTFZEZlRVVWhFcnQ4VzBmVnFBYkpOSDJadURIekFNbHczRkpmTm9rd2ZGdWdtYVo1c0ZPejYxaFlDc05pdjR1cWFsMUxILWNrTVAtanFId1BRX1ZwQTYxN1dJWTM1dGxveC1KRnd0SlhmX2lZeC1mYWwwOVN0Z3JQcGVyMTJoaDRLMTdaM2tWcU0talRocTFiZXc?oc=5",
+     "source": "Reuters"
+    }
+   ]
+  },
+  {
+   "title": "非農與升息預期壓抑估值",
+   "detail": "非農數據被形容為爆冷也難止跌，貨幣基金吸金創高，市場預期聯準會下週升息1碼，並關注點陣圖。美債10年殖利率在5.02%。",
+   "impact": "利空",
+   "sources": [
+    {
+     "n": 13,
+     "title": "〈美股早盤〉非農爆冷也難止跌！輝達傳延交季報 AI股賣壓延燒",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAtUk04LTdnSE9sME9TUTJhX0JJZnFyVjdlR3JhQUg4ZXRVVkdpU2pLZnh4ejZzOFF6ZFo1SEVsb04tUGpWRUZfU2RpV25CYTg?oc=5",
+     "source": "鉅亨網"
     },
     {
      "n": 17,
      "title": "升息預期升溫！美國貨幣基金單周吸金1243億美元 創六年半新高",
      "url": "https://news.cnyes.com/news/id/6680791",
      "source": "鉅亨網"
-    }
-   ]
-  },
-  {
-   "title": "聯準會升息預期與高殖利率",
-   "detail": "美債10年期殖利率5.08%、美元指數創21個月新高。外界預期聯準會下週可能升息1碼，點陣圖成焦點；川普再施壓降息。",
-   "impact": "利空",
-   "sources": [
-    {
-     "n": 1,
-     "title": "2026-12-04 早報：費半狂飆3.90%重返萬點、美光噴5.8%，道瓊終結連7紅、美元創21個月新高，台股開高後緊盯非農",
-     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBYVlp3a2dEbFpLSF94YjNDTXRxaG02R2lVajd5eFg2WTljOXpwY3FqVWt2aUpwczRmTUY5ZXBXVEdUWW1PcWNkcQ?oc=5",
-     "source": "鉅亨號"
-    },
-    {
-     "n": 2,
-     "title": "Dow Ends Seven-Day Winning Streak as Cybersecurity and Chip Stocks Surge; Trump Again Presses Fed to Cut Rates",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Tb1lCNGYwUEZoMVlveHlSVHR5UVkzTkQ3cmc5dmFudFR6OWRkcmZkdVFfRUJhWmpZdVdEY1BSZmU5SHFTTWlabG9YYWlxeHM3eWVjdHpZRWtKcWdxZkdwRkdlU3FXWm45bHZBVUFLS0Z2b2V1cGc?oc=5",
-     "source": "BigGo Finance"
     },
     {
      "n": 20,
      "title": "美股一週展望／聯準會料升息1碼明年利率看點陣圖，博通財測檢驗AI需求",
      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqR2VfbGdFc3FDdUZsOVNkSnFRbDNpb1lCT0JtSU8tZVd4dmNHMUEyVHVyYkV1a3hMY2djWFNGQjJvY1N6RmtXSHQ4WHdtS00?oc=5",
      "source": "鉅亨網"
-    },
-    {
-     "n": 30,
-     "title": "《美股掃瞄》費半漲4% 兩利空：輝家軍面臨調查、Fed連續升息機率高- 國際",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qdTJFM3ZBUzc2cDVtaEJRT0dsMko0MXAxNEhfTUI1ZXltU2tjSWJoM2VXeFp3eHYyalhWX3pvYXZfdFBxRXhDaFprSFV6N3JBOXdTNkhqSzRwUHUxNk5HVHpXZW1PcGk0enc?oc=5",
-     "source": "旺得富理財網"
     }
    ]
   },
   {
-   "title": "輝達與出口管制雜音",
-   "detail": "黃仁勳面臨調查與作證壓力，美出口管制使31億美元AI晶片貸款卡關，影響AI供應鏈情緒。",
-   "impact": "利空",
+   "title": "記憶體消息好壞參雜",
+   "detail": "SK海力士跌逾6%，旗下Solidigm放棄紐約450億美元廠計畫；不過NAND營收創高、南亞科營收連13個月創高，顯示需求仍強。",
+   "impact": "中性",
    "sources": [
     {
-     "n": 16,
-     "title": "Watch Stocks Fall After OpenAI Slowdown Report; Huang's Bruising Testimony; Jobs Report",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObHUyZDhNc2NJcGxlSVFNMXRQcXhvZ3V3TmZnZDFnYXJrQVVsR0lNNjRsVFREcEViOWJjN3c2SThWZEhuVS1nOEtYTmJDTmtlYTBxOUVFRjZNUU02MC1LZG05WExXVjktZTgtenA3WkRJX3RKNE9LcmRNTVVPem5BNTh0MDIydVlI?oc=5",
-     "source": "Bloomberg.com"
+     "n": 15,
+     "title": "SK Hynix drops plans for $45 billion chip factory in New York",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTHJZeEpsSFc5SUJiRmZ4aXNRTFNLbEdsV252MVhfZlp6NHFXVDU1TmE1dkNCTUVpMXo3ZzBLNHZMdlg0Yk1oWFBRaTZBNklmN2g4ZkRnNFlfN0s4ZDRiRHNuS3ltbEtqLTZCUmwzNFFJbzd6STJUME55eENPcngtUkRxc3hTei1hZG9fc0FXWnVUVm5wbUt5Qm9yTFVkXzd5ZjdOQWV3dWwxSjU3MVBrWHJlZGU4ZWVXemVfZUZLNGdNa3BhM1E?oc=5",
+     "source": "Reuters"
     },
-    {
-     "n": 21,
-     "title": "美出口管制餘波 輝達背書也沒用 31億美元AI晶片貸款卡關",
-     "url": "https://news.cnyes.com/news/id/6680165",
-     "source": "鉅亨網"
-    },
-    {
-     "n": 30,
-     "title": "《美股掃瞄》費半漲4% 兩利空：輝家軍面臨調查、Fed連續升息機率高- 國際",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qdTJFM3ZBUzc2cDVtaEJRT0dsMko0MXAxNEhfTUI1ZXltU2tjSWJoM2VXeFp3eHYyalhWX3pvYXZfdFBxRXhDaFprSFV6N3JBOXdTNkhqSzRwUHUxNk5HVHpXZW1PcGk0enc?oc=5",
-     "source": "旺得富理財網"
-    }
-   ]
-  },
-  {
-   "title": "記憶體基本面仍強",
-   "detail": "鎧俠NAND營收季增23%創高，南亞科營收連13個月創高，三家記憶體廠HBM通過英特爾封裝驗證，亞馬遜Trainium4也洽談HBM4供貨。",
-   "impact": "利多",
-   "sources": [
     {
      "n": 19,
      "title": "NAND營收季增23%創新高AI帶旺企業級SSD，鎧俠看淡PC需求",
@@ -127,21 +108,34 @@
      "source": "鉅亨網"
     },
     {
-     "n": 27,
-     "title": "英特爾9倍光罩封裝啟動首批生產 三家記憶體廠 HBM 通過驗證",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPS1dKUkFwdVdVNDNJSlVBS295S2JwUFdNSGdCaXFMMlBsSnFJcmhfQ0cxSFk2Snp3elFfaGJoY0VQOE5zNEdKa1ZNSmhySVJfalRpaEk5cHUzX2NMeUdMQWZxUXd1V2ZTT0Z6RElCekJxbElJVkVva3JWT1dBT0JPLdIBX0FVX3lxTE5nQ1Z0QzNzZldKLUxLcG1QM0VJTVB3cGRRWF9kQ1JkRUpkMlhNVV8wcjBJLXdZMnltaENwMGFraVE2WkthWkZUR1FiNlk1QXAzeEdfWnFoX05ZVEd1UVJv?oc=5",
-     "source": "經濟日報"
-    },
-    {
-     "n": 28,
+     "n": 24,
      "title": "AI需求推升記憶體買氣！南亞科營收連13個月創新高",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRNm9Na1BVUE1tSVhidjN6aDB2eVBUdlVEeDdGNk9pX3dIVE9vZDNkSzdHYjZDWC1MSzRiT2ZLTjVfWXY1R3RlN2VKMUpwTTNBTGtFRzVOLUJ2LTFud2JQa2RsemotQQ?oc=5",
      "source": "民視財經網"
     },
     {
-     "n": 35,
-     "title": "晶片主管高喊「離不開台積電」！亞馬遜Trainium4敲定HBM4路線 正與三星、SK海力士談供貨",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5zYXVYY2F0ZzdIaUZtdE5Icld3TUFhbWxnMHVkd08zaWFrUU1BWjdFb2dWYmJ2dElMU3hCX0VuTTQ0U1dvMk8wQ2ZNdzBORGM?oc=5",
+     "n": 25,
+     "title": "SK hynix Stocks Fall 6.28% as Early Rally Fades on OpenAI Revenue Report",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaHcwV21GM09QTEZWVFJZS0VxMGRlUGhSTUxzVU9iTWcxQzVJYjNsbzFqNmp3MmlEMUZQd1pyM2l4VGxkei0yY2s4a1lqbW03Y3V4a1NzWEN6Q2FqdVNsS00tRXdKYTRmY3FEbnpONGtqbzAySnVJcW81WHJ6N1lXZGFIaVdHYTVoZ0RYNnN4dm4?oc=5",
+     "source": "Yahoo Finance"
+    }
+   ]
+  },
+  {
+   "title": "台積電加碼美國投資",
+   "detail": "台積電宣布亞利桑那總投資擴至2650億美元，川普訪廠；但台積電ADR當日仍一度跌約3%。",
+   "impact": "中性",
+   "sources": [
+    {
+     "n": 36,
+     "title": "Trump Heads to TSMC’s Arizona Plant Today. Taiwan Semiconductor Slides 3% as a Report on OpenAI’s Revenue Rattles Chip Stocks",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX1FqMVlqTVlER0lNZmU5LU53OUdna0QwbC1KR1NQMklzUG1yZUhIR2tTbDJmTXF2ZG5zQ0UtLWJxdEY0R3JxT294TUowSXJMbnJ2dFFyVFZEMXVmRkxYREpPaE9CVm9XSUlPNmNqeFE1N0lmVDFHYko1MnZFVXFOZTNHQXAwLVlYOUQ2eXBBOU9oRFNyMW9yZWhR?oc=5",
+     "source": "Yahoo Finance"
+    },
+    {
+     "n": 39,
+     "title": "台積電再加碼千億美元！魏哲家：亞利桑那總投資擴至2650億美元",
+     "url": "https://news.cnyes.com/news/id/6681214",
      "source": "鉅亨網"
     }
    ]
@@ -150,22 +144,22 @@
  "holdings": [
   {
    "symbol": "NOK",
-   "note": "收盤上漲3.26%，盤前回跌4.83%。新聞多為AI網路攻擊報告，以及AI-RAN、AMD GPU叢集合作，題材偏正面但盤前受大盤拖累。",
+   "note": "諾基亞收盤跌3.88%。新聞多為AI網路、AI-RAN及資安報告，屬題材面消息，未見明顯股價催化。",
    "sources": [
     {
-     "n": 3,
+     "n": 1,
      "title": "Nokia study warns AI agents are instigating network attacks",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM3JUYlNFVXRPZ2RpZVpHMnZQak5sOW4xOUU3U1lpazc1a1FmaFl2NTlCZG9KRXBJMUNjSzBfRllfSGpFc3pYa2FKTVlldXMyRnI4Z3RwZ0hpYlZUa1dyWEY1Wk9jTTVJZXNZQlZqbzhRRDR5eHdscnhZbjBKeTZiazhXbGtxTXdidjFlYUcxZ2w?oc=5",
      "source": "Telecoms"
     },
     {
-     "n": 5,
+     "n": 3,
      "title": "Nokia Powers Neysa’s AMD GPU Cluster with AI Networking Infrastructure",
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVkVsNVZKNTBVUEt6dFNBZ2cwUUYzUFJzQWVBQWRzUUxxUnhXUktiVGM5TVFjU3JOQ045UV9tOFVOcWt6dmFXQkxUNktSTHFQTEE2U0FfN05hN1V4a1htQTRPZXMwcnhRTWJUTjM0YjUtWndlRW9DZExqSG1BYkpuNnFMQXYzSmY4ME5rMnNHOXVweVVKc2JuaFZYalRyQ25IQXFpV1FyY2pzaW9udGdjZm02T3VTZFhLZ0J4bVVrYzJTTldiT0pJ?oc=5",
      "source": "Telecom Review Asia"
     },
     {
-     "n": 9,
+     "n": 8,
      "title": "Nokia and NVIDIA validate AI-RAN for real-world Physical AI applications with T-Mobile",
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYktuTVZzZTViUkwtUWtGZ3lqVlB6QUs5bGphRU9nZms3SXVibkVLZVRQWmx1WExYbUpWeVNuai0tWG5WTGp6SHZLaHF3RDgtVUtLdkF4MmVKXzhOeDhBM01CU2RBQ3VMSm45MWNNZjJISjVESW5Gd2JVN2lqanB4RnlPNlZNMTB5RUhQSm9XOEtqNVRINjM0aUF6QUgzcU9aUTROZ2pUQkQ4OUlhSkdVUk1XNU9qcTMwbV8zQjhyTmd2U3RkY0VtUw?oc=5",
      "source": "Cyprus Shipping News"
@@ -174,10 +168,16 @@
   },
   {
    "symbol": "DRAM",
-   "note": "收盤大漲6.22%，盤前回跌5.77%。OpenAI疑慮使記憶體股承壓，基本面消息（NAND、HBM）則提供支撐。",
+   "note": "記憶體ETF收盤跌5.25%，受OpenAI營收疑慮與SK海力士下跌拖累；NAND與南亞科數據偏強，但未能抵銷賣壓。",
    "sources": [
     {
-     "n": 26,
+     "n": 25,
+     "title": "SK hynix Stocks Fall 6.28% as Early Rally Fades on OpenAI Revenue Report",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaHcwV21GM09QTEZWVFJZS0VxMGRlUGhSTUxzVU9iTWcxQzVJYjNsbzFqNmp3MmlEMUZQd1pyM2l4VGxkei0yY2s4a1lqbW03Y3V4a1NzWEN6Q2FqdVNsS00tRXdKYTRmY3FEbnpONGtqbzAySnVJcW81WHJ6N1lXZGFIaVdHYTVoZ0RYNnN4dm4?oc=5",
+     "source": "Yahoo Finance"
+    },
+    {
+     "n": 32,
      "title": "美股異動丨OpenAI營收增長乏力，存儲股盤前集體下跌，SK海力士跌超6%",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTGdpSkQwNHB5dFExeTdZYnBtd21PSlRsYUpwMTA5blEyanpsN21qR3dMM1RBMGtUeDQ4RHV6cDBNUlg1ZUxkYzRSMU5POFRlV0xlaW5ybTVNZDBGNFNIVEt4OHZpbmNPZkpQOGVEdmVDdGtFNjJHZ2NQTnJ4bkxxWGdZTndkeVZVclE?oc=5",
      "source": "AAstocks"
@@ -189,59 +189,63 @@
      "source": "鉅亨網"
     },
     {
-     "n": 27,
-     "title": "英特爾9倍光罩封裝啟動首批生產 三家記憶體廠 HBM 通過驗證",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPS1dKUkFwdVdVNDNJSlVBS295S2JwUFdNSGdCaXFMMlBsSnFJcmhfQ0cxSFk2Snp3elFfaGJoY0VQOE5zNEdKa1ZNSmhySVJfalRpaEk5cHUzX2NMeUdMQWZxUXd1V2ZTT0Z6RElCekJxbElJVkVva3JWT1dBT0JPLdIBX0FVX3lxTE5nQ1Z0QzNzZldKLUxLcG1QM0VJTVB3cGRRWF9kQ1JkRUpkMlhNVV8wcjBJLXdZMnltaENwMGFraVE2WkthWkZUR1FiNlk1QXAzeEdfWnFoX05ZVEd1UVJv?oc=5",
-     "source": "經濟日報"
+     "n": 24,
+     "title": "AI需求推升記憶體買氣！南亞科營收連13個月創新高",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRNm9Na1BVUE1tSVhidjN6aDB2eVBUdlVEeDdGNk9pX3dIVE9vZDNkSzdHYjZDWC1MSzRiT2ZLTjVfWXY1R3RlN2VKMUpwTTNBTGtFRzVOLUJ2LTFud2JQa2RsemotQQ?oc=5",
+     "source": "民視財經網"
     }
    ]
   },
   {
    "symbol": "QNT",
-   "note": "收盤暴漲27.64%，盤前回跌5.59%。Quantinuum即時GPU解碼把邏輯錯誤率降低15倍，量子股前一日大漲，短線波動極大。",
+   "note": "Quantinuum收盤跌8.25%，前一週曾大漲65%，本週有GPU即時解碼技術進展，但報導指營收遠落後。",
    "sources": [
     {
-     "n": 10,
+     "n": 7,
+     "title": "Quantinuum Demonstrates First Fault-Tolerant Quantum Computation Enabled by Real-Time GPU Decoding",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBySTZaUmFEZTBJTzlIVnBrQ1AtbUJKYWppcDVXNG1ESTJ2S3A0czdMb25OaXlrcG9oTDVEUXozYzZiOGNMb2VLbXBOdnFORlBDcnVPT0ZmVVIyVUhUVVE?oc=5",
+     "source": "AZoQuantum"
+    },
+    {
+     "n": 9,
      "title": "Quantinuum cuts its logical error rate 15-fold with real-time GPU decoding",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONnhGUTBpcktianZOQXlNVmFhanlPUllVZU9Rb2g1VG12bzZRRFFQNWJid1RZc0drQ1JxYWU3c29JYXZmWExHLVRZZFhwa3VfUnlLRlM1R0daWXhNSzdoaEE4S1d0M1NsRTRzU0VfWEFIYUdsUFQ0NWo5ZkxuYmlwRmVSSWhBRFZ2TVVNanZnUXVCbDQ1QURFaXQwZGRrZzlxd0psQ1RtQ3NHUmYtS0V2b240UHdsQQ?oc=5",
      "source": "Quantisnow"
     },
     {
-     "n": 14,
-     "title": "Quantinuum Breaks New Ground With Real-Time GPU Decoding; Fault-Tolerant Quantum Computing Shares Surge Over 11%",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KVk5YTm1UUEpmU2xwakpnMW45VUJxQzJWZkZTYUZTZXFFZEJQNXhUN3cwMGw3NllXd2dBeUI1ME51OFkzT2tnS1dYUDA4T1R6SE5wMjFiUXZMTGxSb1RYeGljd2dfZzA3b2V5X3hSUUt2N0VMN2c?oc=5",
-     "source": "BigGo Finance"
+     "n": 35,
+     "title": "Why Quantinuum Stock Surged 65% This Week",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTa3U3OEFuVERKQXJjUnN6TVRJbUJJWW4zSGVLbHZtZk1jZVlfVExfX1dZZmpiUkltNFpTeFhDN3NpYVoyWlYtaC1MQ3ZHcURBdXVlNnY2cURVSWJhV2xsUFNNR3d1Y21WalNkamo5Y1laSHFyOUE?oc=5",
+     "source": "Nasdaq"
+    },
+    {
+     "n": 28,
+     "title": "Quantinuum leads the quantum error correction race, but revenue lags far behind",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaTdLbDkxUzExMUlWMEwyQXlnN29hR2xMa2lZTGMwWnpqM2V4bkNKb0Fpa3BqaV9tR3FRUnpITUZZdktXT0g2YmVfdjM3QlhTZ1BIcEdjajJiR2xlbllaM2pxeXItQ2o0NVNPNjBrc3RuQUpvemxMcGVickgyZ2tTRnZYNA?oc=5",
+     "source": "Crypto Briefing"
     }
    ]
   }
  ],
  "watch_next": [
   {
-   "when": "12/04 21:30",
-   "what": "美國11月非農、失業率、平均時薪"
+   "when": "12/09（週二）盤後",
+   "what": "博通財報，檢驗AI需求"
   },
   {
-   "when": "12/04 23:00",
-   "what": "密大消費者信心與通膨預期初值"
+   "when": "12/10（週三）",
+   "what": "FOMC利率決議與點陣圖；台積電11月營收；Ciena財報"
   },
   {
-   "when": "12/10 03:00後（週三深夜至週四）",
-   "what": "FOMC利率決議與點陣圖，實際時間請以官方公布為準"
-  },
-  {
-   "when": "12/10 盤後",
-   "what": "博通財報（12/09美東盤後）與台積電11月營收"
-  },
-  {
-   "when": "12/11",
+   "when": "12/11（週四）",
    "what": "韓國前10天出口初值"
   }
  ],
- "generated_at": "2026-12-04T13:29:39Z",
+ "generated_at": "2026-12-04T21:30:10Z",
  "model": "claude-sonnet-5-5",
  "news_count": 40,
  "usage": {
-  "input_tokens": 5911,
-  "output_tokens": 1270
+  "input_tokens": 5751,
+  "output_tokens": 1148
  }
 }
