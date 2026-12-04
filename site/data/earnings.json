@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T16:07:40Z",
+ "generated_at": "2026-12-04T13:12:10Z",
  "upcoming": [
   {
    "symbol": "AVGO",
@@ -290,9 +290,9 @@
    "is_holding": false,
    "datetime": "2026-11-17T21:00:00Z",
    "date": "2026-11-17",
-   "eps_est": 2.47,
+   "eps_est": 2.48,
    "eps_actual": 2.68,
-   "surprise_pct": 8.36,
+   "surprise_pct": 8.27,
    "suspect": false
   },
   {
@@ -365,18 +365,6 @@
    "eps_est": 0.48,
    "eps_actual": 0.52,
    "surprise_pct": 9.33,
-   "suspect": false
-  },
-  {
-   "symbol": "AMD",
-   "name_zh": "超微",
-   "group": "semis",
-   "is_holding": false,
-   "datetime": "2026-11-03T21:00:00Z",
-   "date": "2026-11-03",
-   "eps_est": 1.95,
-   "eps_actual": 2.09,
-   "surprise_pct": 7.44,
    "suspect": false
   }
  ],
