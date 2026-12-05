@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T21:42:07Z",
+ "generated_at": "2026-12-05T08:31:28Z",
  "upcoming": [
   {
    "symbol": "AVGO",
@@ -22,10 +22,10 @@
    "date": "2026-12-10",
    "datetime": "2026-12-10T13:00:00Z",
    "session": "盤前",
-   "eps_est": 2.07665,
+   "eps_est": 2.07831,
    "eps_low": 1.89,
    "eps_high": 2.2237,
-   "rev_est": 1759664870.0,
+   "rev_est": 1760253580.0,
    "rev_currency": "USD",
    "is_holding": false
   },
@@ -341,30 +341,6 @@
    "eps_est": -0.77,
    "eps_actual": 1.35,
    "surprise_pct": 274.42,
-   "suspect": false
-  },
-  {
-   "symbol": "QCOM",
-   "name_zh": "高通",
-   "group": "semis",
-   "is_holding": false,
-   "datetime": "2026-11-04T21:00:00Z",
-   "date": "2026-11-04",
-   "eps_est": 2.16,
-   "eps_actual": 2.17,
-   "surprise_pct": 0.48,
-   "suspect": false
-  },
-  {
-   "symbol": "ARM",
-   "name_zh": "安謀",
-   "group": "semis",
-   "is_holding": false,
-   "datetime": "2026-11-04T21:00:00Z",
-   "date": "2026-11-04",
-   "eps_est": 0.48,
-   "eps_actual": 0.52,
-   "surprise_pct": 9.33,
    "suspect": false
   }
  ],
