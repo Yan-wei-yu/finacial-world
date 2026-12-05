@@ -70,9 +70,11 @@ def test_recurring_events_within_horizon(config, now):
     assert all(e["datetime"] is None for e in events)
 
 
-def test_one_off_events_respect_horizon(config, now):
-    assert [e["date"] for e in one_off_events(config.events["one_off"], now, horizon_days=60)] == ["2026-11-30"]
-    assert one_off_events(config.events["one_off"], now, horizon_days=10) == []
+def test_one_off_events_respect_horizon(now):
+    specs = [{"date": "2026-11-30", "title": "IPO 閉鎖期到期", "approx": True, "affects": ["NOK"]}]
+
+    assert [e["date"] for e in one_off_events(specs, now, horizon_days=60)] == ["2026-11-30"]
+    assert one_off_events(specs, now, horizon_days=10) == []
 
 
 def test_build_macro_sorts_upcoming_by_date(config, terms, ff_raw, now):

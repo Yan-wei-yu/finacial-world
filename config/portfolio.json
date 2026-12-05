@@ -33,23 +33,6 @@
         "成分股財報：美光、SK 海力士、三星電子、SanDisk",
         "韓國半導體出口數據（每月 1 日，另有 11 日、21 日初值）"
       ]
-    },
-    {
-      "symbol": "QNT",
-      "cost": null,
-      "name": "Quantinuum",
-      "name_zh": "Quantinuum 量子運算",
-      "kind": "Stock",
-      "exchange": "NASDAQ",
-      "tv_symbol": "NASDAQ:QNT",
-      "aliases": ["Quantinuum"],
-      "topics": ["quantum computing", "quantum computer", "quantum computers", "量子電腦", "量子運算", "IonQ", "Rigetti", "D-Wave"],
-      "drivers": [
-        "量子運算技術里程碑（邏輯量子位元、錯誤更正）",
-        "政府與企業合約、營收規模（目前仍虧損）",
-        "IPO 閉鎖期約 2026/11/30–12/01 到期，內部人可能賣股",
-        "量子類股情緒：IONQ、RGTI、QBTS；Honeywell 持股動向"
-      ]
     }
   ]
 }
