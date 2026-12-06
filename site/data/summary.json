@@ -1,142 +1,136 @@
 {
- "headline": "費半重摔6.4%、那指跌2.4%，AI股信心受創，期貨續跌",
+ "headline": "費半重摔6.4%，升息、輝達延遲10-Q與CPI壓抑科技股",
  "mood": "偏空",
- "mood_reason": "費半單日重挫、VIX大升、那指期貨續跌，輝達風波與非農爆冷",
+ "mood_reason": "費半單日大跌、那指期貨續跌，升息預期高且美債殖利率5%以上",
  "key_points": [
   {
-   "title": "費半重摔6.4%，AI股遭血洗",
-   "detail": "11月非農就業低於預期，輝達等AI概念股重挫，那指跌逾2%。費半單日下跌6.4%，衝擊市場對AI股的信心；VIX升至21.67。",
+   "title": "費半重挫，AI股信心受創",
+   "detail": "費半收跌6.4%、那指跌2.37%，恐慌指數升17%。報導指本週焦點為Fed決策、博通財報與通膨數據，那指期貨再跌2.6%，週一開盤承壓。",
    "impact": "利空",
    "sources": [
     {
-     "n": 4,
+     "n": 7,
      "title": "費半4日重摔6.4% 衝擊 AI 股信心 本周聚焦 Fed 決策、博通財報和通膨數據 | 美股動態 | 國際",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wVU5CU0Rrc3VMeXk1WVJqTXVNTEM4WHdtbUZxNV9zUlZQVUVXM3NFR1RXaFNSSDZ0N0dDTDZkeVZlYVdTM184YlhRanpJUFBtRWM0NHBDc2FnMGRBY09ZblZJU2Q4UGtxdTI2QXZsVTl1UnBsd0tnSU5oVQ?oc=5",
      "source": "經濟日報"
     },
     {
      "n": 17,
-     "title": "【即時新聞】輝達(NVDA)等AI概念股遭血洗，11月非農就業爆冷跌破預期，那斯達克重挫逾2%",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1EOG1pTkJ2ODJxMkxTMDV4T2pTMVFNWHVwWlZQcG9CZ0prYVdyWFdXUVlEMnpnUHBySW1nUE1xZ1g1dGhuQUdtbmN2M3JEalM2R0ZONHRvT2c?oc=5",
-     "source": "CMoney"
+     "title": "美股動盪！本周聚焦聯準會今年最後一次會議 AI交易能否現轉機？",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5nT1ZxTTRfd0ZHYjBYdzUzNUM0RDBxNVIzZXE0cHc2TndPcjRWY25IRFg0RUlmNmNsMDlTZ2d6NHRqcWxuWi1LOVVHQ3JLMnl0ejRUWEVTX1g0OXRfeW1FUnVTSGJrRU1PMVV4cHRYcw?oc=5",
+     "source": "知新聞"
     },
     {
-     "n": 33,
-     "title": "費半4日重摔6.4%衝擊AI股信心本周聚焦Fed決策、財報和通膨| 全球財經| 全球",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jUTlnLUd0NHR6WUsxNndlN2hwejdVTUpISUpsUkdSTkt3V1lUNFV2NzUwVG1UeU9YOEJWSkpSZ2ZuTEtwcDdqTkVuYzR1aGtW?oc=5",
-     "source": "UDN"
+     "n": 40,
+     "title": "下週看什麼：聯準會利率決策、博通財報、CPI，黃仁勳閉門作證",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uMXJ2eGxyUnZsQjdLN1oyYmFMeDFjTWVoWVhXZVF4VFk5eHpFZHMtLUtPWU5GZWJFdzI1V1FBOWRCaXBjWHc3Rlo3OHR3NVBfMXNWdXAwbm1RbkRSR051cUNxdUwtZ2pj?oc=5",
+     "source": "鏈新聞 ABMedia"
     }
    ]
   },
   {
-   "title": "輝達政策與監管風波擴大",
-   "detail": "黃仁勳安全許可遭撤銷、承認晶片遭走私中國，共和黨議員也重砲質詢。IBD報導輝達延後提交10-Q，S&P 500跌破支撐。",
+   "title": "Fed 升息預期升溫",
+   "detail": "市場預期12/10凌晨Fed升息至4.25%，有報導稱升息機率逼近95%。10年期美債殖利率仍在5.02%，高利率壓抑科技股評價。",
    "impact": "利空",
    "sources": [
     {
-     "n": 11,
+     "n": 20,
      "title": "S&P 500 Breaks Support As Nvidia Delays 10-Q; Fed Set To Hike",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5",
      "source": "Investor's Business Daily"
     },
     {
-     "n": 24,
+     "n": 38,
+     "title": "聯準會升息機率逼近95%！五大央行、CPI、輝達財報大限，年底超級決戰週！",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5yU2hseEFfWVdIdWI2OW9LUVpNaEpQUThNTDBMOWpVVVc1RHdBUTBRRFI1MGFWZXl5WjZUbTRaZHJIbDFXM2hFZXN1Vmg?oc=5",
+     "source": "聚財網"
+    },
+    {
+     "n": 17,
+     "title": "美股動盪！本周聚焦聯準會今年最後一次會議 AI交易能否現轉機？",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5nT1ZxTTRfd0ZHYjBYdzUzNUM0RDBxNVIzZXE0cHc2TndPcjRWY25IRFg0RUlmNmNsMDlTZ2d6NHRqcWxuWi1LOVVHQ3JLMnl0ejRUWEVTX1g0OXRfeW1FUnVTSGJrRU1PMVV4cHRYcw?oc=5",
+     "source": "知新聞"
+    }
+   ]
+  },
+  {
+   "title": "輝達延遲10-Q並面臨質詢",
+   "detail": "IBD指輝達延後提交10-Q，S&P 500跌破支撐；黃仁勳也面臨共和黨質詢。另有報導指中國AI模型轉向適配華為昇騰，CUDA護城河受挑戰。",
+   "impact": "利空",
+   "sources": [
+    {
+     "n": 20,
+     "title": "S&P 500 Breaks Support As Nvidia Delays 10-Q; Fed Set To Hike",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5",
+     "source": "Investor's Business Daily"
+    },
+    {
+     "n": 32,
      "title": "「我一個字也不信」！共和黨重砲質詢黃仁勳 川普力挺遇考驗",
      "url": "https://news.cnyes.com/news/id/6681133",
      "source": "鉅亨網"
     },
     {
-     "n": 26,
-     "title": "黃仁勳閉門問訊重點一次看！承認輝達晶片遭走私中國、曾讓手機電腦離身、親自談妥川普25%抽成",
-     "url": "https://news.cnyes.com/news/id/6681473",
+     "n": 1,
+     "title": "輝達CUDA護城河遭挑戰！中國5大AI模型適配華為昇騰950DT晶片",
+     "url": "https://news.cnyes.com/news/id/6681413",
      "source": "鉅亨網"
     },
-    {
-     "n": 27,
-     "title": "黃仁勳安全許可遭撤銷！美能源部長：目前無恢復計畫",
-     "url": "https://news.cnyes.com/news/id/6681258",
-     "source": "鉅亨網"
-    }
-   ]
-  },
-  {
-   "title": "聯準會決策與就業數據牽動利率預期",
-   "detail": "就業市場降溫推升降息預期，但IBD標題寫Fed可能升息，訊息分歧。Fed利率決議與點陣圖將於12/10凌晨3點公布，是本週焦點。",
-   "impact": "中性",
-   "sources": [
     {
      "n": 2,
-     "title": "護國神山除息倒數台積電12月9日最後買進日聯準會12月10日凌晨3點宣布利率美股23小時交易12月7日起！中油油價連12凍創歷史紀錄！｜投資早知道",
-     "url": "https://news.google.com/rss/articles/CBMiqwZBVV95cUxQOG9XOTd1aDBGRXhnVTJaUzcwU1cydFd0aGZFZGdEcmQ5OGZiQzBjczZONmM0eW0xczVid3pwREdmTGtGeEVaQmFfeUFHM1M4WGRreVI3TGVZZmtzTUkzajNWQnk5NHVrZnhNUkpJcmZFM18zNWstdkt1aGY2ektaNEo4eGUtcmdydzBpM1puNDdLWFZKcC1Pa3N3bzBLMWY5Nk5iVWRhNlZmMURJQlF6M1U2bWpVVGF0VGNDNTFkWVZfUHlJWGUyMWJ6cXYxaGZ6ZXk4NTE2U2p4Rk5qamU0VkdzNThOZEl0UW1IazhBMGpMS2lHOV90WjdjRkVtRkxERk9KQ2QtOHhyM21fOXVIdGxoZFJPTnpCOE0zdmZIVjlBNzR3T2hkY2hjSDBWUUFhdlFlMldGek94RmZ0WFV0TFBMRG1yOVpDSnY4dnY0bmkxeHB5LXE1UjE2TlhJVDNubDZhd0pYcW1UQ1ZWdEVpdUhKa1ZpYmVwM2EtY0hxRzRxR3VST3V4S0lIV3FxRU00SlFJdENaNlRoZjlDcFc2d2gxVXlUVXg0NlhGTjRYVUs2TkllbmJNTjFtbHU0OVRSbXAyUUl4WWtCRU5OaXJLaUZlek9IcUNpdHdGZG5PejNwUGMtMjhfRlVZemdlZzFTQ3N0cUN3NXFXcFZOSWJDcFdnMFFGUEYxVmk5OE5BSzF4UGJNb01UcUFVeFYyajFmUWJrM2hGcGtSd01NWll5T1hWdEpjRVYtR3F1N2tyZnNzWGFSUjVyZHNBMFR1ZkxIT1QySDRHUFI5c2Z3Q0dLX0xBbzZIT3FkT1poNXVxdnR3REhWckFlc01pNTgzcDlYSnhERm4wQU9XUWVyQm9NSFdtdWcyNGRDOGZ4S1RtczRQdVQwaU5Rc0dralNHWHBCbDA5TVozRU5kNE83V202dUNfZzZWMHU1SmdITDFEckVOdHA0REhrZllfbk5oTG13djFFTU96NXo4SDAyWC1RVU5DaGo5UV9YM1BpNERWWUVmYlk2cHZSS0F2NDR5MnpxNmpVQVdWalZ1dm0xMWp1U29nc1pScS14ZXJn?oc=5",
-     "source": "Yahoo股市"
-    },
-    {
-     "n": 4,
-     "title": "費半4日重摔6.4% 衝擊 AI 股信心 本周聚焦 Fed 決策、博通財報和通膨數據 | 美股動態 | 國際",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wVU5CU0Rrc3VMeXk1WVJqTXVNTEM4WHdtbUZxNV9zUlZQVUVXM3NFR1RXaFNSSDZ0N0dDTDZkeVZlYVdTM184YlhRanpJUFBtRWM0NHBDc2FnMGRBY09ZblZJU2Q4UGtxdTI2QXZsVTl1UnBsd0tnSU5oVQ?oc=5",
-     "source": "經濟日報"
-    },
-    {
-     "n": 11,
-     "title": "S&P 500 Breaks Support As Nvidia Delays 10-Q; Fed Set To Hike",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5",
-     "source": "Investor's Business Daily"
-    },
-    {
-     "n": 39,
-     "title": "美國就業市場降溫推動降息預期 半導體設備與電源晶片廠成焦點",
-     "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxPVjNVU3lnZWZoNWJGd0ZQVkxUSWQtUXhsN0I3c1FfbzNwWE5pN2p0ZS1IU3F6TWd5NlNTVVNGc0xGRUNWUHdySHpqTTBFUDBYZE4wSXRndEp5OV9wS2JHT0JNWlZwQy05T0dtbEVCWU1VdUZNR1dFNFBVWjFTQkRmLVV2UUZfaFJHWjg0R0VCakRycTJET1BrOFZ4dkZIMHhRaTNMQmZhN2xrMW01Vzh4dk9pNE9ZZTNJMnlyTjhUZzlEVWoxRkVCb0trVTBVR2NueDhzbW43N1otREpqeHJVbnRrUEdjNlpMOGlPdHpVanZyeWxRRmhHZWIzX3BCZ1J4ejJ5Rm5TSjhtbnpMZ2FzQ1hhcmVjN0J1em5RV2tJWGpqS21qczc0RUlJOVNxb2t0cklPRk9PWVhRd1dSUXFwY2tzTzhSRl9ETUNVbUMydGtWRXVhUlVoZnFoYWxISjE5S3UzOXVwNGxsQzV2dHFPZ1lMQllfbkZqTXhOelRTZ3d2OTE1b3dEVUYyRi16dUVHak4ycC1xUHNZSHhLbHdVMzlmQWoxYkJ5VXp0cE5XeGRSN00?oc=5",
-     "source": "商傳媒"
+     "title": "DeepSeek聯手華為獲突破！Bernstein：輝達CUDA在中國推理市場護城河已消失",
+     "url": "https://news.cnyes.com/news/id/6681635",
+     "source": "鉅亨網"
     }
    ]
   },
   {
-   "title": "AI信用風險與避險情緒",
-   "detail": "美銀示警AI信用風險，建議維持避險立場。SpaceX的GPU融資租約設備採購上限達513億美元，凸顯AI資本支出的槓桿面。",
+   "title": "CPI 與關稅變數",
+   "detail": "美國11月CPI於12/10 21:30公布，有報導預期年增率升至3.8%，並提到川普擬加徵新關稅。數據若偏高，將加深升息疑慮。",
    "impact": "利空",
    "sources": [
     {
-     "n": 40,
-     "title": "美銀示警AI信用風險 建議維持避險立場靜待聯準會政策明朗",
-     "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxNV2hhUVZtQVZVYWo0eG85cUxNT1psOGgyclBlc3RDZ0ktWERWTk5KQ19JSGE1b3l6Q1l1RllwcGlxbGRaN2Qtcm9TSDR4U1otWFRMRVhHQWpDRGNFNE12ZjdrVmU1WHRjYy1wOUZVVFNRXzBxdXRZUENPdTR2c3RkeWp5bFlRZnhQQmhNZTQyajVsVnBiT1hsOUJRQlAtcTZmN1BDQ3VaMHU5Rm0zVVpSa21MUWk0bGtvdUo5N2M5eEhDOGNRM180QjR2eWVPUVdSYWtuM2hzSlRxSlBYMTctMTQwUm4wMFdzLUlYNW95eHkwV1ZBdU5xRjU4Q2NPQTJIUjFVSll2bHV4b1FxQjdnM19sc0UyWVNqcmFyaUhEdDcya3llZ2VCZmtheDlXVjhpTnlmWDRIREFabnZTd3htY2N3VTFUVS1mVFM2R3ZmaVFVNWYyNVI4UFdHX1NGS21ycVFhU0FXUmpFVW9xVFNMTzU0SlJveDJLWlJKNlROYk9jYmpyVk5GdHhKMUltVXpkQnc?oc=5",
-     "source": "商傳媒"
+     "n": 30,
+     "title": "美國11月CPI 10日揭曉！年增估升至3.8％ 川普擬加徵新關稅添變數- 要聞",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MU2pkcUhmQ3R5QXZvMVMxOEhZcHh4RzVmVllmR1VpNWs2eWZsRzVJOHN1eFNqQTlIQ085SDlESnlUTEcxUGRCb05TR0prNzUwTW9JV2dBTmpaYUtNOExN?oc=5",
+     "source": "工商時報"
     },
     {
-     "n": 21,
-     "title": "SpaceX簽GPU融資租約設備採購上限513億美元、平均利率8.28%",
-     "url": "https://news.cnyes.com/news/id/6681404",
-     "source": "鉅亨網"
+     "n": 38,
+     "title": "聯準會升息機率逼近95%！五大央行、CPI、輝達財報大限，年底超級決戰週！",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5yU2hseEFfWVdIdWI2OW9LUVpNaEpQUThNTDBMOWpVVVc1RHdBUTBRRFI1MGFWZXl5WjZUbTRaZHJIbDFXM2hFZXN1Vmg?oc=5",
+     "source": "聚財網"
     }
    ]
   },
   {
-   "title": "記憶體族群基本面仍有支撐",
-   "detail": "高盛調升美光至買進，目標價1100美元；記憶體荒使美光相對抗跌。長鑫傳量產DDR5、SK海力士韓國設廠計畫泡湯，則屬競爭與供給面變數。",
+   "title": "記憶體需求強，但陸廠追趕",
+   "detail": "AI推升記憶體價格，高盛看好美光並給目標價1100美元，美光12/17公布財報。不過長鑫在DDR5與行動DRAM持續追趕。",
    "impact": "中性",
    "sources": [
     {
-     "n": 10,
-     "title": "輝達幾乎淪今年最慘晶片股 美光乘記憶體荒突圍",
-     "url": "https://news.cnyes.com/news/id/6681031",
-     "source": "鉅亨網"
+     "n": 5,
+     "title": "AI-Driven Memory Chip Prices Push Computers, Tablets Up 20%+ in South Korea; Durable Goods Inflation Hits 17-Year High",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tVWRfVktxT2NmaFI5U04waXdJTmlycy0xYzFQRlNQTV9ORUdBaUdoZnJCLTd3YTViWDM3Ynh6dHdrQ1NTNEFFNUNmSUxMT05PTUYwUVFwX0ZLWjluVmlKYWpMazRwQjZ1TlFveTBtOUtGb2pUZFE?oc=5",
+     "source": "BigGo Finance"
     },
     {
-     "n": 12,
+     "n": 21,
      "title": "【即時新聞】美光(MU)獲高盛調升至買進目標價上看1100美元，華爾街最新個股評級出爐",
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGY3ktTGdfYjU5VHFELU5IdGhkcFJmai15dE5pM1hiNkpfX2QxWDJ6Z2lzTEZKWGROTUR4NE8zWXQ2SVJ3NUQwdXpNQ24zTW1mTk1WZzFPblc?oc=5",
      "source": "CMoney"
     },
     {
-     "n": 20,
+     "n": 26,
      "title": "長鑫科技傳量產32Gb DDR5晶片！搶攻AI伺服器市場、挑戰三星與SK海力士",
      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZX04yVlpoeV9VU2M4MDBxTnd1djI3R3pBSy1vaENkUF9teWZESlp5cHBqcGhDR0QtalFEVFVxT1JfWE5IRkEtNEptenhjVEk?oc=5",
      "source": "鉅亨網"
     },
     {
-     "n": 9,
-     "title": "兩樣情！川普親臨台積電擴廠典禮 SK海力士1.48兆設廠計畫卻泡湯",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Ub2xNUElsVVJQSFFIWFhaemdJNDB3b3hVanpPRm95UU5KZ3VzdTRtNGhlN0lVeTdtNG02eGpYbEh1NDRadGVYaHUyUUw2bUNoSWptOXVKRVZHMmdpMEpUNXc2TGF0c2U4ajB4RXREaw?oc=5",
-     "source": "知新聞"
+     "n": 11,
+     "title": "AI Memory Crunch Creates a Niche: China's CXMT Chases Micron in Mobile DRAM",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IV3RVRkdjYjVLNFVvSjNIWGFLY3RfTDhXT0lhNEdtMWgtRTUzbkFmYkwzd2t5b1BZdlMxZHJmdVRYTFptYnN1d0tZWkVrS0Q1dVluM1FXS0JiUUpwbGt5VURTa3lsNU1lbTM4NWR5VnozcC1Zc3c?oc=5",
+     "source": "BigGo Finance"
     }
    ]
   }
@@ -144,98 +138,98 @@
  "holdings": [
   {
    "symbol": "NOK",
-   "note": "收盤跌3.88%、盤後再跌2.15%；新聞聚焦AI推高的估值面臨壓力測試，以及AI帶動電信資安威脅擴大。",
+   "note": "收盤跌3.88%、盤後再跌。報導指輝達減持逾半諾基亞持股，壓抑情緒；另有與T-Mobile、輝達的AI-RAN試驗消息。",
    "sources": [
     {
-     "n": 5,
-     "title": "Nokia sees telecom threats broaden as AI fuels attackers",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZkRnRHhqWnV4Wk04RjFRSHZmVUZQOU5YY29OeHJEd3JuNnlMOUd2dTkySEFtQWNKWnhkS3V2VnVqdzhmX3B6Qi1ZVVJKaWNndjhHLVFONWJpU3Y2dXl2UDF6T3MwTWNVb2hBdjN0LUJKT2hzdTdYenFYMEJCQmFQRlBhbEtBeDBI?oc=5",
-     "source": "TyN Magazine"
+     "n": 8,
+     "title": "NOK Slides After-Hours: Nvidia Dumps More Than Half Its Nokia Stake — Retail Bears Eye $5 Despite AI Push, ASUS Deal",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeGJid1FMUDB2VHVjdUYxSGtIbnRVQ3VPZGJjdWQ3UXFQQ21FZXJDNFM5R1FJN0J6TV9CczFaTzZRbDdLWU9fTjIwMElCbE1ZcU1NVkR3Zm83OWpCTFViWFdtUDlRalJibDBPcl9ZOHJwWnEwd3BXT2hHUHZkeWlBbVpBSHd4bXc3SklyUnpLeV9lbDhVZ2YzY1FYay1PMXRER004Q1pJVmpudWlfeFl4bE91UG1KUW1fY3I1aXU0Q3ZLV2c?oc=5",
+     "source": "Stocktwits"
     },
     {
-     "n": 6,
-     "title": "Nokia's AI-Heavy Valuation Gets a Stress Test as Shares Swing Again",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOd1oyRE5UcXkwbl9Mdk5sZVgtTWlDOHdXbXJFOE9Cc05iSG9JVjZQWmlLRzhybXRfV2dxZWdjNkkxZXphM2dlVV9LeHF5T1p6Tml3M2R0dDBtNUJCQ19lQXNPQlVtc1VEYUZTSHF6elI4b2ZJQTltT242cE1MTXJmTTVsTUhobk16SzZ6Z3VHeVhqNTlPVlZNZWp5SmQ2VkNjdldXcjlxOEl5VERKUFVEQ3VpaXN1RlZRWExrUi05dW5IWjhoRG44Tmx6a0MwT0dQaWd0NXlB?oc=5",
-     "source": "AD HOC NEWS"
+     "n": 3,
+     "title": "Nokia, T-Mobile, and NVIDIA AI-RAN trial brings edge AI to LA",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcmNldjdBeWVLWkV2RUxsYUxoZzhnT1plMTNOZ0U4RWU0X05ac21sZlF4Snh2Rm5kN1JZb1d0THFJSER6akJCbmZIeTFFZzZITkI2ZVhYYnk1R3A3czNUaXNrZ2dhUHBvLUp2QlVub3F6dUJGbmV3YTF0UGVpajBoSg?oc=5",
+     "source": "IoT News"
     }
    ]
   },
   {
    "symbol": "DRAM",
-   "note": "收盤跌5.25%、盤後再跌2.93%；受費半重挫拖累，但高盛看好美光、記憶體供給吃緊的訊息仍在。",
+   "note": "收盤跌5.25%、盤後續跌。受費半大跌拖累；高盛看好美光，但長鑫擴產與關稅問題仍是變數。",
    "sources": [
     {
-     "n": 10,
-     "title": "輝達幾乎淪今年最慘晶片股 美光乘記憶體荒突圍",
-     "url": "https://news.cnyes.com/news/id/6681031",
-     "source": "鉅亨網"
-    },
-    {
-     "n": 12,
+     "n": 21,
      "title": "【即時新聞】美光(MU)獲高盛調升至買進目標價上看1100美元，華爾街最新個股評級出爐",
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGY3ktTGdfYjU5VHFELU5IdGhkcFJmai15dE5pM1hiNkpfX2QxWDJ6Z2lzTEZKWGROTUR4NE8zWXQ2SVJ3NUQwdXpNQ24zTW1mTk1WZzFPblc?oc=5",
      "source": "CMoney"
     },
     {
-     "n": 20,
+     "n": 26,
      "title": "長鑫科技傳量產32Gb DDR5晶片！搶攻AI伺服器市場、挑戰三星與SK海力士",
      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZX04yVlpoeV9VU2M4MDBxTnd1djI3R3pBSy1vaENkUF9teWZESlp5cHBqcGhDR0QtalFEVFVxT1JfWE5IRkEtNEptenhjVEk?oc=5",
      "source": "鉅亨網"
+    },
+    {
+     "n": 16,
+     "title": "Samsung, SK caught in US chip tariff crossfire",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaC1PWXdZM1ZtX3B1S1c2SjNaV1JLZGYxdk51Y1N3cnRtSzN0MG1UTFRHUjFaTXlmVnFwcEo3Q3ZEVnRKMW9vb3J6Q0RIMk16andEVnJxcU83SWU1bkVEcEJJZHV1SUZPb21iWVl4cV9ITTJkbGVfSTFuZlk2aXJGMGZaWE1rNmstVjYzMzVqNVVFTEZqUXlDcE42VDk3c2I4VVNoONIBqgFBVV95cUxNbWpseWxyNnpyX3NxMFZsc3hkMFp5VTNQSHdwd19SbHVVdXlicXFBVldmSDdUZEhDWm1rXzhRRElzeDl4d2VOSTNFc19BNW1vSWpzRGhtRjhucGEtTTM2SERYUV9pLTN2VlNpRHRJSUZrWnFXUnR3YWFYeFRSMUJoQVZWZG85Vk5nRGstcjV5bjA2eHpsWWhYLTV6eU1xQXRnQS1rN0ZTbWUtdw?oc=5",
+     "source": "The Korea Times"
     }
    ]
   },
   {
    "symbol": "QNT",
-   "note": "收盤跌8.25%，盤後反彈5.14%；英國政府選定Quantinuum推進容錯量子運算，是盤後消息面。",
+   "note": "收盤跌8.25%、盤後反彈5.14%。有首次即時GPU解碼容錯量子運算與英國擴大研發的消息；也有文章認為利多已反映在股價。",
    "sources": [
     {
-     "n": 7,
+     "n": 4,
+     "title": "Quantinuum Demonstrates First Fault-Tolerant Quantum Computation Enabled by Real-Time GPU Decoding",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQd0JlU3N0ekVucHlNTUhVQzhMX1ZoWXdQOUlpWFAtdWJGWFFKX3lGWjdPY1VYSExrU0ZTTmpyMkpOYmhnVUdTeTF1YWZPLWRIZkVseXA4NFA0R3ZXV2RTMUV4XzF3SFVRQ1BTbXNVTTFOa1RMSTlITG0tcWtqZ3VURHlySGpNWXhSMXE0b2JpOVhNMnc2VVF0d2laRWlROU1saXRETThDbUJFRDFLbmpMNkpkVjQ0YURlRTBQRWNvU25ZMnJoWk9CVGEyYzRBbTc1ZVN0eXlLVQ?oc=5",
+     "source": "Quantinuum"
+    },
+    {
+     "n": 6,
      "title": "UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing",
      "url": "https://finance.yahoo.com/technology/ai/articles/uk-government-selects-quantinuum-advance-202400920.html?.tsrc=rss",
      "source": "Yahoo Finance"
     },
     {
-     "n": 30,
-     "title": "UK picks Quantinuum to build a fault-tolerant quantum test bed",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUmhPRldRbXhRM0FzQmR6emZMMFVrTl9LQm5ISmpNS0l0TnNod1c4czk0VlNTeTR3SklYbm5UT09aWHFXUW5tZWR3OXFQX25XeGFGNHZTWk81UXBGSlEyOWItMWNOTDFFeDJWSWw0NnRtbHhNU0djMXBfUDNaV3RmSXgtNDd6YXYyejI0?oc=5",
-     "source": "MLQ.ai"
-    },
-    {
-     "n": 31,
-     "title": "Quantinuum LLC (QNT) Selected for UK Quantum Computing Platform Contract",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSTRtWmF6Xzc5SGJObnNTLTRVVHI5TjZLMWlFZUxoYlUtdUJSMVRPTkstdUpZZzZyd2ttdXIzMm1DV0dyRF9wNDJfTk1hZ1BjODVVeDI1a2Qtdmw1cTNoc0I5SXU5MHRlcU1DeFJjc2pzZ0hrQ3ZoWWFyWklLZG9lRlFWX0hVTzZEWWxQaTRoaFVqNWw1T3NJSjJiYndRVFlOVE84THhyQkNVaDA3NlVObUlMcVJoTXkzSHduZkFHUnVOSzNSbW5kUUN6b1E?oc=5",
-     "source": "TradingView"
+     "n": 33,
+     "title": "Quantinuum: The Best Technology In The Industry Is Already Priced In, Hold",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbWZBZjFoR05TTFFUTEJMeHVKSEZGNkxSMzFRMXRqT0ZKMVdmdng3dnU4Q3JldEF0X2Nmd2p2Tzk0VUpCUFU0bmpEdWcxTmxBeUdZVkNHUUd6V3hwUDZMcTJ2M1U2OE9uc2RRQ0xOamg4RmJLRnVkZEFCZlJSOEtOZ2E4SmtEWUpWRnhyclIyblFSRUY3d01JQldTNHVRMWZ4RmR0RkdlaW83TTk1TjctYW5zckdJSTFVNWhodWsxQkVxaUVMOEFGZ0JlbDdjWDc2aWExc2Q3bGFBUQ?oc=5",
+     "source": "Seeking Alpha"
     }
    ]
   }
  ],
  "watch_next": [
   {
-   "when": "12/7（週一）起",
-   "what": "美股23小時交易開始，留意期貨與盤後波動"
+   "when": "12/10 03:00–03:30",
+   "what": "Fed利率決議、點陣圖、聲明與記者會"
   },
   {
-   "when": "12/9（週二）盤後",
-   "what": "博通財報，EPS預估3.83，為AI需求風向球"
+   "when": "12/10(週三)",
+   "what": "台積電11月營收公布"
   },
   {
-   "when": "12/10（週三）凌晨3:00",
-   "what": "FOMC利率決議與點陣圖"
+   "when": "12/10 21:30",
+   "what": "美國11月CPI與核心CPI"
   },
   {
-   "when": "12/10（週三）",
-   "what": "台積電11月營收，Ciena財報（盤前）"
+   "when": "12/10 凌晨",
+   "what": "博通財報（美東12/9盤後）"
   },
   {
-   "when": "12/10–12/11",
-   "what": "通膨數據（新聞提及，確切時間資料未列）；韓國前10天出口初值"
+   "when": "12/11",
+   "what": "韓國前10天出口初值"
   }
  ],
- "generated_at": "2026-12-05T21:34:46Z",
+ "generated_at": "2026-12-06T07:49:26Z",
  "model": "claude-sonnet-5-5",
  "news_count": 40,
  "usage": {
-  "input_tokens": 5869,
-  "output_tokens": 1278
+  "input_tokens": 5899,
+  "output_tokens": 1256
  }
 }

@@ -1,95 +1,95 @@
 {
- "generated_at": "2026-12-05T21:34:46Z",
+ "generated_at": "2026-12-06T07:49:26Z",
  "week": [
   {
-   "title": "BOJ Gov Ueda Speaks",
-   "title_zh": "日本央行總裁 Ueda 談話",
-   "country": "JPY",
-   "country_label": "日本",
+   "title": "Federal Funds Rate",
+   "title_zh": "聯邦基金利率決議",
+   "country": "USD",
+   "country_label": "美國",
    "impact": "High",
-   "datetime": "2026-11-30T01:05:00Z",
+   "datetime": "2026-12-09T19:00:00Z",
+   "forecast": "4.25%",
+   "previous": "4.00%"
+  },
+  {
+   "title": "FOMC Economic Projections",
+   "title_zh": "FOMC 經濟預測（點陣圖）",
+   "country": "USD",
+   "country_label": "美國",
+   "impact": "High",
+   "datetime": "2026-12-09T19:00:00Z",
    "forecast": null,
    "previous": null
   },
   {
-   "title": "ISM Manufacturing PMI",
-   "title_zh": "ISM 製造業 PMI",
-   "country": "USD",
-   "country_label": "美國",
-   "impact": "Medium",
-   "datetime": "2026-12-01T15:00:00Z",
-   "forecast": "55.0",
-   "previous": "55.5"
-  },
-  {
-   "title": "JOLTS Job Openings",
-   "title_zh": "JOLTS 職缺數",
-   "country": "USD",
-   "country_label": "美國",
-   "impact": "Medium",
-   "datetime": "2026-12-01T15:00:00Z",
-   "forecast": "7.44M",
-   "previous": "7.52M"
-  },
-  {
-   "title": "ISM Services PMI",
-   "title_zh": "ISM 服務業 PMI",
-   "country": "USD",
-   "country_label": "美國",
-   "impact": "Medium",
-   "datetime": "2026-12-03T15:00:00Z",
-   "forecast": "54.6",
-   "previous": "54.5"
-  },
-  {
-   "title": "Average Hourly Earnings m/m",
-   "title_zh": "平均時薪月增率",
+   "title": "FOMC Statement",
+   "title_zh": "FOMC 聲明",
    "country": "USD",
    "country_label": "美國",
    "impact": "High",
-   "datetime": "2026-12-04T13:30:00Z",
-   "forecast": "0.3%",
+   "datetime": "2026-12-09T19:00:00Z",
+   "forecast": null,
+   "previous": null
+  },
+  {
+   "title": "FOMC Press Conference",
+   "title_zh": "FOMC 記者會",
+   "country": "USD",
+   "country_label": "美國",
+   "impact": "High",
+   "datetime": "2026-12-09T19:30:00Z",
+   "forecast": null,
+   "previous": null
+  },
+  {
+   "title": "Core CPI m/m",
+   "title_zh": "核心 CPI 月增率",
+   "country": "USD",
+   "country_label": "美國",
+   "impact": "High",
+   "datetime": "2026-12-10T13:30:00Z",
+   "forecast": "0.2%",
+   "previous": "0.3%"
+  },
+  {
+   "title": "Core CPI y/y",
+   "title_zh": "核心 CPI 年增率",
+   "country": "USD",
+   "country_label": "美國",
+   "impact": "High",
+   "datetime": "2026-12-10T13:30:00Z",
+   "forecast": "2.9%",
+   "previous": "2.6%"
+  },
+  {
+   "title": "CPI m/m",
+   "title_zh": "CPI 月增率",
+   "country": "USD",
+   "country_label": "美國",
+   "impact": "High",
+   "datetime": "2026-12-10T13:30:00Z",
+   "forecast": "-0.1%",
    "previous": "0.4%"
   },
   {
-   "title": "Non-Farm Employment Change",
-   "title_zh": "非農就業人數",
+   "title": "CPI y/y",
+   "title_zh": "CPI 年增率",
    "country": "USD",
    "country_label": "美國",
    "impact": "High",
-   "datetime": "2026-12-04T13:30:00Z",
-   "forecast": "92K",
-   "previous": "165K"
+   "datetime": "2026-12-10T13:30:00Z",
+   "forecast": "3.7%",
+   "previous": "3.7%"
   },
   {
-   "title": "Unemployment Rate",
-   "title_zh": "失業率",
-   "country": "USD",
-   "country_label": "美國",
-   "impact": "High",
-   "datetime": "2026-12-04T13:30:00Z",
-   "forecast": "4.1%",
-   "previous": "4.1%"
-  },
-  {
-   "title": "Prelim UoM Consumer Sentiment",
-   "title_zh": "密大消費者信心（初值）",
+   "title": "FOMC Member Waller Speaks",
+   "title_zh": "FOMC 委員 Waller 談話",
    "country": "USD",
    "country_label": "美國",
    "impact": "Medium",
-   "datetime": "2026-12-04T15:00:00Z",
-   "forecast": "53.4",
-   "previous": "51.0"
-  },
-  {
-   "title": "Prelim UoM Inflation Expectations",
-   "title_zh": "密大通膨預期（初值）",
-   "country": "USD",
-   "country_label": "美國",
-   "impact": "Medium",
-   "datetime": "2026-12-04T15:00:00Z",
+   "datetime": "2026-12-11T19:00:00Z",
    "forecast": null,
-   "previous": "4.3%"
+   "previous": null
   }
  ],
  "upcoming": [
