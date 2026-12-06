@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T13:11:18Z",
+ "generated_at": "2026-12-06T21:18:28Z",
  "holdings": [
   {
    "symbol": "NOK",
@@ -1787,9 +1787,9 @@
    "symbol": "NQ=F",
    "name": "Nasdaq 100 Dec 26",
    "price": 26937.75,
-   "prev_close": 27656.5,
-   "change": -718.75,
-   "change_pct": -2.6,
+   "prev_close": 26937.75,
+   "change": 0.0,
+   "change_pct": 0.0,
    "currency": "USD",
    "market_state": "REGULAR",
    "ext": null,
@@ -2889,7 +2889,7 @@
    "currency": "TWD",
    "market_state": "CLOSED",
    "ext": null,
-   "as_of": "2026-12-04T22:29:29Z",
+   "as_of": "2026-12-06T17:55:38Z",
    "high_52w": 33.299,
    "low_52w": 31.077,
    "history": [
@@ -3152,6 +3152,10 @@
     {
      "d": "2026-12-04",
      "c": 32.918
+    },
+    {
+     "d": "2026-12-06",
+     "c": 33.039
     }
    ],
    "source": "info",
@@ -3709,7 +3713,7 @@
    "ext": null,
    "as_of": "2026-12-04T06:30:10Z",
    "high_52w": 2987000.0,
-   "low_52w": 525000.0,
+   "low_52w": 0.0,
    "history": [
     {
      "d": "2026-09-04",
@@ -3966,14 +3970,14 @@
   "KRW=X": {
    "symbol": "KRW=X",
    "name": "USD/KRW",
-   "price": 1322.7,
+   "price": 1318.08,
    "prev_close": 1317.52,
-   "change": 5.18,
-   "change_pct": 0.39,
+   "change": 0.56,
+   "change_pct": 0.04,
    "currency": "KRW",
    "market_state": "CLOSED",
    "ext": null,
-   "as_of": "2026-12-06T03:30:38Z",
+   "as_of": "2026-12-06T17:47:12Z",
    "high_52w": 1587.7,
    "low_52w": 1313.04,
    "history": [
@@ -4239,7 +4243,7 @@
     },
     {
      "d": "2026-12-06",
-     "c": 1322.7
+     "c": 1318.08
     }
    ],
    "source": "info",
@@ -5347,10 +5351,10 @@
    "id": "adr-SKHY",
    "label": "SK 海力士 ADR 溢價",
    "note": "SKHY 相對首爾股價（1 ADR = 0.1 股）",
-   "value": 39.68,
+   "value": 39.19,
    "unit": "%",
    "adr_price": 132.32,
-   "implied_price": 94.73,
+   "implied_price": 95.06,
    "history": [
     {
      "d": "2026-10-23",
