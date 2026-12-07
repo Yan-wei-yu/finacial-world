@@ -5,8 +5,31 @@ import { expect, test } from '@playwright/test';
 const quotesDoc = JSON.parse(readFileSync(new URL('../site/data/quotes.json', import.meta.url), 'utf-8'));
 const SYMBOLS = quotesDoc.holdings.map((holding) => holding.symbol);
 const FILTER_SYMBOL = 'NOK';
+const SETTINGS_KEY = 'fw.settings.v1';
 
-async function openDashboard(page, { allowTradingView = false } = {}) {
+/** Share counts live only in the browser, so tests enter some unless they exercise that flow themselves. */
+async function seedShares(page) {
+  const shares = Object.fromEntries(SYMBOLS.map((symbol) => [symbol, 10]));
+  await page.addInitScript(
+    ([key, value]) => {
+      if (!window.localStorage.getItem(key)) window.localStorage.setItem(key, JSON.stringify({ shares: value }));
+    },
+    [SETTINGS_KEY, shares],
+  );
+}
+
+/** Serve quotes.json without any published share counts, as the pipeline now writes it. */
+async function hidePublishedShares(page) {
+  await page.route('**/data/quotes.json*', async (route) => {
+    const response = await route.fetch();
+    const doc = await response.json();
+    for (const holding of doc.holdings ?? []) delete holding.shares;
+    await route.fulfill({ response, json: doc });
+  });
+}
+
+async function openDashboard(page, { allowTradingView = false, withShares = true } = {}) {
+  if (withShares) await seedShares(page);
   const errors = [];
   page.on('pageerror', (error) => errors.push(error.message));
   page.on('console', (message) => {
@@ -14,7 +37,8 @@ async function openDashboard(page, { allowTradingView = false } = {}) {
   });
   if (!allowTradingView) await page.route('**/s3.tradingview.com/**', (route) => route.abort());
   await page.goto('/');
-  await expect(page.locator('#portfolio-body .hero__value')).toContainText(/\d/, { timeout: 15_000 });
+  await expect(page.locator('#holdings-body tr.position').first()).toBeVisible({ timeout: 15_000 });
+  if (withShares) await expect(page.locator('#portfolio-body .hero__value')).toContainText(/\d/);
   return errors;
 }
 
@@ -52,19 +76,41 @@ test('news filters narrow the list and are kept in the URL', async ({ page }) =>
   await expect(filterButton).toHaveAttribute('aria-pressed', 'true');
 });
 
+test('share counts are entered in settings, stay in this browser and drive the totals', async ({ page }) => {
+  await hidePublishedShares(page);
+  const errors = await openDashboard(page, { withShares: false });
+
+  await expect(page.locator('#portfolio-body')).toContainText('尚未輸入股數');
+  await page.getByRole('button', { name: '輸入股數' }).click();
+  await page.getByRole('textbox', { name: `${SYMBOLS[0]} 股數` }).fill('902.0258');
+  await page.getByRole('button', { name: '儲存' }).click();
+
+  await expect(page.locator('#portfolio-body .hero__value')).toContainText(/\d/);
+  await expect(page.locator('#holdings-body tr.position').first().locator('td[data-label="股數"]')).toHaveText('902.0258');
+  if (SYMBOLS.length > 1) await expect(page.locator('#portfolio-body')).toContainText(`尚未輸入股數：${SYMBOLS.slice(1).join('、')}`);
+  const stored = await page.evaluate((key) => JSON.parse(window.localStorage.getItem(key)), SETTINGS_KEY);
+  expect(stored.shares).toEqual({ [SYMBOLS[0]]: 902.0258 });
+
+  await page.getByRole('button', { name: '設定' }).click();
+  await page.getByRole('textbox', { name: `${SYMBOLS[0]} 股數` }).fill('0');
+  await page.getByRole('button', { name: '儲存' }).click();
+  await expect(page.getByRole('alert').filter({ hasText: '股數格式不正確' })).toBeVisible();
+  expect(errors).toEqual([]);
+});
+
 test('cost basis entered in settings stays in this browser and drives P/L', async ({ page }) => {
   await openDashboard(page);
 
   await page.getByRole('button', { name: '設定' }).click();
-  await page.getByRole('textbox', { name: 'NOK' }).fill('8');
+  await page.getByRole('textbox', { name: 'NOK 成本價' }).fill('8');
   await page.getByRole('button', { name: '儲存' }).click();
 
   await expect(page.locator('.stat', { hasText: '未實現損益' })).toContainText('US$');
-  const stored = await page.evaluate(() => JSON.parse(window.localStorage.getItem('fw.settings.v1')));
+  const stored = await page.evaluate((key) => JSON.parse(window.localStorage.getItem(key)), SETTINGS_KEY);
   expect(stored.costs).toEqual({ NOK: 8 });
 
   await page.getByRole('button', { name: '設定' }).click();
-  await page.getByRole('textbox', { name: 'DRAM' }).fill('-3');
+  await page.getByRole('textbox', { name: 'DRAM 成本價' }).fill('-3');
   await page.getByRole('button', { name: '儲存' }).click();
   await expect(page.getByRole('alert').filter({ hasText: '成本價格式不正確' })).toBeVisible();
 });

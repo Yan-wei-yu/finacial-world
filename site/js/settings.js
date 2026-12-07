@@ -5,8 +5,10 @@ const VISIT_KEY = 'fw.lastVisit.v1';
 const THEMES = new Set(['auto', 'dark', 'light']);
 const UPDOWN = new Set(['tw', 'us']);
 const MAX_COST = 1_000_000;
+const MAX_SHARES = 1_000_000_000;
+const SYMBOL_RE = /^[A-Z0-9.^=-]{1,15}$/;
 
-export const DEFAULT_SETTINGS = Object.freeze({ theme: 'auto', updown: 'tw', costs: Object.freeze({}) });
+export const DEFAULT_SETTINGS = Object.freeze({ theme: 'auto', updown: 'tw', costs: Object.freeze({}), shares: Object.freeze({}) });
 
 function readRaw(key) {
   try {
@@ -26,47 +28,73 @@ function writeRaw(key, value) {
   }
 }
 
+function positiveBelow(value, max) {
+  const number = typeof value === 'number' ? value : Number(String(value ?? '').replace(/,/g, '').trim());
+  return Number.isFinite(number) && number > 0 && number < max ? number : null;
+}
+
 /** @param {unknown} value @returns {number|null} a sane positive cost basis or null */
 export function parseCost(value) {
-  const number = typeof value === 'number' ? value : Number(String(value ?? '').replace(/,/g, '').trim());
-  return Number.isFinite(number) && number > 0 && number < MAX_COST ? number : null;
+  return positiveBelow(value, MAX_COST);
+}
+
+/** @param {unknown} value @returns {number|null} a positive share count (fractional allowed) or null */
+export function parseShares(value) {
+  return positiveBelow(value, MAX_SHARES);
 }
 
 /**
- * Apply the cost boxes that exist in the dialog; symbols without a box keep their saved cost.
- * @param {Record<string, number>} existing @param {Array<{symbol:string, raw:string}>} entries
+ * Apply the boxes that exist in the dialog; symbols without a box keep their saved value, an emptied box clears it.
+ * @param {Record<string, number>} existing @param {Array<{symbol:string, raw:string}>} entries @param {(raw:string) => number|null} parse
  */
-export function mergeCosts(existing, entries) {
-  const costs = { ...(existing ?? {}) };
+function mergeValues(existing, entries, parse) {
+  const values = { ...(existing ?? {}) };
   const invalid = [];
   for (const { symbol, raw } of entries) {
     const text = String(raw ?? '').trim();
     if (!text) {
-      delete costs[symbol];
-    } else if (parseCost(text) === null) {
+      delete values[symbol];
+    } else if (parse(text) === null) {
       invalid.push(symbol);
     } else {
-      costs[symbol] = parseCost(text);
+      values[symbol] = parse(text);
     }
   }
-  return { costs, invalid };
+  return { values, invalid };
+}
+
+/** @param {Record<string, number>} existing @param {Array<{symbol:string, raw:string}>} entries */
+export function mergeCosts(existing, entries) {
+  const { values, invalid } = mergeValues(existing, entries, parseCost);
+  return { costs: values, invalid };
+}
+
+/** @param {Record<string, number>} existing @param {Array<{symbol:string, raw:string}>} entries */
+export function mergeShares(existing, entries) {
+  const { values, invalid } = mergeValues(existing, entries, parseShares);
+  return { shares: values, invalid };
+}
+
+function numberMap(raw, parse) {
+  const out = {};
+  for (const [symbol, value] of Object.entries(raw && typeof raw === 'object' ? raw : {})) {
+    const number = parse(value);
+    if (SYMBOL_RE.test(symbol) && number !== null) out[symbol] = number;
+  }
+  return out;
 }
 
 function sanitize(raw) {
   const source = raw && typeof raw === 'object' ? raw : {};
-  const costs = {};
-  for (const [symbol, value] of Object.entries(source.costs ?? {})) {
-    const cost = parseCost(value);
-    if (/^[A-Z0-9.^=-]{1,15}$/.test(symbol) && cost !== null) costs[symbol] = cost;
-  }
   return {
     theme: THEMES.has(source.theme) ? source.theme : DEFAULT_SETTINGS.theme,
     updown: UPDOWN.has(source.updown) ? source.updown : DEFAULT_SETTINGS.updown,
-    costs,
+    costs: numberMap(source.costs, parseCost),
+    shares: numberMap(source.shares, parseShares),
   };
 }
 
-/** @returns {{theme:string, updown:string, costs:Record<string, number>}} */
+/** @returns {{theme:string, updown:string, costs:Record<string, number>, shares:Record<string, number>}} */
 export function loadSettings() {
   try {
     return sanitize(JSON.parse(readRaw(KEY) ?? '{}'));

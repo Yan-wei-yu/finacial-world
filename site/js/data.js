@@ -32,7 +32,10 @@ export function normalizeQuotes(doc) {
   const source = isObj(doc) ? doc : {};
   return {
     ...source,
-    holdings: list(source.holdings).filter((h) => isObj(h) && isStr(h.symbol) && typeof h.shares === 'number'),
+    // Share counts normally live only in the browser (settings); a published count is optional.
+    holdings: list(source.holdings)
+      .filter((h) => isObj(h) && isStr(h.symbol))
+      .map((h) => ({ ...h, shares: typeof h.shares === 'number' ? h.shares : null })),
     quotes: isObj(source.quotes) ? source.quotes : {},
     market: list(source.market).filter(isObj),
     indicators: list(source.indicators).filter(isObj),

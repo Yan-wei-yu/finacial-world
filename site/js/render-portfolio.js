@@ -36,9 +36,24 @@ function heroStats(summary, positions) {
   );
 }
 
+function askForShares() {
+  return h(
+    'div',
+    { class: 'empty' },
+    h('strong', { text: '尚未輸入股數' }),
+    h('p', { text: '按「設定」輸入各檔股數，就會計算總市值、今日損益與持股比重。股數只存在這台裝置的瀏覽器，不會上傳到 GitHub。' }),
+    h('button', { class: 'button-primary', type: 'button', onclick: () => byId('settings-open')?.click(), text: '輸入股數' }),
+  );
+}
+
 function renderHero(quotesDoc, positions, summary) {
+  if (summary.sharesCount === 0) {
+    mount(byId('portfolio-body'), askForShares());
+    return;
+  }
   const rate = quotesDoc.fx?.USDTWD;
   const staleCount = positions.filter((p) => p.stale).length;
+  const missing = positions.filter((p) => p.shares === null).map((p) => p.symbol);
   mount(
     byId('portfolio-body'),
     h(
@@ -47,7 +62,7 @@ function renderHero(quotesDoc, positions, summary) {
       h(
         'div',
         {},
-        h('p', { class: 'hero__label', text: `持股總市值（${summary.pricedCount}/${summary.count} 檔有報價）` }),
+        h('p', { class: 'hero__label', text: `持股總市值（${summary.pricedCount}/${summary.sharesCount} 檔有報價）` }),
         h('p', { class: 'hero__value' }, h('span', { class: 'hero__currency', text: 'US$' }), summary.total.toLocaleString('en-US', { maximumFractionDigits: 0 })),
         h('p', { class: 'hero__twd', text: isNum(rate) ? `約 ${fmtMoney(summary.total * rate, 'TWD')}（USD/TWD ${rate.toFixed(3)}）` : '' }),
       ),
@@ -55,6 +70,7 @@ function renderHero(quotesDoc, positions, summary) {
     ),
     allocationBar(summary.weights),
     staleCount ? h('p', { class: 'note', text: `有 ${staleCount} 檔報價沿用上一次的資料（本次抓取失敗）。` }) : null,
+    missing.length ? h('p', { class: 'note', text: `尚未輸入股數：${missing.join('、')}（未計入總市值，可在「設定」輸入）。` }) : null,
   );
 }
 
@@ -140,7 +156,7 @@ function positionRows(position, weight, earnings, rerender) {
     cell('今日', delta(position.dayChangePct), h('span', { class: `ext num ${direction(position.dayChange)}`, text: signedMoney(position.dayChange, 0) })),
     cell('盤前／盤後', position.extPrice !== null ? h('span', {}, h('span', { class: 'num', text: fmtPrice(position.extPrice) }), h('span', { class: 'ext' }, `${position.extLabel} `, delta(position.extChangePct))) : h('span', { class: 'muted', text: '—' })),
     cell('市值', h('span', { class: 'num', text: fmtMoney(position.value, 'USD') })),
-    cell('占比', h('span', { class: 'num', text: `${weight.toFixed(1)}%` })),
+    cell('占比', position.value !== null ? h('span', { class: 'num', text: `${weight.toFixed(1)}%` }) : h('span', { class: 'muted', text: '—' })),
     cell('損益', position.pnl !== null ? h('span', {}, h('span', { class: `num ${direction(position.pnl)}`, text: signedMoney(position.pnl, 0) }), h('span', { class: 'ext' }, delta(position.pnlPct))) : h('span', { class: 'muted', text: '—' })),
     cell(SPARK_LABEL, sparkline(position.quote?.history, { width: 120, height: 30, label: `${position.symbol} 近 3 個月走勢` })),
   );
@@ -167,10 +183,10 @@ function renderTable(positions, summary, earnings, rerender) {
 
 /**
  * @param {{quotes:any, earnings:any}} data
- * @param {{costs:Record<string, number>}} settings
+ * @param {{costs:Record<string, number>, shares:Record<string, number>}} settings
  */
 export function renderPortfolio(data, settings) {
-  const positions = buildPositions(data.quotes.holdings, data.quotes.quotes, settings.costs);
+  const positions = buildPositions(data.quotes.holdings, data.quotes.quotes, settings.costs, settings.shares);
   const summary = summarize(positions);
   renderHero(data.quotes, positions, summary);
   renderTable(positions, summary, data.earnings, () => renderPortfolio(data, settings));

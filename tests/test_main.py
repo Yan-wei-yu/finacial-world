@@ -18,7 +18,7 @@ def _quote(price):
 
 
 def fake_quotes(symbols, now):
-    return {s: _quote(10.0) for s in symbols if s != "QNT"}, ["QNT: no data"]
+    return {s: _quote(10.0) for s in symbols if s != "DRAM"}, ["DRAM: no data"]
 
 
 def fake_news(feeds, now, settings):
@@ -69,11 +69,11 @@ def test_quotes_mode_only_writes_quotes(root, now):
     data = root / "site" / "data"
     quotes = read_json(data / "quotes.json", None)
     assert code == 0
-    assert [h["symbol"] for h in quotes["holdings"]] == ["NOK", "DRAM", "QNT"]
+    assert [h["symbol"] for h in quotes["holdings"]] == ["NOK", "DRAM"]
     assert quotes["quotes"]["NOK"]["price"] == 10.0
     assert quotes["fx"]["USDTWD"] == 10.0
     assert any(entry["tv_symbol"] == "NASDAQ:SOXX" for entry in quotes["tradingview"])
-    assert "QNT: no data" in quotes["errors"]
+    assert "DRAM: no data" in quotes["errors"]
     assert not (data / "news.json").exists()
     assert not (data / "meta.json").exists()
 
@@ -81,12 +81,12 @@ def test_quotes_mode_only_writes_quotes(root, now):
 def test_quotes_mode_reuses_previous_quotes_as_stale(root, now):
     data = root / "site" / "data"
     data.mkdir(parents=True)
-    (data / "quotes.json").write_text(json.dumps({"quotes": {"QNT": _quote(33.0)}}), encoding="utf-8")
+    (data / "quotes.json").write_text(json.dumps({"quotes": {"DRAM": _quote(33.0)}}), encoding="utf-8")
 
     run("quotes", root, now=now, deps=_deps())
 
-    qnt = read_json(data / "quotes.json", None)["quotes"]["QNT"]
-    assert qnt["price"] == 33.0 and qnt["stale"] is True
+    dram = read_json(data / "quotes.json", None)["quotes"]["DRAM"]
+    assert dram["price"] == 33.0 and dram["stale"] is True
 
 
 def test_full_mode_writes_every_file_and_meta(root, now):

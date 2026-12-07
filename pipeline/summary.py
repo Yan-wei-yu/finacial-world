@@ -199,7 +199,7 @@ def _holding_lines(holdings: Sequence[Holding], quotes: Mapping[str, Any]) -> li
         quote = quotes.get(holding.symbol) or {}
         ext = quote.get("ext")
         ext_text = f"，{ext['label']} {_price(ext.get('price'))}（{_pct(ext.get('change_pct'))}）" if ext else ""
-        lines.append(f"- {holding.symbol} {holding.name_zh}：{holding.shares} 股，收盤 {_price(quote.get('price'))}（{_pct(quote.get('change_pct'))}）{ext_text}")
+        lines.append(f"- {holding.symbol} {holding.name_zh}：收盤 {_price(quote.get('price'))}（{_pct(quote.get('change_pct'))}）{ext_text}")
     return lines
 
 

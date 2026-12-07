@@ -3,35 +3,39 @@ import { isNum } from './format.js';
 
 const sum = (values) => values.reduce((total, value) => total + value, 0);
 const numOrNull = (value) => (isNum(value) ? value : null);
+const positiveOrNull = (value) => (isNum(value) && value > 0 ? value : null);
+const times = (a, b) => (a !== null && b !== null ? a * b : null);
 
 /**
- * @param {Array<{symbol:string, shares:number, cost?:number|null}>} holdings
+ * @param {Array<{symbol:string, shares?:number|null, cost?:number|null}>} holdings
  * @param {Record<string, any>} quotes quote snapshot keyed by symbol
  * @param {Record<string, number>} [costOverrides] per-browser cost basis (never published)
+ * @param {Record<string, number>} [shareOverrides] per-browser share counts (never published)
  */
-export function buildPositions(holdings, quotes, costOverrides = {}) {
+export function buildPositions(holdings, quotes, costOverrides = {}, shareOverrides = {}) {
   return holdings.map((holding) => {
     const quote = quotes?.[holding.symbol] ?? null;
     const price = numOrNull(quote?.price);
     const prev = numOrNull(quote?.prev_close);
-    const override = costOverrides?.[holding.symbol];
-    const cost = isNum(override) && override > 0 ? override : numOrNull(holding.cost);
+    const cost = positiveOrNull(costOverrides?.[holding.symbol]) ?? numOrNull(holding.cost);
+    const shares = positiveOrNull(shareOverrides?.[holding.symbol]) ?? positiveOrNull(holding.shares);
     const extPrice = numOrNull(quote?.ext?.price);
     return {
       ...holding,
+      shares,
       quote,
       price,
       prev,
       cost,
-      value: price !== null ? price * holding.shares : null,
-      prevValue: prev !== null ? prev * holding.shares : null,
-      dayChange: price !== null && prev !== null ? (price - prev) * holding.shares : null,
+      value: times(price, shares),
+      prevValue: times(prev, shares),
+      dayChange: price !== null && prev !== null ? times(price - prev, shares) : null,
       dayChangePct: numOrNull(quote?.change_pct),
       extPrice,
       extLabel: quote?.ext?.label ?? null,
       extChangePct: numOrNull(quote?.ext?.change_pct),
-      extValue: extPrice !== null ? extPrice * holding.shares : null,
-      pnl: cost !== null && price !== null ? (price - cost) * holding.shares : null,
+      extValue: times(extPrice, shares),
+      pnl: cost !== null && price !== null ? times(price - cost, shares) : null,
       pnlPct: cost !== null && price !== null ? (price / cost - 1) * 100 : null,
       stale: Boolean(quote?.stale),
     };
@@ -61,6 +65,7 @@ export function summarize(positions) {
     pnlPct: costBasis ? (pnl / costBasis) * 100 : null,
     weights: positions.map((p) => ({ symbol: p.symbol, weight: total > 0 && p.value !== null ? (p.value / total) * 100 : 0 })),
     pricedCount: priced.length,
+    sharesCount: positions.filter((p) => p.shares !== null).length,
     count: positions.length,
   };
 }

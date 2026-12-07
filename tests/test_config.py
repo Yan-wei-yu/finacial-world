@@ -10,19 +10,19 @@ def _holding(**overrides):
     return {**base, **overrides}
 
 
-def test_real_config_loads_user_holdings(config):
+def test_real_config_loads_user_holdings_without_publishing_share_counts(config):
     symbols = [h.symbol for h in config.holdings]
-    shares = {h.symbol: h.shares for h in config.holdings}
 
-    assert symbols == ["NOK", "DRAM", "QNT"]
-    assert shares == {"NOK": 902.0258, "DRAM": 80, "QNT": 40}
+    assert symbols == ["NOK", "DRAM"]
+    # Share counts and cost basis are entered in the browser; the public repo must not carry them.
+    assert all(h.shares is None and h.cost is None for h in config.holdings)
 
 
 def test_quote_symbols_are_unique_and_include_adr_dependencies(config):
     symbols = config.quote_symbols
 
     assert len(symbols) == len(set(symbols))
-    assert symbols[:3] == ["NOK", "DRAM", "QNT"]
+    assert symbols[:2] == ["NOK", "DRAM"]
     for needed in ("^SOX", "^IXIC", "TWD=X", "SKHY", "000660.KS", "KRW=X", "2330.TW"):
         assert needed in symbols
 
@@ -31,7 +31,7 @@ def test_public_holding_view_hides_matching_keywords(config):
     public = config.holdings[0].to_public()
 
     assert public["symbol"] == "NOK"
-    assert public["shares"] == 902.0258
+    assert public["shares"] is None
     assert "aliases" not in public and "topics" not in public
     assert public["drivers"]
 
@@ -50,6 +50,12 @@ def test_unsafe_symbol_rejected():
 def test_cost_must_be_positive_number_or_null(cost):
     with pytest.raises(ConfigError, match="cost"):
         parse_portfolio({"holdings": [_holding(cost=cost)]})
+
+
+def test_shares_are_optional():
+    holdings = parse_portfolio({"holdings": [{"symbol": "NOK", "name": "Nokia"}, _holding(symbol="QNT", shares=None)]})
+
+    assert [h.shares for h in holdings] == [None, None]
 
 
 def test_null_cost_and_fractional_shares_allowed():
