@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T13:13:04Z",
+ "generated_at": "2026-12-08T02:59:37Z",
  "upcoming": [
   {
    "symbol": "AVGO",
@@ -8,10 +8,10 @@
    "date": "2026-12-09",
    "datetime": "2026-12-09T21:00:00Z",
    "session": "盤後",
-   "eps_est": 3.82793,
+   "eps_est": 3.82818,
    "eps_low": 3.53,
    "eps_high": 3.91,
-   "rev_est": 34892389970.0,
+   "rev_est": 34893761030.0,
    "rev_currency": "USD",
    "is_holding": false
   },
@@ -292,7 +292,7 @@
    "date": "2026-11-17",
    "eps_est": 2.48,
    "eps_actual": 2.68,
-   "surprise_pct": 8.27,
+   "surprise_pct": 8.28,
    "suspect": false
   },
   {
