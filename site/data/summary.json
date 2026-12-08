@@ -1,130 +1,136 @@
 {
- "headline": "費半重挫近4%，記憶體股領跌，市場靜待Fed與博通財報",
+ "headline": "費半重挫近4%，記憶體股領跌，市場靜待FOMC與博通財報",
  "mood": "偏空",
- "mood_reason": "費半大跌、VIX升至23，記憶體見頂疑慮升溫；但期貨小漲、Fed待登場",
+ "mood_reason": "費半大跌3.96%、VIX升7%，記憶體見頂疑慮升溫，但那指期貨小漲",
  "key_points": [
   {
-   "title": "Bernstein降評觸發記憶體股重摔",
-   "detail": "Bernstein降評美光並大幅下調目標價，示警DRAM、NAND價格恐見頂、2027–2028需求有疑慮。美光單日跌約8–9%，Sandisk跌約11%，SK海力士相關標的同步走弱。",
+   "title": "Bernstein降評美光，記憶體股崩跌",
+   "detail": "Bernstein調降美光並大砍目標價42%，指DRAM、NAND價格可能見頂、擔憂2027至2028年需求。美光單日跌約7至9%，Sandisk跌約11%，拖累費半。",
    "impact": "利空",
    "sources": [
     {
-     "n": 17,
+     "n": 19,
      "title": "Bernstein downgrades Micron and cuts its target by 42% as memory stocks slide",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV0tQZU92VURHQ0EyVnBBYmktOG03c2dzSGpvOXVFR2hKSWt6OC1ZQlFSWW41Y1hXX0c5anZEb3kyelJqa05ILXFqZnNRazN3QTBhWlZIbHN4QklTVTRhdzlZVUNfWE85ZURjc05leldSU3hXWVNzanRueE8yeE95UTMyaXhlQU90dm9XRm5jZ0xQZG1XcDdaOUI1ejBUMDVxT3lHcVRCUQ?oc=5",
      "source": "Startup Fortune"
     },
     {
-     "n": 19,
+     "n": 21,
      "title": "Bernstein Downgrades Memory Chip Stocks Amid Concerns Over 2027–2028 Demand",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcXVzaU4wYUFsX2NKNmlZUHktd2pIXzRlS21WVHNEZG1CejJ5Y2s0ZlhDdXVoczNUODFvQVl1X3hJdXljc3FzZUhWM0YwLU5SbHowdnlqekIxYldaVHY5YzNoOGxWNEkwRDBscE5fMUYxazBlX05RenZKTWpEZUR4ZUhrdVNENG4tSnNtQWxIRnM2eDVBYTdIRExfMkVCanluaUU1VTZxdw?oc=5",
      "source": "KuCoin"
     },
     {
-     "n": 24,
-     "title": "Why Are Memory Chip Stocks Falling? Sandisk Plunges 11% and Micron Slides 7% as Boom Fears Grow",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNakFGTzRtUlg4T2VINm1NeDNFdFI2M1lQal82RHVRSTJwbjZnYVM3MmFfSENnekk0SVB3cENERVpiWjhWX2lLbTA0NW54TGt2bUprTTg0a2xnS2JCRWdwRTNDS0pkSk9ac2h5ZFVqNjJnQkpka2pwMElOcWZRS3RRYw?oc=5",
-     "source": "Stocks Down Under"
-    },
-    {
-     "n": 27,
+     "n": 30,
      "title": "Micron Stocks Fall 9.11% as Bernstein Downgrade Calls a DRAM Price Peak",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQjhBbThwWnRwSjE3Z003Zml2UUtyMVo5cWhtMjF6VjI4Qm1yYWlXOFMtOWVWVXFPeG9mYWliREotSU53T0VsOGplSlRXM1V6TDlhb2UxZ2lWWnE2Wm9xb1BBeGZ2THNxNnVJUFUtR2NIVGpKQUxlR2l1b0llODNMMDVRWVdleGFfenp6OGQ3N2lReTJudzV4NEwwOTZSZzR1X05PTHpXS01id2c4Nzhzam4yUkNQVVBTUFF1c1dMSlpDOFJzMEJEV0ZR?oc=5",
      "source": "TradingView"
+    },
+    {
+     "n": 26,
+     "title": "Why Are Memory Chip Stocks Falling? Sandisk Plunges 11% and Micron Slides 7% as Boom Fears Grow",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNakFGTzRtUlg4T2VINm1NeDNFdFI2M1lQal82RHVRSTJwbjZnYVM3MmFfSENnekk0SVB3cENERVpiWjhWX2lLbTA0NW54TGt2bUprTTg0a2xnS2JCRWdwRTNDS0pkSk9ac2h5ZFVqNjJnQkpka2pwMElOcWZRS3RRYw?oc=5",
+     "source": "Stocks Down Under"
     }
    ]
   },
   {
-   "title": "輝達、AMD走弱拖累費半",
-   "detail": "輝達、AMD、特斯拉下跌，費半收跌3.96%、那指跌1.49%。台股前一交易日也因輝達延後財報與費半重挫而大跌。",
-   "impact": "利空",
-   "sources": [
-    {
-     "n": 7,
-     "title": "〈美股早盤〉輝達與特斯拉雙雙承壓！那指跌約1% 市場緊盯Fed",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDXzlqZmM4a2FMcF9NQVgzY3lYTy1aQjJ0Z055U2Faa2NCRThXNl83RDMxWk1QSzQxU0thYjRNTVFwOU0wT0ZfNmJVM1pxZ3c?oc=5",
-     "source": "鉅亨網"
-    },
-    {
-     "n": 20,
-     "title": "《美股》輝達、AMD、特斯拉摔 靜待FOMC 費半挫",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQU3FTR0hYREdTR1VGX3FIU0dPT3VsUG40S0p5OWV1OFZnZC0zMzJHUUVIQWZxUXdRZmxPR2J3WnVacnF0OFh3WHFXNUo5MW5xcVpVa0FsNkFETlVaRHdPc0hyX3B6Vnk2ajBmei0tSlBVLUFFSEhHU2pZMnVMdHdaQUhWaUJrZ1hxZFVaOTFuTHNJcktNTDY3UUkwT2M?oc=5",
-     "source": "台視全球資訊網"
-    },
-    {
-     "n": 31,
-     "title": "【1207台股盤後】輝達延後財報與費半重挫衝擊暴跌2077點失守3萬9！本周緊盯FOMC會議，投本比強勢股鎖定【浩鼎】、【大世科】、【旭隼】｜豐雲學堂2026 年 12 月",
-     "url": "https://news.google.com/rss/articles/CBMitAVBVV95cUxNNVhrSGZsbHVLcXRkV0ZjVk1DVHRtMGlveWR0TmU0cmpVa2JOUUx5WEg3TE9mTXRLQXFCSFZmM1Q2MURTWXpFQ1d6WmZxQ1d3UlRLejBjSlkyNGdMVnZwbXpYY2JDNHpfYUQ3clBJTmVhTUUtY0h1UXpPSVlnRnA4dEJ5OE5uOW4xZTA1SE5BT05tRTMwQndqY24zZzg1Q0hKUDRsOFpiZ0NodmhscnFWNHBEdEVVMmd6S1FHOFNCRnZpTEFqcVB2ek9fNUZ2M0E3dllnRW1RalBHQ1NlQWNzS3hZWTJ4cHljRFk5ajY5amxkQVpvc1N4Wm1acmQ3VWtxY2ZkblB4aXpBYUVKSV9sa3RtZkJTNGJtY1ZpRGJoMmdRdmFySktURDVtcDloUXBPTTF2MHdqUWN4WUFpT0ZDRldTLVBINHVIMkZLNEFic3lMRUdqa1lTdFR6Y3c4eDA5OHdkYXRWMmZzaVRhSGFkQlllQTZiYTRuUWVpOFFqMHhWMXlEWFJnc2ZnbHRoNlhUeDNlakNVUzlmQ3dPcmZyV1hUSTlYVjJkWmJNQTRHNmVObGVwc2VzRHNINTM3R3FUaGJoMVNXSVVFbnREMTJ1VUtGRVk1NU9aQm8wQmpJSnRYNDhVdjRBa1hFNE9SS2VUZV9JRDJ2YVJRR0NaMjFad2x2RkRvRDF0dGVxcnVWdnZFSXRFNXkxMTE4c0l5ZzRqVEt5UGdvMU1wMFVZcjE2dU9hb0ZhbFpBWW1UbTU3Z2tnZURvaFdXU0w5ZUZ1V2p5Zlo0dGs2UHc1U1JlN2Itc0NwNHdrSWFtdWE2ZWtxNHp2cDRIN2JuYV94WVBrLW4xSVg0RDJxaUhzOUlsWEM3QV9vSGxWQjRUWUoyRUZ6cG9JVzB5cDBiTTRmV2t6cjNHYkdzYg?oc=5",
-     "source": "永豐金證券"
-    }
-   ]
-  },
-  {
-   "title": "Fed會議臨近，市場觀望",
-   "detail": "12/10 03:00公布利率決議與點陣圖，預期升至4.25%。大摩認為Fed會議可能成年底反彈催化劑，並首度轉多半導體。",
+   "title": "多空對決：高盛仍看多",
+   "detail": "美光成為多空分歧焦點，高盛喊買、Bernstein示警。三星預期第四季DRAM價格季漲約20%，供應仍吃緊，與見頂說法相左。",
    "impact": "中性",
    "sources": [
     {
-     "n": 5,
-     "title": "大摩看好美股年底行情！Fed會議成反彈催化劑、首度轉多半導體",
-     "url": "https://news.cnyes.com/news/id/6683587",
-     "source": "鉅亨網"
+     "n": 8,
+     "title": "Micron has become a battleground stock. Here's what's dividing bulls and bears",
+     "url": "https://www.cnbc.com/investingclub/2026/12/07/micron-has-become-a-battleground-stock-whats-dividing-bulls-and-bears.html",
+     "source": "CNBC"
     },
     {
-     "n": 22,
-     "title": "特斯拉合併告吹、輝達爆缺失，美股靜待升息走低",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE95RFhWZnJoZlhMQWdqOUw4amttU2hxRzdjN29yWG9LUmdHMmxseFJjR2RGMnl6N3JRMmtVY0QzU3g5R1lpeTd2WjVxWllqYlZxdGF1WDVQN0htYWJJZzFWd0JULWNocS1IaFdka1MyZ3ZFQzNCVnhtMTBJNA?oc=5",
-     "source": "玉山銀行"
+     "n": 38,
+     "title": "美光陷外資多空對決！高盛喊買、Bernstein潑冷水示警NAND、DRAM價格恐接連見頂- 國際",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MdHNPcFpWT1ZlUkQzM3V5ZU5WTkhmRVVHTE9QalJFS2ZPV2x3a1Q5QVBBUXplNmFPM3lKMW5LSmRHbzBna1hib0lzVVJ5REJxUVlVM0tzeHJsS29CMEtV?oc=5",
+     "source": "工商時報"
     },
     {
-     "n": 32,
-     "title": "【美股盤前1207】費半大跌！資安續漲？非農暴冷後的市場？｜豐雲學堂 2026 年 12 月",
-     "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxNRHU1YlFVX2FoMXF1NFBPTHBQazFUclhQM29SeDRMM1IwaFc3Tk5rdTRtZmVEM3VlN3g5OC04UTRTLTZ5V29scEF1bDRQZW1nb2c2RnRNQVZIV1B5R2Uwd0lRN2plNThWZXktVXlwYUpTdU1OM3NXdmp3dG1MaUhHQzkzWURUV0tNMTE2WUd1ZVlLT3JCc0kzTGFDcE5RLTB5Y0F1Xy1DT2k2c3VEelRLVnNlaEwwQjNCRk1SWWNVV2M0QlFoTWFkbmZHSnJoS1JkNjZKMFZNenJ0blo3WjdETkpuS21OMjI0WVY4ZkVrdTViRFFJb2VXTVF6MGtWVUs3WlBndElHVzQ2Y0g4TjJCbWZXZ3ozY3pjRlVzNHlSbkltbk1LOTZXVEhwTDlDQlVwRnZxQ1RsNTVULWlXNk44cGlZZkdZSXM2UEdXN1Q5b0xlWEx5M3Q3cWJSWTRxelZIVXdFcUx2QnRKZ3Vla1NmczcwLTVkSHozSFhENVV5UnY?oc=5",
-     "source": "永豐金證券"
+     "n": 37,
+     "title": "三星4Q26 DRAM價格季漲約20% AI記憶體供應仍吃緊",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYnVXTG9GNHpaSzUtZFN4c3dsRDAzTTd4d091RXRXVWFSOE1ObEVyMmR3UU9uMXg5SV9tS09WcHNpV1ZtUU9tWkdUY0tobklJaGN3SmpISnZxVE9idlJ4cmU2eXhrRFVHWEp4bDZDR2Y3RlEwWFVxdlozOEtNTFZKMzZmWXA0aWlOOVN0a2diYUxwNkttcW9zZDlZa2ZVRTZJb1htSmxrUjJvNGtT?oc=5",
+     "source": "DIGITIMES"
     }
    ]
   },
   {
    "title": "中國管制晶圓鍵合技術出口",
-   "detail": "中國擬管制3D NAND晶圓鍵合技術出口，可能影響三星、SK海力士與長江存儲的專利授權談判，增添記憶體產業變數。",
+   "detail": "中國擬將3D NAND晶圓鍵合技術出口列入管制，需官方核准，可能影響長江存儲與三星、SK海力士的授權談判。南韓機構警告中韓差距縮小。",
    "impact": "利空",
    "sources": [
     {
-     "n": 2,
+     "n": 3,
      "title": "400層NAND競賽生變！中國擬管制晶圓鍵合技術 長江存儲授權談判牽動三星、SK海力士佈局",
      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HVEJfRWxwb21scGN6YXFVNnRycjZ2NVl6bjUxUnlMVjhYY1Zqd1A5SU9qcktYUFhaZG50Z21GeXJZYmhiU2QxVlNIMzFtQjQ?oc=5",
      "source": "鉅亨網"
     },
     {
-     "n": 9,
+     "n": 11,
      "title": "China’s draft export rule threatens Samsung and SK hynix’s reported patent licensing deals with country's premier flash fab — exporting 3D NAND wafer-bonding tech would need Beijing’s approval",
      "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNeHkybTFBendvNXFhc2VYeVRxS3g3U29LYmdZX0h0bFFyQ3JhckdTWGxQYTVaalowQ3BBNWZsbjFhem1ra1RnSmtObUswSzh4WWFmODlCdlRqVFNkWjRNdF9aNGtVZXRtVW5tU3NnRlF6ck1EdUs1S3o3R0VxWUM5VWg0WFU2VnVpUXdESGN0bUFQcVhMemZTeHNXTEl2MGRUOC1kTkFWNjh0NU1CN0VKbjR1LVRGUXAwZHdFNXdHZmpWN3J1LTVrMWdyX0ppRGhrZXc1UVdwZ241Z1ZxdEpHbEtjU3ROU05obXVoa3pCd2hoMWkxSGlocWk1V2VMWTk3alRHNTIzUmEyZGQwVVdnclVHZVNjM1NPSGVROGcyOTFuaXBzMjRmaUhtNndLblpDalJRem5samRHcGpVUnFpcVNndXljckRWeUlXbWlPeUE1emxPSjBwMjBWbmY0QTZRa1E?oc=5",
      "source": "Tom's Hardware"
+    },
+    {
+     "n": 6,
+     "title": "韓國機構發出警告：中韓記憶體晶片僅有3年差距。記憶體技術韓國領先，但快閃記憶體差距已經被中國企業抹除| 科技",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5BN1cwWU5waWRkZkYwY3VJNklOOUM5QVYzZHVnb294aFZ0ZFYyeUp4RmpQTGE1Mkk2VWNwRU04RFJnbllrNERENQ?oc=5",
+     "source": "鉅亨號"
+    },
+    {
+     "n": 13,
+     "title": "南韓工程院警訊：韓半導體優勢僅剩兩三年 中國追擊逼近臨界點",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xVmRobW9NWVZNYmg0c0xGM2hXRlBmb1lQS2t3eUlWaXQxdzBmbUlUWElHUkxUNGVZNXh6eXlqWGZkSl9Nc0JJVWxrTQ?oc=5",
+     "source": "鉅亨網"
     }
    ]
   },
   {
-   "title": "AI資本支出疑慮與博通財報",
-   "detail": "《大賣空》主角貝瑞認為雲端大廠仍有約三年狂熱期，之後恐收縮。博通12/9盤後財報與美光財報被視為AI晶片股的催化劑。",
+   "title": "輝達、AMD、特斯拉走弱，FOMC前觀望",
+   "detail": "輝達、AMD、特斯拉下跌，費半重挫，市場等待台灣時間12/10凌晨的FOMC。大摩則看好年底行情，並首度轉多半導體。",
+   "impact": "利空",
+   "sources": [
+    {
+     "n": 9,
+     "title": "〈美股早盤〉輝達與特斯拉雙雙承壓！那指跌約1% 市場緊盯Fed",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDXzlqZmM4a2FMcF9NQVgzY3lYTy1aQjJ0Z055U2Faa2NCRThXNl83RDMxWk1QSzQxU0thYjRNTVFwOU0wT0ZfNmJVM1pxZ3c?oc=5",
+     "source": "鉅亨網"
+    },
+    {
+     "n": 22,
+     "title": "《美股》輝達、AMD、特斯拉摔 靜待FOMC 費半挫",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQU3FTR0hYREdTR1VGX3FIU0dPT3VsUG40S0p5OWV1OFZnZC0zMzJHUUVIQWZxUXdRZmxPR2J3WnVacnF0OFh3WHFXNUo5MW5xcVpVa0FsNkFETlVaRHdPc0hyX3B6Vnk2ajBmei0tSlBVLUFFSEhHU2pZMnVMdHdaQUhWaUJrZ1hxZFVaOTFuTHNJcktNTDY3UUkwT2M?oc=5",
+     "source": "台視全球資訊網"
+    },
+    {
+     "n": 7,
+     "title": "大摩看好美股年底行情！Fed會議成反彈催化劑、首度轉多半導體",
+     "url": "https://news.cnyes.com/news/id/6683587",
+     "source": "鉅亨網"
+    }
+   ]
+  },
+  {
+   "title": "博通財報與美光買回成近期催化劑",
+   "detail": "博通將於12/9盤後公布財報（EPS預估3.83），被視為AI晶片股的催化劑；美光將於12/17公布財報。",
    "impact": "中性",
    "sources": [
     {
-     "n": 30,
+     "n": 33,
      "title": "Broadcom Earnings, Micron Buyback: Dual Catalysts for AI Chip Stocks on Dec. 9",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeWNiLUpxVE45dVMtaGg2NVRKUjR6VUk3eE5pV25GdGZWaHRrVm9menZZOHRxR1hBZkFCdFdwNy1RTTA5d19Ma2VfQS1GQmZTc0cyNmxhZVhXZmp4a09jMkFVSHhoZThzQ3NKTFFaanZOdTVRYTVfSm5RVzhGVTdEdm5RVXEtenpJeG96dlNScW9HY1dRdkdjTFlRQXlSYWtKcEpaMXNXTjRNUmhx?oc=5",
      "source": "NAI500"
     },
     {
-     "n": 35,
-     "title": "巨大回檔空間浮現！《大賣空》貝瑞：五大雲廠還有三年狂熱期 隨後迎來收縮寒冬",
-     "url": "https://news.cnyes.com/news/id/6683872",
+     "n": 1,
+     "title": "美光成「AI礦坑裡金絲雀」？股價慘崩近7% 財報考驗將至",
+     "url": "https://news.cnyes.com/news/id/6683759",
      "source": "鉅亨網"
-    },
-    {
-     "n": 38,
-     "title": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
-     "url": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
-     "source": "MarketWatch"
     }
    ]
   }
@@ -132,22 +138,22 @@
  "holdings": [
   {
    "symbol": "DRAM",
-   "note": "收盤跌6.32%，受Bernstein示警記憶體價格見頂與美光、Sandisk重挫拖累；盤後小幅持平。",
+   "note": "記憶體ETF收盤跌6.32%，受Bernstein降評美光與記憶體見頂疑慮拖累；盤後小幅持平。",
    "sources": [
     {
-     "n": 17,
+     "n": 19,
      "title": "Bernstein downgrades Micron and cuts its target by 42% as memory stocks slide",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV0tQZU92VURHQ0EyVnBBYmktOG03c2dzSGpvOXVFR2hKSWt6OC1ZQlFSWW41Y1hXX0c5anZEb3kyelJqa05ILXFqZnNRazN3QTBhWlZIbHN4QklTVTRhdzlZVUNfWE85ZURjc05leldSU3hXWVNzanRueE8yeE95UTMyaXhlQU90dm9XRm5jZ0xQZG1XcDdaOUI1ejBUMDVxT3lHcVRCUQ?oc=5",
      "source": "Startup Fortune"
     },
     {
-     "n": 24,
+     "n": 26,
      "title": "Why Are Memory Chip Stocks Falling? Sandisk Plunges 11% and Micron Slides 7% as Boom Fears Grow",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNakFGTzRtUlg4T2VINm1NeDNFdFI2M1lQal82RHVRSTJwbjZnYVM3MmFfSENnekk0SVB3cENERVpiWjhWX2lLbTA0NW54TGt2bUprTTg0a2xnS2JCRWdwRTNDS0pkSk9ac2h5ZFVqNjJnQkpka2pwMElOcWZRS3RRYw?oc=5",
      "source": "Stocks Down Under"
     },
     {
-     "n": 27,
+     "n": 30,
      "title": "Micron Stocks Fall 9.11% as Bernstein Downgrade Calls a DRAM Price Peak",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQjhBbThwWnRwSjE3Z003Zml2UUtyMVo5cWhtMjF6VjI4Qm1yYWlXOFMtOWVWVXFPeG9mYWliREotSU53T0VsOGplSlRXM1V6TDlhb2UxZ2lWWnE2Wm9xb1BBeGZ2THNxNnVJUFUtR2NIVGpKQUxlR2l1b0llODNMMDVRWVdleGFfenp6OGQ3N2lReTJudzV4NEwwOTZSZzR1X05PTHpXS01id2c4Nzhzam4yUkNQVVBTUFF1c1dMSlpDOFJzMEJEV0ZR?oc=5",
      "source": "TradingView"
@@ -156,54 +162,50 @@
   },
   {
    "symbol": "NOK",
-   "note": "收盤跌2.15%。新聞面有諾基亞與輝達、T-Mobile驗證AI-RAN的消息，但屬題材，與當日跌勢無直接因果。",
+   "note": "諾基亞跌2.15%；新聞面有與輝達合作AI-RAN的驗證，但未見明確股價催化。",
    "sources": [
     {
-     "n": 3,
-     "title": "Can Orange, Nokia and Ericsson help Europe build its own AI industry?",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiSzVnNXRBcFEzWkNMOWVFR3lENXFrNGFDalRWUGRaRVpxQk5YOGhfWjlOS0hQU3FjMkFvdU5yT0NiVFJvYlNfT3BiRi1HcExuOUR6Qnh5STUwRzdEQWEycnNSYWFFM2lCaUdLSllDSGJwVnM?oc=5",
-     "source": "Mobile Europe"
-    },
-    {
-     "n": 4,
+     "n": 5,
      "title": "Nokia and NVIDIA validate AI-RAN for real-world Physical AI applications with T-Mobile",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVWhGSnE4SURGR1JzQWJMRE4yNzRJOVltbEFfbmtzNHZzcE9TLXZXWWVaaHhlUkltaERRMDJZcklFN1ZIWFZaeTdqUXRBeHQzSnd1N2Z0V3M2UEFrQWhqWmFZcUdUdTBEUzRicm1iS183Vkg5dlNXTW1mM1hKbWk1bVlqUVk3Zw?oc=5",
      "source": "IoT Now"
+    },
+    {
+     "n": 4,
+     "title": "Can Orange, Nokia and Ericsson help Europe build its own AI industry?",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiSzVnNXRBcFEzWkNMOWVFR3lENXFrNGFDalRWUGRaRVpxQk5YOGhfWjlOS0hQU3FjMkFvdU5yT0NiVFJvYlNfT3BiRi1HcExuOUR6Qnh5STUwRzdEQWEycnNSYWFFM2lCaUdLSllDSGJwVnM?oc=5",
+     "source": "Mobile Europe"
     }
    ]
   }
  ],
  "watch_next": [
   {
-   "when": "12/09 盤後（台灣12/10清晨）",
-   "what": "博通財報，EPS預估3.83"
+   "when": "12/09 盤後",
+   "what": "博通財報（EPS預估3.83）"
   },
   {
    "when": "12/10 03:00–03:30",
-   "what": "Fed利率決議、點陣圖與記者會，預期升至4.25%"
+   "what": "FOMC利率決議（預期4.25%）、點陣圖與記者會"
   },
   {
    "when": "12/10",
-   "what": "台積電月營收公布"
+   "what": "台積電月營收；Ciena財報（盤前）"
   },
   {
    "when": "12/10 21:30",
-   "what": "美國CPI與核心CPI，預期核心年增2.9%"
-  },
-  {
-   "when": "12/10 盤前",
-   "what": "Ciena財報，EPS預估2.08"
+   "what": "美國CPI與核心CPI"
   },
   {
    "when": "12/11",
    "what": "韓國前10天出口初值"
   }
  ],
- "generated_at": "2026-12-08T02:59:37Z",
+ "generated_at": "2026-12-08T03:13:51Z",
  "model": "claude-sonnet-5-5",
  "news_count": 40,
  "usage": {
-  "input_tokens": 5918,
-  "output_tokens": 1208
+  "input_tokens": 5937,
+  "output_tokens": 1128
  }
 }
