@@ -1,71 +1,71 @@
 {
- "headline": "Fed 決策前夕科技股反彈，費半逆勢下跌、記憶體與輝達信評添壓",
+ "headline": "Fed 決策前夕科技股反彈，但費半逆勢收跌、記憶體轉弱",
  "mood": "中性",
- "mood_reason": "那指收漲但費半下跌，期貨偏弱，Fed 升息與 CPI 在即。",
+ "mood_reason": "那指收高，但費半下跌，升息預期、輝達信評與記憶體評級壓力並存",
  "key_points": [
   {
-   "title": "Fed 預期升息 1 碼，焦點在明年路徑",
-   "detail": "市場預期台灣時間 12/10 03:00 升息 1 碼，點陣圖與 03:30 記者會將決定明年升息幅度預期。調查認為明年初可能再升息。",
+   "title": "Fed 本週料升息 1 碼，點陣圖是焦點",
+   "detail": "市場預期聯準會台灣時間 12/10 03:00 升息 1 碼，美國通膨已升至 3.8%。市場更關心明年還要升多少，以及記者會的訊號。",
    "impact": "利空",
    "sources": [
     {
-     "n": 2,
-     "title": "12月升息恐非終點！調查：Fed明年初再出手",
-     "url": "https://news.cnyes.com/news/id/6685111",
-     "source": "鉅亨網"
+     "n": 13,
+     "title": "伊朗戰爭、川普關稅與AI熱潮推升物價！美國通膨升至3.8%，市場估聯準會本週升息1碼 | 中央社 | 財經",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5tcFN1Z1J0M3NzYmR5R1F2X3RMekNXbEs0c0IxcUZFM0ZfSXdmaHAyYkpOQUU5Vm9UUUx5OUpaUFZTMVh4MVRLWUZIS3BwUQ?oc=5",
+     "source": "風傳媒"
     },
     {
-     "n": 25,
+     "n": 27,
      "title": "Fed傳聲筒：本周料升息1碼 真正懸念是明年還要升多少",
      "url": "https://news.cnyes.com/news/id/6685292",
      "source": "鉅亨網"
     },
     {
-     "n": 30,
-     "title": "市場估聯準會將升息1碼抗通膨，美股多收紅！大型科技股反彈、費半逆勢跌0.65% | 中央社 | 新聞",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Gbll4S2l1NzRMOUI3TnhFZWFkRy1QYnJNWlJvVmFaV0dPVHEyXzdnUlVEUFVLZ3JON1psZjJ2Q1hyYkdNSkhVSjFjeVpaUQ?oc=5",
-     "source": "風傳媒"
+     "n": 2,
+     "title": "12月升息恐非終點！調查：Fed明年初再出手",
+     "url": "https://news.cnyes.com/news/id/6685111",
+     "source": "鉅亨網"
     }
    ]
   },
   {
-   "title": "輝達連 5 黑、信評面臨降評風險",
-   "detail": "標普表示輝達 AA 評等 90 天內恐降評，AI 融資鏈面臨考驗。輝達雖有反彈，但連 5 日下跌，費半收跌 0.65%。",
+   "title": "輝達信評與走勢拖累費半",
+   "detail": "輝達連 5 黑，標普警示 90 天內可能調降其 AA 信評，AI 融資鏈面臨考驗。盤中雖有反彈，費半仍收跌 0.65%。",
    "impact": "利空",
    "sources": [
     {
-     "n": 12,
+     "n": 14,
      "title": "輝達AA信評亮紅燈！標普90天內恐降評 AI融資鏈面臨考驗",
      "url": "https://news.cnyes.com/news/id/6685368",
      "source": "鉅亨網"
     },
     {
-     "n": 14,
-     "title": "美股｜靜待Fed決策 科技股強彈 3大指數齊步紅 輝達連5跌",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzel9PbFRfem1BbGFMdHpOMkhkeUlpQlMzcU43T3ktb2V1N25wY2FFdWhiUnh5SElHemVFUVE3V3M3anU1Y3N0M2xnTFVZOTFIVUVJakFGZEdmSmhRakd3?oc=5",
-     "source": "工商時報"
-    },
-    {
-     "n": 29,
+     "n": 31,
      "title": "升息預期助美股反攻！IBM飆6.76%、道瓊漲318點 輝達連5黑、台積電ADR續跌",
      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOVkFCWFNYRTlySUJTdVFzLU56VkFYN1Y2a0c0LU5aNFNOb2U1eGpuQzc2NmdVa0ZkR25NRFZKQmluZ0t6d1liYjRVcUN2dFZGWHhlZXFUUmRPY04zeEJNUVFqYXdUaVVqdXFvSzZmZXNmSk9FaVVHaWdKaGhoUmZUUUFCajJlR1B4V2Z1R25OOHZoWkQ1aUpFZEctWkFnVlpYZkh2Z1BoeXN2dzZmNGNRSG9FclFod1NkYXVYdVIxRlFXRExiUXR1UUZlX2steXJLak1rMDcxS2hGNFRxMktaZFluUW1ZVlJ2clljY3d1ZkZFSmh6U2gzVmpBQkVUbjZNc2QzTW9DWm1NNGtqTmRJTU5pRldHY05MR0QtVjhhd01XVFB6VzE3WE9hbC1ldXJDN283S3JvMFQxdzRqWmUyQlZYb1hZdw?oc=5",
      "source": "Yahoo股市"
     },
     {
-     "n": 30,
+     "n": 32,
      "title": "市場估聯準會將升息1碼抗通膨，美股多收紅！大型科技股反彈、費半逆勢跌0.65% | 中央社 | 新聞",
      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Gbll4S2l1NzRMOUI3TnhFZWFkRy1QYnJNWlJvVmFaV0dPVHEyXzdnUlVEUFVLZ3JON1psZjJ2Q1hyYkdNSkhVSjFjeVpaUQ?oc=5",
      "source": "風傳媒"
+    },
+    {
+     "n": 28,
+     "title": "Nvidia is bouncing, but analyst says shares are stuck in 'the penalty box'",
+     "url": "https://www.cnbc.com/2026/12/08/nvidia-is-bouncing-but-analyst-says-shares-are-stuck-in-the-penalty-box.html",
+     "source": "CNBC"
     }
    ]
   },
   {
-   "title": "記憶體族群信心動搖",
-   "detail": "Bernstein 下調美光評級並示警超級週期恐反轉，美光股價一度跌 6.73%。不過三星 DRAM 連四季漲價、缺貨恐延至 2027 年。",
+   "title": "記憶體族群遭評級調降",
+   "detail": "Bernstein 下調美光評級並示警記憶體超級週期可能反轉，美光股價跌 6.73%。另有報導指中國 YMTC 的 NAND 投片量可能在 2027 年底超越 SK 海力士。",
    "impact": "利空",
    "sources": [
     {
-     "n": 20,
+     "n": 22,
      "title": "高盛才喊買進美光就遭打臉？Bernstein下調評級：示警記憶體超級週期恐反轉",
      "url": "https://news.cnyes.com/news/id/6683891",
      "source": "鉅亨網"
@@ -83,32 +83,32 @@
      "source": "Yahoo Finance"
     },
     {
-     "n": 40,
-     "title": "AI熱潮推升記憶體價格！三星DRAM連四季漲價 缺貨恐延至2027年",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUaUhETEpIRUVtSXZmZ3pmTE9UM093TDFPR3VVMVRCdW50a0Rib0pGbFdSdnNfRmh0blhldW5vOGJWWlFfVHFmYnltcTJZQlptWFhxZWxkdm5qNWlkbGlB?oc=5",
-     "source": "工商時報"
+     "n": 25,
+     "title": "China’s YMTC projected to overtake SK hynix in NAND wafer input by late 2027",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5OS19vdVVIVkhMQThROHo3THFPS3BFYW8tenJtcENLSnAzS0dGdTF2X2c0RllySUpCcVBtVXlWcHd4QjBYRVZRclh2YlRMSDRaSG1LN0RmYw?oc=5",
+     "source": "The Korea Herald"
     }
    ]
   },
   {
    "title": "大型科技股反彈，三大指數收紅",
-   "detail": "那指漲 0.84%，道瓊漲約 300 點終結連三跌，但那指期貨目前下跌 0.55%，顯示市場對 Fed 結果保持戒慎。",
+   "detail": "那斯達克漲 0.84%，道瓊漲約 300 點並終結連三跌。不過那指期貨目前小跌 0.39%，反彈能否延續仍待觀察。",
    "impact": "利多",
    "sources": [
     {
-     "n": 14,
+     "n": 16,
      "title": "美股｜靜待Fed決策 科技股強彈 3大指數齊步紅 輝達連5跌",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzel9PbFRfem1BbGFMdHpOMkhkeUlpQlMzcU43T3ktb2V1N25wY2FFdWhiUnh5SElHemVFUVE3V3M3anU1Y3N0M2xnTFVZOTFIVUVJakFGZEdmSmhRakd3?oc=5",
      "source": "工商時報"
     },
     {
-     "n": 15,
+     "n": 17,
      "title": "〈美股盤後〉科技股反彈助攻 道瓊漲300點終結連三跌 市場等待Fed決策",
      "url": "https://news.cnyes.com/news/id/6685032",
      "source": "鉅亨網"
     },
     {
-     "n": 29,
+     "n": 31,
      "title": "升息預期助美股反攻！IBM飆6.76%、道瓊漲318點 輝達連5黑、台積電ADR續跌",
      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOVkFCWFNYRTlySUJTdVFzLU56VkFYN1Y2a0c0LU5aNFNOb2U1eGpuQzc2NmdVa0ZkR25NRFZKQmluZ0t6d1liYjRVcUN2dFZGWHhlZXFUUmRPY04zeEJNUVFqYXdUaVVqdXFvSzZmZXNmSk9FaVVHaWdKaGhoUmZUUUFCajJlR1B4V2Z1R25OOHZoWkQ1aUpFZEctWkFnVlpYZkh2Z1BoeXN2dzZmNGNRSG9FclFod1NkYXVYdVIxRlFXRExiUXR1UUZlX2steXJLak1rMDcxS2hGNFRxMktaZFluUW1ZVlJ2clljY3d1ZkZFSmh6U2gzVmpBQkVUbjZNc2QzTW9DWm1NNGtqTmRJTU5pRldHY05MR0QtVjhhd01XVFB6VzE3WE9hbC1ldXJDN283S3JvMFQxdzRqWmUyQlZYb1hZdw?oc=5",
      "source": "Yahoo股市"
@@ -116,53 +116,106 @@
    ]
   },
   {
-   "title": "晶片走私案與中國 NAND 競爭",
-   "detail": "美國司法部起訴 3 人涉嫌將輝達晶片走私到中國。韓媒預估長江存儲 2027 年底前在 NAND 晶圓投片量超越 SK 海力士。",
+   "title": "博通財報與 CPI 接力",
+   "detail": "博通今天盤後公布財報，12/10 晚間公布 CPI，是 AI 與利率預期的下一批變數。",
    "impact": "中性",
    "sources": [
     {
-     "n": 23,
-     "title": "China’s YMTC projected to overtake SK hynix in NAND wafer input by late 2027",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5OS19vdVVIVkhMQThROHo3THFPS3BFYW8tenJtcENLSnAzS0dGdTF2X2c0RllySUpCcVBtVXlWcHd4QjBYRVZRclh2YlRMSDRaSG1LN0RmYw?oc=5",
-     "source": "The Korea Herald"
-    },
-    {
-     "n": 24,
-     "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
-     "url": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
-     "source": "MarketWatch"
+     "n": 17,
+     "title": "〈美股盤後〉科技股反彈助攻 道瓊漲300點終結連三跌 市場等待Fed決策",
+     "url": "https://news.cnyes.com/news/id/6685032",
+     "source": "鉅亨網"
     }
    ]
   }
  ],
- "holdings": [],
+ "holdings": [
+  {
+   "symbol": "NOK",
+   "note": "諾基亞收盤上漲 1.16%，AI RAN 5G 通話與烏克蘭衛星通訊合作等消息偏正面，盤後小跌 0.38%。",
+   "sources": [
+    {
+     "n": 6,
+     "title": "Nokia Oyj (HLSE:NOKIA) Completes First AI RAN 5G Call",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZnhQOVZUcURDQ241LWFCZGN2YkxBdXpvUTd5ZEtfTzg0NmdCTmlwclJYYkI3dmotckRxaW83WTVTbkNxVzRXZWhxQU1sYTdSN2tremlyWUVzMDNua2NDRjJDZE9IemhmZVhHWnhQLVdsQ2dyUVFGdHlvbmFqd3VDWk1ia0JEZTJ0VWlTRXFPdkRpZEs5UHN4VGln?oc=5",
+     "source": "Yahoo Finance"
+    },
+    {
+     "n": 7,
+     "title": "Ukraine teams up with Finland's Nokia and ICEYE to advance 5G and satellite technology",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb2xLNFVObjBMOFRxR1M2dzZ1d3JYOUpYNFU2U290LW9fRUVXdWdzNW56QU5Da3lEckJRWW5oWkxCV3dnNUVBa2RMejRURVdUQVkwR2ZoSlhWX2M5d1AyQy1QOHFYZlREd3FLUkR3S09VSC03NnVEbXNZUzB5MUR3aW54MU95VjBHZ05RQ2trR3l3Z00?oc=5",
+     "source": "RBC-Ukraine"
+    },
+    {
+     "n": 9,
+     "title": "台灣AI-RAN進度不落人後 諾基亞攜手電信業搶進AI原生網路",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBKRzZBRDhHSWdobVN1N25IR3ZidWU0VXFtTk45dFRYSVRYVGJBaGY2ZkJyZ1k1RzkxaHNDamZEVThOUTVvSldzZG53T1A?oc=5",
+     "source": "聚財網"
+    },
+    {
+     "n": 38,
+     "title": "Nokia Corp. ADR outperforms market on strong trading day",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbmdqZkk5NjhwU0Z3M0dCWFlmeE5EQktQSk14WngzVzJubFd1U0lJTFBka3RpRlBUemM3cGhhdG51RzRvZ2FaQjhNRmhhZWxqUUlwMEljaG9JeUdGTzJFWGtWVE91TEFQTGphT1NBNDZhLXB2emdtaHFnRUplOVFYX0JBVVM2bWZ2dWp3OVdsalRaWWVDLTJ2SE50RzZkVkE5eTd5aHpuRVF6ZjNPbmRIOEN0R0p5LWRlOWFtNVZpOUczM095MEJSSkFHMko5dw?oc=5",
+     "source": "MarketWatch"
+    }
+   ]
+  },
+  {
+   "symbol": "DRAM",
+   "note": "記憶體 ETF 收盤上漲 0.66%，盤後回跌 0.83%。Bernstein 調降美光評級，且市場對記憶體循環信心轉弱，短線承壓。",
+   "sources": [
+    {
+     "n": 22,
+     "title": "高盛才喊買進美光就遭打臉？Bernstein下調評級：示警記憶體超級週期恐反轉",
+     "url": "https://news.cnyes.com/news/id/6683891",
+     "source": "鉅亨網"
+    },
+    {
+     "n": 34,
+     "title": "Micron Stocks Fall 6.73% After Bernstein Cuts Rating and Slashes Target to $760",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNamo3S0M2dXVJcUFleS1oeHpTSW0zQjNOZklwaGUwSXhPMi1FbldiejM2YWdjYndpbVJ1dDNyUVJnemZlRkt3QWx0OHBSM0FCMkVmMUJtM2ZtT2N0eUxMWXotQVU1NGR2Q0w0T3kxclhlYUtUVFJYOHFPSnVaTHVtT0wzcjh1cFpjYjdLWkZMb1hQMkE0c1dQcFZDNVJxWVkzVnQtemstLTZWTWtRRFJVZEFvUVQ1UXhIbmxFS0lkWWREaEFxQlVXdU5WYWRQZEdRbS1B?oc=5",
+     "source": "TradingView"
+    },
+    {
+     "n": 35,
+     "title": "Is Wall Street starting to lose faith in the memory chip trade?",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMU5Ld1VULXlTc292Q0M1WUVvUWJEbUlJeUNTcEFWaW5OOTQ4ZDdKbkdJU2NaRHVXdWhBVUZfeEZ6SFVBVnVONmRRZXdnVVYxZ0pwZ3hyNnU4UUlBeWNGV0NzSUItVXRSR2hxZkpxZlNHYnUzQ3VjMEFrZ084bGQ5ZUtZWDRBZWZzbWhZaHE5RDhzRkhZcTVfUG5DRjhRYTJjSXZNeHJVUWdadk5ySGc?oc=5",
+     "source": "Yahoo Finance"
+    }
+   ]
+  }
+ ],
  "watch_next": [
   {
-   "when": "12/09 盤後（台灣時間 12/10 清晨）",
-   "what": "博通財報，EPS 預估 3.83，可觀察 AI 需求"
+   "when": "12/09 盤後",
+   "what": "博通財報（EPS 預估 3.83）"
   },
   {
-   "when": "12/10 03:00、03:30",
-   "what": "FOMC 利率決議、點陣圖與記者會"
+   "when": "12/10 03:00",
+   "what": "Fed 利率決議、聲明與點陣圖（市場預期升息 1 碼）"
   },
   {
-   "when": "12/10 21:30",
-   "what": "美國 CPI 與核心 CPI 公布"
+   "when": "12/10 03:30",
+   "what": "Fed 主席記者會"
   },
   {
    "when": "12/10",
-   "what": "台積電月營收；Ciena 盤前財報"
+   "what": "台積電 11 月營收公布，盤前另有 Ciena 財報"
+  },
+  {
+   "when": "12/10 21:30",
+   "what": "美國 CPI 與核心 CPI"
   },
   {
    "when": "12/11",
    "what": "韓國前 10 天出口初值"
   }
  ],
- "generated_at": "2026-12-09T00:07:09Z",
+ "generated_at": "2026-12-09T00:23:06Z",
  "model": "claude-sonnet-5-5",
  "news_count": 40,
  "usage": {
-  "input_tokens": 5853,
-  "output_tokens": 1243
+  "input_tokens": 5822,
+  "output_tokens": 1182
  }
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T00:07:09Z",
+ "generated_at": "2026-12-09T00:23:06Z",
  "holdings": [
   {
    "symbol": "NOK",
@@ -424,8 +424,8 @@
    "market_state": "POST",
    "ext": {
     "label": "盤後",
-    "price": 39.4206,
-    "change_pct": -1.0
+    "price": 39.4909,
+    "change_pct": -0.83
    },
    "as_of": "2026-12-08T21:00:00Z",
    "high_52w": 81.34,
@@ -1516,14 +1516,14 @@
   "NQ=F": {
    "symbol": "NQ=F",
    "name": "Nasdaq 100 Dec 26",
-   "price": 26566.75,
+   "price": 26607.5,
    "prev_close": 26713.0,
-   "change": -146.25,
-   "change_pct": -0.55,
+   "change": -105.5,
+   "change_pct": -0.39,
    "currency": "USD",
    "market_state": "REGULAR",
    "ext": null,
-   "as_of": "2026-12-08T23:57:09Z",
+   "as_of": "2026-12-09T00:13:07Z",
    "high_52w": 31616.5,
    "low_52w": 22961.5,
    "history": [
@@ -1785,7 +1785,7 @@
     },
     {
      "d": "2026-12-08",
-     "c": 26566.75
+     "c": 26611.25
     }
    ],
    "source": "info",
@@ -2639,7 +2639,7 @@
    "currency": "TWD",
    "market_state": "REGULAR",
    "ext": null,
-   "as_of": "2026-12-09T00:05:02Z",
+   "as_of": "2026-12-09T00:19:52Z",
    "high_52w": 33.299,
    "low_52w": 31.077,
    "history": [
@@ -2922,8 +2922,8 @@
    "market_state": "POST",
    "ext": {
     "label": "盤後",
-    "price": 337.58,
-    "change_pct": -0.02
+    "price": 337.6063,
+    "change_pct": -0.01
    },
    "as_of": "2026-12-08T21:00:02Z",
    "high_52w": 487.47,
@@ -3458,16 +3458,16 @@
   "000660.KS": {
    "symbol": "000660.KS",
    "name": "SK hynix",
-   "price": 1270000.0,
-   "prev_close": 1234000.0,
-   "change": 36000.0,
-   "change_pct": 2.92,
+   "price": 1248000.0,
+   "prev_close": 1270000.0,
+   "change": -22000.0,
+   "change_pct": -1.73,
    "currency": "KRW",
    "market_state": "REGULAR",
    "ext": null,
-   "as_of": "2026-12-08T06:30:12Z",
+   "as_of": "2026-12-09T00:03:08Z",
    "high_52w": 2987000.0,
-   "low_52w": 0.0,
+   "low_52w": 525000.0,
    "history": [
     {
      "d": "2026-09-09",
@@ -3712,6 +3712,10 @@
     {
      "d": "2026-12-08",
      "c": 1270000.0
+    },
+    {
+     "d": "2026-12-09",
+     "c": 1249000.0
     }
    ],
    "source": "info",
@@ -3720,14 +3724,14 @@
   "KRW=X": {
    "symbol": "KRW=X",
    "name": "USD/KRW",
-   "price": 1320.48,
+   "price": 1324.08,
    "prev_close": 1318.11,
-   "change": 2.37,
-   "change_pct": 0.18,
+   "change": 5.97,
+   "change_pct": 0.45,
    "currency": "KRW",
    "market_state": "REGULAR",
    "ext": null,
-   "as_of": "2026-12-09T00:07:08Z",
+   "as_of": "2026-12-09T00:23:04Z",
    "high_52w": 1587.7,
    "low_52w": 1308.56,
    "history": [
@@ -3993,7 +3997,7 @@
     },
     {
      "d": "2026-12-09",
-     "c": 1320.48
+     "c": 1324.08
     }
    ],
    "source": "info",
@@ -4010,8 +4014,8 @@
    "market_state": "POST",
    "ext": {
     "label": "盤後",
-    "price": 129.85,
-    "change_pct": -0.01
+    "price": 130.5,
+    "change_pct": 0.49
    },
    "as_of": "2026-12-08T21:00:00Z",
    "high_52w": 243.37,
@@ -4288,8 +4292,8 @@
    "market_state": "POST",
    "ext": {
     "label": "盤後",
-    "price": 657.2211,
-    "change_pct": -1.19
+    "price": 661.5622,
+    "change_pct": -0.54
    },
    "as_of": "2026-12-08T21:00:01Z",
    "high_52w": 1255.0,
@@ -4566,8 +4570,8 @@
    "market_state": "POST",
    "ext": {
     "label": "盤後",
-    "price": 421.79,
-    "change_pct": -0.26
+    "price": 423.62,
+    "change_pct": 0.17
    },
    "as_of": "2026-12-08T21:00:00Z",
    "high_52w": 671.83,
@@ -4844,8 +4848,8 @@
    "market_state": "POST",
    "ext": {
     "label": "盤後",
-    "price": 127.31,
-    "change_pct": -0.34
+    "price": 128.49,
+    "change_pct": 0.58
    },
    "as_of": "2026-12-08T21:00:00Z",
    "high_52w": 199.87,
@@ -5117,10 +5121,10 @@
    "id": "adr-SKHY",
    "label": "SK 海力士 ADR 溢價",
    "note": "SKHY 相對首爾股價（1 ADR = 0.1 股）",
-   "value": 32.83,
+   "value": 35.54,
    "unit": "%",
    "adr_price": 127.75,
-   "implied_price": 96.18,
+   "implied_price": 94.25,
    "history": [
     {
      "d": "2026-10-27",
