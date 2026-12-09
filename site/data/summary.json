@@ -1,58 +1,58 @@
 {
- "headline": "FOMC在即，那指期貨走弱，輝達信評與記憶體景氣疑慮壓抑費半",
- "mood": "偏空",
- "mood_reason": "那指期貨跌近1%、VIX升，Fed可能升息且輝達財報遲交、信評承壓",
+ "headline": "Fed決議前夕，那指收高、費半走弱，期貨偏弱",
+ "mood": "中性",
+ "mood_reason": "Fed決議、博通財報在即，輝達遲交文件拖累費半，期貨走低",
  "key_points": [
   {
-   "title": "Fed 本週決策，市場預期升息1碼",
-   "detail": "報導指聯準會週四凌晨3:00公布決議，市場預期升息1碼，焦點在點陣圖與3:30記者會對明年升息幅度的說法。美債10年殖利率在5.00%。",
+   "title": "Fed今晚決議，市場預期升息1碼",
+   "detail": "多則報導指聯準會本週料升息1碼，焦點在點陣圖與明年還要升多少；決議為12/10 03:00，記者會03:30。美債10年殖利率達5.00%。",
    "impact": "利空",
    "sources": [
     {
-     "n": 29,
+     "n": 32,
      "title": "伊朗戰爭、川普關稅與AI熱潮推升物價！美國通膨升至3.8%，市場估聯準會本週升息1碼 | 中央社 | 財經",
      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5tcFN1Z1J0M3NzYmR5R1F2X3RMekNXbEs0c0IxcUZFM0ZfSXdmaHAyYkpOQUU5Vm9UUUx5OUpaUFZTMVh4MVRLWUZIS3BwUQ?oc=5",
      "source": "風傳媒"
     },
     {
-     "n": 37,
+     "n": 38,
      "title": "Fed傳聲筒：本周料升息1碼 真正懸念是明年還要升多少",
      "url": "https://news.cnyes.com/news/id/6685292",
      "source": "鉅亨網"
     },
     {
-     "n": 33,
-     "title": "〈美股盤後〉科技股反彈助攻 道瓊漲300點終結連三跌 市場等待Fed決策",
-     "url": "https://news.cnyes.com/news/id/6685032",
-     "source": "鉅亨網"
+     "n": 39,
+     "title": "美股前瞻 | 三大股指期貨齊跌 美聯儲利率決議今夜重磅來襲 博通盤後公佈財報",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc1d5N2lqWExncU9YY2xPR1JWOTYweW9iMEFITUZQb3Q0djZIbzlGdHZqeFdrMkFtM0o1bWM2Z0pzX3FodHNudm9rUG9hTzRKQ2k0OXUta3JFeUVfOU1nWTB3WF9lT2lXal9UelZxOTR5VzFEdFNROVQ5VngzeEU4UEtFclQyaDF2REFuMw?oc=5",
+     "source": "AAstocks"
     }
    ]
   },
   {
-   "title": "輝達財報遲交、信評亮紅燈",
-   "detail": "WSJ 指期貨因輝達文件與Fed而下滑；標普警告可能在90天內調降輝達評等，AI融資鏈受檢驗。輝達連5跌，拖累費半。",
+   "title": "輝達遲交財報文件、信評遭示警",
+   "detail": "輝達財報遲交拖累費半，輝達連5跌；另有報導指標普90天內恐調降其AA信評，AI融資鏈受考驗。",
    "impact": "利空",
    "sources": [
     {
-     "n": 27,
+     "n": 30,
      "title": "Stock Futures Slide With Nvidia Filing, Fed in Focus",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSmJNSkltc05lVDFIUTh3bkEzR0U0ZXpCTFlUcmxqeTdfbl9fQkVEcGo1US1KMm0xclBwQzRZWktSMk54Sk9nNEI1UGZlYldJUHg0SXdiajV4TjY0Ty1zQTdSQTdlMnZhNUs2eGhLQnZvV05IQUFxWWxZek95U0tPUEc3ZDV6ZFg4cEQ2VU42a3RWdjNXdEZjQUExYw?oc=5",
      "source": "WSJ"
     },
     {
-     "n": 30,
+     "n": 33,
      "title": "輝達AA信評亮紅燈！標普90天內恐降評 AI融資鏈面臨考驗",
      "url": "https://news.cnyes.com/news/id/6685368",
      "source": "鉅亨網"
     },
     {
-     "n": 32,
+     "n": 35,
      "title": "美股｜靜待Fed決策 科技股強彈 3大指數齊步紅 輝達連5跌",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzel9PbFRfem1BbGFMdHpOMkhkeUlpQlMzcU43T3ktb2V1N25wY2FFdWhiUnh5SElHemVFUVE3V3M3anU1Y3N0M2xnTFVZOTFIVUVJakFGZEdmSmhRakd3?oc=5",
      "source": "工商時報"
     },
     {
-     "n": 38,
+     "n": 40,
      "title": "【1209台股盤後】輝達財報遲交拖累費半、台股劇烈震盪逾644點！明日靜待FOMC決議，營收創高模範生鎖定【盟立】、【健鼎】、【松瑞藥】｜豐雲學堂2026 年 12 月",
      "url": "https://news.google.com/rss/articles/CBMisgVBVV95cUxQMHBjY0s4emN6bnlqdHF3bVlCU1J5S0VNbDkwTFZ5YWYwSGdtSlhYWkpsd2o3ZVBvTXdzczNNZDFJamhyQkt1NElpVlAyTjVGRVRIR2cxSi12Y2tZbjExeHV3TUQ3RDk5bHRwdmRoRVhrQ2UxUG5aUHQyMGJkNmdwVkVGU08zVEFKVlFQNlRfSlVwd3ZYcmp1c3JPNXUyVkxzMktkcjJ2UHJaeFNpNkIzVWlwdjlRbmhTTVBkbmh5VFBxdlBQYmtUNHcwQV9CZjRfM09iZXBkWXZNQ3VUekY0VTFKV0I1MmEzOGxYcUoxZk1XcVByQ0taY2dZalRRMGtJcm90T1RnM0JMQm00b3A2TzJrM2FLbGlGVmFWNkVjdnN1eXN1eC1DQnZKT1VzcWZHbXg4N3JrWmxCQXBCVmxMLXg4cjh0T2JEUTdERkQ4V3N1T0N4Z2NxQmtQUE51em15eWRfNXlyY2NGVUdYNWdicWpZMzgyWXRDbW5KT1pfb3NWZkxvdjBoSG9ndXVRME1HbnVNQzRjcGJ4STdIcDBWMEdoclNKWGo1UlNKTUw0NG04dm1kQUhldWJyd2d4WXZYNXVzQk1NNTBrSEhXNEJNWjJXZGxEX0FuMFJHV0RWc3J0em5LV1lqTk5yQkM3NHdVaFd0R1VUVEpTMzVPMEFmS2FueEVvX2hRbmQ2SU5BZTZjM0lYbmd2MnVoZGl2V0k5b3g2TXY1bmdMaGstQmZwNGppcURjMjFSNExXd2plRXBPZ2Mtei1CMUl1MHdDSFoyd2UzTHdtdTBTWDZNT0o1VDlBWVdXQWIweG9vTnVnSHlxRG1XVk1Kb1Z2elRtT3dBOEFXTGlWaUtoeDRTVHkwSmNJcFBaOXN3ZGt5NEprRHR2QWlPZmNpdG5SWUtPWnVFQ1E?oc=5",
      "source": "永豐金證券"
@@ -60,21 +60,28 @@
    ]
   },
   {
-   "title": "記憶體循環轉折疑慮升溫",
-   "detail": "伯恩斯坦下調美光目標價逾四成，並有「記憶體超級循環結束」說法。美光庫藏股禁令到期，分析師估有大額回購，但市場反應保留。",
-   "impact": "利空",
+   "title": "博通盤後財報登場",
+   "detail": "博通今晚盤後公布財報（EPS預估3.83），期貨偏弱，AI晶片需求訊號將左右費半走勢。",
+   "impact": "中性",
+   "sources": [
+    {
+     "n": 39,
+     "title": "美股前瞻 | 三大股指期貨齊跌 美聯儲利率決議今夜重磅來襲 博通盤後公佈財報",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc1d5N2lqWExncU9YY2xPR1JWOTYweW9iMEFITUZQb3Q0djZIbzlGdHZqeFdrMkFtM0o1bWM2Z0pzX3FodHNudm9rUG9hTzRKQ2k0OXUta3JFeUVfOU1nWTB3WF9lT2lXal9UelZxOTR5VzFEdFNROVQ5VngzeEU4UEtFclQyaDF2REFuMw?oc=5",
+     "source": "AAstocks"
+    }
+   ]
+  },
+  {
+   "title": "美光回購題材與記憶體循環疑慮並存",
+   "detail": "美光庫藏股禁令今日到期，分析師推估回購規模可觀，但市場不買單；另有文章討論記憶體超級循環是否終結。美光12/17財報。",
+   "impact": "中性",
    "sources": [
     {
      "n": 1,
      "title": "Top Stories This Morning: Samsung's Mega Deal, the End of the Memory Chip Supercycle, Trump Puts Pressure on the Fed",
      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUkVHTFRJMFdEVGRqUjBuT2NmejhRbXQzOEVfSmdTR0dudHR0eFZjcjBBZzJwMDFuMDloSFNjMnE5T1dWdFdEYS1iOEpzSER1c2J3Rm50V194M0hFMkpRc1RhdHF1NlBWS3VyWjIxYm5lTVpMMGFnZzc1NUNQc2FBX01CZU9oU3Y5WG5iRG10cFJjOXVfd0hZVHdpQ0NWeV9fSldxeUFsRUNVTWhvOGswcTVkZEM2NzNSZDlLeVVWTWdHdEk0WmFHTGdIRjRHMkhNb2FoNU5mQnFKMnk3eUE?oc=5",
      "source": "Oninvest"
-    },
-    {
-     "n": 39,
-     "title": "記憶體晶片行業拐點漸近，伯恩斯坦下調美光目標價逾四成| 美股",
-     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBzdzVodXY4TE95QjRRRmhIRFdVd3Q5OHltS1lGY2wzZnVRbEY1SjAwa09TcHp6NXhWWklaZFpyYzFsamxLbkl4VA?oc=5",
-     "source": "鉅亨號"
     },
     {
      "n": 6,
@@ -87,31 +94,18 @@
      "title": "美光有望砸1200億美元回購股票 分析師卻嘆「沒人相信」",
      "url": "https://news.cnyes.com/news/id/6685558",
      "source": "鉅亨網"
-    }
-   ]
-  },
-  {
-   "title": "通膨與關稅隱憂",
-   "detail": "報導稱美國通膨升至3.8%，與伊朗戰爭、關稅及AI熱潮有關；週四21:30將公布CPI，預期年增率3.7%。",
-   "impact": "利空",
-   "sources": [
-    {
-     "n": 29,
-     "title": "伊朗戰爭、川普關稅與AI熱潮推升物價！美國通膨升至3.8%，市場估聯準會本週升息1碼 | 中央社 | 財經",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5tcFN1Z1J0M3NzYmR5R1F2X3RMekNXbEs0c0IxcUZFM0ZfSXdmaHAyYkpOQUU5Vm9UUUx5OUpaUFZTMVh4MVRLWUZIS3BwUQ?oc=5",
-     "source": "風傳媒"
     },
     {
-     "n": 28,
-     "title": "川普「300%關稅」大棒再揮！三星併購美散熱廠、SK海力士撤出紐約建廠，台灣半導體與散熱廠迎來哪些機會與警訊？｜股市話題｜豐雲學堂2026 年 12 月",
-     "url": "https://news.google.com/rss/articles/CBMiwgVBVV95cUxQMFpKSGdPOE5QU3ZUc25kbWtFV29XQnVBSGQxMUJpSUhoSWxObHJ5ODBid0J2RW1xR3Jya1ZnYkpzdEhvTzUtM0xHWmVua2lSNHNOYml2WVpsOTZYWnNESFdzUmVlUkotZEF0amJ1MDJiSDBsY0I5R0Z6b3A4UTVfLTNSMHRWUWdTM1FpTVBCMEpnSWt4UGFJV2hYSlBBek5XaUlxOFExRkxMNGtISGZTNks3VzFZY2hJcmZuX2xzUGtIeXh1am16NFNDaDRUZURqZEJpd3VqTlJJSlRXT2pfT280eHdoQ0s3azhBNkUyUHFtNDdNVnVqdzZoS2JtMVBhUmVtU05YbWxwemV4ZjV0c2NicUxpbDU2TUxldEdqdTYyQlB0OTZiQjVsRGpldGVRQVdqWUdIakVpMXhsWG1qMjdjazVocVd4T181S1pILTg2M0lIUDN4NEdFaDJwQU1TQlFEc3VzT2tlZmZBcGxsWUJWV0k5a0tLbkItZUx0ZjNyM244ZkJZbWRtQ2tQZzdNdGZ5bXZVM3NqcEI3RzFHM1VrM3BXRGFFNG9Kc25TVWlOTGYtSEw3MnhhR3pBdWh1UlhrUkhYR1RlanFMTzlTSUFwSXd2azhNME1vS3EtQmFjNXB1dXNpdnJtR2RDUFQxYWowZ0VuX2pMSWp1NWIwTmpJQkx4bUZsRkh1cnZfazMwTnNDVmZtNmItSFVhUExRYm9SZG9VTzk0Y1k1dGlva0lHUDNPdV9sYlhTbHQxN2R2LW1Bc2c5UC1fb2o3ZHJScDV3TVFCTUdCWm9STmFKNTZsOXl3NWJQeVZxYXhpQ1hESDBLcV9wcTRzM2JIRV9MZVdONkR6c1NSY04xa3l1OFpDX2pkOFFwODFHd2VTY2lVTkdEaEhQN1d6OHVvRTV3ZGtEb1VSMkx2NkV5TnJqZkF3?oc=5",
-     "source": "永豐金證券"
+     "n": 8,
+     "title": "美光醞釀千億美元級回購？分析師估兩年股價有望漲80%、但市場不買單",
+     "url": "https://news.cnyes.com/news/id/6685404",
+     "source": "鉅亨網"
     }
    ]
   },
   {
-   "title": "諾基亞與輝達、SK電訊合作",
-   "detail": "諾基亞與SK電訊以輝達技術建置RAN數位孿生，鎖定AI-RAN與6G，屬題材面正面消息。",
+   "title": "諾基亞與輝達、SK電訊合作數位孿生",
+   "detail": "三方合作開發AI-RAN與6G的RAN數位孿生，屬題材面利多，但實質營收貢獻資料不足。",
    "impact": "利多",
    "sources": [
     {
@@ -127,13 +121,7 @@
      "source": "Yahoo Finance"
     },
     {
-     "n": 9,
-     "title": "Nokia, SK Telecom and Nvidia partner on digital twins for AI-RAN and 6G",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYTRXNDhNUFd4ZktUenE3WDlRanNwRGI3M1BLT29xVWpkME5zdzNIN3A3RFNHSGdBeWVVRi1OVGRwenFHc2FvSFdjQ0NxNmIyRTdxb3JGQnpoR3dqbEZoZVZPY2dveVZJSS0zSDY2S3UwYjBySHo4UlhUaWRfWFRGSUpfV3h1Wk4tZ3luN2xR0gGOAUFVX3lxTE9hNFc0OE1QV3hmS1R6cTdYOVFqc3BEYjczUEtPb3FVamQwTnN3M0g3cDdEU0dIZ0F5ZVVGLU5UZHB6cUdzYW9IV2NDQ3E2YjJFN3FvckZCemhHd2psRmhlVk9jZ295VklJLTNINjZLdTBiMHJIejhSWFRpZF9YVEZJSl9XeHVaTi1neW43bFE?oc=5",
-     "source": "Chosunbiz"
-    },
-    {
-     "n": 17,
+     "n": 19,
      "title": "Nokia and SK Telecom collaborate on RAN Digital Twin using NVIDIA technology to advance AI-native networks",
      "url": "https://finance.yahoo.com/technology/ai/articles/nokia-sk-telecom-collaborate-ran-080000942.html?.tsrc=rss",
      "source": "Yahoo Finance"
@@ -144,7 +132,7 @@
  "holdings": [
   {
    "symbol": "NOK",
-   "note": "與輝達、SK電訊合作AI-RAN數位孿生，題材偏正面，收盤上漲1.16%。",
+   "note": "與輝達、SK電訊合作AI-RAN數位孿生，題材偏正面，收盤+1.16%、盤前小漲。",
    "sources": [
     {
      "n": 2,
@@ -159,7 +147,7 @@
      "source": "Yahoo Finance"
     },
     {
-     "n": 17,
+     "n": 19,
      "title": "Nokia and SK Telecom collaborate on RAN Digital Twin using NVIDIA technology to advance AI-native networks",
      "url": "https://finance.yahoo.com/technology/ai/articles/nokia-sk-telecom-collaborate-ran-080000942.html?.tsrc=rss",
      "source": "Yahoo Finance"
@@ -168,14 +156,8 @@
   },
   {
    "symbol": "DRAM",
-   "note": "盤前跌1.66%，受伯恩斯坦下調美光目標價、循環轉折疑慮影響；美光回購傳聞是變數。",
+   "note": "美光回購傳聞與記憶體循環見頂疑慮拉扯；12/17美光財報為關鍵，盤前持平。",
    "sources": [
-    {
-     "n": 39,
-     "title": "記憶體晶片行業拐點漸近，伯恩斯坦下調美光目標價逾四成| 美股",
-     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBzdzVodXY4TE95QjRRRmhIRFdVd3Q5OHltS1lGY2wzZnVRbEY1SjAwa09TcHp6NXhWWklaZFpyYzFsamxLbkl4VA?oc=5",
-     "source": "鉅亨號"
-    },
     {
      "n": 1,
      "title": "Top Stories This Morning: Samsung's Mega Deal, the End of the Memory Chip Supercycle, Trump Puts Pressure on the Fed",
@@ -187,6 +169,12 @@
      "title": "美光庫藏股禁令周三到期 分析師估一年買回市值15%股票、走勢「神似」當年蘋果",
      "url": "https://news.cnyes.com/news/id/6685393",
      "source": "鉅亨網"
+    },
+    {
+     "n": 8,
+     "title": "美光醞釀千億美元級回購？分析師估兩年股價有望漲80%、但市場不買單",
+     "url": "https://news.cnyes.com/news/id/6685404",
+     "source": "鉅亨網"
     }
    ]
   }
@@ -194,15 +182,15 @@
  "watch_next": [
   {
    "when": "12/09 盤後",
-   "what": "博通財報，EPS預估3.83，觀察AI需求展望"
+   "what": "博通財報"
   },
   {
-   "when": "12/10 03:00、03:30",
-   "what": "FOMC利率決議、點陣圖與記者會"
+   "when": "12/10 03:00–03:30",
+   "what": "Fed利率決議、點陣圖與記者會"
   },
   {
-   "when": "12/10",
-   "what": "台積電月營收；Ciena盤前財報"
+   "when": "12/10 盤前",
+   "what": "Ciena財報；台積電11月營收"
   },
   {
    "when": "12/10 21:30",
@@ -213,11 +201,11 @@
    "what": "韓國前10天出口初值"
   }
  ],
- "generated_at": "2026-12-09T12:04:23Z",
+ "generated_at": "2026-12-09T13:10:59Z",
  "model": "claude-sonnet-5-5",
  "news_count": 40,
  "usage": {
-  "input_tokens": 5980,
-  "output_tokens": 1112
+  "input_tokens": 5983,
+  "output_tokens": 1032
  }
 }
