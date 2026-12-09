@@ -13,7 +13,7 @@ def _holding(**overrides):
 def test_real_config_loads_user_holdings_without_publishing_share_counts(config):
     symbols = [h.symbol for h in config.holdings]
 
-    assert symbols == ["NOK", "DRAM"]
+    assert symbols == ["NOK", "DRAM", "BE"]
     # Share counts and cost basis are entered in the browser; the public repo must not carry them.
     assert all(h.shares is None and h.cost is None for h in config.holdings)
 
@@ -22,7 +22,7 @@ def test_quote_symbols_are_unique_and_include_adr_dependencies(config):
     symbols = config.quote_symbols
 
     assert len(symbols) == len(set(symbols))
-    assert symbols[:2] == ["NOK", "DRAM"]
+    assert symbols[:3] == ["NOK", "DRAM", "BE"]
     for needed in ("^SOX", "^IXIC", "TWD=X", "SKHY", "000660.KS", "KRW=X", "2330.TW"):
         assert needed in symbols
 

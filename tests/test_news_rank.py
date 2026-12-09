@@ -76,6 +76,15 @@ def test_classify_topic_links_memory_news_to_dram_etf(rules):
     assert "semis" in result["categories"]
 
 
+def test_classify_bloom_energy_news_maps_to_be(rules):
+    by_name = classify("Bloom Energy shares climb on new data center order", "", [], [], rules)
+    by_topic = classify("燃料電池需求升溫，AI 資料中心搶電", "", [], [], rules)
+
+    assert by_name["symbols"] == ["BE"]
+    assert "holdings" in by_name["categories"]
+    assert "BE" in by_topic["symbols"]
+
+
 def test_classify_macro_and_case_sensitive_acronyms(rules):
     assert "macro" in classify("Fed signals rate cut as CPI cools", "", [], [], rules)["categories"]
     assert "macro" not in classify("Investors fed up with delays", "", [], [], rules)["categories"]

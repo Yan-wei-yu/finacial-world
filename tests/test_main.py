@@ -69,7 +69,7 @@ def test_quotes_mode_only_writes_quotes(root, now):
     data = root / "site" / "data"
     quotes = read_json(data / "quotes.json", None)
     assert code == 0
-    assert [h["symbol"] for h in quotes["holdings"]] == ["NOK", "DRAM"]
+    assert [h["symbol"] for h in quotes["holdings"]] == ["NOK", "DRAM", "BE"]
     assert quotes["quotes"]["NOK"]["price"] == 10.0
     assert quotes["fx"]["USDTWD"] == 10.0
     assert any(entry["tv_symbol"] == "NASDAQ:SOXX" for entry in quotes["tradingview"])
