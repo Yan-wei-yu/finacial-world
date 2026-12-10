@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T04:42:07Z",
+ "generated_at": "2026-12-10T13:10:56Z",
  "upcoming": [
   {
    "symbol": "CIEN",
@@ -64,10 +64,10 @@
    "date": "2027-01-27",
    "datetime": "2027-01-27T10:00:00Z",
    "session": "盤前",
-   "eps_est": 16616.555,
+   "eps_est": 16552.596,
    "eps_low": 15008.783,
    "eps_high": 18498.37,
-   "rev_est": 223135226490000.0,
+   "rev_est": 222782397110000.0,
    "rev_currency": "KRW",
    "is_holding": false
   },
@@ -134,10 +134,10 @@
    "date": "2027-01-27",
    "datetime": "2027-01-27T21:00:00Z",
    "session": "盤後",
-   "eps_est": 8.68396,
+   "eps_est": 8.95129,
    "eps_low": 8.21087,
-   "eps_high": 8.961,
-   "rev_est": 130035175130000.0,
+   "eps_high": 9.597,
+   "rev_est": 130197848810000.0,
    "rev_currency": "KRW",
    "is_holding": false
   },
@@ -151,7 +151,7 @@
    "eps_est": 0.24892,
    "eps_low": 0.21,
    "eps_high": 0.27,
-   "rev_est": 15618519180.0,
+   "rev_est": 15617554360.0,
    "rev_currency": "USD",
    "is_holding": false
   },
@@ -260,10 +260,10 @@
    "date": "2027-02-11",
    "datetime": "2027-02-11T21:00:00Z",
    "session": "盤後",
-   "eps_est": 4.37039,
+   "eps_est": 4.36824,
    "eps_low": 4.24,
    "eps_high": 4.52,
-   "rev_est": 11125347500.0,
+   "rev_est": 11121643790.0,
    "rev_currency": "USD",
    "is_holding": false
   }
