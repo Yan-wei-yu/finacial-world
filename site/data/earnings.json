@@ -1,20 +1,6 @@
 {
- "generated_at": "2026-12-09T13:10:59Z",
+ "generated_at": "2026-12-10T04:11:07Z",
  "upcoming": [
-  {
-   "symbol": "AVGO",
-   "name_zh": "博通",
-   "group": "semis",
-   "date": "2026-12-09",
-   "datetime": "2026-12-09T21:00:00Z",
-   "session": "盤後",
-   "eps_est": 3.82818,
-   "eps_low": 3.53,
-   "eps_high": 3.91,
-   "rev_est": 34893761030.0,
-   "rev_currency": "USD",
-   "is_holding": false
-  },
   {
    "symbol": "CIEN",
    "name_zh": "Ciena",
@@ -283,6 +269,18 @@
   }
  ],
  "recent": [
+  {
+   "symbol": "AVGO",
+   "name_zh": "博通",
+   "group": "semis",
+   "is_holding": false,
+   "datetime": "2026-12-09T21:00:00Z",
+   "date": "2026-12-09",
+   "eps_est": 3.83,
+   "eps_actual": 3.91,
+   "surprise_pct": 2.14,
+   "suspect": false
+  },
   {
    "symbol": "NVDA",
    "name_zh": "輝達",
