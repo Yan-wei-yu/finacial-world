@@ -1,211 +1,164 @@
 {
- "headline": "Fed鷹派升息，費半逆勢大漲3.3%，那指期貨轉弱",
- "mood": "中性",
- "mood_reason": "費半靠美光、輝達、博通反彈，但那指期貨走弱，CPI待公布",
+ "headline": "AI融資疑慮加鷹派Fed，那指跌3%、費半重挫4.69%",
+ "mood": "偏空",
+ "mood_reason": "費半大跌、VIX 飆升逾26%，亞股同步重挫，升息與AI融資疑慮未解",
  "key_points": [
   {
-   "title": "Fed升息一碼、暗示2027年續緊縮",
-   "detail": "Fed再升一碼，並預告明年可能再升息。美股盤中承壓，尾盤收復跌幅。有報導指華許表示不認為通膨惡化，市場情緒因此回穩。",
+   "title": "AI融資疑慮擴大",
+   "detail": "市場質疑資料中心投資模式與資金缺口，輝達領軍科技股走弱，七巨頭全收黑，台積電ADR跌近5%。博通逆勢漲約2%。",
    "impact": "利空",
    "sources": [
     {
-     "n": 3,
-     "title": "〈美股盤後〉Fed鷹派升息！美股尾盤收復跌幅 費半漲逾3% 美光飆11%",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBQUmlxQW44cDE2cW9QT0ZKaHBiR196LU1pd09sUFhEZVZ1WFFXNV9MeUZkQV9NQ1B2UnJKMkxwdEpUUi1LQ3I5aFdqRW9Sa0k?oc=5",
-     "source": "鉅亨網"
+     "n": 14,
+     "title": "AI融資警報撞上鷹派Fed！美股三大指數重挫逾3% 資料中心投資模式遭質疑",
+     "url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxNVTJ3VTgzT2ZFbV8tRlg5U2RsQndhYW1HQUFDV21rZWtkUFB2S082ZWpLaXplSnlDUjhkLWk4SHV6RXByX013ajNXQ3pFMW5yWXN0MGRneUc1WEQ4bUdnek5nRUFoUTNOZlNVcmNhbUtuQ1hiNzZfX01hdk5Fc1NpcXM3cF9hdlUzTlJWTmUzWnByblh3aV9CVEZkT2pUQ2VaMmd6QlA4dkpGV1JBcWhrbWRINmZvYkhfODFLdTJMWmJ1U0dvV1NRazEwVjhnVTlxOV84SDI0OFE5dUJSV3NZMEtISllWOWNwV1NBYXlySDRuR3gzUVdra3ZGMnRDQUR2ZkFzZjVrVWpqajV5NUFKdmZZNHRaTlpkSjJJcFBVU3V4WFNveGdJSTEtUXppRk5VUG54VVJEa2NESGF2c0Vod29kdW5QaDdRTXpJZjFEZ0lJcEJnV1B5dC0ydU9YNGtPNUpiSWx3dUNhajgwMVVoQzBOa3YtdmpQd0VqNEotQ2hvbmdPUWctemMxYWxUUjYzeVduX0w4ZmY1MEFLZDlsN01vUlNHUmptS0VVVmR2VW8yV0hYenc?oc=5",
+     "source": "Yahoo股市"
     },
     {
-     "n": 12,
-     "title": "Fed再升1碼、預告2027年續緊縮 費半逆漲逾3%美光飆11%",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE44bm15WkkzU0JzajlGNXBkTnE4RTVieDlWQjRDcjV5bUgxQnpvMnhXd0Eya2R4OXZBdmtqSnAxd2pOV0E3M0hwTVUyU0xENTJ5RDRoX2FsNlhkTHNCNUhqcmJQa00xVzhHSUVVOHJRaE9FbmU3ajNLeVpn?oc=5",
-     "source": "BigGo 財經"
+     "n": 20,
+     "title": "道瓊重挫1586點、費半跌4.69%！通膨與升息壓力引爆美股賣壓，博通逆勢漲2%成亮點| 財經中心| 財經",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9odEMxQ1N2dlgxeTVoWVR5Tk9LLVFxWXctQ1oxSHNWTXVCanRHeVQ1bXJuN1Z6Y2o5ZUhKYl9mN184ZkY2c0diQUxGTDJtZw?oc=5",
+     "source": "風傳媒"
     },
     {
      "n": 21,
-     "title": "Fed示警明年繼續升息 為何美股尾盤仍逆轉收紅？",
-     "url": "https://news.cnyes.com/news/id/6687561",
-     "source": "鉅亨網"
+     "title": "AI恐現資金缺口、Fed釋鷹派訊號！道瓊重挫1586點、美股七巨頭全收黑 台積電ADR摔近5%",
+     "url": "https://news.google.com/rss/articles/CBMizgNBVV95cUxPOGo5MTM3LVFVdzVLbG9xRnBzMFRDRzZzakJXaHBiRUJpNVJIM2RMeElvUWJSVzQycW9jVUtwOU9nYWE5cERTR3lyZms2VUxFanhLREtwSC1GXzdxOHRTNmZTOTNDWUFSeWlpRDV1Q0RhaWZicXZka05fRXM1S1hWNVcwaWxPS1pWbkxQQXREV2VLQXVYZlBpdURNM2NyZUt6ZjQtQWkxYmtyTXhrMzB6S2JxOGNrc3FRZEJ3SE4zYmhKaURlN183SU9xMHlkbEJqdGNoNk1vSTlER0l4cXVvUzlUQVV4VlpFLUFYcVFxRnlaWkNrYnFYdTBOYjZsbEtPRjczMWVHSWhpbWNSRDNvV2tnQnNyNFhuZXlxV3NXcUpMZk1GX1p3WjBYZFJzbnZCaTRiRzhhYjBHUUdHZGRYWDc4bUFnZEdSSVdLOVpESnZTa3YwMXBiMTBoakJMMjNGRThuanVTOTdkZm9aMUxNYmlESDU5WDZSMlczNFJmZDA0LWlrTW9oNDhrUnNrX3ZQV0Q3NzVLamVvOHlRVEh4UV9UNnZmTjZkbmtvY0xFZm1FR2Y0Mmtib0xDbUY1VEtUNG5BeWNpR25BWXZsa1E?oc=5",
+     "source": "Yahoo股市"
     },
     {
-     "n": 5,
-     "title": "《美股》華許不認為通膨惡化美光/輝達提振費半- 新聞",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPN1BaZXFyV0R1azktbnIzRFgxUEhzbVZad2tLaFNsdl85QjNBOTlibHJEdHZmZmVqRjN5QWlBenFkVkZGUUFXVVdLYU1ndE1XQ3piZHRYVHRiVGZpNk1rVWFwczBoTVJNa2MxOWw1Qk1pN2NaUnlLZVRBNm5iSWQ4MTRWY18zQm9zMklWU29aX29Gdw?oc=5",
-     "source": "MoneyDJ"
+     "n": 27,
+     "title": "Neoclouds and chip stocks decline as market digests AI financing concerns, hawkish Fed signals",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTkozOURUVEpfMkRoMEVkYzgtVmlqZGFTYWphVmVrcXdXMXhaUkNHLURqZDhWNzdXWXZlQWVMeUxNR3FxR3pNSGh6SXF3WV8xSnNMWE1oQTB5NG16RzlQRDBROGlZQjJNbVZtNlJCTTRBX3ZHN2k4eTA1RXBwMXVKVlBDQWFQbkdrMkMxTnVxYjNVUFpraXplYWpBMjc0TFVMbTRKOW11dzZEZw?oc=5",
+     "source": "Yahoo Finance"
     }
    ]
   },
   {
-   "title": "美光大漲逾11%領軍費半",
-   "detail": "費半收漲3.29%，美光漲逾11%，輝達與博通也帶動買盤。台積電ADR漲1.12%。韓國三星、SK海力士隨後走高。",
-   "impact": "利多",
-   "sources": [
-    {
-     "n": 2,
-     "title": "美股｜Fed鷹派升息之際晶片股強彈 美光飆逾11％ 費半揚3.3％",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12S0ZHbzliRW5tM01xcmwwbV9pR04yYnRjalJocTR2YzVvdkRZdnJYSXc0OUlHN2xIbzdSRnlDQ0drQ3RnMGx0c1R4X1ZlbVVHbjY2RHFNdjV0Z3FSdnNF?oc=5",
-     "source": "工商時報"
-    },
-    {
-     "n": 4,
-     "title": "Fed升息一碼！美股費半大漲3.29% 美光爆漲逾11％、台積電ADR漲1.12％",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51SEVYbXBUbktDN2hkZW1WM3A3Q3lpcUcwLWNha0JRczJHTWZ5M01ORFVndDRiMnFYRXAtNEU0ajlHdndiR2wxOHhPakdxSXZqa0o4RWw4VEZIS0k?oc=5",
-     "source": "Newtalk新聞"
-    },
-    {
-     "n": 11,
-     "title": "Fed鷹派升息一碼、2027恐再升兩次！費半為何反飆3.29%？輝達解圍、博通美光雙引擎點火",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FME1oY1RMMnVzZi0tU18xYU9NNHk4bkYxbTBmb0hwT1A4aWRVNUxYLUI4aVBGSkhYNUhHdU1lYklVVWJ5WjlSal9jU19vQy1tYkdGWmhuRWwwYTNlMDdjT2hVUEpXMGI0elByUEhuSQ?oc=5",
-     "source": "理財周刊"
-    },
-    {
-     "n": 37,
-     "title": "Samsung Electronics surges 5% and SK Hynix 6% following rally in U.S. semiconductor stocks",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vMkF1MzlOMTg3N3pUdDlGSkxYcW5BMFRDR042NHdublR4VkxNMEprWTh2S0gtc2YtNDlFRnZQVjlJX0NLZXVTR2VpQ3N1aFJTVks0N3hjcHNhWVhaV1pXNGdn?oc=5",
-     "source": "재경일보"
-    }
-   ]
-  },
-  {
-   "title": "那指期貨走弱，隔夜情緒轉謹慎",
-   "detail": "受AI疑慮與鷹派Fed影響，期貨下滑，經濟日報報導跌幅一度達1.9%。輝達10-Q文件引發關注，記憶體股盤前也下跌。",
+   "title": "Fed鷹派與升息隱憂",
+   "detail": "Fed 利率決議預期自4.00%升至4.25%，市場解讀偏鷹。報導稱通膨壓力未減，川普公開批評Fed政策，道瓊收盤重挫1,586點。",
    "impact": "利空",
    "sources": [
     {
-     "n": 10,
-     "title": "美股對 Fed 放心只撐一晚？那指期貨跌1.9% 輝達風險添壓",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFByb0xxUDI1RE5UXzExcHNWN29GQ1I3YmFLZ1ZFci1ZcE5wbVdmY1ktTkp0dlBUNTJ4OXUzak5PWkxnXzJjM0h1eGdyWjdNM085cDJyeE9BcVIwWXJa0gFiQVVfeXFMTUlEcFhSLUM2TU9palVFT1BmUGZzV0hVUDlFRnRfclVHOFJYRkY2MzJ6Mko0dF9MdEFuZld2MFhCcC11VU5kdjJDdEMzbW8xY0RuOU1rQV9yOEt5Vlg1LVppU3c?oc=5",
-     "source": "經濟日報"
-    },
-    {
-     "n": 16,
-     "title": "Stock Futures Slide as AI Worries, Hawkish Fed Drag on Sentiment",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUXpyanFmRjAyb3ZvZThRNlFnamdiQnRJbS1pNzVBUFN6Y1JKNlMtajVKOFFRT0NTWnlqbWliWjNnN0FQbUVSRkstbDR4T2hGWXc0YjFVdWFvMXVmM1RLQTdXMHR0SVd3UC04ejQ5UGJDZlIyY3VuV1BxcXhYNXBOcmR6OXB3bHM2eVNxblRVblJCd1BXdXR2TVk5ZlhXb05sa3F4czJaTmVwbGlMdGVMbkpsNDZncWQwZUU3Zw?oc=5",
-     "source": "WSJ"
-    },
-    {
-     "n": 35,
-     "title": "Dow Jones Futures Fall After Nvidia 10-Q Filing, Strong Broadcom Earnings; CPI Inflation Due",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaFZ2cnQ1dlY2QzZSNFJoSVFpVzNkQ3RzbXY3VmtKYjNqaU54dTNoYU5GVE9yOEs5UUdVZ3lhS3R2SXJReWxqLTFXTHJZTFlaam55RWE5TVZFQXlUcmtOeERfa0xFeUJ4R2sxLUs3RDBvRG9saGFfd3RPX1JwSDVzdlc2WkVuMUx4RXBxU1VJMDlVWE5zS2VNVnY3RjdNZUduVWpSZXFxMkRwODhnNDRWUERxdko5RTZOVDBoWUk1Tkl5WHZjby1B?oc=5",
-     "source": "Investor's Business Daily"
-    },
-    {
-     "n": 31,
-     "title": "美股異動丨存儲股盤前集體下跌，閃迪、美光跌超3%，Nscale叫停關鍵數據中心建設引爆擔憂",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jdm9kMTA0R0M2aUVKTUFJeGluWW85NjNveS1YRkRad0pfbHdIUDdpb25nd2xtdjZjTHhZVmgzYU9kV2dyQkZyUkwtVFpEOXRVV1lfTGR6bmFJb2syOEg5ZHhfMkQ4SFVpMXc?oc=5",
-     "source": "TradingView"
-    }
-   ]
-  },
-  {
-   "title": "今晚CPI是短線變數",
-   "detail": "21:30公布CPI，預期年增3.7%、核心年增2.9%。結果可能影響市場對Fed路徑的看法。",
-   "impact": "中性",
-   "sources": [
-    {
-     "n": 16,
-     "title": "Stock Futures Slide as AI Worries, Hawkish Fed Drag on Sentiment",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUXpyanFmRjAyb3ZvZThRNlFnamdiQnRJbS1pNzVBUFN6Y1JKNlMtajVKOFFRT0NTWnlqbWliWjNnN0FQbUVSRkstbDR4T2hGWXc0YjFVdWFvMXVmM1RLQTdXMHR0SVd3UC04ejQ5UGJDZlIyY3VuV1BxcXhYNXBOcmR6OXB3bHM2eVNxblRVblJCd1BXdXR2TVk5ZlhXb05sa3F4czJaTmVwbGlMdGVMbkpsNDZncWQwZUU3Zw?oc=5",
-     "source": "WSJ"
-    },
-    {
-     "n": 35,
-     "title": "Dow Jones Futures Fall After Nvidia 10-Q Filing, Strong Broadcom Earnings; CPI Inflation Due",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaFZ2cnQ1dlY2QzZSNFJoSVFpVzNkQ3RzbXY3VmtKYjNqaU54dTNoYU5GVE9yOEs5UUdVZ3lhS3R2SXJReWxqLTFXTHJZTFlaam55RWE5TVZFQXlUcmtOeERfa0xFeUJ4R2sxLUs3RDBvRG9saGFfd3RPX1JwSDVzdlc2WkVuMUx4RXBxU1VJMDlVWE5zS2VNVnY3RjdNZUduVWpSZXFxMkRwODhnNDRWUERxdko5RTZOVDBoWUk1Tkl5WHZjby1B?oc=5",
-     "source": "Investor's Business Daily"
-    }
-   ]
-  },
-  {
-   "title": "外資動向與AI擔憂並存",
-   "detail": "報導稱外資連三個月撤離亞股，Nscale叫停關鍵資料中心建設也引發AI需求擔憂。高盛則預期資金2027年重返亞股。",
-   "impact": "中性",
-   "sources": [
-    {
-     "n": 15,
-     "title": "AI熱潮冷卻+美聯準會升息 外資連續3個月撤離亞股",
-     "url": "https://news.cnyes.com/news/id/6688560",
-     "source": "鉅亨網"
-    },
-    {
-     "n": 31,
-     "title": "美股異動丨存儲股盤前集體下跌，閃迪、美光跌超3%，Nscale叫停關鍵數據中心建設引爆擔憂",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jdm9kMTA0R0M2aUVKTUFJeGluWW85NjNveS1YRkRad0pfbHdIUDdpb25nd2xtdjZjTHhZVmgzYU9kV2dyQkZyUkwtVFpEOXRVV1lfTGR6bmFJb2syOEg5ZHhfMkQ4SFVpMXc?oc=5",
-     "source": "TradingView"
-    },
-    {
      "n": 1,
-     "title": "AI硬體仍為核心議題！高盛：全球資金擬2027年重返亞股",
-     "url": "https://news.cnyes.com/news/id/6687675",
-     "source": "鉅亨網"
-    }
-   ]
-  }
- ],
- "holdings": [
-  {
-   "symbol": "DRAM",
-   "note": "昨收+5.68%，受美光大漲帶動；盤前回落1.95%，記憶體股盤前普遍下跌。",
-   "sources": [
-    {
-     "n": 3,
-     "title": "〈美股盤後〉Fed鷹派升息！美股尾盤收復跌幅 費半漲逾3% 美光飆11%",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBQUmlxQW44cDE2cW9QT0ZKaHBiR196LU1pd09sUFhEZVZ1WFFXNV9MeUZkQV9NQ1B2UnJKMkxwdEpUUi1LQ3I5aFdqRW9Sa0k?oc=5",
-     "source": "鉅亨網"
+     "title": "Nasdaq, Dow, S&P 500 Futures Extend Selloff Despite Cooler Inflation, Nvidia-Led Tech Rout Deepens — Trump Slams Fed’s ‘INSANE’ Rate Policy",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWmhWeHBvV2JMYlFzUzBqX3N6MUc5T1p1eWdGZzc2NDZDdnEyZnJFMWo2NWlPTXp4c0hselN5NXBZNTBRS3d5ejRsbHp0dy03M1lGTXVBVGl0VGdGZTZuaGhfWkVLTUFvdDlUUFg0YWRPTU1ORFB2bU1nWFRzUF9IMkxxS1ctTF9hR2F4UnkzclMyZUE?oc=5",
+     "source": "Yahoo Finance"
     },
-    {
-     "n": 31,
-     "title": "美股異動丨存儲股盤前集體下跌，閃迪、美光跌超3%，Nscale叫停關鍵數據中心建設引爆擔憂",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jdm9kMTA0R0M2aUVKTUFJeGluWW85NjNveS1YRkRad0pfbHdIUDdpb25nd2xtdjZjTHhZVmgzYU9kV2dyQkZyUkwtVFpEOXRVV1lfTGR6bmFJb2syOEg5ZHhfMkQ4SFVpMXc?oc=5",
-     "source": "TradingView"
-    }
-   ]
-  },
-  {
-   "symbol": "NOK",
-   "note": "諾基亞與輝達、SK電訊合作展示AI-RAN與6G數位孿生，屬題材面消息；盤前-1.38%。",
-   "sources": [
     {
      "n": 7,
-     "title": "Nokia, SK Telecom & NVIDIA Advance AI-RAN and 6G Development Through Network Digital Twin Collaboration",
-     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQYjV0RnNLWFFGb2FzYWNzcW5Qam1IbG41YXhLWkMwWjJST2VDdWZ1cFIzSnZSZkEtMkw4UnZYeVNpbDRfS01hVVVVNTdTY0ExNjE5LUo5MGo0am1Bc0dGWThfWkxxSjNpOWhiZTg4M0tPVkJlOWE5NWdqY3dJRk0xVjJjRmQ1MFA3TUdIRmdtSXV6cy1FTmYxdjhqblhGWlpPNDE1TkFnUzZKQVdaYkNmRW1iVXBURTBDQzB0R29WcFZhQzhWdG1pRzc1MS1DY2RXQU9iTXdDVW5XZWhvS0VvUVBTaXM3ay1kbzVN?oc=5",
-     "source": "The Fast Mode"
+     "title": "美股｜Fed鷹聲迴盪、AI疑慮縈繞 道瓊崩1,586點 費半、台積電ADR挫近5％",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56N29BdDBEVEdqcjZ2XzJRSk9heGE2M3A0ZjB1VjVCUVVFMUw0UlF0ZFlpaEpnQWphbGNQWXFRWmpaX1RJZG81M01kQkh5ZlNWN2Y1emVDWFFObEZmV2Zn?oc=5",
+     "source": "工商時報"
     },
     {
      "n": 8,
-     "title": "Nokia, SKT and Nvidia demonstrate RAN digital twin for AI-native networks",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVVJTV2ZWT3ZMV0M3alBBaFJnRDQ1VHoxamdIaFBmcGozUTg2aUc0OHVlcmtjVWZFQXlucm1WU1dBNU44dDVDOTFhZTIyd21ma3VRWWtJbmp4VnpTdXlXN3oteHJydUJLU1lZOTF1X1hNemwtSlRvSC1OZlk5dkdRNmZfS093d1RoTC1DRk9MUGkzYTRqakNnZUsyWmZhVTRJQzNQMHl2RlBwS0M4Zzg0NE9CVkJEQQ?oc=5",
-     "source": "Telecompaper"
+     "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
+     "url": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
+     "source": "MarketWatch"
+    },
+    {
+     "n": 18,
+     "title": "美股盤後｜通膨壓力未減，AI融資疑慮再起，美股四大指數收黑 1211｜豐雲學堂 2026 年 12 月",
+     "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxQVXNZaS1reGRGTEJqeGhXdVk4RUVrbXRaRHdWdWs2NUZiODh3ZzZyN1lIVC03YjBRNGFweDFhakhQYXItUVhTMkR4TTlGWmpZTDZoSUJwR0FaTTdYU1RGcWxYVWprSjRnNUJ1LU9FYjBVdmVWYlJLRGlCb0xydk5ZemlCamJ6Z0s0WndFRUttTHQ4bTJOZ182LXd1SGgtZm5HYjhtVnI3dUJmWlNzNXJSQWRTLUNkWkYyRDR6NHBwakI4eDRoT0VqSG9vRS1CcnliRUZzMGJ5MnFzZWplX2hGV2ZXd2g2ZEZhb19WZXhtWjdlbXpTeXJpVXNyMUxWSGRrNGxUazRFMU5sbGZqVllIY2dSZ1Ftb1F4M0x0ZHd3YnRYZ2tuVFNsdjU0ZWpraHl0bURHT3V4Vk4wejJjdm02ZjZNWHViNWpfOFZqZzNHTUswemQ3X0d2TnlHRFRSd05YYldENktZOE90cVNMbk1iMWpFSmV3OUEzUjNyQ2k2ZUVzS25aY1lGZ2xmOEhLVHYtZGprQTdCMXNwdFYtRWphQUdnQ21LZGFUUS1ONXFhZU1IQQ?oc=5",
+     "source": "永豐金證券"
+    }
+   ]
+  },
+  {
+   "title": "亞股連動重挫",
+   "detail": "南韓Kospi一度跌逾4%，三星、SK海力士領跌；台股盤中重挫逾2千點，外資已連3個月撤離亞股。",
+   "impact": "利空",
+   "sources": [
+    {
+     "n": 11,
+     "title": "AI疑慮與升息隱憂美股走弱 台股盤中重挫逾2千點",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1yUjlFOTJia29fNTl6amE5SHg3M1I4MVFueFFvN1pwd0ZlT3h2RFZIZUZIRE56WFNrSmtrQmt2dzc3MGkwT1FuWUhWT045ZXM?oc=5",
+     "source": "公視新聞"
+    },
+    {
+     "n": 13,
+     "title": "Kospi falls more than 4% as Samsung and SK hynix lead Seoul's AI selloff",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY1d4bjBQUVBoNWNGWnZTam1CZGVnZm9Qd2NsUGstVXZXU2hDVWNkRTY2WnYtakk5eHpBdWZOeFU3bXEwcE96elBrTW5ENVVRNHYyaWJGalluczNCbHdXOV9DdW5WM3dHbGVOajdmcnNXeF9FdkpyMTNsTGZ6eXZrSXVTMzFqYlRHMFAzbUs4azJXV25kbVB5bG9WeUk4LVE?oc=5",
+     "source": "Startup Fortune"
+    },
+    {
+     "n": 36,
+     "title": "South Korea’s KOSPI Falls as Much as 4.6% as Chip Stocks Slide",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUF9qbTZCZ3hFNnFJOWJxQ0htZS1IZlJRdWlCaHd3RHJSZXU0T2UwZXQ2aWl6MG9uVnVGVGhXajVwaDdWMFNGSXVCZkd1bTFpdE0yQW1QRzRKRG1yX3RtMU9zUXJkRDlmOGtLelVSYmpwVjlrV2V1czR5ajBIUUFaMGY5dElEWTFKR3VpbjZ4dnNvaGxBMFJzV3pEUkEyWkdRRlE?oc=5",
+     "source": "The Defiant"
+    },
+    {
+     "n": 10,
+     "title": "AI熱潮冷卻+美聯準會升息 外資連續3個月撤離亞股",
+     "url": "https://news.cnyes.com/news/id/6688560",
+     "source": "鉅亨網"
+    }
+   ]
+  },
+  {
+   "title": "記憶體族群分化",
+   "detail": "報導指2027年DRAM價格仍強、NAND恐跌兩成，中國廠商市佔可能升至50%。短線記憶體股同步下跌。",
+   "impact": "中性",
+   "sources": [
+    {
+     "n": 2,
+     "title": "Memory Chips Bid Farewell to Broad Rally: DRAM to Stay Firm in 2027, NAND May Fall 20%, Chinese Vendors' Share Seen Rising to 50%",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91VjRsMHBLUjZJQUtOdHZwdDRpVDJuNUEwVGhKbmM2dW1UNzh1Z013dDFkSkdyX1lJWm9LUDE3RlFBQmprdTlqVXgzVTIzRThaY0szZGcxd1dRbU1ic0RyOGpBbm9QMjM5alU4VlBfZTkwSHBPbGc?oc=5",
+     "source": "BigGo Finance"
+    },
+    {
+     "n": 3,
+     "title": "Rising DRAM costs creates more opportunity for Chinese chipmakers: IDC Asia Pacific",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNmJHTHpYaDFHLVdaMDNqRFZ5dzZIdTVEY20wNGhkcVpUZ2FtTEtheFhySGQ1ejgwdHJBa0ZPZDFYenBtMERmazJUeFJWSm1HNUJJcjRwX2dEdEMzc09UbGlqMGpqbkdlRUItYTBkY3A1WFAtdm1MTk95VEphaHBCNWtMYjd2ZGcwakFLRmwtYTdUdjRTa085cGZ5eGVmMHNZR0NyLVlpNUZldw?oc=5",
+     "source": "CNBC"
+    },
+    {
+     "n": 12,
+     "title": "美光351億美元回購解禁！遇台股暴殺逾2000點…7檔記憶體股全倒 「這2檔」營收創新高",
+     "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxQUHJYUHpiNTE2LWxIdld3eUVyZnJJWDRBS2lISk9DcXFQcm1kc2h1WWJFd3BCR29paVRoVEJJTS1Dc3NiWHdBeXpIbTJybDBhNmVyODNoSUd4cFZIek44QXcyTWZ0TW9mUDhSUWtIYzhhMXlFU3dqWkJYOElLODIxR3BNYW5zSkx3X1Nrc0JQQmtpVXJSZG9zUzNxcTE1cTl6MEdrd3Bwa3Eya21DTXpBQTJZNld3QXZoWnBkMTBCQThXSWNycTB6T1E5ZlBxaW1VXzE0ajZfLUFuUEFMRE5fOUlZb0x5MUtBQzA1YnB1SzVkX2VBbjdTcUhRWkt5VENzVHBVX0s0eXROeXFINUkxVzZ3bXZaUkVXY2pyYWlsUllQRkZCaEJOdm1HY3lfeWZ2SHhqQWU2WkQ4SlVIT3V6LUFSOG5hcnhWSVZwYU5Fb1BXR3dENkFvdFJxSUkzR2tPUGozTEUxVXE1U2E0U014dnBKVjExNUVNREJJMzJ6dXUwS1BRM0pEU1lManVsUFAzNVdEanVoSC1pb2l6ZG8xdC1CS3R6RUluT0VKYy1NWlFSSDR4a0o0ckNncEhESW5sbENwUDhRMHlGSjhNUks3cUZtQkg?oc=5",
+     "source": "Yahoo股市"
+    }
+   ]
+  },
+  {
+   "title": "期貨續弱",
+   "detail": "那指期貨再跌約0.95%，顯示亞洲盤中賣壓未歇；10年期美債殖利率仍在4.93%高檔。",
+   "impact": "利空",
+   "sources": [
+    {
+     "n": 1,
+     "title": "Nasdaq, Dow, S&P 500 Futures Extend Selloff Despite Cooler Inflation, Nvidia-Led Tech Rout Deepens — Trump Slams Fed’s ‘INSANE’ Rate Policy",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWmhWeHBvV2JMYlFzUzBqX3N6MUc5T1p1eWdGZzc2NDZDdnEyZnJFMWo2NWlPTXp4c0hselN5NXBZNTBRS3d5ejRsbHp0dy03M1lGTXVBVGl0VGdGZTZuaGhfWkVLTUFvdDlUUFg0YWRPTU1ORFB2bU1nWFRzUF9IMkxxS1ctTF9hR2F4UnkzclMyZUE?oc=5",
+     "source": "Yahoo Finance"
     }
    ]
   }
  ],
+ "holdings": [],
  "watch_next": [
   {
-   "when": "12/10 21:30",
-   "what": "美國CPI與核心CPI公布（預期年增3.7%、核心2.9%）"
-  },
-  {
-   "when": "12/10 21:30 起",
-   "what": "CIEN財報盤前、台積電11月營收"
-  },
-  {
-   "when": "12/10 22:30 美股開盤",
-   "what": "觀察記憶體股與費半能否延續漲勢"
-  },
-  {
-   "when": "12/11",
-   "what": "韓國前10天出口初值"
+   "when": "12/11 週五",
+   "what": "韓國前10天出口初值公布，可觀察半導體出口動能"
   },
   {
    "when": "12/12 03:00",
-   "what": "FOMC委員Waller談話"
+   "what": "FOMC委員Waller談話，留意利率路徑訊號"
+  },
+  {
+   "when": "12/11 夜間",
+   "what": "美股開盤是否延續科技股賣壓、AI融資疑慮是否升溫"
+  },
+  {
+   "when": "12/18 清晨（週四盤後）",
+   "what": "美光12/17盤後公布財報，EPS預估38.28，屬記憶體族群重要指標"
   }
  ],
- "generated_at": "2026-12-10T13:10:56Z",
+ "generated_at": "2026-12-11T06:37:39Z",
  "model": "claude-sonnet-5-5",
  "news_count": 40,
  "usage": {
-  "input_tokens": 6078,
-  "output_tokens": 1107
+  "input_tokens": 6036,
+  "output_tokens": 1132
  }
 }
