@@ -50,6 +50,23 @@
         "營收成長、毛利率與產能擴張",
         "天然氣價格、美國能源政策與稅收抵減；季報在美股盤後公布"
       ]
+    },
+    {
+      "symbol": "GEV",
+      "cost": null,
+      "name": "GE Vernova",
+      "name_zh": "GE Vernova 電力設備",
+      "kind": "Stock",
+      "exchange": "NYSE",
+      "tv_symbol": "NYSE:GEV",
+      "aliases": ["GE Vernova", "奇異維諾瓦", "GE維諾瓦"],
+      "topics": ["gas turbine", "gas turbines", "燃氣渦輪", "power grid", "grid equipment", "electrification", "電網", "電力設備", "Siemens Energy", "西門子能源", "Mitsubishi Heavy", "offshore wind"],
+      "drivers": [
+        "燃氣渦輪訂單與積壓：AI 資料中心和電力公司搶發電設備",
+        "電網設備（Electrification）訂單與毛利率",
+        "風電部門（特別是離岸風電）虧損是拖累",
+        "季報（美股盤前公布）、自由現金流與庫藏股"
+      ]
     }
   ]
 }

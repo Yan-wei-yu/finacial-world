@@ -85,6 +85,15 @@ def test_classify_bloom_energy_news_maps_to_be(rules):
     assert "BE" in by_topic["symbols"]
 
 
+def test_classify_ge_vernova_news_maps_to_gev(rules):
+    by_name = classify("GE Vernova lifts outlook on gas turbine backlog", "", [], [], rules)
+    by_topic = classify("西門子能源上調財測，燃氣渦輪訂單爆滿", "", [], [], rules)
+
+    assert by_name["symbols"][0] == "GEV"
+    assert "holdings" in by_name["categories"]
+    assert "GEV" in by_topic["symbols"]
+
+
 def test_classify_macro_and_case_sensitive_acronyms(rules):
     assert "macro" in classify("Fed signals rate cut as CPI cools", "", [], [], rules)["categories"]
     assert "macro" not in classify("Investors fed up with delays", "", [], [], rules)["categories"]
