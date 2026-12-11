@@ -1,213 +1,60 @@
 {
- "headline": "AI融資疑慮加鷹派Fed，那指重挫3%、費半大跌4.69%",
+ "headline": "Fed鷹派加AI融資疑慮，那指重挫3%、費半跌4.7%",
  "mood": "偏空",
- "mood_reason": "三大指數重挫、VIX大增，期貨續跌，AI融資疑慮與升息壓力未解",
+ "mood_reason": "升息疑慮與AI融資警報並存，費半重挫，期貨僅小幅反彈+0.10%。",
  "key_points": [
   {
-   "title": "AI融資疑慮與資料中心投資模式遭質疑",
-   "detail": "市場擔憂AI資金缺口與資料中心融資受阻，七巨頭全收黑，台積電ADR跌近5%，費半收8,794.94點、跌4.69%。",
+   "title": "Fed鷹派升息壓抑科技股",
+   "detail": "美股三大指數重挫逾3%，市場擔心聯準會升息終結牛市。川普también批評Fed利率政策。10年期殖利率4.93%，避險買盤使美債需求增加。",
    "impact": "利空",
    "sources": [
-    {
-     "n": 16,
-     "title": "AI融資警報撞上鷹派Fed！美股三大指數重挫逾3% 資料中心投資模式遭質疑",
-     "url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxNVTJ3VTgzT2ZFbV8tRlg5U2RsQndhYW1HQUFDV21rZWtkUFB2S082ZWpLaXplSnlDUjhkLWk4SHV6RXByX013ajNXQ3pFMW5yWXN0MGRneUc1WEQ4bUdnek5nRUFoUTNOZlNVcmNhbUtuQ1hiNzZfX01hdk5Fc1NpcXM3cF9hdlUzTlJWTmUzWnByblh3aV9CVEZkT2pUQ2VaMmd6QlA4dkpGV1JBcWhrbWRINmZvYkhfODFLdTJMWmJ1U0dvV1NRazEwVjhnVTlxOV84SDI0OFE5dUJSV3NZMEtISllWOWNwV1NBYXlySDRuR3gzUVdra3ZGMnRDQUR2ZkFzZjVrVWpqajV5NUFKdmZZNHRaTlpkSjJJcFBVU3V4WFNveGdJSTEtUXppRk5VUG54VVJEa2NESGF2c0Vod29kdW5QaDdRTXpJZjFEZ0lJcEJnV1B5dC0ydU9YNGtPNUpiSWx3dUNhajgwMVVoQzBOa3YtdmpQd0VqNEotQ2hvbmdPUWctemMxYWxUUjYzeVduX0w4ZmY1MEFLZDlsN01vUlNHUmptS0VVVmR2VW8yV0hYenc?oc=5",
-     "source": "Yahoo股市"
-    },
-    {
-     "n": 18,
-     "title": "資料中心融資遇阻、升息預期未解，美股全面收跌",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1YSzk5X092MHp1WEJlUnE0NV9GcUZNcjJHcTJBZ1EwaEdfaWMyNjQ0MlBLamVCZ1pvNDlPSnZoalZxa3V6bktuQzFfbmxpZ1RHT1Bua0hhQVJsb1h1dlg4UzBxdTVlZjF5RTdlOXZDQ19adHB0ZUg4NHZrVQ?oc=5",
-     "source": "玉山銀行"
-    },
-    {
-     "n": 23,
-     "title": "AI恐現資金缺口、Fed釋鷹派訊號！道瓊重挫1586點、美股七巨頭全收黑 台積電ADR摔近5%",
-     "url": "https://news.google.com/rss/articles/CBMizgNBVV95cUxPOGo5MTM3LVFVdzVLbG9xRnBzMFRDRzZzakJXaHBiRUJpNVJIM2RMeElvUWJSVzQycW9jVUtwOU9nYWE5cERTR3lyZms2VUxFanhLREtwSC1GXzdxOHRTNmZTOTNDWUFSeWlpRDV1Q0RhaWZicXZka05fRXM1S1hWNVcwaWxPS1pWbkxQQXREV2VLQXVYZlBpdURNM2NyZUt6ZjQtQWkxYmtyTXhrMzB6S2JxOGNrc3FRZEJ3SE4zYmhKaURlN183SU9xMHlkbEJqdGNoNk1vSTlER0l4cXVvUzlUQVV4VlpFLUFYcVFxRnlaWkNrYnFYdTBOYjZsbEtPRjczMWVHSWhpbWNSRDNvV2tnQnNyNFhuZXlxV3NXcUpMZk1GX1p3WjBYZFJzbnZCaTRiRzhhYjBHUUdHZGRYWDc4bUFnZEdSSVdLOVpESnZTa3YwMXBiMTBoakJMMjNGRThuanVTOTdkZm9aMUxNYmlESDU5WDZSMlczNFJmZDA0LWlrTW9oNDhrUnNrX3ZQV0Q3NzVLamVvOHlRVEh4UV9UNnZmTjZkbmtvY0xFZm1FR2Y0Mmtib0xDbUY1VEtUNG5BeWNpR25BWXZsa1E?oc=5",
-     "source": "Yahoo股市"
-    },
-    {
-     "n": 29,
-     "title": "Neoclouds and chip stocks decline as market digests AI financing concerns, hawkish Fed signals",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTkozOURUVEpfMkRoMEVkYzgtVmlqZGFTYWphVmVrcXdXMXhaUkNHLURqZDhWNzdXWXZlQWVMeUxNR3FxR3pNSGh6SXF3WV8xSnNMWE1oQTB5NG16RzlQRDBROGlZQjJNbVZtNlJCTTRBX3ZHN2k4eTA1RXBwMXVKVlBDQWFQbkdrMkMxTnVxYjNVUFpraXplYWpBMjc0TFVMbTRKOW11dzZEZw?oc=5",
-     "source": "Yahoo Finance"
-    }
-   ]
-  },
-  {
-   "title": "Fed 鷹派訊號與升息隱憂",
-   "detail": "報導指聯準會本週升息，市場擔心高利率壓抑AI與信用市場。10年期美債殖利率4.93%，川普也痛批Fed利率政策。",
-   "impact": "利空",
-   "sources": [
-    {
-     "n": 8,
-     "title": "美股｜Fed鷹聲迴盪、AI疑慮縈繞 道瓊崩1,586點 費半、台積電ADR挫近5％",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56N29BdDBEVEdqcjZ2XzJRSk9heGE2M3A0ZjB1VjVCUVVFMUw0UlF0ZFlpaEpnQWphbGNQWXFRWmpaX1RJZG81M01kQkh5ZlNWN2Y1emVDWFFObEZmV2Zn?oc=5",
-     "source": "工商時報"
-    },
     {
      "n": 9,
-     "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
-     "url": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
-     "source": "MarketWatch"
-    },
-    {
-     "n": 1,
-     "title": "Nasdaq, Dow, S&P 500 Futures Extend Selloff Despite Cooler Inflation, Nvidia-Led Tech Rout Deepens — Trump Slams Fed’s ‘INSANE’ Rate Policy",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWmhWeHBvV2JMYlFzUzBqX3N6MUc5T1p1eWdGZzc2NDZDdnEyZnJFMWo2NWlPTXp4c0hselN5NXBZNTBRS3d5ejRsbHp0dy03M1lGTXVBVGl0VGdGZTZuaGhfWkVLTUFvdDlUUFg0YWRPTU1ORFB2bU1nWFRzUF9IMkxxS1ctTF9hR2F4UnkzclMyZUE?oc=5",
-     "source": "Yahoo Finance"
-    },
-    {
-     "n": 34,
-     "title": "美股重挫 川普指責聯準會瘋了、升息害的",
-     "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNUFJJbW55TVhQZk5DRXRZbjhXTllpeGpXSG5oa1RYT2ZQOHVCcUh6X1ZIcVp1RDBXQ3MzRVJ5QzV0V0UzSDNuMDFhYUR1dkhJWjZrVm9SUndkT21pZkoxNXVkaHZiMEdPdU1sNWVmZnVXMUVoc0tCV3hnb1Q0d2MyS0ZXNDl6UUNJODg0eFJDVFEtNS1BVlR2ald1Uy1QdWxfazQtYWVvUHFlTnNNSy0yQXkwMWZBNk91a2JYNHlWQUhUbmp6azBXVjV3QnhhUUlfdXQ2TTR4dGRKRnh1OHBMbUQ3WU5DanBKTl9FbHM4RHByZDVoU09vTzlNQmlzV2dlSkxlVllCSUJrcVMwcG01TG9HMVNSUXBUUzJvTXRkZkxtdw?oc=5",
-     "source": "Yahoo新聞"
-    }
-   ]
-  },
-  {
-   "title": "通膨數據與期貨走勢",
-   "detail": "各報導對通膨說法不一，有稱數據偏熱、有稱較預期溫和。那指期貨仍跌0.82%，賣壓尚未止歇。",
-   "impact": "利空",
-   "sources": [
-    {
-     "n": 1,
-     "title": "Nasdaq, Dow, S&P 500 Futures Extend Selloff Despite Cooler Inflation, Nvidia-Led Tech Rout Deepens — Trump Slams Fed’s ‘INSANE’ Rate Policy",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWmhWeHBvV2JMYlFzUzBqX3N6MUc5T1p1eWdGZzc2NDZDdnEyZnJFMWo2NWlPTXp4c0hselN5NXBZNTBRS3d5ejRsbHp0dy03M1lGTXVBVGl0VGdGZTZuaGhfWkVLTUFvdDlUUFg0YWRPTU1ORFB2bU1nWFRzUF9IMkxxS1ctTF9hR2F4UnkzclMyZUE?oc=5",
-     "source": "Yahoo Finance"
-    },
-    {
-     "n": 25,
-     "title": "Stock Market Today, Dec. 10: Stocks Tumble as Hot Inflation Data and AI Spending Doubts Weigh on Markets",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb1BEc09UNjVnYXBJRURnME9sS3ZpeVhBUXhRS04xRFpLUzE5QzFhQy1KRmtvNDVzWTR0d3o1SFl1UXlkbFhDaW5YaHM0NG1ycVNlZWozOVJkVHc1WjFRb2YtUUs2RXVhb2hHN2NpdmYxMDRqVEo2cEd0WHVIYV90S05sd3ZEa0w1WGh4VzlKd1JuRW90amxuRVptbllxYTVjYXZ5dnRsQ29MV04wbm8zbTdYVnhYcFowTWZV?oc=5",
-     "source": "Nasdaq"
-    },
-    {
-     "n": 20,
-     "title": "美股盤後｜通膨壓力未減，AI融資疑慮再起，美股四大指數收黑 1211｜豐雲學堂 2026 年 12 月",
-     "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxQVXNZaS1reGRGTEJqeGhXdVk4RUVrbXRaRHdWdWs2NUZiODh3ZzZyN1lIVC03YjBRNGFweDFhakhQYXItUVhTMkR4TTlGWmpZTDZoSUJwR0FaTTdYU1RGcWxYVWprSjRnNUJ1LU9FYjBVdmVWYlJLRGlCb0xydk5ZemlCamJ6Z0s0WndFRUttTHQ4bTJOZ182LXd1SGgtZm5HYjhtVnI3dUJmWlNzNXJSQWRTLUNkWkYyRDR6NHBwakI4eDRoT0VqSG9vRS1CcnliRUZzMGJ5MnFzZWplX2hGV2ZXd2g2ZEZhb19WZXhtWjdlbXpTeXJpVXNyMUxWSGRrNGxUazRFMU5sbGZqVllIY2dSZ1Ftb1F4M0x0ZHd3YnRYZ2tuVFNsdjU0ZWpraHl0bURHT3V4Vk4wejJjdm02ZjZNWHViNWpfOFZqZzNHTUswemQ3X0d2TnlHRFRSd05YYldENktZOE90cVNMbk1iMWpFSmV3OUEzUjNyQ2k2ZUVzS25aY1lGZ2xmOEhLVHYtZGprQTdCMXNwdFYtRWphQUdnQ21LZGFUUS1ONXFhZU1IQQ?oc=5",
-     "source": "永豐金證券"
-    }
-   ]
-  },
-  {
-   "title": "記憶體族群全面回檔，韓股重挫",
-   "detail": "KOSPI一度跌逾4%，三星、SK海力士領跌。不過2027年DRAM被看好續強，NAND恐跌兩成，中國廠商市佔升高。",
-   "impact": "利空",
-   "sources": [
-    {
-     "n": 15,
-     "title": "Kospi falls more than 4% as Samsung and SK hynix lead Seoul's AI selloff",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY1d4bjBQUVBoNWNGWnZTam1CZGVnZm9Qd2NsUGstVXZXU2hDVWNkRTY2WnYtakk5eHpBdWZOeFU3bXEwcE96elBrTW5ENVVRNHYyaWJGalluczNCbHdXOV9DdW5WM3dHbGVOajdmcnNXeF9FdkpyMTNsTGZ6eXZrSXVTMzFqYlRHMFAzbUs4azJXV25kbVB5bG9WeUk4LVE?oc=5",
-     "source": "Startup Fortune"
-    },
-    {
-     "n": 38,
-     "title": "South Korea’s KOSPI Falls as Much as 4.6% as Chip Stocks Slide",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUF9qbTZCZ3hFNnFJOWJxQ0htZS1IZlJRdWlCaHd3RHJSZXU0T2UwZXQ2aWl6MG9uVnVGVGhXajVwaDdWMFNGSXVCZkd1bTFpdE0yQW1QRzRKRG1yX3RtMU9zUXJkRDlmOGtLelVSYmpwVjlrV2V1czR5ajBIUUFaMGY5dElEWTFKR3VpbjZ4dnNvaGxBMFJzV3pEUkEyWkdRRlE?oc=5",
-     "source": "The Defiant"
-    },
-    {
-     "n": 2,
-     "title": "Memory Chips Bid Farewell to Broad Rally: DRAM to Stay Firm in 2027, NAND May Fall 20%, Chinese Vendors' Share Seen Rising to 50%",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91VjRsMHBLUjZJQUtOdHZwdDRpVDJuNUEwVGhKbmM2dW1UNzh1Z013dDFkSkdyX1lJWm9LUDE3RlFBQmprdTlqVXgzVTIzRThaY0szZGcxd1dRbU1ic0RyOGpBbm9QMjM5alU4VlBfZTkwSHBPbGc?oc=5",
-     "source": "BigGo Finance"
-    },
-    {
-     "n": 37,
-     "title": "SK Group chairman sees robust memory chip demand backed by AI agents, humanoid robots",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQU1FROFczTjdQaEZWWTNzaGJyVzNaWnl0encxaXpHQUNTSU40TU84ZS1WOGczUkF6QnVsRHhzeDJRUERNWWIyWW1zRFZWcUx0Y0dWcnVkcVVUQ3RydHdmQlRhbHhHRThvNkROQTZ2VjFMMnlXTUk3VWM0Tk05NDBjOTNjQWM4Tk43R3pQbFhrYmhkTmVYbm9qUThmWThkSVRRLXRfbVFQU0hHLXNOTGszR2FSYTdyd2pWUTYwWTA1R3dTWC1HZ25MdUJDcHZ3WlZkSm9v?oc=5",
-     "source": "marketscreener.com"
-    }
-   ]
-  },
-  {
-   "title": "亞股資金外流與台股重挫",
-   "detail": "外資連三個月撤離亞股，台股盤中重挫逾2千點，中國半導體股也走弱。",
-   "impact": "利空",
-   "sources": [
-    {
-     "n": 11,
-     "title": "AI熱潮冷卻+美聯準會升息 外資連續3個月撤離亞股",
-     "url": "https://news.cnyes.com/news/id/6688560",
+     "title": "AI融資警報撞上鷹派Fed！美股三大指數重挫逾3% 資料中心投資模式遭質疑",
+     "url": "https://news.cnyes.com/news/id/6689901",
      "source": "鉅亨網"
     },
     {
-     "n": 13,
-     "title": "AI疑慮與升息隱憂美股走弱 台股盤中重挫逾2千點",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1yUjlFOTJia29fNTl6amE5SHg3M1I4MVFueFFvN1pwd0ZlT3h2RFZIZUZIRE56WFNrSmtrQmt2dzc3MGkwT1FuWUhWT045ZXM?oc=5",
-     "source": "公視新聞"
+     "n": 12,
+     "title": "Fed鷹派升息、科技股暴跌帶動避險買盤！美債需求增 可望連三日上漲",
+     "url": "https://news.cnyes.com/news/id/6690718",
+     "source": "鉅亨網"
     },
     {
-     "n": 31,
-     "title": "中國股市：滬綜指早盤收低1%半導體股領跌，FED加息預期和美股重挫擾動市場",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9vbG9ZLWM3cjQ0dTNnSE1xNzFJeTRKRXhucGtGX1VFdFpJSFpFTjhNV1huQ2pSQl9xYUYxbmU5SWZJbWtMcW44U1lvSjFZUVdtTHl2QXNDVThOM0RUc0JRVVRzR0xRQmRNNWdOZG1jSkE4alAyQzh3?oc=5",
-     "source": "TradingView"
-    }
-   ]
-  }
- ],
- "holdings": [
-  {
-   "symbol": "NOK",
-   "note": "收盤跌5.63%，盤後小跌1.33%，隨大盤與科技股回檔。",
-   "sources": [
-    {
-     "n": 33,
-     "title": "Nokia Corp. ADR falls Thursday, underperforms market",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNUpWajJmR0xiS1VxN1ZLaF9pdGJUWF9aRk5qbllMd1VPMmJYdHJsSTlVbDFsTlNLMGd4UHBKUjhUQThUWUhOazVBVkZUUDc0S2NRYjRQSmtZY3p5M1dHRGF0V0pFX09VaFlTR2hfdW9vSUlCR2plVEd1WmVmQUhIanY5OEpyNVIySFlxVzJ2d0wzeEFnZlNlTjMxQ0hXVXhDYkJqSldYUDBtalVJRHpPZFVuMU9JYXBXNU1FUWpyU3lkb1l2T1k4?oc=5",
-     "source": "MarketWatch"
-    }
-   ]
-  },
-  {
-   "symbol": "DRAM",
-   "note": "記憶體ETF收盤跌5.85%，盤後再跌0.91%。韓國記憶體股重挫，但產業對2027年DRAM的看法仍偏穩。",
-   "sources": [
+     "n": 16,
+     "title": "美股「這次跌得不一樣」 華爾街怕聯準會親手終結4年牛市",
+     "url": "https://news.cnyes.com/news/id/6690177",
+     "source": "鉅亨網"
+    },
     {
      "n": 2,
-     "title": "Memory Chips Bid Farewell to Broad Rally: DRAM to Stay Firm in 2027, NAND May Fall 20%, Chinese Vendors' Share Seen Rising to 50%",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91VjRsMHBLUjZJQUtOdHZwdDRpVDJuNUEwVGhKbmM2dW1UNzh1Z013dDFkSkdyX1lJWm9LUDE3RlFBQmprdTlqVXgzVTIzRThaY0szZGcxd1dRbU1ic0RyOGpBbm9QMjM5alU4VlBfZTkwSHBPbGc?oc=5",
-     "source": "BigGo Finance"
-    },
-    {
-     "n": 15,
-     "title": "Kospi falls more than 4% as Samsung and SK hynix lead Seoul's AI selloff",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY1d4bjBQUVBoNWNGWnZTam1CZGVnZm9Qd2NsUGstVXZXU2hDVWNkRTY2WnYtakk5eHpBdWZOeFU3bXEwcE96elBrTW5ENVVRNHYyaWJGalluczNCbHdXOV9DdW5WM3dHbGVOajdmcnNXeF9FdkpyMTNsTGZ6eXZrSXVTMzFqYlRHMFAzbUs4azJXV25kbVB5bG9WeUk4LVE?oc=5",
-     "source": "Startup Fortune"
-    },
-    {
-     "n": 39,
-     "title": "The Roundhill Memory ETF Just Had Its Longest Losing Streak This Year. Here's the 1 Move I'm Making Right Now.",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQelg2eXJzY2FYczZUc1NzQ1VtandjQ0ZsRGU2bEY1dkQweGxDRUNDTVNYQjNGVFNLaTZxUFZGR2pUSHI2bG4zTlU1NXhDSkVhVDRTa1VqelVWSU15SU1RVU40Z0hMS0RSNTh4SldVQU5EeTI2X0NuQXNzNlcxbnF3Yk9pc1c3OVVYd213M0JCVzlaSEY5YjVFUUxYRVAzNmZPZllXclE2UV95RWFSbFB3OGlFclNpQWRFaG8zTHBR?oc=5",
-     "source": "Nasdaq"
+     "title": "Nasdaq, Dow, S&P 500 Futures Extend Selloff Despite Cooler Inflation, Nvidia-Led Tech Rout Deepens — Trump Slams Fed’s ‘INSANE’ Rate Policy",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWmhWeHBvV2JMYlFzUzBqX3N6MUc5T1p1eWdGZzc2NDZDdnEyZnJFMWo2NWlPTXp4c0hselN5NXBZNTBRS3d5ejRsbHp0dy03M1lGTXVBVGl0VGdGZTZuaGhfWkVLTUFvdDlUUFg0YWRPTU1ORFB2bU1nWFRzUF9IMkxxS1ctTF9hR2F4UnkzclMyZUE?oc=5",
+     "source": "Yahoo Finance"
     }
    ]
   }
  ],
+ "holdings": [],
  "watch_next": [
   {
-   "when": "12/11 台灣時間 前10天",
+   "when": "12/12 03:00",
+   "what": "FOMC委員Waller談話"
+  },
+  {
+   "when": "12/11 晚間至12/12",
    "what": "韓國前10天出口初值，觀察半導體出口"
   },
   {
-   "when": "12/12 03:00",
-   "what": "FOMC 委員 Waller 談話"
-  },
-  {
-   "when": "12/11 晚間至 12/12 凌晨",
-   "what": "美股開盤，觀察期貨跌勢與費半能否止穩"
-  },
-  {
-   "when": "12/18 美光財報（美東 12/17 盤後）",
-   "what": "美光財報，EPS預估38.28（48小時外，先預告）"
+   "when": "12/17 美光財報（盤後）",
+   "what": "美光財報，EPS預估38.28，屬記憶體族群指標"
   }
  ],
- "generated_at": "2026-12-11T06:50:47Z",
+ "generated_at": "2026-12-11T13:10:57Z",
  "model": "claude-sonnet-5-5",
  "news_count": 40,
  "usage": {
-  "input_tokens": 6080,
-  "output_tokens": 1083
+  "input_tokens": 5965,
+  "output_tokens": 456
  }
 }
