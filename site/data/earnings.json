@@ -1,34 +1,6 @@
 {
- "generated_at": "2026-12-09T12:04:23Z",
+ "generated_at": "2026-12-11T06:50:47Z",
  "upcoming": [
-  {
-   "symbol": "AVGO",
-   "name_zh": "博通",
-   "group": "semis",
-   "date": "2026-12-09",
-   "datetime": "2026-12-09T21:00:00Z",
-   "session": "盤後",
-   "eps_est": 3.82818,
-   "eps_low": 3.53,
-   "eps_high": 3.91,
-   "rev_est": 34893761030.0,
-   "rev_currency": "USD",
-   "is_holding": false
-  },
-  {
-   "symbol": "CIEN",
-   "name_zh": "Ciena",
-   "group": "peer",
-   "date": "2026-12-10",
-   "datetime": "2026-12-10T13:00:00Z",
-   "session": "盤前",
-   "eps_est": 2.07665,
-   "eps_low": 1.89,
-   "eps_high": 2.2237,
-   "rev_est": 1759664870.0,
-   "rev_currency": "USD",
-   "is_holding": false
-  },
   {
    "symbol": "MU",
    "name_zh": "美光",
@@ -36,10 +8,10 @@
    "date": "2026-12-17",
    "datetime": "2026-12-17T21:00:00Z",
    "session": "盤後",
-   "eps_est": 38.26467,
+   "eps_est": 38.28258,
    "eps_low": 37.68,
    "eps_high": 40.2,
-   "rev_est": 61916689830.0,
+   "rev_est": 61941998650.0,
    "rev_currency": "USD",
    "is_holding": false
   },
@@ -53,7 +25,7 @@
    "eps_est": 5.1641,
    "eps_low": 5.102,
    "eps_high": 5.28,
-   "rev_est": 1707801676350.0,
+   "rev_est": 1710372945580.0,
    "rev_currency": "TWD",
    "is_holding": false
   },
@@ -78,10 +50,10 @@
    "date": "2027-01-27",
    "datetime": "2027-01-27T10:00:00Z",
    "session": "盤前",
-   "eps_est": 16616.555,
+   "eps_est": 16552.596,
    "eps_low": 15008.783,
    "eps_high": 18498.37,
-   "rev_est": 223135226490000.0,
+   "rev_est": 222687397110000.0,
    "rev_currency": "KRW",
    "is_holding": false
   },
@@ -148,10 +120,10 @@
    "date": "2027-01-27",
    "datetime": "2027-01-27T21:00:00Z",
    "session": "盤後",
-   "eps_est": 8.68396,
+   "eps_est": 8.95129,
    "eps_low": 8.21087,
-   "eps_high": 8.961,
-   "rev_est": 130035175130000.0,
+   "eps_high": 9.597,
+   "rev_est": 130197848810000.0,
    "rev_currency": "KRW",
    "is_holding": false
   },
@@ -165,7 +137,7 @@
    "eps_est": 0.24892,
    "eps_low": 0.21,
    "eps_high": 0.27,
-   "rev_est": 15618519180.0,
+   "rev_est": 15617554360.0,
    "rev_currency": "USD",
    "is_holding": false
   },
@@ -274,15 +246,67 @@
    "date": "2027-02-11",
    "datetime": "2027-02-11T21:00:00Z",
    "session": "盤後",
-   "eps_est": 4.37039,
+   "eps_est": 4.36824,
    "eps_low": 4.24,
    "eps_high": 4.52,
-   "rev_est": 11125347500.0,
+   "rev_est": 11121643790.0,
+   "rev_currency": "USD",
+   "is_holding": false
+  },
+  {
+   "symbol": "IONQ",
+   "name_zh": "IonQ",
+   "group": "peer",
+   "date": "2027-02-24",
+   "datetime": "2027-02-24T21:00:00Z",
+   "session": "盤後",
+   "eps_est": -0.38833,
+   "eps_low": -0.59,
+   "eps_high": -0.19,
+   "rev_est": 191905790.0,
+   "rev_currency": "USD",
+   "is_holding": false
+  },
+  {
+   "symbol": "NVDA",
+   "name_zh": "輝達",
+   "group": "semis",
+   "date": "2027-02-24",
+   "datetime": "2027-02-24T21:00:00Z",
+   "session": "盤後",
+   "eps_est": 2.86961,
+   "eps_low": 2.54,
+   "eps_high": 3.11,
+   "rev_est": 130266440960.0,
    "rev_currency": "USD",
    "is_holding": false
   }
  ],
  "recent": [
+  {
+   "symbol": "CIEN",
+   "name_zh": "Ciena",
+   "group": "peer",
+   "is_holding": false,
+   "datetime": "2026-12-10T12:00:00Z",
+   "date": "2026-12-10",
+   "eps_est": 2.08,
+   "eps_actual": 1.89,
+   "surprise_pct": -8.99,
+   "suspect": false
+  },
+  {
+   "symbol": "AVGO",
+   "name_zh": "博通",
+   "group": "semis",
+   "is_holding": false,
+   "datetime": "2026-12-09T21:00:00Z",
+   "date": "2026-12-09",
+   "eps_est": 3.83,
+   "eps_actual": 3.91,
+   "surprise_pct": 2.14,
+   "suspect": false
+  },
   {
    "symbol": "NVDA",
    "name_zh": "輝達",
@@ -305,18 +329,6 @@
    "eps_est": 4.05,
    "eps_actual": 4.16,
    "surprise_pct": 2.6,
-   "suspect": false
-  },
-  {
-   "symbol": "RGTI",
-   "name_zh": "Rigetti",
-   "group": "peer",
-   "is_holding": false,
-   "datetime": "2026-11-10T21:00:00Z",
-   "date": "2026-11-10",
-   "eps_est": -0.05,
-   "eps_actual": -0.06,
-   "surprise_pct": -17.07,
    "suspect": false
   }
  ],

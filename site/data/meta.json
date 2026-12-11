@@ -1,30 +1,30 @@
 {
- "last_full_run": "2026-12-09T12:04:23Z",
+ "last_full_run": "2026-12-11T06:50:47Z",
  "stages": {
   "quotes": {
    "ok": true,
    "message": "18/18 symbols updated",
-   "at": "2026-12-09T12:04:23Z"
+   "at": "2026-12-11T06:50:47Z"
   },
   "news": {
    "ok": true,
-   "message": "636 relevant of 724 fetched, 400 kept",
-   "at": "2026-12-09T12:04:23Z"
+   "message": "594 relevant of 661 fetched, 400 kept; failed feeds: cnyes-us, cnyes-world",
+   "at": "2026-12-11T06:50:47Z"
   },
   "earnings": {
    "ok": true,
-   "message": "20 upcoming, 3 recent",
-   "at": "2026-12-09T12:04:23Z"
+   "message": "20 upcoming, 4 recent",
+   "at": "2026-12-11T06:50:47Z"
   },
   "macro": {
    "ok": true,
-   "message": "10 events this week, 12 upcoming",
-   "at": "2026-12-09T12:04:23Z"
+   "message": "10 events this week, 10 upcoming",
+   "at": "2026-12-11T06:50:47Z"
   },
   "summary": {
    "ok": true,
    "message": "ok",
-   "at": "2026-12-09T12:04:23Z"
+   "at": "2026-12-11T06:50:47Z"
   }
  }
 }

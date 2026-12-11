@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T12:04:23Z",
+ "generated_at": "2026-12-11T06:50:47Z",
  "week": [
   {
    "title": "Treasury Sec Bessent Speaks",
@@ -103,32 +103,6 @@
   }
  ],
  "upcoming": [
-  {
-   "id": "tsmc-revenue",
-   "title": "台積電月營收",
-   "date": "2026-12-10",
-   "datetime": null,
-   "kind": "indicator",
-   "approx": true,
-   "affects": [
-    "SOX",
-    "TSM"
-   ],
-   "note": "通常在每月 10 日前公布上月營收，反映 AI／高效能運算需求"
-  },
-  {
-   "id": "fomc-2026-12-09",
-   "title": "FOMC 利率決議（含點陣圖）",
-   "date": "2026-12-10",
-   "datetime": "2026-12-09T19:00:00Z",
-   "kind": "fomc",
-   "approx": false,
-   "affects": [
-    "NASDAQ",
-    "SOX"
-   ],
-   "note": "聲明公布後 30 分鐘主席召開記者會"
-  },
   {
    "id": "korea-exports-10d",
    "title": "韓國前 10 天出口初值",
