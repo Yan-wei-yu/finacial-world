@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T13:10:57Z",
+ "generated_at": "2026-12-12T02:40:47Z",
  "upcoming": [
   {
    "symbol": "MU",
@@ -8,8 +8,8 @@
    "date": "2026-12-17",
    "datetime": "2026-12-17T21:00:00Z",
    "session": "盤後",
-   "eps_est": 38.28258,
-   "eps_low": 37.68,
+   "eps_est": 38.2881,
+   "eps_low": 37.79,
    "eps_high": 40.2,
    "rev_est": 61941998650.0,
    "rev_currency": "USD",
@@ -70,6 +70,20 @@
    "rev_est": 14817753300.0,
    "rev_currency": "EUR",
    "is_holding": false
+  },
+  {
+   "symbol": "GEV",
+   "name_zh": "GE Vernova",
+   "group": "holding",
+   "date": "2027-01-27",
+   "datetime": "2027-01-27T13:00:00Z",
+   "session": "盤前",
+   "eps_est": 7.01801,
+   "eps_low": 5.78,
+   "eps_high": 8.86,
+   "rev_est": 14030985080.0,
+   "rev_currency": "USD",
+   "is_holding": true
   },
   {
    "symbol": "LRCX",
@@ -193,7 +207,7 @@
    "eps_est": 3.25312,
    "eps_low": 2.89611,
    "eps_high": 3.72,
-   "rev_est": 142311911850.0,
+   "rev_est": 142300270830.0,
    "rev_currency": "USD",
    "is_holding": false
   },
@@ -224,6 +238,20 @@
    "rev_est": 244976337530.0,
    "rev_currency": "USD",
    "is_holding": false
+  },
+  {
+   "symbol": "BE",
+   "name_zh": "Bloom Energy",
+   "group": "holding",
+   "date": "2027-02-04",
+   "datetime": "2027-02-04T21:00:00Z",
+   "session": "盤後",
+   "eps_est": 1.1176,
+   "eps_low": 0.99,
+   "eps_high": 1.22377,
+   "rev_est": 1462074060.0,
+   "rev_currency": "USD",
+   "is_holding": true
   },
   {
    "symbol": "SNDK",
@@ -277,7 +305,7 @@
    "eps_est": 2.86961,
    "eps_low": 2.54,
    "eps_high": 3.11,
-   "rev_est": 130266440960.0,
+   "rev_est": 130265250480.0,
    "rev_currency": "USD",
    "is_holding": false
   }
@@ -364,6 +392,74 @@
     "eps_est": 0.17,
     "eps_actual": 0.19,
     "surprise_pct": 15.33,
+    "suspect": false
+   }
+  ],
+  "BE": [
+   {
+    "datetime": "2026-10-22T20:00:00Z",
+    "date": "2026-10-22",
+    "eps_est": 0.68,
+    "eps_actual": 0.94,
+    "surprise_pct": 39.15,
+    "suspect": false
+   },
+   {
+    "datetime": "2026-07-28T20:00:00Z",
+    "date": "2026-07-28",
+    "eps_est": 0.41,
+    "eps_actual": 0.78,
+    "surprise_pct": 91.83,
+    "suspect": false
+   },
+   {
+    "datetime": "2026-04-28T20:00:00Z",
+    "date": "2026-04-28",
+    "eps_est": 0.13,
+    "eps_actual": 0.44,
+    "surprise_pct": 242.44,
+    "suspect": false
+   },
+   {
+    "datetime": "2026-02-05T21:00:00Z",
+    "date": "2026-02-05",
+    "eps_est": 0.3,
+    "eps_actual": 0.45,
+    "surprise_pct": 50.38,
+    "suspect": false
+   }
+  ],
+  "GEV": [
+   {
+    "datetime": "2026-10-28T10:00:00Z",
+    "date": "2026-10-28",
+    "eps_est": 4.01,
+    "eps_actual": 4.81,
+    "surprise_pct": 19.88,
+    "suspect": false
+   },
+   {
+    "datetime": "2026-07-22T10:00:00Z",
+    "date": "2026-07-22",
+    "eps_est": 3.18,
+    "eps_actual": 2.47,
+    "surprise_pct": -22.44,
+    "suspect": false
+   },
+   {
+    "datetime": "2026-04-22T10:00:00Z",
+    "date": "2026-04-22",
+    "eps_est": 1.67,
+    "eps_actual": 2.01,
+    "surprise_pct": 20.38,
+    "suspect": false
+   },
+   {
+    "datetime": "2026-01-28T11:00:00Z",
+    "date": "2026-01-28",
+    "eps_est": 3.14,
+    "eps_actual": 12.91,
+    "surprise_pct": 310.91,
     "suspect": false
    }
   ]

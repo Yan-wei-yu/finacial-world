@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T13:10:57Z",
+ "generated_at": "2026-12-12T02:40:47Z",
  "week": [
   {
    "title": "Treasury Sec Bessent Speaks",
@@ -103,18 +103,6 @@
   }
  ],
  "upcoming": [
-  {
-   "id": "korea-exports-10d",
-   "title": "韓國前 10 天出口初值",
-   "date": "2026-12-11",
-   "datetime": null,
-   "kind": "indicator",
-   "approx": false,
-   "affects": [
-    "DRAM"
-   ],
-   "note": "每月 11 日公布當月前 10 天出口"
-  },
   {
    "id": "korea-exports-20d",
    "title": "韓國前 20 天出口初值",
@@ -224,6 +212,19 @@
     "DRAM"
    ],
    "note": "每月 1 日公布上月出口，記憶體景氣的領先指標"
+  },
+  {
+   "id": "tsmc-revenue",
+   "title": "台積電月營收",
+   "date": "2027-02-10",
+   "datetime": null,
+   "kind": "indicator",
+   "approx": true,
+   "affects": [
+    "SOX",
+    "TSM"
+   ],
+   "note": "通常在每月 10 日前公布上月營收，反映 AI／高效能運算需求"
   }
  ],
  "errors": []
