@@ -26,6 +26,8 @@
   ],
   "earnings_watch": [
     {"symbol": "NOK", "name_zh": "諾基亞", "group": "holding", "rev_currency": "EUR"},
+    {"symbol": "BE", "name_zh": "Bloom Energy", "group": "holding", "rev_currency": "USD"},
+    {"symbol": "GEV", "name_zh": "GE Vernova", "group": "holding", "rev_currency": "USD"},
     {"symbol": "MU", "name_zh": "美光", "group": "memory", "rev_currency": "USD"},
     {"symbol": "SKHY", "name_zh": "SK 海力士", "group": "memory", "rev_currency": "KRW"},
     {"symbol": "005930.KS", "name_zh": "三星電子", "group": "memory", "rev_currency": "KRW"},

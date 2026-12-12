@@ -33,6 +33,40 @@
         "成分股財報：美光、SK 海力士、三星電子、SanDisk",
         "韓國半導體出口數據（每月 1 日，另有 11 日、21 日初值）"
       ]
+    },
+    {
+      "symbol": "BE",
+      "cost": null,
+      "name": "Bloom Energy",
+      "name_zh": "Bloom Energy 燃料電池",
+      "kind": "Stock",
+      "exchange": "NYSE",
+      "tv_symbol": "NYSE:BE",
+      "aliases": ["Bloom Energy", "布魯姆能源"],
+      "topics": ["fuel cell", "fuel cells", "solid oxide", "SOFC", "燃料電池", "onsite power", "behind-the-meter", "AI power demand", "data center power", "資料中心電力", "AI電力"],
+      "drivers": [
+        "AI 資料中心供電需求：燃料電池可在現場發電，不必等電網併網",
+        "大型合作與訂單進度（如 Brookfield、AEP、Oracle 等）",
+        "營收成長、毛利率與產能擴張",
+        "天然氣價格、美國能源政策與稅收抵減；季報在美股盤後公布"
+      ]
+    },
+    {
+      "symbol": "GEV",
+      "cost": null,
+      "name": "GE Vernova",
+      "name_zh": "GE Vernova 電力設備",
+      "kind": "Stock",
+      "exchange": "NYSE",
+      "tv_symbol": "NYSE:GEV",
+      "aliases": ["GE Vernova", "奇異維諾瓦", "GE維諾瓦"],
+      "topics": ["gas turbine", "gas turbines", "燃氣渦輪", "power grid", "grid equipment", "electrification", "電網", "電力設備", "Siemens Energy", "西門子能源", "Mitsubishi Heavy", "offshore wind"],
+      "drivers": [
+        "燃氣渦輪訂單與積壓：AI 資料中心和電力公司搶發電設備",
+        "電網設備（Electrification）訂單與毛利率",
+        "風電部門（特別是離岸風電）虧損是拖累",
+        "季報（美股盤前公布）、自由現金流與庫藏股"
+      ]
     }
   ]
 }
