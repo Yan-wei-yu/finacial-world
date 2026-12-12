@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T02:41:49Z",
+ "generated_at": "2026-12-12T02:53:05Z",
  "upcoming": [
   {
    "symbol": "MU",
@@ -282,6 +282,20 @@
    "is_holding": false
   },
   {
+   "symbol": "CEG",
+   "name_zh": "Constellation Energy",
+   "group": "holding",
+   "date": "2027-02-24",
+   "datetime": "2027-02-24T13:00:00Z",
+   "session": "盤前",
+   "eps_est": 2.43636,
+   "eps_low": 2.15,
+   "eps_high": 3.0702,
+   "rev_est": 8485124100.0,
+   "rev_currency": "USD",
+   "is_holding": true
+  },
+  {
    "symbol": "IONQ",
    "name_zh": "IonQ",
    "group": "peer",
@@ -460,6 +474,40 @@
     "eps_est": 3.14,
     "eps_actual": 12.91,
     "surprise_pct": 310.91,
+    "suspect": false
+   }
+  ],
+  "CEG": [
+   {
+    "datetime": "2026-11-09T11:00:00Z",
+    "date": "2026-11-09",
+    "eps_est": 3.89,
+    "eps_actual": 5.06,
+    "surprise_pct": 30.08,
+    "suspect": false
+   },
+   {
+    "datetime": "2026-08-06T10:00:00Z",
+    "date": "2026-08-06",
+    "eps_est": 2.28,
+    "eps_actual": 2.55,
+    "surprise_pct": 11.73,
+    "suspect": false
+   },
+   {
+    "datetime": "2026-05-11T11:00:00Z",
+    "date": "2026-05-11",
+    "eps_est": 2.6,
+    "eps_actual": 2.74,
+    "surprise_pct": 5.3,
+    "suspect": false
+   },
+   {
+    "datetime": "2026-02-24T11:00:00Z",
+    "date": "2026-02-24",
+    "eps_est": 2.25,
+    "eps_actual": 2.3,
+    "surprise_pct": 2.41,
     "suspect": false
    }
   ]

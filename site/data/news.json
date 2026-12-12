@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T02:41:49Z",
+ "generated_at": "2026-12-12T02:53:05Z",
  "categories": {
   "holdings": "我的持股",
   "semis": "半導體／AI",
@@ -8,6 +8,27 @@
   "market": "美股大盤"
  },
  "items": [
+  {
+   "id": "960318a1b3b140c0",
+   "title": "Fed再升息 為何美股牛市仍可望延續？",
+   "url": "https://news.cnyes.com/news/id/6689878",
+   "source": "鉅亨網",
+   "published": "2026-12-12T02:50:04Z",
+   "summary": "Fed本周升息後美股先漲後挫，MarketWatch專欄作家Mark Hulbert稱升息未必終結多頭。 1979年來威爾夏5000指數顯示，升息後3、6、12個月平均都上漲，且每輪第3次升息後報酬最佳。 Hulbert指經濟動能仍強，標普成分股Q4獲利年增率估29.5%，市場多已提前反映升息。",
+   "lang": "zh",
+   "feed": "cnyes-us",
+   "categories": [
+    "macro",
+    "market"
+   ],
+   "symbols": [],
+   "base_score": 4.5,
+   "source_bonus": 1.0,
+   "score": 5.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-12T02:53:05Z"
+  },
   {
    "id": "7af977e865a0ad8d",
    "title": "美股重要指標 富蘭克林投顧：2027聯準會恐升息2碼影響看這裡",
@@ -50,6 +71,26 @@
    "first_seen": "2026-12-12T02:40:47Z"
   },
   {
+   "id": "3b3b40b19f5f5a72",
+   "title": "Lattice Semiconductor (LSCC) Is Leaving the Market Behind",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPa2JQcVd4UEhxTjQtb09LNXZPNUktOWtuRk9ITHhUZUQ0b2JLSkJTdHAyS25WYThZd2FQWjZINFBCY0FrVF9QektKN1FxQkRVS2ZZUzFpNkVUOFJrbkQzMHJBa3lRaHFDMGI4eWNjWkl0S2x5b2ctc0gwWktjeEdEWDlxNWs3SF8tLU4zcjNlQW5yN1pEdFlpUVExU0ZmZm80Y0hQRUdRTWJfdw?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-12T02:30:00Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-semis",
+   "categories": [
+    "semis"
+   ],
+   "symbols": [],
+   "base_score": 3.0,
+   "source_bonus": 0.0,
+   "score": 3.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-12T02:53:05Z"
+  },
+  {
    "id": "165fcdfd587737dc",
    "title": "白宮代川普發信要求降息 Fed理事華勒：我看完就刪了",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5pVmlCVHVhNUNqcVU4Njlvd1Zpb09DeXU3ai1Kc2RMWG1iM2xGQUlmdlRBdjAwTjJ6LWE3aGowdDdXZHdhd3habjl3T0g1YWM?oc=5",
@@ -69,6 +110,28 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-12T02:40:47Z"
+  },
+  {
+   "id": "c811ebf4be662afa",
+   "title": "政院拍板刪除「非核家園」！核三延役曙光？ 三原則入法、核電重啟仍需過這三關- 生活新聞",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSVRjaE9PNlEzLTBsVHpYOXVYclBXd0M4T3pQNjl0MC00djd2dl93OFhCUHRVU0FUREUyN0FDbkI4cnRrbm1kSzZaUTRaS3UyNWQxSmpza0t0aGFXVEtnejItU19aa0NudjlKWjNrV0MzakhKcVdOa3FVaHVJSEZmbXd0emlxZTdm?oc=5",
+   "source": "PChome Online 新聞",
+   "published": "2026-12-12T02:16:39Z",
+   "summary": "",
+   "lang": "zh",
+   "feed": "gn-zh-ceg",
+   "categories": [
+    "holdings"
+   ],
+   "symbols": [
+    "CEG"
+   ],
+   "base_score": 3.0,
+   "source_bonus": 0.0,
+   "score": 3.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-12T02:53:05Z"
   },
   {
    "id": "7e9f295cad8ea330",
@@ -109,6 +172,28 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-12T02:40:47Z"
+  },
+  {
+   "id": "f7d5eba1d591e529",
+   "title": "華爾街周線收黑：通膨疑慮回籠、AI 融資斷鏈拋售潮引爆下殺",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yUzhyaE5sRGpiWS1xQ243RFA1bUdPa1JuV2c1OVF5R0l3bktLRjVNeGc2WUxtaEdEN0JPME1USG85emxhN3N1RXltcVJWNmZXcmg3ejhob014OS1fUXhDanNKV0tyRlE?oc=5",
+   "source": "CMoney",
+   "published": "2026-12-12T02:09:55Z",
+   "summary": "",
+   "lang": "zh",
+   "feed": "gn-zh-macro",
+   "categories": [
+    "semis",
+    "macro",
+    "market"
+   ],
+   "symbols": [],
+   "base_score": 7.5,
+   "source_bonus": 0.0,
+   "score": 7.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-12T02:53:05Z"
   },
   {
    "id": "9ff28c995d45d203",
@@ -282,6 +367,26 @@
    "first_seen": "2026-12-12T02:40:47Z"
   },
   {
+   "id": "0b20124ae2d3e936",
+   "title": "Semiconductor, Leveraged ETFs Draw 53 Trillion Won in U.S. Overnight Trading's First Week",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1zSmxhMW4yUFctOVdZWll0VkEwTXBGNVJVQnFyU09pdzdVNWpwQkg0R1NEZFdrdVE3Nlc2QTMweEVERHhkNWlvU2Ntb25wb1k?oc=5",
+   "source": "매일경제",
+   "published": "2026-12-12T01:29:18Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-semis",
+   "categories": [
+    "semis"
+   ],
+   "symbols": [],
+   "base_score": 3.0,
+   "source_bonus": 0.0,
+   "score": 3.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-12T02:53:05Z"
+  },
+  {
    "id": "114c85fe9d6020fc",
    "title": "CPI連7破通膨警戒線！游淑慧轟吃不起看不起病",
    "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOdk9wM0lYbGFfZ1FRRnMyNVdMYlVJMkUwWkVhU3A1eG11cUtZWTNFVlUxVjFnVWh6M1ZQOHVGVnRyM2hVeTRHejR3emZFUTJQSkxSZmdIdF9OUDVaSENMZVlnWU5iVDE0cnhDdy1xb25vbl9MenNXaVVJZWdSRzZVWFAwVWM1Y09qcFgzMExuVmRhaVZjR3J1bTNYZFdHdG5RRVRRY3RuZTZiNzV2cUdLSEZfZDZibVBYMnRxSGZMQ0xNZmFIam9LNGJGTlI3OU9ub0NtMk1aRXJMYzdVUGdNZnBtdHZkLWVsbGFtTjEyMDlJRzdJSW5lOW1aMTFOemdGZHEwS1RfSWp6bGhqUWpxR0dNekM2NnhKdnBYSGhFZkdDT29udFRQdmNacWxocC1fOHc?oc=5",
@@ -405,6 +510,27 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-12T02:40:47Z"
+  },
+  {
+   "id": "01406c0ccd49b8c7",
+   "title": "Why Raising Interest Rates Won’t Fix Geopolitical Inflation: UMD's Michael Faulkender on the November CPI Report | Newswise",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcWdWek5EdVpPSnpBSWh0d1ZWUndTLTVRY1hNMGZoTzBOUXVIWmpQa0tIdGZ6UHZZYmxqdXJiVGdwUkxKLUw0S0NwNlgtT3ZtTTJLd3BSYTlxNF9EQ1BHblB5aUVmSlExaVhlMS10emN2Y3BuMWRWMjRiakhGS3hUVVVrX0I1N1EwVnJxcXVzbjRyc2VLbS1LVTFwRG1xZEVESjRreU91alZCTXFQb0N5cDV1TXNvSGhnTWV5WGpvSVhqdWxwaG5zY2lpLXQtOHlVLTIyTFhjY0RneEh5bnfSAd4BQVVfeXFMTnFnVnpORHVaT0p6QUlodHdWVlJ3Uy01UWNYTTBmaE8wTlF1SFpqUGtLSHRmelB2WWJsanVyYlRncFJMSi1MNEtDcDZYLU92bU0yS3dwUmE5cTRfRENQR25QeWlFZkpRMWlYZTEtdHpjdmNwbjFkVjI0YmpIRkt4VFVVa19CNTdRMFZycXF1c240cnNlS20tS1UxcERtcWRFREo0a3lPdWpWQk1xUG9DeXA1dU1zb0hoZ01leVhqb0lYanVscGhuc2NpaS10LTh5VS0yMkxYY2NEZ3hIeW53?oc=5",
+   "source": "Newswise",
+   "published": "2026-12-12T01:05:00Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-macro",
+   "categories": [
+    "macro",
+    "world"
+   ],
+   "symbols": [],
+   "base_score": 5.5,
+   "source_bonus": 0.0,
+   "score": 5.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-12T02:53:05Z"
   },
   {
    "id": "9f6d2252e2e5277e",
@@ -879,26 +1005,6 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-12T02:41:49Z"
-  },
-  {
-   "id": "ea404a9187a0aa8f",
-   "title": "英國政府正制定計劃 提高中國電動車進口關稅",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96Qnl5alJBZmRfRFlhWEw5NXF2RGNBMm10OFg3RDBwLTJNUnJNc25HdXUyM3ZNUGZmN1ZVYy1JNWk4Ul9Fa2l5cHBmLTlMYTFPT2tEV0dNSDZ2RHl4UXo0aU1kczFDNmPSAWdBVV95cUxPekJ5eWpSQWZkX0RZYVhMOTVxdkRjQTJtdDhYN0QwcC0yTVJyTXNuR3V1MjN2TVBmZjdWVWMtSTVpOFJfRWtpeXBwZi05TGExT09rRFdHTUg2dkR5eFF6NGlNZHMxQzZj?oc=5",
-   "source": "大紀元",
-   "published": "2026-12-12T00:05:00Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-world",
-   "categories": [
-    "world"
-   ],
-   "symbols": [],
-   "base_score": 2.5,
-   "source_bonus": 0.0,
-   "score": 2.5,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-12T02:40:47Z"
   },
   {
    "id": "b64d3d11a7501ff2",
@@ -1950,6 +2056,27 @@
    "first_seen": "2026-12-12T02:40:47Z"
   },
   {
+   "id": "7399b5cbabebfc95",
+   "title": "Could Nvidia Stock Fall Below $100 Before the End of 2026?",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40aXlNTVRzR1VwMWdoTlZvdEJGcHpuckpMUU1sbTkyaDdtM2xWeXNKRmhOSnpLQ3pmZFd4TTAyeTlLeVk3Z2NrTExzTW5SYWdWN2pNSzctUWVwV2FKM3hHam03WU5XOEFpRHpoaU5Nb1dBc0lZczJ1V2xuVUtvNjg?oc=5",
+   "source": "Nasdaq",
+   "published": "2026-12-11T22:20:00Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-market",
+   "categories": [
+    "semis",
+    "market"
+   ],
+   "symbols": [],
+   "base_score": 3.6,
+   "source_bonus": 0.0,
+   "score": 3.6,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-12T02:53:05Z"
+  },
+  {
    "id": "b08b45fa4d42414c",
    "title": "Did Engine Demand Just Shift GE Stock's Investment Narrative?",
    "url": "https://finance.yahoo.com/markets/stocks/articles/did-engine-demand-just-shift-220956415.html?.tsrc=rss",
@@ -1992,6 +2119,28 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-12T02:40:47Z"
+  },
+  {
+   "id": "73abf2f93502610b",
+   "title": "核電學會呼籲 核一重啟、核四續建應並進",
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPaHdTYUlxMG1ldVVQSzU1SlVwSXFuYjRra19aV3VOUTB0eHZzaTdQeWQ1Nkt0SGFsYi1ENVFiTzNmOURfZFNpTk9YLXUzN2RTVkc0YnRLQXhkOERXSHNLVWxVVzUybGNudnBGRE9KbW4xLWRXYVdiRklVN0thX2dMVk1Xc1BwVVV1OU5BTlhGR0d4NEFieElVaEdLQjk1Y1VQNFRYUW5ORG1ZYVRoQ3hoOWtXM1BYUVY3TG1mNXI2aXZYcVZ3emxTMk9EQncyMFNXNEZ4QnU4LVhETXhSc2loNUhRSVpKdi1Gd1BYVVpNT0tmQjBRX3pkOUwzampzdl9yMHo1eTB3WnVLM0R2VEp4LUVvY1NWR1E?oc=5",
+   "source": "Yahoo新聞",
+   "published": "2026-12-11T22:07:41Z",
+   "summary": "",
+   "lang": "zh",
+   "feed": "gn-zh-ceg",
+   "categories": [
+    "holdings"
+   ],
+   "symbols": [
+    "CEG"
+   ],
+   "base_score": 3.0,
+   "source_bonus": 0.0,
+   "score": 3.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-12T02:53:05Z"
   },
   {
    "id": "e779c454acf61711",
@@ -2558,6 +2707,27 @@
    "first_seen": "2026-12-12T02:40:47Z"
   },
   {
+   "id": "ef04d6ba74c862e6",
+   "title": "AI狂潮點火通膨、重創雲端與電子產品：從聯準會到資料中心的高壓時代來了",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pV1JlellHVWZocHV3RGJvVEt5R1J0eXh6UTZGMHN1WHpZS25jdkxXWVBORGVjdFp1am5OZnRWd1FjbnlxRjl3VC1HVEs5OVltM2xxSFFOMDhhOERfSnhxVm94V0Y1bFk?oc=5",
+   "source": "CMoney",
+   "published": "2026-12-11T21:00:30Z",
+   "summary": "",
+   "lang": "zh",
+   "feed": "gn-zh-macro",
+   "categories": [
+    "semis",
+    "macro"
+   ],
+   "symbols": [],
+   "base_score": 6.0,
+   "source_bonus": 0.0,
+   "score": 6.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-12T02:53:05Z"
+  },
+  {
    "id": "8cea90fd4072908a",
    "title": "Dow falls more than 1,500 points Thursday after Fed rate increase, inflation report",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOenpRY0xjWmExU1FQX05nNzJWTk4yMFU5RkJhRHA0WHFKRFRaWUd4ZjNUODZnYVRQUkZyMFQ1ekxhVGdNa2s0bUE1ZHpya19fUmJDckdkaGlEbXo1Sm5Ga3dpNXN2QTg4QkI1SE5GWkE3eEwxOThfWXZpUUFnNzRCell6RUJKQy1SczIyNEdrakptQ0xlb2w5dEJ0M1NKVFRZUERaYTc3a0VFSFZwdnFVUF9KUEoydnREN2R2RdIB0AFBVV95cUxNcHo3QXd3YWFFalpwMUtWQnZKQ3p3Y05jWVQtTkI4MW5lZ0FVNEdHUUR3Q2I3UUdtbTBiZVhDTWtnU2JId25aMW05OEptdFlYQmRzYnNFMEtHTE0tcFNiTy1HOUhRLS1VZ1dfZjJVSkM4eFhSNFR0OHZBMmp1Xy1BRHF0VC1hRXRkYThlOTlERnJPRE1zWlVJbFNQRmFja0VzSUtpcXQ1OTBHakcyTHFQc1Q0YnZIQ2ozcVA0YlR2N3o2R0FMWkVoNXRUME1GRGo2?oc=5",
@@ -2874,6 +3044,26 @@
    "first_seen": "2026-12-12T02:40:47Z"
   },
   {
+   "id": "eeeb186431ef6bad",
+   "title": "Nvidia’s Jensen Huang frustrates Congress again. Is there a way Washington can oust him?",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWldLeGxXQ18xMnkxcXVpS1hJRnFUYU5PbmVuUGtSUDBnN3p5a1hDdjhtQlBlRVlDVGVURUpLa1kyNDhLbVJFS3UyYVpxUnhGMld5M1RZTFZIek5DUjdQZ3hiVDVNWnFVMjVZLVBid1RjNF9JT1MtQk0wLVh4ajZ5NzJmdHpTRUpjaUtodzIyRG45TVF1SmhPc0RYUXVfaWE3eHM4ZE9rejR5aFktV0xjVmo5YlVueTEzOF9Yby1mSldua0U4NlM4?oc=5",
+   "source": "MarketWatch",
+   "published": "2026-12-11T20:31:00Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-ai",
+   "categories": [
+    "semis"
+   ],
+   "symbols": [],
+   "base_score": 3.0,
+   "source_bonus": 1.0,
+   "score": 4.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-12T02:53:05Z"
+  },
+  {
    "id": "406bb03e1c122537",
    "title": "Samsung Reportedly Lifted Q4 DRAM Contract Prices About 20%. Bernstein’s Memory Peak Call Looks Early",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQW80T2R1Q0w5Z2dZNnpRM1c4Q3VsdTdJTHNnR0xoN3kzdUVPSUZ0TXQyUE42TGstRHd1cVkySXVYNWVLOTVmZG9USEcwc2I0dGpzX05KWHNRY3hJcjREdkdtQjN1bGI4NWlkNmYyaGpvM0JqSlE1WEdONDRWcGhWb28tN0JPem5oOWJhSHA5YlVWWEdIaWotcDlkNk9PVHNsYk41ckhvaGh0bHJhc21uMW9OMTdTSjhEWnhVT3cyZ2hZZw?oc=5",
@@ -2918,6 +3108,28 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-12T02:40:47Z"
+  },
+  {
+   "id": "b8f92771a29169a8",
+   "title": "DRAM Dec 2026 48.000 call (DRAM261216C00048000) interactive stock chart",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OMTV5T2xGZHUydjZxR1dwRjgzalotS1JXTmZCcEpfOFZfMm5VT001Qll4WG4zM2l6RzByaDg1V0hJMWgzWGkwblJzNTM1dlpYUjBHak5xR2ZHaVBJd3UxY2JvWUFtMXRMMV9Ca1Z3?oc=5",
+   "source": "Yahoo Finance UK",
+   "published": "2026-12-11T20:27:32Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-memory",
+   "categories": [
+    "holdings"
+   ],
+   "symbols": [
+    "DRAM"
+   ],
+   "base_score": 3.0,
+   "source_bonus": 0.0,
+   "score": 3.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-12T02:53:05Z"
   },
   {
    "id": "72005b983308c16d",
@@ -3023,6 +3235,29 @@
    "first_seen": "2026-12-12T02:40:47Z"
   },
   {
+   "id": "66ed20ef5e2a4e55",
+   "title": "核電復興全球趨勢- 時論- 中國時報",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRQXlIejl2ejE3UllMLUVOeTQ0SmJHbVBtZi1fUVFoMmJnWTIyWUVDamFESWZCa2lfS2JOd3BMQkJSazRrQk9uRXM1MmJUMVJaRjltMjQtbnRmNnJwQ0JBaXFGZHpRSDVueDA0?oc=5",
+   "source": "中時新聞網",
+   "published": "2026-12-11T20:10:00Z",
+   "summary": "",
+   "lang": "zh",
+   "feed": "gn-zh-ceg",
+   "categories": [
+    "holdings",
+    "world"
+   ],
+   "symbols": [
+    "CEG"
+   ],
+   "base_score": 5.5,
+   "source_bonus": 0.0,
+   "score": 5.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-12T02:53:05Z"
+  },
+  {
    "id": "febf102b96611ec4",
    "title": "明年關稅搞定 交長：美規車一定進來",
    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNUE1ZVFdxTnAzWHdYSkM2MHhWREtreWVEUTVWVW9FbnpaX19VSHhoN29LUm55Rk9vbWt5Z0F1Wk5tNVgzU1hFWXlpOGlnM1ZJOWdENThMUnlzZzhNcHNRa0cyQ1Vsc1haUFBmZnhhTDJJMnAwNHJ6d2ZRZHNtSzRTMHBqdlhVQ2RsZnZVR2swd1dib3pUWnZ3UHJObUFSZzRGdERxdlNkREl4NWRyUjQ1eEV6M0tDdDE4V0V3UmNKbjVRMmlDVWw1ekRiNkxYYXQxX3VBaURxU3JfejhPejFPZjVBSy1iM2drWGhrUGtqdG8xQ2ZOaVFsNUw5elpyREU?oc=5",
@@ -3086,26 +3321,6 @@
    "base_score": 7.5,
    "source_bonus": 1.0,
    "score": 8.5,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-12T02:40:47Z"
-  },
-  {
-   "id": "ca2f0f0aa2a817f7",
-   "title": "美債殖利率曲線瀕臨翻轉，衰退警訊引發市場新憂慮",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qTjZfWktZR1ZsdFA0UE9uWjRKbmFzZXE0UkI1cFFqSHoyQ0NESENmVXM1TkR0NWpGMi1XQ3VGSVFiWlc4ejZ6MjBqdkVaOU5aemF4UmhROWwwaTFoMWtSb2U2cF9BcVdsbUo3WERKVGp2bXp2cndWSjZB?oc=5",
-   "source": "BigGo 財經",
-   "published": "2026-12-11T19:55:00Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-macro",
-   "categories": [
-    "macro"
-   ],
-   "symbols": [],
-   "base_score": 3.0,
-   "source_bonus": 0.0,
-   "score": 3.0,
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-12T02:40:47Z"
@@ -3177,64 +3392,25 @@
    "first_seen": "2026-12-12T02:40:47Z"
   },
   {
-   "id": "8829e14c0dee4aa2",
-   "title": "Semiconductor supply chain resilience and AI demand",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ21qcm1vcVNoOW5zYnhXaUlhaDd5RVBmck9adDV4Und3TnFRM0tPNGhkOVZ3REhINlRsY3VXYWVXejNfNFZaRzR3aWxiV3ZYd0Itd3dkZVZTWEdKOHZBSVNRYzdoSTBIb1d3Z3Mtd2hYei1iUFZ5MkxhWmxTT3dNVU9XbFhjNTdSb1ZzRFFOR0pjVnNabXVpSkg3V2JwNGo2VVR3TmExemlJdFZjYTNfV3BKQXRhNVdfSVRSUQ?oc=5",
-   "source": "McKinsey & Company",
-   "published": "2026-12-11T19:43:49Z",
+   "id": "fbaa0ae8e03ab3e0",
+   "title": "Fact-check: Trump says US was 'on track to lose' the AI chip race under Biden",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbk50TEpBczNLdnNfME9GazI1VF9XSXNzRHVhT1RJVWU3UmVLWDVRbTRON1doLWRhV19TTUVmanhhX0tfQS1nSjFVTTlxWDFXLW42UnVoQzhkQTN0RzJoMWtlV1h3cG5CZV9nYmlnb3ROTGxGX2ZwRDBGcV8ya2ZPMHdwNnBfb3o1eC0xTDJwczdCdw?oc=5",
+   "source": "WRAL",
+   "published": "2026-12-11T19:39:57Z",
    "summary": "",
    "lang": "en",
    "feed": "gn-en-semis",
    "categories": [
-    "semis"
+    "semis",
+    "world"
    ],
    "symbols": [],
-   "base_score": 3.0,
+   "base_score": 5.5,
    "source_bonus": 0.0,
-   "score": 3.0,
+   "score": 5.5,
    "coverage": 1,
    "also": [],
-   "first_seen": "2026-12-12T02:40:47Z"
-  },
-  {
-   "id": "ae728962283ee2e8",
-   "title": "City of Salem Participating in Federal Antitrust Litigation Alleging Fire Apparatus Price Inflation",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yZ0ZBZmJRRGpQTjBsaldXaHhOUVJtakV4dWIzbV9hSi13M3pZaGVSbG5qUTNXNlFhbUhTVTRjcGFPeUVZSWhYa2VzM3ZMbXpsY1BPY1pUM00wYWNC?oc=5",
-   "source": "Salem, MA | Official Website (.gov)",
-   "published": "2026-12-11T19:43:00Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-macro",
-   "categories": [
-    "macro"
-   ],
-   "symbols": [],
-   "base_score": 3.0,
-   "source_bonus": 0.0,
-   "score": 3.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-12T02:40:47Z"
-  },
-  {
-   "id": "e93862229d2930f6",
-   "title": "CSI: Inflation in the Midwest cools, but still above national average",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdUdYQXBMMVQ0VThsLWtId1VTTDJPMHBBV0RLSkpkZ0pRdTNOS0RydldxNTRuODg0MGNKSVVQeG1IT19nWnVhQWtpMWdPUGpoalJDT19oZUVrY05xaVF1X0FwTTctYVYyb01YbHJra3VwdVpiaHVEZE5PeGRIajVvY1g0OURBY0lWNTAyWENTSjEwMFZyUXpxTC1mZ3cwdw?oc=5",
-   "source": "Corridor Business Journal",
-   "published": "2026-12-11T19:17:20Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-macro",
-   "categories": [
-    "macro"
-   ],
-   "symbols": [],
-   "base_score": 3.0,
-   "source_bonus": 0.0,
-   "score": 3.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-12T02:40:47Z"
+   "first_seen": "2026-12-12T02:53:05Z"
   },
   {
    "id": "85c457dd8700e40a",
@@ -3298,6 +3474,28 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-12T02:40:47Z"
+  },
+  {
+   "id": "5b89e841ba9ee671",
+   "title": "Constellation Energy Corporation Appoints Roger Crandall as Compensation Committee and the Audit and Risk Committee",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOV3pUdkJOQXA3NU1US2xiWW5KcFRxbWlpbUMyRVVsTHZIM1dsdDVVY2I0T3hWalJGblNaaWVHZlpJeTIxcmdyQmxFNThZNVFBVHNpcHU0Z195ZWZFakw5X2FWaDRkMGlnQ2FOTWpUbHdmZ2FYR09kMUV4WFNPTnRqdmRXTi1RU2JpM25QWGNIX3hsWVB0RFZFNVFmSDhaeTRxeFpEeDN5X1gydGVkWG9KdU9SRFdVTUlFU1g1NHhmZnJESm13Q1RXMTRjanhIUmRXdkNaRDJlRF9WUi02Q2UxSDI1TUI2Uy01?oc=5",
+   "source": "marketscreener.com",
+   "published": "2026-12-11T19:05:37Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-ceg",
+   "categories": [
+    "holdings"
+   ],
+   "symbols": [
+    "CEG"
+   ],
+   "base_score": 6.0,
+   "source_bonus": 0.0,
+   "score": 6.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-12T02:53:05Z"
   },
   {
    "id": "f2a2a71fb94fc0e3",
@@ -3411,6 +3609,27 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-12T02:40:47Z"
+  },
+  {
+   "id": "6fd3cf752e30892e",
+   "title": "【即時新聞】通膨加劇恐促使Fed強勢升息，官員指輝達(NVDA)對經濟驅動力遭誇大",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14ZHJSMlltTnhCcFZNNWFEekIyRDBzbllfbHYycUZpb210bDJBNVdXLVU2RjA1amQwbjVHbF9maE5yejRNQkhsY20xNUVXREZfdTlNWDFDQ3ZNT0hwYVp3emloMDJEc0E?oc=5",
+   "source": "CMoney",
+   "published": "2026-12-11T18:47:33Z",
+   "summary": "",
+   "lang": "zh",
+   "feed": "gn-zh-macro",
+   "categories": [
+    "semis",
+    "macro"
+   ],
+   "symbols": [],
+   "base_score": 6.0,
+   "source_bonus": 0.0,
+   "score": 6.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-12T02:53:05Z"
   },
   {
    "id": "a18cad312f03d362",
@@ -4204,6 +4423,28 @@
    "first_seen": "2026-12-12T02:40:47Z"
   },
   {
+   "id": "b6d8682d84d6e791",
+   "title": "Constellation Energy Corporation Files Form 8-K/A Disclosing Board Committee Appointments",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSFBRd19ndkl5N3dsWmNxT3QzNGpqWklGZk5zQk9CbTU3Mk5xakxzeHRxLWNhYkhrd19qdjlnWkhwQVJtQ1NWcGpGVHRSRW13SFZUdlU1elpiLU43cWxIcWZEa091MURIRkhXa3MyNnh4N09XUWx4NldFUHV0MEpfTTItelBoYjR1RkliTjZPSG9EQzI1YVpvRVhaOTlBaWM1TzUzSVEtdmNJNjl1VmFOTlhzdUhab3E3ZEdz?oc=5",
+   "source": "Nasdaq",
+   "published": "2026-12-11T15:48:00Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-ceg",
+   "categories": [
+    "holdings"
+   ],
+   "symbols": [
+    "CEG"
+   ],
+   "base_score": 6.0,
+   "source_bonus": 0.0,
+   "score": 6.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-12T02:53:05Z"
+  },
+  {
    "id": "ee57263645035c2d",
    "title": "美股賣壓還沒完？富國：標普站上 7,400 點前 趨勢基金恐續賣",
    "url": "https://news.cnyes.com/news/id/6691249",
@@ -4411,6 +4652,50 @@
    "first_seen": "2026-12-12T02:40:47Z"
   },
   {
+   "id": "35f2ae333e4d7245",
+   "title": "Constellation Energy stock hits 52-week low at 228.57 USD",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWFN4R2NJb3dYc3hJWnJCV0k3b210WUhxQ0xBMVI2WGliNlBWNGEyWEFacUxTZkNPQTVOQmJob2gyXzFYcGVUM1BEZFRlNnYwM1N6Y01BR2xmaTJmdVBsWXkxN2FRSHg0TVFlNTlDbEZFdXd1cVNLYTI5d3pzTmVhYUNkSnJmdnc0NlI0UEJlek5HNUhQTGE5U0JoRXAzUFk2VGQzc2MyTDAyMkNjNnFfWS13?oc=5",
+   "source": "Investing.com",
+   "published": "2026-12-11T15:04:50Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-ceg",
+   "categories": [
+    "holdings"
+   ],
+   "symbols": [
+    "CEG"
+   ],
+   "base_score": 6.0,
+   "source_bonus": 0.0,
+   "score": 6.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-12T02:53:05Z"
+  },
+  {
+   "id": "605a478c8a9fc256",
+   "title": "Form 8K Constellation Energy Corp For: 11 December By Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOemFSbTdkMHpDQTFCaVdNQi1MWlFPMzc0clZ5OHBTc2xXVkZuWVpRanBTQnBmR2QzN0RRSHY0UHdHcjl0eUh0Q29aV1dtRlFqa1RXejl2NmJUVXNGakdvVU92dzFlOUZUNUZEN3A1WjBQclZpVWYtSTRfT09HSjBjbFhVeDAzdGVUZzV3dEUyWEFyYnNHcVBWYjlQWUZiTzU4Y2V4RTZxN3QyUkxmNjNV?oc=5",
+   "source": "Investing.com Canada",
+   "published": "2026-12-11T15:02:16Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-ceg",
+   "categories": [
+    "holdings"
+   ],
+   "symbols": [
+    "CEG"
+   ],
+   "base_score": 6.0,
+   "source_bonus": 0.0,
+   "score": 6.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-12T02:53:05Z"
+  },
+  {
    "id": "7941c62c43ebbfbd",
    "title": "Capitol Hill Now Has Trump Administration in Its Sights Over Nvidia",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaHZ6dDd4cWd5OVlVS3hMVS1jdVpyNHRRdXRfb3NOdUdSaHl2SU9RSXJKMVBpZm02dWk4U3hMNVFjd1FJeFlWV29yenlBcDhYakhPd2dGa3JSZkx3bG44eFhvM3JsNTVSaFZvUTVzN3ZKMFI4TzRPdUtUVThTTVRsTjlmdlp1YUg4RzR3WXpXcUdVeHBpc1pPd1NnUUlEUzZmc2JmNTF2VWZneUtXbm5hMmdySWRtendhSHFVS1JDWUY?oc=5",
@@ -4430,6 +4715,30 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-12T02:40:47Z"
+  },
+  {
+   "id": "a6954356b17f9672",
+   "title": "【22:59 即時新聞】Bloom Energy(BE) 重挫5%／AI 資本支出放緩疑慮擴散，拖累相關設備股",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWHNWVXJyT0l5Y19pVnBFZEhidUdQY3ZpX0t1Y0hUNDhEMmNlUHhXWmRrWk1RbnR2Ynh0cWRPQ0MwQzZmOWJBZk8ySjdJTXd4S0t4VjBUWktrdV9KekJuUm1HQlpKTWNHTWIwZVNta296OC1Jazk1Z1hSVzkwdEZsdkFINHN1UENzUU9mOU1hcjNnaGdu?oc=5",
+   "source": "美股放大鏡",
+   "published": "2026-12-11T14:59:15Z",
+   "summary": "",
+   "lang": "zh",
+   "feed": "gn-zh-be",
+   "categories": [
+    "holdings",
+    "semis",
+    "market"
+   ],
+   "symbols": [
+    "BE"
+   ],
+   "base_score": 10.5,
+   "source_bonus": 0.0,
+   "score": 10.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-12T02:53:05Z"
   },
   {
    "id": "31507e37efd92131",
@@ -4585,6 +4894,28 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-12T02:40:47Z"
+  },
+  {
+   "id": "419be5d26bbc2097",
+   "title": "CEG: Amendment: Constellation Energy Corporation filed SEC Form...",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa3lnYkRzUjdOekgwVUthZE0xLVgwSFBzOG8xNDkzSzVac1A4Y0ZSWjdieFZGZWhZS25zcERaNVFOc0VRN2c2SW53ckIyZVdmVC1ZUVotLTgxTnVpVnRycE0tOE1GUkU3MUtiUHR4ZndBSUVmd1ZsdE45dUN0TklqaVdDRF9tbndtQmhCTnVwN0dlZzVzd3ZEQ25tdHJHeEFvU1VDLTlad1ZoeWxUTUdNYW1ZMXZkVVYwSXc?oc=5",
+   "source": "Quantisnow",
+   "published": "2026-12-11T14:37:59Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-ceg",
+   "categories": [
+    "holdings"
+   ],
+   "symbols": [
+    "CEG"
+   ],
+   "base_score": 6.0,
+   "source_bonus": 0.0,
+   "score": 6.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-12T02:53:05Z"
   },
   {
    "id": "aa792fdc6dcfcfa8",
@@ -5071,24 +5402,26 @@
    "first_seen": "2026-12-11T13:10:57Z"
   },
   {
-   "id": "85cf86cec2e99d4f",
-   "title": "美債殖利率曲線逼近倒掛 經濟衰退訊號呼之欲出？",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0QUtoWDN4TW9SVWU0a21uTUlXblpRejU5a0N3czhMMkVVQlhKOWI4ejJpUmp0T0RNai1GbnF4U3RJd09JeVZUZ2RlVUdzRlk?oc=5",
-   "source": "鉅亨網",
-   "published": "2026-12-11T12:30:06Z",
+   "id": "c1721f6d3a0201c9",
+   "title": "Goldman Sachs Adjusts Price Target on Constellation Energy to $313 From $318",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVlVqR3dxQjdxek5zcmNXYUVRNGJ3SWNyaTRJVE5LYkp3NXFGY1NCX0pwbkxOLVVBUVNudmxaVHFWNmxzeTd1RGZaWGZHQ09NNHJSTldnanBJQXl6NE5WUEdtY19iZ19IRTl3Q2ViRXVwbm1CbGZaUEdzNnZraVdCc0h1b29GQi0zM0tmenpYSHZPMzE2Wll5S1F4U3pWOFZXYTBjZXFfb3F1b2hwa1d0Slp2WFMzdTJ5elBoMzd5WWlsYnA3Nmc?oc=5",
+   "source": "marketscreener.com",
+   "published": "2026-12-11T12:26:39Z",
    "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-macro",
+   "lang": "en",
+   "feed": "gn-en-ceg",
    "categories": [
-    "macro"
+    "holdings"
    ],
-   "symbols": [],
-   "base_score": 3.0,
-   "source_bonus": 1.0,
-   "score": 4.0,
+   "symbols": [
+    "CEG"
+   ],
+   "base_score": 6.0,
+   "source_bonus": 0.0,
+   "score": 6.0,
    "coverage": 1,
    "also": [],
-   "first_seen": "2026-12-11T13:10:57Z"
+   "first_seen": "2026-12-12T02:53:05Z"
   },
   {
    "id": "054f0ef5f027b9a4",
@@ -5115,26 +5448,6 @@
     }
    ],
    "first_seen": "2026-12-11T13:10:57Z"
-  },
-  {
-   "id": "9f7e34c04cd82853",
-   "title": "The Morning Risk Report: Nvidia Reworks Overseas Business After Scandal",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcG5jWUNITktrbVBYdGUteWNKdE1GcHQyb3Z3Z2N3X21PZjZNYjZTMWZmeXZpUkdRcnZuTTk0ZW1GZHBUb3RQLVRRR3d3Y0txcFgwelBrRUFGVHZudnlMQXFiR1ctYV9YaGhkOVVHaE4yYlI5VDdicVNXSk13eTRMLWg5Zi1scnhSaktxSE1CQWdQUmQxUGFUMWdqWTlnbXBHZjlib1BxRnZMZmMzRVpLVWM1LVNDUGs1bU8yRW12WmE?oc=5",
-   "source": "WSJ",
-   "published": "2026-12-11T12:22:00Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-ai",
-   "categories": [
-    "semis"
-   ],
-   "symbols": [],
-   "base_score": 3.0,
-   "source_bonus": 1.0,
-   "score": 4.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-12T02:40:47Z"
   },
   {
    "id": "56d20c7144cc8478",
@@ -5174,26 +5487,6 @@
    "base_score": 4.5,
    "source_bonus": 0.0,
    "score": 4.5,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-11T13:10:57Z"
-  },
-  {
-   "id": "2ae29ac1ddee4a91",
-   "title": "Brazil Inflation Picks Up Again as Central Bank Holds Rates High",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeVU1bkRNRXpucDFldW5TQmpDUlFuWFVnZ1RQRlZKMWlkWk1JcHdMUTRsR2pkR2lFRFhQUEJGblRLbzJnWEVLWHE1cWVPdV9ZYzdxWVBNRC1vcjYtNEo4a3puYWQ4cW9kS3hYWTNwLUpRdWZ2a0ZueW44QnQ3RkNGTFVlQi13c3hycXc2U0stWEpodndERFlBNndmU2h0bnB1YXRyQ0loUnB2U3dpOFpNUHA4c24xUQ?oc=5",
-   "source": "Bloomberg",
-   "published": "2026-12-11T12:16:16Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-macro",
-   "categories": [
-    "macro"
-   ],
-   "symbols": [],
-   "base_score": 3.0,
-   "source_bonus": 1.0,
-   "score": 4.0,
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-11T13:10:57Z"
@@ -5296,26 +5589,6 @@
    "first_seen": "2026-12-11T13:10:57Z"
   },
   {
-   "id": "81bc0723e7e404e0",
-   "title": "Default risk: Private credit's $107 billion refinancing test looms as interest rates climb",
-   "url": "https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html",
-   "source": "CNBC",
-   "published": "2026-12-11T12:03:29Z",
-   "summary": "About $107 billion in middle-market private credit loans comes due in 2027, nearly four times the 2026 total, as weaker borrowers face tougher lending terms.",
-   "lang": "en",
-   "feed": "cnbc-top",
-   "categories": [
-    "macro"
-   ],
-   "symbols": [],
-   "base_score": 3.0,
-   "source_bonus": 1.0,
-   "score": 4.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-11T13:10:57Z"
-  },
-  {
    "id": "15bc115fea0c8121",
    "title": "Inflation and Big Tech Are Adding Risks. Can Your 60/40 Portfolio Still Protect You?",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbXdDWVFRRVdvU2ZzdDFZMndVdWp6QXZMZWplNmZ1N193ZVhjTW9VZ0FmenFSSXc1WUlRcHRZUl9wcGNoZzFNamJoMlJBbVpJOEUzRzdxQkpJTUhkNVNQZkFJakRJa0R4LUVhNVNzNlJ3OTdSaXNDQVR1ZkhxNm5ZSnpfbUVtb05mLU5uRVJTYUFWWktoeW9BcE9nZlV3OUtfSlFRV0dNVlNLVTdzWFRmR3lwdU53cDhwTmFobGQ2NmlIYnBBNHhxSWZWOHBmQU1V?oc=5",
@@ -5404,27 +5677,6 @@
    "base_score": 6.0,
    "source_bonus": 1.0,
    "score": 7.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-11T13:10:57Z"
-  },
-  {
-   "id": "8f07bbedb0cb0831",
-   "title": "Oil market selloff deepens as geopolitical risk premium eases",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU3ZtZ0dDOVl6eE5PU3BrVGxYZ3RqcmVmNzJQVUpLZ1RpRHZUMW41QkRmN2lzaWhLWlU1R0pralZDa2ZOMUZfWnN0S0haMWxQcXJQcWE5VlJoWk1ZblBlMi1md1k4WjFkY1ppUnlnWGc5ZFFvbExCMjdUQWhGdy1qaXdHVzhtUmc1aFNYejdzdGFOaDYyQVVYaw?oc=5",
-   "source": "Traders Union",
-   "published": "2026-12-11T11:57:32Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-world",
-   "categories": [
-    "world",
-    "market"
-   ],
-   "symbols": [],
-   "base_score": 4.0,
-   "source_bonus": 0.0,
-   "score": 4.0,
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-11T13:10:57Z"
@@ -5545,26 +5797,6 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-12T02:40:47Z"
-  },
-  {
-   "id": "c061487248528765",
-   "title": "Broadcom Gets $20 Billion Buyback Authorization as AI Demand Boosts Revenue",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdDhYX0JsYWdSVUkxNVRpM3huZHNoc21tc1BDLW5jRGlSdl9rSmxNOGJUMDZlM0tSeDBIUW90ajJROUswdW9zdjh5Wk1YMW1ERWt0RFBBVnhQY1dLb2dyVjk0Sk5WeEFFcUFtWElqUm9KSkFBR3M0V3IzWWNmdVFGYXVqS3NVYjM0U3BUSWFqUHI0Rjlpc3FsaEJzQzVuZnhoSTlmWFpROThjY0JjeDVGSTZpOWlmQ2N5Qk8wVF9n?oc=5",
-   "source": "WSJ",
-   "published": "2026-12-11T11:30:43Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-semis",
-   "categories": [
-    "semis"
-   ],
-   "symbols": [],
-   "base_score": 3.0,
-   "source_bonus": 1.0,
-   "score": 4.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-11T13:10:57Z"
   },
   {
    "id": "6db42686d083b6af",
@@ -5749,6 +5981,29 @@
    "first_seen": "2026-12-11T13:10:57Z"
   },
   {
+   "id": "9c0b6491250d709a",
+   "title": "How Much Further Could Constellation Energy Stock Fall?",
+   "url": "https://www.trefis.com/stock/ceg/articles/633975/how-much-further-could-constellation-energy-stock-fall/2026-12-11?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "published": "2026-12-11T11:04:52Z",
+   "summary": "If you own Constellation Energy or have been waiting to buy it, you've watched the stock lose more than a third of its value over the past year, while the S&P 500 rose about 4%. On Thursday, December 10, it closed at its lowest price of that year. That drop is the stock's own ra…",
+   "lang": "en",
+   "feed": "yh-ceg",
+   "categories": [
+    "holdings",
+    "market"
+   ],
+   "symbols": [
+    "CEG"
+   ],
+   "base_score": 7.5,
+   "source_bonus": 0.0,
+   "score": 7.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-12T02:53:05Z"
+  },
+  {
    "id": "2dcbd8c46c78131c",
    "title": "Caterpillar Stock Falls Nearly 8% On An AI Pause. Its Power Line Is Nearly 17% Of Sales.",
    "url": "https://www.trefis.com/stock/cat/articles/633765/caterpillar-stock-falls-6-on-an-ai-pause-its-power-line-is-17-of-sales/2026-12-11?.tsrc=rss",
@@ -5770,6 +6025,30 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-12T02:40:47Z"
+  },
+  {
+   "id": "fe6f8cff305924de",
+   "title": "Cameco Is Down 33% in a Year. AI Isn’t “a Load-Bearing Assumption,” Says Its CEO. Time to Load Up?",
+   "url": "https://www.tikr.com/blog/cameco-is-down-33-in-a-year-ai-isnt-a-load-bearing-assumption-says-its-ceo-time-to-load-up?ref=yahoofinance&tlnk=yf-261211-m8m5w8hc&.tsrc=rss",
+   "source": "Yahoo Finance",
+   "published": "2026-12-11T10:58:03Z",
+   "summary": "Key TakeawaysCameco stock is down 33% in a year after a mill outage pushed it to a third-quarter adjusted loss and it sold off with AI-power stocks. Some of the damage is Cameco’s own: almost no operating cash in the quarter, mines behind plan and a renewed US$1 billion share-sa…",
+   "lang": "en",
+   "feed": "yh-ceg",
+   "categories": [
+    "holdings",
+    "semis",
+    "market"
+   ],
+   "symbols": [
+    "CEG"
+   ],
+   "base_score": 6.5,
+   "source_bonus": 0.0,
+   "score": 6.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-12T02:53:05Z"
   },
   {
    "id": "2b5e6d7295ee7bfe",
@@ -5899,6 +6178,29 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-11T13:10:57Z"
+  },
+  {
+   "id": "91769f693b2ba013",
+   "title": "中國核建：擬定增募資不超40億元投建核電工程等",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVbHJLWTZ2MXloV1ZtRG01dVJSclRERVFYVnRwU1pCWk5ub0VJWFRubXcxNndJMFlPcy1mNU5RSXl5UVF4RlZoUFBibmxKb0lUZjRMUkJQbDQydktxLUJmSVg4d1YwMEF4M2c?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-11T10:16:27Z",
+   "summary": "",
+   "lang": "zh",
+   "feed": "gn-zh-ceg",
+   "categories": [
+    "holdings",
+    "world"
+   ],
+   "symbols": [
+    "CEG"
+   ],
+   "base_score": 5.5,
+   "source_bonus": 0.0,
+   "score": 5.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-12T02:53:05Z"
   },
   {
    "id": "b869802af621d7d2",
@@ -6191,29 +6493,6 @@
    "first_seen": "2026-12-11T13:10:57Z"
   },
   {
-   "id": "1ee16efd146079e1",
-   "title": "韓股收盤／KOSPI重挫5.36% SK海力士跌逾8%",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pVE5uZm1LN2JiMXJRald6OXhCT3l3cThkbWF2YkhZVTB3ZEZmVmJ3MlpfVlZ5MEdrQmo0S0szWEk3elpGUnFCdzdzODZxbFNjMmtaX053?oc=5",
-   "source": "優分析 UAnalyze",
-   "published": "2026-12-11T09:03:00Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-memory",
-   "categories": [
-    "holdings",
-    "market"
-   ],
-   "symbols": [
-    "DRAM"
-   ],
-   "base_score": 4.5,
-   "source_bonus": 0.0,
-   "score": 4.5,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-11T13:10:57Z"
-  },
-  {
    "id": "a004b984bddee2a4",
    "title": "Fed鷹派升息、科技股暴跌帶動避險買盤！美債需求增 可望連三日上漲",
    "url": "https://news.cnyes.com/news/id/6690718",
@@ -6280,33 +6559,6 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-12T02:40:47Z"
-  },
-  {
-   "id": "6a8ae8a711161f18",
-   "title": "記憶體漲價推升頂規舊機殘值 11月二手機回收價排行vivo稱霸、華碩ROG電競機雙雙進榜",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA0QmZoUHhYUDNsaHpQZF9wQjhJOUM1WHpORUR4SndsTml0VVpPcFNqLXV2d05faGotUFZQaTRSQzNfNUJNMU13RkZHSmVleGs?oc=5",
-   "source": "鉅亨網",
-   "published": "2026-12-11T08:50:05Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-memory",
-   "categories": [
-    "holdings"
-   ],
-   "symbols": [
-    "DRAM"
-   ],
-   "base_score": 3.0,
-   "source_bonus": 1.0,
-   "score": 4.5,
-   "coverage": 2,
-   "also": [
-    {
-     "source": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uUzVfLWRFV0lwOUJhYTdKRTdmcmJySVFRRkJQLVBPYjhjaG1oa3RQU1Y5VF9PbzVJTzg2dlcwZzdlbnY1Ny1zb1VsQXlGWWVBN1JJX2pIQXVvM3ZzU3RGS21ZSFM?oc=5"
-    }
-   ],
-   "first_seen": "2026-12-11T13:10:57Z"
   },
   {
    "id": "28474484212d4a43",
@@ -6506,6 +6758,29 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-11T13:10:57Z"
+  },
+  {
+   "id": "04bdb8ef5eb3f95c",
+   "title": "AI Power Boom Revives Natural Gas as Infrastructure Bet",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc0tSMm96OW5sMFBibjFHdFdKWTlJRzQtdE5seGFtNmFhaWUtNS1Tc1J2ZHVZVU5NZC1KbGsydk81WEVMUDQyejZwdjVtTEpjdWhQcENqZURlcTFYT09mZjdiMUo0aWJJQmdFRi1nM3JkR2t6VFRIX25OWVVCR210Qjd0YWNER19fNDlERUVEcw?oc=5",
+   "source": "EnergyNow.com",
+   "published": "2026-12-11T08:09:05Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-ceg",
+   "categories": [
+    "holdings",
+    "semis"
+   ],
+   "symbols": [
+    "CEG"
+   ],
+   "base_score": 5.0,
+   "source_bonus": 0.0,
+   "score": 5.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-12T02:53:05Z"
   },
   {
    "id": "8707a418585d20e2",
@@ -6777,29 +7052,6 @@
    "first_seen": "2026-12-11T13:10:57Z"
   },
   {
-   "id": "d5c9eabf843234f2",
-   "title": "Every OpenAI Wobble “Ultimately Does Hit Shares of Oracle,” per David Faber, Even With $130 Billion in Cash",
-   "url": "https://www.tikr.com/blog/every-openai-wobble-ultimately-does-hit-shares-of-oracle-per-david-faber-even-with-130-billion-in-cash?ref=yahoofinance&tlnk=yf-261211-x22cmw7p&.tsrc=rss",
-   "source": "Yahoo Finance",
-   "published": "2026-12-11T06:44:56Z",
-   "summary": "Key TakeawaysOpenAI’s annualized revenue reportedly stalled at about $50 billion in November, nearly 20% below target. CNBC’s David Faber says every OpenAI wobble hits Oracle’s shares, despite OpenAI’s $130 billion balance sheet.",
-   "lang": "en",
-   "feed": "yh-be",
-   "categories": [
-    "holdings",
-    "semis"
-   ],
-   "symbols": [
-    "BE"
-   ],
-   "base_score": 5.0,
-   "source_bonus": 0.0,
-   "score": 5.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-12T02:40:47Z"
-  },
-  {
    "id": "b1b9384fd5cb7ae4",
    "title": "HBM 太貴，中國 AI 業者試圖用 SSD 突破記憶體瓶頸",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuWkFQTnNucGR6V1g2Nm45djRXby1ULUZ5TkVlcldlRzJ2Z0NwTlVjeWxueU42Y29feHE1bzdtMGtJcVZYbFdKSTMxWWIzRFl4aW9PQ2hWSXJuVll6Wk94eHBqUElBaWk3?oc=5",
@@ -7000,29 +7252,6 @@
    "base_score": 4.5,
    "source_bonus": 1.0,
    "score": 5.5,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-11T06:37:39Z"
-  },
-  {
-   "id": "5060dae4ba7f902b",
-   "title": "AI Made Taiwan And South Korea Market Darlings In 2026. Why Did India Miss Out?",
-   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPcjRRRDRXYzJmcnlodE9LNDhSbDBaOVJOTG83NE11cXowZC1DQ3FXN2JuVFJNeVh2ZUpHOEYwd0NpOGM3a1JLVWZPbmlmQXBSdEhMcm53Vzl2elZpTDNoY0VoMnEyV2dHbFJ4OTYwNS1JNlBseFhwM2t0bEhwRkxFWjFKazQzYWJxbzZCTlBlOHVTR21tQnlRWnJuZFR3VXc2NldJSTFYU0o5eGZSQ3NuZDlWdjI0b0lDbnAyT3Z4SE0tdlgtZmpyZTJzODZCcEZ3LVBtSm1CNDNTejAzalF5b3YxZGI3OUctRzRORE1RS08xZnNIbmEyaXhoZW8zUng2YjNOUElGb0dETVhWNklwYURlLVc1cDUtVnfSAaICQVVfeXFMTWtEUVdDUVRudUlSS2dyRTJIUWRqek9IT1hiaHJCVThvcl9qQmtPNzV2VmJWSldjUjFWYjJIV1hQd0JLRy1UWVE4UHA0UFZBbnFiWmFManFRZ2NlS0tTZHB1NHZzZTdnTkRURGRRcV9sRzBtS0Z5LWxuVk5UQ2IzSWszZDVkRzVZWkdOajN5UHR3N2Z5RS0zTlpSaW0wUFduTjRVbHhOU3hhbTZ2MHcwS0pTNjNWelFGaU52dURILVRKeTZaVWREcWs3eXpWLWlSQXpTTlhzRnVSMzlQVXJxT1lub3JpcldBTC1UMW96ai13Z1VfRkJkRTBPSWZ6NU9SRHZ0NlBNTlk3dmRnQUsyOUljc1pBQjdyeFJYV1BjSnVkRVE?oc=5",
-   "source": "NDTV Profit",
-   "published": "2026-12-11T05:45:54Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-hynix",
-   "categories": [
-    "holdings",
-    "semis"
-   ],
-   "symbols": [
-    "DRAM"
-   ],
-   "base_score": 5.0,
-   "source_bonus": 0.0,
-   "score": 5.0,
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-11T06:37:39Z"
@@ -7746,29 +7975,6 @@
    "first_seen": "2026-12-11T06:37:39Z"
   },
   {
-   "id": "6f42987856013d1e",
-   "title": "AI基礎設施走向機架級 記憶體與高速互連成關鍵",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOXIxdGVnenlyM0xnazBlbDl0YUk1bUNLLUpfXzZ2U05oQ3NObWVNR3hHSnBUQmh3UDJNLU9zd1NfTWxpSHcwU0I3dk5SLW1xX0xELUJ1NjB2aDNMN0FKazViMDVoODNCMHl2TGRROUlBNEtkWlo3cHYxTUk3d29aeEI0Z0FlRjdDdXQ5NkU0V0xBUTIxeUdFLTFIbFV3THF4TkJ0ZXQtODN3ckhTcEZF?oc=5",
-   "source": "電子工程專輯",
-   "published": "2026-12-11T02:01:48Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-memory",
-   "categories": [
-    "holdings",
-    "semis"
-   ],
-   "symbols": [
-    "DRAM"
-   ],
-   "base_score": 6.0,
-   "source_bonus": 0.0,
-   "score": 6.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-11T06:37:39Z"
-  },
-  {
    "id": "58f5430add7f1416",
    "title": "康舒11月營收創新高，燃料電池、資料中心電源帶動- 新聞",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMzZxbUd1eURPTkVQTm53cjlGNzkxcE90ZlNjNW5WeUxOMXN4dDMydnFzNFhydkZuQTEwZHNXaU9RMVMwSS1xcEtMUEtwWjU5Y2szZV9OYW9yakFDcHZJZTFkZUJsTDVQVEI2UldZQlhZZTlHY2gyTF9TSC1SRFh0dG1tek1RUWdoeVZJWTdjMXVfZw?oc=5",
@@ -7840,29 +8046,6 @@
    "first_seen": "2026-12-11T06:37:39Z"
   },
   {
-   "id": "34e07032262b6bf1",
-   "title": "[News] Micron Earnings Preview: Weakening NAND Prices Challenge Management’s Tight-Supply Outlook for 2027–28",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPc1puUjU4bGFoVzd5QkM0QWlDa2lkSFRGSF9CVWZSQnM5cnB5bGFwTWFGZTdLMlJVeWcxUVFSQ0MxR2pxUVJiOE5QMjVUSno4eHUteGtlN3ptZXlIdk9ocXZ3eDVvcU1TcWktNjBaekxfazExdDRuZ3VmNDFSZmNtaDgwM3NkeEZxZkhxV2VhUHMxcERsUlRUelN1Q25ZS1AwaTFfV0xjZXNraGFxVzlBSHh5aDZkeGJ0ZlZWYWh2QkxkMlYwNWJNZU5HaTR2cFZ3V1V1NGl2YzNqTXNYSThQNjVmOA?oc=5",
-   "source": "TrendForce",
-   "published": "2026-12-11T01:31:16Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-memory",
-   "categories": [
-    "holdings",
-    "semis"
-   ],
-   "symbols": [
-    "DRAM"
-   ],
-   "base_score": 6.0,
-   "source_bonus": 0.0,
-   "score": 6.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-11T06:37:39Z"
-  },
-  {
    "id": "e93f20f338b0249d",
    "title": "川普批華許不敢挑戰Fed同僚「沒勇氣」帶頭降息",
    "url": "https://news.cnyes.com/news/id/6689849",
@@ -7880,28 +8063,6 @@
    "base_score": 7.0,
    "source_bonus": 1.0,
    "score": 8.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-11T06:37:39Z"
-  },
-  {
-   "id": "fdb75cad388377f8",
-   "title": "South Korea's Intellian Technologies Recruits Samsung, Nokia Veterans to Overhaul LEO Satellite Communications Operations",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBuT2ZFSzBYaUR1MWh2R1dWdngzRUw0X0FaWEY1c0c5QXVhQXZIQkpIV1BsbjRRMVRSbWpHMkJKTGh4aWRqMTR0TWhTSFNmTXFQQ29SNjNFVGFnSkJKbHBfTFZLcmNMN2htaHl0VU5rUGUyeENydUE?oc=5",
-   "source": "BigGo Finance",
-   "published": "2026-12-11T01:25:00Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-nok",
-   "categories": [
-    "holdings"
-   ],
-   "symbols": [
-    "NOK"
-   ],
-   "base_score": 6.0,
-   "source_bonus": 0.0,
-   "score": 6.0,
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-11T06:37:39Z"
@@ -7954,29 +8115,6 @@
    "first_seen": "2026-12-11T06:37:39Z"
   },
   {
-   "id": "bf49e5486b734ee3",
-   "title": "Samsung Electronics and SK hynix Lose Over 100 Trillion Won in Market Value Intraday... Give Back All Gains This Month Despite 244% Surge in Semiconductor Exports",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5CVFEybjdpN0xSMFBzdWR3NFZTbVowdnRla1oyWldMVUVvcEtzQUo0VzNhTnhLdXE2Q05yN1dUTHNGanMtb3RqY0tLMlgyNEk?oc=5",
-   "source": "매일경제",
-   "published": "2026-12-11T01:00:36Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-hynix",
-   "categories": [
-    "holdings",
-    "semis"
-   ],
-   "symbols": [
-    "DRAM"
-   ],
-   "base_score": 6.0,
-   "source_bonus": 0.0,
-   "score": 6.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-11T06:37:39Z"
-  },
-  {
    "id": "ee62cfd65d3b6414",
    "title": "道瓊為他重挫逾4000點 紐時專欄：川普再挺 黃仁勳也非不可或缺",
    "url": "https://news.cnyes.com/news/id/6689696",
@@ -8011,87 +8149,20 @@
     "holdings"
    ],
    "symbols": [
-    "GEV"
+    "GEV",
+    "CEG"
    ],
    "base_score": 6.0,
    "source_bonus": 0.0,
-   "score": 6.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-12T02:40:47Z"
-  },
-  {
-   "id": "f4be0522d68d0cae",
-   "title": "外資喊「這記憶體」目標價636元！美光狂飆11％吹響反攻號角群聯也上看2700元、記憶體缺貨潮恐再延燒3年",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9rcnJGdjVYbjdwR0tNWDNnaTc2OUF0cHlWeTdhN0JrZ2o2QWVhelVRaUxIeXFSSmNyMnF4Y1VqOENWSl9aMy1sMzk0Zw?oc=5",
-   "source": "FTNN 新聞網",
-   "published": "2026-12-11T00:53:00Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-memory",
-   "categories": [
-    "holdings",
-    "semis"
-   ],
-   "symbols": [
-    "DRAM"
-   ],
-   "base_score": 6.0,
-   "source_bonus": 0.0,
-   "score": 6.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-11T06:37:39Z"
-  },
-  {
-   "id": "81a37bd6216593d1",
-   "title": "GE Vernova is the author's pick over Constellat...",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNekoycHFUS01wNWFZSHBOR2JGSmloS0ozUF9qVEh2OWxNYVZZSlpSa2dWYXh1a2RwN1pxcmp2M1lCeVNDeFJNVDExbDJaV3djYnAzR1BTUktuN0lGdFBrek9ra3lUb0hMZkw3WE00cWVpeUhQVTZrOFpMN2tYUDc4OXgxUGR5a2M?oc=5",
-   "source": "Pluang",
-   "published": "2026-12-11T00:52:36Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-gev",
-   "categories": [
-    "holdings"
-   ],
-   "symbols": [
-    "GEV"
-   ],
-   "base_score": 6.0,
-   "source_bonus": 0.0,
-   "score": 6.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-12T02:40:47Z"
-  },
-  {
-   "id": "82f15b4b2ed2cf3d",
-   "title": "韓股開盤／KOSPI一度跌逾4%三星、SK海力士重挫",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5JSWxZREZnNmt1OXE0V3oxR0JfZW5HRnJVQjFFSTdoczVKUF9mOWJvRWQ1VUZTdnpEVVFQdmwxcVgtOG51b3NDTUE1OU9UWHM?oc=5",
-   "source": "鉅亨網",
-   "published": "2026-12-11T00:49:00Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-memory",
-   "categories": [
-    "holdings",
-    "market"
-   ],
-   "symbols": [
-    "DRAM"
-   ],
-   "base_score": 4.5,
-   "source_bonus": 1.0,
-   "score": 6.0,
+   "score": 6.5,
    "coverage": 2,
    "also": [
     {
-     "source": "優分析 UAnalyze",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aV2FIVzdKYzAwc2hfcHFqNklUX09RaWQwXzhMTlBocFpUaDdHMHZrUTM0QmdzX1NmWnZMb0JWbnJjNGpZejV3UWMzTlQ1d0lMX2QyVnFB?oc=5"
+     "source": "www.sharewise.com",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTkJjT0ozSGxVcFB6NFVMRTlQTV81WlRFbFdWVDdFNHphVWlwZTFxNGlWUGZHZm42d1ljQ1FxdktYcGw4SGRlNXdyVWFPZlZFbUswcnQxM181WkY3NmJVOERpYlpmUVNVZWVPZG1oOGZySjNZRTNlV1pqellFQk1QQjNnaHljY21vckpxZ1BZUHpKdG5GTHYzOGo0Y2xOWEFvaEROMDFVS1JNaGt1WDMwbmMzbl90UEVReUdoakVveEFnNGJoUmpBQmN0ZTdUamRsQkpDVGZ4SQ?oc=5"
     }
    ],
-   "first_seen": "2026-12-11T06:37:39Z"
+   "first_seen": "2026-12-12T02:40:47Z"
   },
   {
    "id": "aa3298ca027c3185",
@@ -8247,13 +8318,19 @@
     "market"
    ],
    "symbols": [
-    "GEV"
+    "GEV",
+    "CEG"
    ],
    "base_score": 10.5,
    "source_bonus": 0.0,
-   "score": 10.5,
-   "coverage": 1,
-   "also": [],
+   "score": 11.0,
+   "coverage": 2,
+   "also": [
+    {
+     "source": "The Globe and Mail",
+     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOdTFldGh4NHkydkx0SVFmUzlPSUZoU3EzYmtiRFlIbGZldUJZeHFIcW5DU0RyWFBTdTFGWHNQM3Z5bW5KVFF0LU52bXBDZlBJYmM1OXdvb2JnRm9penpUN1dSdWU1eHRMb1dvRFctMEJfSm5uQ0VHYjB6Nm5aSXhOOTE4eDdVbUt1Uy10QVFqN1ZKbHk4NXhjYnJvN1Q3ZkRiTFdCR3dkOXRrM1Q4ZU95QzV2aENmTVk4VzRxU3lTVzRTLTl4TDhnR0psWG43TFBmRGJLNFpqOFdNeUJVeHhWM3hzejRDUXd3M1VGelY5UjNndThPUm1DQV9sRGVYamVmdS15YUwzY00zZw?oc=5"
+    }
+   ],
    "first_seen": "2026-12-12T02:40:47Z"
   },
   {
@@ -8370,33 +8447,6 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-11T06:37:39Z"
-  },
-  {
-   "id": "065840f5b8fd0b16",
-   "title": "Why is Bloom Energy stock sliding today? By Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQUlMUU4xQmVXS3JDLUZySHRrTm9RN0NrZjFnb0pBWkZqTnVQckdSTW5UVDdFeTQwX25VaWxzaF9rNE5zZnZvbF8wdjhNZzVEWFRFZlJoU2VrbFlJZVdIU3RiUE9Zem9hN1IwNzl3RFczcjYzT1ctSlVleUcydEwwRFMxN2k4Q0JKNWxEVnN4ajBNdVNKYWZqUzM2MmlmZ3RNd1E?oc=5",
-   "source": "Investing.com UK",
-   "published": "2026-12-10T23:02:03Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-be",
-   "categories": [
-    "holdings"
-   ],
-   "symbols": [
-    "BE"
-   ],
-   "base_score": 6.0,
-   "source_bonus": 0.0,
-   "score": 6.5,
-   "coverage": 2,
-   "also": [
-    {
-     "source": "Investing.com",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX0dRUXZWZEZqUHQzOHBOUEV6Q01qTGs0bWxielRCSnBReXhRNkJhM1pHa2VYWU9FNzJGa202NWticnJyZUl5bGtxY2kwNG9ZQWN6Sy1tT3k2c0NEWmlNNGtrbnQzZThuT2YtU2pGOFcwMXNVLWh2UllWZ2VyNzhENkhlQWNkTGdUNVZFUlVYcTQydDNzZVNSYTRzR3RfRTNscERZ?oc=5"
-    }
-   ],
-   "first_seen": "2026-12-12T02:40:47Z"
   },
   {
    "id": "43377eaa07e5d079",
@@ -8552,28 +8602,6 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-12T02:40:47Z"
-  },
-  {
-   "id": "1396853f03aab162",
-   "title": "美股重挫 川普指責聯準會瘋了、升息害的",
-   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNUFJJbW55TVhQZk5DRXRZbjhXTllpeGpXSG5oa1RYT2ZQOHVCcUh6X1ZIcVp1RDBXQ3MzRVJ5QzV0V0UzSDNuMDFhYUR1dkhJWjZrVm9SUndkT21pZkoxNXVkaHZiMEdPdU1sNWVmZnVXMUVoc0tCV3hnb1Q0d2MyS0ZXNDl6UUNJODg0eFJDVFEtNS1BVlR2ald1Uy1QdWxfazQtYWVvUHFlTnNNSy0yQXkwMWZBNk91a2JYNHlWQUhUbmp6azBXVjV3QnhhUUlfdXQ2TTR4dGRKRnh1OHBMbUQ3WU5DanBKTl9FbHM4RHByZDVoU09vTzlNQmlzV2dlSkxlVllCSUJrcVMwcG01TG9HMVNSUXBUUzJvTXRkZkxtdw?oc=5",
-   "source": "Yahoo新聞",
-   "published": "2026-12-10T21:59:37Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-market",
-   "categories": [
-    "macro",
-    "world",
-    "market"
-   ],
-   "symbols": [],
-   "base_score": 7.0,
-   "source_bonus": 0.0,
-   "score": 7.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-11T06:37:39Z"
   },
   {
    "id": "d56dc9e549599c51",
@@ -8732,29 +8760,6 @@
    "first_seen": "2026-12-11T06:37:39Z"
   },
   {
-   "id": "21c46ee2aad4c5d4",
-   "title": "Jim Cramer's Trust Buys FedEx Freight and GE Vernova During Thursday's Market Sell-Off",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQc08wRzA1WjhWd2VNc2VDUXI2Z0ZNTmtIMllEWmdsaXdaaXlya2hyY053cDA5SzA1VlZDSjY1MWV2eGJoMWl6eEJyQ0FTM0dDdjBJWlAzR3hUZDRJa25OUWV0OFJ6cXR4X1lpMjZNQXgxeDdHRTZ1SWwtSGJ2cTJZWklSSXVIczlQNS15djhHNjRDOGNxcnQ2cFljTVRuWDdlbGFNOVdsWVBMNC1ZN00tcDV5cTM4SUhNd1NRN0hPbndxaVdHVmR4cENiY0dPWTl3djVuTVp1NXU0ZExLTU85U0RyNA?oc=5",
-   "source": "TradingView",
-   "published": "2026-12-10T20:14:14Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-gev",
-   "categories": [
-    "holdings",
-    "market"
-   ],
-   "symbols": [
-    "GEV"
-   ],
-   "base_score": 7.5,
-   "source_bonus": 0.0,
-   "score": 7.5,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-12T02:40:47Z"
-  },
-  {
    "id": "d094ab7706501db4",
    "title": "Bloom Energy Slides 6% as the AI Trade Unravels, but the Fuel Cell Maker Has Still More Than Doubled This Year",
    "url": "https://247wallst.com/investing/2026/12/10/bloom-energy-slides-6-as-the-ai-trade-unravels-but-the-fuel-cell-maker-has-still-more-than-doubled-this-year/?.tsrc=rss",
@@ -8862,55 +8867,52 @@
    "first_seen": "2026-12-12T02:40:47Z"
   },
   {
-   "id": "3d3dcab12355c815",
-   "title": "Nokia Launches Four Affordable Feature Phones With AI Assistant",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTjgwcnEwZW0wd1l1VV9JcU5JaURub1ZETzhoRk9WUldxQVRmQk9PUVdDalhUUTVfSEdVR2daanlSNjBUbnF3Q19saXQzbDhONVBYZjBXbnZlam55WThwZmVYZHp3aGI1dzVjM0J6VGs2dldnSkJJQl9yZE9CaVRfMGZlSkNMX05DNm5GZDZXM1Y5TVU?oc=5",
-   "source": "TechJuice",
-   "published": "2026-12-10T15:03:09Z",
-   "summary": "",
+   "id": "325f3e26c1c2f4bc",
+   "title": "Is the AI Trade Over? These 3 Infrastructure Stocks Tell a Different Story",
+   "url": "https://www.marketbeat.com/articles/is-the-ai-trade-over-these-3-infrastructure-stocks-tell-a-different-story/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+   "source": "Yahoo Finance",
+   "published": "2026-12-10T13:10:00Z",
+   "summary": "Amid NVIDIA's turmoil, Vertiv, Comfort Systems USA, and Constellation Energy have fallen 25% or more despite strong earnings, growing backlogs, and long-term contracts supporting continued AI infrastructure demand.",
    "lang": "en",
-   "feed": "gn-en-nok",
+   "feed": "yh-ceg",
    "categories": [
     "holdings",
-    "semis"
+    "semis",
+    "market"
    ],
    "symbols": [
-    "NOK"
+    "CEG"
    ],
-   "base_score": 9.0,
+   "base_score": 10.5,
    "source_bonus": 0.0,
-   "score": 9.0,
+   "score": 10.5,
    "coverage": 1,
    "also": [],
-   "first_seen": "2026-12-12T02:40:47Z"
+   "first_seen": "2026-12-12T02:53:05Z"
   },
   {
-   "id": "0b0d77358545a281",
-   "title": "Bloom Energy Sinks 14% in a Week on AI Funding Fears. Buy the Dip Before Oracle Reports?",
-   "url": "https://www.tikr.com/blog/bloom-energy-sinks-14-in-a-week-on-ai-funding-fears-buy-the-dip-before-oracle-reports?ref=yahoofinance&tlnk=yf-261210-p4g9wr5r&.tsrc=rss",
+   "id": "2a070e6e4a64f136",
+   "title": "Constellation Energy Sinks 12% in a Month as the AI Sell-Off Drags Power Stocks. Time to Load Up?",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSDUzbWJTNjFiS3MxSnhib3FPT1E5cW1WTWZFbUQ2QjBOakwzUnpLTXllSmF0TGlBME1XYUVKU25kWGsxaEUtUzRFNEpTSGNwOFFwUkJRMXozM3FBLV84Tm9OMUprTzZyUnpRcmNDMEJjSWNfVmtRdTFQWFNMNE1PZjRxbUN4VEpuendDTG5XaWc4dkUzTEhVVXU1cmJxOXUtVGc?oc=5",
    "source": "Yahoo Finance",
-   "published": "2026-12-10T13:00:01Z",
-   "summary": "Key TakeawaysBloom Energy fell 14% in a week as worries about AI data center funding also hit NuScale Power and Applied Digital. None of the news came from Bloom: a forecaster cut its neocloud spending estimate by 40%, and some Oracle lenders reportedly want to sell their loans.",
+   "published": "2026-12-10T13:01:51Z",
+   "summary": "",
    "lang": "en",
-   "feed": "yh-be",
+   "feed": "gn-en-ceg",
    "categories": [
     "holdings",
-    "semis"
+    "semis",
+    "market"
    ],
    "symbols": [
-    "BE"
+    "CEG"
    ],
-   "base_score": 9.0,
+   "base_score": 10.5,
    "source_bonus": 0.0,
-   "score": 9.5,
-   "coverage": 2,
-   "also": [
-    {
-     "source": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZlE2OWdOak5Fb081T0Mzd0RFMWxadXN3SHpUSy1SMVBHQ1NnMEZGcVk2LWJfcUFpaTZhc2N5QmpUTFZPc19PbzhVSTB3QlVXaVBXM280bTlIVzVxQ3hOLVY0b1ZuZzZ3TmE4REc4STdfb2N0a2tNWGQwMVJYc3A2N0xXblcyeFR1UmNMeld3TVBVcWl1SFBVX0JCN0RVN2hFQXNfR2MydFdnWFZoQmhZVQ?oc=5"
-    }
-   ],
-   "first_seen": "2026-12-12T02:40:47Z"
+   "score": 10.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-12T02:53:05Z"
   }
  ],
  "feed_errors": {}
