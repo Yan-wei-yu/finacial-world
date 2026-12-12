@@ -1,43 +1,12 @@
 {
- "headline": "油價重挫、費半反彈4.24%，但週線仍收黑",
+ "headline": "費半單日反彈4.24%，但週線仍收黑，AI籌資疑慮未散",
  "mood": "中性",
- "mood_reason": "費半單日強彈、VIX 回落，但週線收黑、通膨與 AI 融資疑慮未散",
+ "mood_reason": "油價大跌與晶片股反彈止跌，但週線收黑、高利率與AI籌資疑慮仍在",
  "key_points": [
   {
-   "title": "油價大跌緩解通膨疑慮，美股止跌",
-   "detail": "國際油價重挫逾5%，減輕通膨疑慮，美股止跌。那指收漲1.09%，費半大漲4.24%，恐慌指數回落11.36%。",
+   "title": "油價大跌緩和通膨疑慮，美股止跌",
+   "detail": "油價重挫逾5%至4個月低點，減輕通膨擔憂。那指漲1.09%、費半強彈4.24%，但道瓊收黑，那指本週終止連二週漲。",
    "impact": "利多",
-   "sources": [
-    {
-     "n": 2,
-     "title": "美股隨油價大跌減輕通膨疑慮而止跌 下周輪由甲骨文、美光解答AI疑慮",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5KclFkaXg4UVBYVXlzZExKWHlwQWN4aFBkMHBkUS1rX2cyajBDSFJEbFp4eDg0OVFuSk8wOHpiTk9KYU1NNm5RYWgyZWoxcmZ2?oc=5",
-     "source": "UDN"
-    },
-    {
-     "n": 10,
-     "title": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeW5RS2pLR2NvaFBYWFNHTlZmQ0hkQkx2SlQ5VFRfY2dfd3FRM1JWUWcwTnpGaHZUQUdGT1Y1b3BxbmUyVHRnc1lhelc1WEhYLUZ0Ylk0YWF4TWdpTFhPZWw0NmVZVlNCVHU1Y0dJSEJCbmJsTUlyNUF1MUgtWjgwZmltTkllMk52OGxBWWtaT25rSGFNRUtza3IyWVZWOHZ1eXA0?oc=5",
-     "source": "AP News"
-    },
-    {
-     "n": 25,
-     "title": "美股｜國際油價重挫逾5％ 道瓊收黑 費半強彈4.2％ 台積ADR漲2％",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iMmxhUlg2a0lVelpQNzJkcHdQUXQzRkpoUlJwVmZGT3pJZERGbkF5cTYzajhUS2RUVk1fUkZFcjJLOGVlYmN0Y3QtNEltTG9qbW1pdDI1dHNjM1g0dEZB?oc=5",
-     "source": "工商時報"
-    },
-    {
-     "n": 33,
-     "title": "國際油價大跌帶動！美股漲跌互見 道瓊跌154點、費半上漲4.24%",
-     "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxNeGlrN1N3bkFxakdTNG5zcjJIOGFpSUN5M3B2M3V4Y1ZnMmFNYWNqSUk3MjFUbHVLU3oxb1JzcXZvdmdOTEpnUDYtUkpVRERFZHBTSkdZYlVjd0Q4NFBPeUdGZ0lBRVhTeXBwdXFLSWJBYjJvUW1uX1pXTE9pRDJFOS1lNHJwMFVzdnhPY0tjc2xHdlE3S1RIUG0tRVZYaGdOMG50SktpNDNwZzYtTUlJTm1tSHR1MW9yZ0tSVzNxbDlVcWx5OHpZb0dyTFVwSW9TYmlpSFViVkMzNDZYLUJkVGFab3J5MFo4YzZGNVk1VTVSRkhYZGhzZExNMVQxSHg4LXNVZ0ZlR0VGU2UtT01rbmllbVpSNzdndmtHQ1Q0Y0pROXZLTlFoQmd0Y2o0MC1pUDU3OFNYanVCSV9ib1IxcnoyWFJnY3BxVzZZSFlmRlgxbzFIc3hiUDQyNUxnQ1lGXzZNYzNVbVk?oc=5",
-     "source": "Yahoo新聞"
-    }
-   ]
-  },
-  {
-   "title": "晶片股反彈，但週線仍弱",
-   "detail": "博通、美光等強彈，美光盤中漲6%至7%。不過道瓊、標普週跌逾3%，那指終止連兩週漲勢，反彈能否延續仍待觀察。",
-   "impact": "中性",
    "sources": [
     {
      "n": 1,
@@ -46,13 +15,38 @@
      "source": "鉅亨網"
     },
     {
-     "n": 29,
+     "n": 2,
+     "title": "美股隨油價大跌減輕通膨疑慮而止跌 下周輪由甲骨文、美光解答AI疑慮",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5KclFkaXg4UVBYVXlzZExKWHlwQWN4aFBkMHBkUS1rX2cyajBDSFJEbFp4eDg0OVFuSk8wOHpiTk9KYU1NNm5RYWgyZWoxcmZ2?oc=5",
+     "source": "UDN"
+    },
+    {
+     "n": 11,
+     "title": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeW5RS2pLR2NvaFBYWFNHTlZmQ0hkQkx2SlQ5VFRfY2dfd3FRM1JWUWcwTnpGaHZUQUdGT1Y1b3BxbmUyVHRnc1lhelc1WEhYLUZ0Ylk0YWF4TWdpTFhPZWw0NmVZVlNCVHU1Y0dJSEJCbmJsTUlyNUF1MUgtWjgwZmltTkllMk52OGxBWWtaT25rSGFNRUtza3IyWVZWOHZ1eXA0?oc=5",
+     "source": "AP News"
+    },
+    {
+     "n": 26,
+     "title": "美股｜國際油價重挫逾5％ 道瓊收黑 費半強彈4.2％ 台積ADR漲2％",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iMmxhUlg2a0lVelpQNzJkcHdQUXQzRkpoUlJwVmZGT3pJZERGbkF5cTYzajhUS2RUVk1fUkZFcjJLOGVlYmN0Y3QtNEltTG9qbW1pdDI1dHNjM1g0dEZB?oc=5",
+     "source": "工商時報"
+    }
+   ]
+  },
+  {
+   "title": "記憶體與AI晶片領漲",
+   "detail": "美光盤中一度漲6至7%，博通同步走強，台積電ADR漲約2%。美光12/17盤後公布財報，被視為檢視AI需求的關鍵。",
+   "impact": "利多",
+   "sources": [
+    {
+     "n": 30,
      "title": "費半狂飆4.24％！博通、美光強勢反攻台指期夜盤大漲779點下週2大AI財報成焦點- 國際",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9yOVRwNjR0cWkwSzk2S1dMMUdUSjdvbHNMTDE5OF9KaGVBMnJUbXFjZmRON1RSZHFQdjNSNE5ReEFsMEc3RkdZN2RsYjBsZUcweFYwcDBEb1NNVUFXVFJSbTl4VHd3dVhFRnc?oc=5",
      "source": "旺得富理財網"
     },
     {
-     "n": 31,
+     "n": 32,
      "title": "科技權值股回神！美光狂漲6%、美股四指數漲多跌少 台積電ADR上揚2.07%",
      "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxPZEZIRHpyTklmSTFwNW1PVEFuWGFtWlZ0eFlFNENOYmxPd2IzLVQwTDIzdjRXSDgzZ1lKQ1U2amVReTBWMkdCWU82QVhPNVNnNUk1RkhtMTIwRVNkcFcwVE1xSEpsbHgxTmlyakVNX0dGMm9fREhxS3dGazFFQzJQU01oYmJqV3B1MDQtVFBVRy1lQkM2bVZFQjdYT2x1Q2R6SmJsRFZNWGd0dk4zUlVSQjdDRV9Nei1DRzNnVmRhTnNwa002eFhCcmR0djNKZVh0WnhaSU9WN1R5Z0tsbHFtaGpPMzc2T3IxRUVsWmlZdHByMW4xZjhlXzVlQjRVNWhYZlNtamJESWxwdzFzZzFCOTF2T3ZBeEVCVzFyMzl2eTh3R2k5MEVnaVhUUnhCUXh2U2lGZ2hsZGx4cXpkMmtXN1MzTWktRkN3V3JqdUFHRlViUGFQTk42YTBSWmlsTE1YSjNpX2otbHRsZHdydzVXMEJQWTlhZDFLVkVha0UzdDNRcHpEUXdYS2JzV0VicDBIaExhRE1B?oc=5",
      "source": "Yahoo股市"
@@ -62,25 +56,25 @@
      "title": "Micron Technology climbs 7% as semiconductor stocks move higher (MU:NASDAQ)",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcFE4ZkVhSTdyZGtuSFZWMGlRelFwYlJfeVhBelFiYi1LUF9ndUJ0NGtxdmhXOXVac1FXME92X2VVQnJES0pVejNQVHZCTjBkNlUyTjhRNk0zSk9MRWZUWjZvdmR5SHB6Z09TaXVYV0pfbmttNEhVWVhRamtYZjhnUm1DMk5BNC1wQkp0ZjVPdWVCZFpZTXpUZTlaZjdGdk15ZWZJd2I4YXB5QXlH?oc=5",
      "source": "Seeking Alpha"
+    },
+    {
+     "n": 38,
+     "title": "美股盤中／費半反彈3.5% 博通、美光雙漲逾6%",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wU3hSdkJ4MjZ1TDR5Y3ZmOC1RS1hWTmRpT3FIcVZES1pfTWNDYkZXbHNJRmtpd3JaRkZ3U0NNbVlqY2c2ZkJkWmk5cFdRRW93STdmNERR?oc=5",
+     "source": "優分析 UAnalyze"
     }
    ]
   },
   {
-   "title": "AI 融資與資本支出疑慮仍在",
-   "detail": "AI 融資斷鏈與資本支出放緩疑慮拖累設備與電力股。Bloom Energy 日內重挫，GE Vernova 一週跌18%。",
+   "title": "AI融資與資本支出疑慮未除",
+   "detail": "週線收黑，市場擔心AI籌資斷鏈與資本支出放緩，拖累Bloom Energy、GE Vernova等AI電力相關股。",
    "impact": "利空",
    "sources": [
     {
-     "n": 4,
-     "title": "GE Vernova Dropped 18% in a Week as JPMorgan Flags “Peaking Power Orders.” Time to Sell, or Load Up?",
-     "url": "https://www.tikr.com/blog/ge-vernova-dropped-18-in-a-week-as-jpmorgan-flags-peaking-power-orders-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261211-295cpqh3&.tsrc=rss",
-     "source": "Yahoo Finance"
-    },
-    {
-     "n": 5,
-     "title": "美股動向｜Bloom Energy跌6%受累AI股回調，年內仍飆逾倍 | 即時新聞 - 新聞",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcmw2WGEyYXdxUVlZQmZ3WnYxdEktQ2ZqbEp5Qzh2Z1lnRUZpOERSdlJETmFQUy1XNzJQNjE0NUp3ZlJjaTMwejI4SUpzbjc2MDlWR0dwRXptWkZudFVQRlhGc1hNWU5fSjR1LXZsRjI1QUoyNEtzbDFza0Q5MDY2XzdsaWRfR3FxQ2pyUGZLaEtrZ2gwN2FxY2FMOHBva3lx?oc=5",
-     "source": "etnet 經濟通"
+     "n": 29,
+     "title": "華爾街周線收黑：通膨疑慮回籠、AI 融資斷鏈拋售潮引爆下殺",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yUzhyaE5sRGpiWS1xQ243RFA1bUdPa1JuV2c1OVF5R0l3bktLRjVNeGc2WUxtaEdEN0JPME1USG85emxhN3N1RXltcVJWNmZXcmg3ejhob014OS1fUXhDanNKV0tyRlE?oc=5",
+     "source": "CMoney"
     },
     {
      "n": 6,
@@ -89,16 +83,22 @@
      "source": "美股放大鏡"
     },
     {
-     "n": 28,
-     "title": "華爾街周線收黑：通膨疑慮回籠、AI 融資斷鏈拋售潮引爆下殺",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yUzhyaE5sRGpiWS1xQ243RFA1bUdPa1JuV2c1OVF5R0l3bktLRjVNeGc2WUxtaEdEN0JPME1USG85emxhN3N1RXltcVJWNmZXcmg3ejhob014OS1fUXhDanNKV0tyRlE?oc=5",
-     "source": "CMoney"
+     "n": 40,
+     "title": "GE Vernova (NYSE: GEV) Hits Year-Low Valuation Multiple As Nscale Financing Delay Triggers Sector Selloff",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPU1ZzSjhfc2lYdWN4ZWlNSUtpUWU1QVUzdFFHS1A4UGZDTGRpZ05VSTZRb1RBQnk1ajd4V3NqTEFjNGtGWGpodVJNQVJ1eWk0VjhqVWxRaU5KU3hkdHpRYjVjYkk4ZTdaWDBsM1ZVYm02QWdlaXhmaDRuUGhIaGFqTEFzbGZlV2syUmFNM25GR2JDLXQ5VndmV1J5WHROUVN1eTlXNy1abk9UdlRTRng4SjhyRWw4WlN1MkFPSGl1X00tWnFZQjF1NUJjRFNHSk9ZVlZZV1JEWnJfLWFXM21HS2cyWS16dw?oc=5",
+     "source": "Foreign Policy Journal"
+    },
+    {
+     "n": 4,
+     "title": "GE Vernova Dropped 18% in a Week as JPMorgan Flags “Peaking Power Orders.” Time to Sell, or Load Up?",
+     "url": "https://www.tikr.com/blog/ge-vernova-dropped-18-in-a-week-as-jpmorgan-flags-peaking-power-orders-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261211-295cpqh3&.tsrc=rss",
+     "source": "Yahoo Finance"
     }
    ]
   },
   {
-   "title": "高利率與聯準會偏鷹",
-   "detail": "市場消化 FOMC 後的偏鷹訊號，通膨資料與 AI 財報是下週焦點。美債10年殖利率仍在4.88%高檔。",
+   "title": "聯準會偏鷹、利率壓力仍在",
+   "detail": "報導指聯準會官員立場偏鷹，並有升息相關說法拖累個股；美債10年殖利率4.88%仍高。",
    "impact": "利空",
    "sources": [
     {
@@ -108,28 +108,22 @@
      "source": "BigGo Finance"
     },
     {
-     "n": 13,
+     "n": 10,
+     "title": "Fed hike and AI funding worries knock Samsung and SK hynix lower",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1nVTVSd0xkQ0Iyb19hOWVRaEh1eXd3WUVKZF9jeVZ5R1d4UTNnSTFZQVBzWGw1cVFKdXhFMTdRSjRVekpheWkxQUlJRjE4eUhjUng5Z0RxZzdTZFRPTkFveldWd29mUW50TG4wdVlzdk5oMnc2M3JmVlU5M2p2UQ?oc=5",
+     "source": "Cryptopolitan"
+    },
+    {
+     "n": 14,
      "title": "Bloom Energy shares fall amid Fed rate hike and fading SpaceX deal hopes",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdXZ5UVhiYi1MVHJ2RW0wXzhrVkh3dVdITE03eUw0Mk95aElLaE96dDltNXRSV2pqVUhTT0J1Q0FIUEtVb0ttNzJIQWVfLWhIWDdxYzN4bTZ0cmtDZHdvcHVjZ240WkRNdDM0M000S3RXdXItd3pQWER1M3hYQnJMT1NPNkFXclRtaWtKSGpQUWJrd202Yjg5ajMtS2cxUFVXZHpIa1haWE1IUDNQWHBCZU13YVFSN3I3NW0yeFhZMTEzdGhI?oc=5",
      "source": "StreetInsider"
-    },
-    {
-     "n": 21,
-     "title": "More inflation data, AI earnings next week as hopes of a year-end rally dim",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMndtcmU4RlJWVXZMQXVyV1ZTLWtoZGVGUjhQTmFHVlpaNXloMng5NjRPd25jei1WVWJRRUpJNE5abmY5ZXB4MWxLczBCQmdxWVhoWDBRZGdhQkNvMEo1WDhDMFppS2YtMEpVNzZnYTZUX3BEWmVXYTdTRWNjMjR1NVVkY1U0dTBPbXpNVkEwZWg?oc=5",
-     "source": "CNBC"
-    },
-    {
-     "n": 34,
-     "title": "美股盤後｜美股投資人消化FOMC預期，S&P500先下後上，費半領漲1210｜豐雲學堂2026 年 12 月",
-     "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxQZGp5THJuZ3ZXcm9MY0JwT1JoS0l6NXZSdldrSTZJVjJOVThkc3ZtT1VvM051dDIyRGlIdXAzNWtpTXJlS0VuUUEzNU5oeEUtbzlVbDUtaUltTF9lX0NiR0FLVGhMRnFYanFuVjYtYWNCYmR1NDdMLWh0YmpGWmlxTWdGNFphTzEyazRmV0ctVXdUaGVzRENmbmI0akJDQkdXZXdsQW0wT3NzdjBvai1VSFhTcVk2WUNoTUpMbDRnQkZIOFBhbE1mTzBLSDVTeC1VbUo2WFFueEZReGlfM2VHQ3djQUJKZVVvb3BwSnJSaFRhTE5aaGRZT3FlbHFpc1I5anlBMDA1X3lzd3VJVmZERWpHV09XVXJ6Vlk1T2ZQbmo1b0hES0o3ZW9pYnNnSF9VclpqLWhLdVJHLUluZnVFbzdSSXdJVHVtczNsc1RkUVhqdFRlT3ItazUtWHl5MGhJZE1sb0htUFBrYmFqSlpzVU55ZVhfaXBRdVNrZWo3aTdWTEhYQWNzcW1Xc25fVlg2d3ZJUVpUUmY?oc=5",
-     "source": "永豐金證券"
     }
    ]
   },
   {
-   "title": "記憶體供需與中國競爭議題",
-   "detail": "記憶體價格暴漲，惠普擬導入中國記憶體供應鏈。三星與SK海力士縮減新廠，但中國業者仍擴產。DRAM與NAND走勢不同調。",
+   "title": "記憶體供給面出現變數",
+   "detail": "惠普擬導入中國記憶體供應鏈，中國2D記憶體技術要到2029年才有望量產；報導並指DRAM與NAND走勢分歧。",
    "impact": "中性",
    "sources": [
     {
@@ -139,13 +133,19 @@
      "source": "鉅亨網"
     },
     {
-     "n": 22,
+     "n": 17,
+     "title": "寫入能耗大降99%！中國復旦團隊打造2D 記憶體，獲聯想創投押注力拚2029 年量產挑戰DRAM 與 HBM",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5iem9RMmxnY2RVbFJnTDRBYlBubzBWZTRmSWlHbGlWTUNjZEluUUtLSmZVeGYwd2hsX0pzRnZoTElDVGVYNXAtZ3hJTk1UZExUQVF1ZzdoUVhfcjZ4SlVZMGhILThtQmd6TzN4QVJkbVkyX1VjUGZHUXhB?oc=5",
+     "source": "TechSpace 鐵客空間"
+    },
+    {
+     "n": 23,
      "title": "Samsung and SK Hynix nixing memory fabs as falling prices don't deter Chinese chip makers",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNU5Eb21Mc1Exek5SOUhyeXBPRkhjNHhVQllwbVVFdGNRMlplb012YXFSTWFqM01iZWZ3ek1BWDRSY19kQVU2UnhFbW4xTmphNi1NWWNMVThkbTRSWGNZM0p5VkZjMUp1TDdYSHFjLXlhdGliRzF2WkRnWVpLUFBQZUQxRDlVZjNST2w0VUdBS0otTHFTa3E5WU5XVFFjdGlIcWoyV1hBMXFXUnk5eWg2bzRWbHdYZTkyNnVXVlRuOWJCN1hFaks1TUJmdU12aEk?oc=5",
      "source": "Notebookcheck"
     },
     {
-     "n": 32,
+     "n": 33,
      "title": "記憶體市場兩樣情 DRAM、NAND 不同調 AI 改寫產能供給成關鍵 | 產業熱點 | 產業",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SWVdrOTVLQlBmcWYyR2puSFZodGUxNU11SS1VNVUzcHZjZnRuUWNmWEhzWE5pc1g5bFRFU0dXb1VLcG9IU3BwNF93ZkNSemlnSXR2S0N5N0F6dw?oc=5",
      "source": "經濟日報"
@@ -156,25 +156,31 @@
  "holdings": [
   {
    "symbol": "DRAM",
-   "note": "收盤漲1.84%、盤後再漲0.62%，受惠美光等記憶體股反彈，美光財報在即。",
+   "note": "記憶體ETF收盤漲1.84%，美光大漲帶動；下週美光財報是焦點，中國供應鏈動向也要留意。",
    "sources": [
-    {
-     "n": 31,
-     "title": "科技權值股回神！美光狂漲6%、美股四指數漲多跌少 台積電ADR上揚2.07%",
-     "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxPZEZIRHpyTklmSTFwNW1PVEFuWGFtWlZ0eFlFNENOYmxPd2IzLVQwTDIzdjRXSDgzZ1lKQ1U2amVReTBWMkdCWU82QVhPNVNnNUk1RkhtMTIwRVNkcFcwVE1xSEpsbHgxTmlyakVNX0dGMm9fREhxS3dGazFFQzJQU01oYmJqV3B1MDQtVFBVRy1lQkM2bVZFQjdYT2x1Q2R6SmJsRFZNWGd0dk4zUlVSQjdDRV9Nei1DRzNnVmRhTnNwa002eFhCcmR0djNKZVh0WnhaSU9WN1R5Z0tsbHFtaGpPMzc2T3IxRUVsWmlZdHByMW4xZjhlXzVlQjRVNWhYZlNtamJESWxwdzFzZzFCOTF2T3ZBeEVCVzFyMzl2eTh3R2k5MEVnaVhUUnhCUXh2U2lGZ2hsZGx4cXpkMmtXN1MzTWktRkN3V3JqdUFHRlViUGFQTk42YTBSWmlsTE1YSjNpX2otbHRsZHdydzVXMEJQWTlhZDFLVkVha0UzdDNRcHpEUXdYS2JzV0VicDBIaExhRE1B?oc=5",
-     "source": "Yahoo股市"
-    },
     {
      "n": 36,
      "title": "Micron Technology climbs 7% as semiconductor stocks move higher (MU:NASDAQ)",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcFE4ZkVhSTdyZGtuSFZWMGlRelFwYlJfeVhBelFiYi1LUF9ndUJ0NGtxdmhXOXVac1FXME92X2VVQnJES0pVejNQVHZCTjBkNlUyTjhRNk0zSk9MRWZUWjZvdmR5SHB6Z09TaXVYV0pfbmttNEhVWVhRamtYZjhnUm1DMk5BNC1wQkp0ZjVPdWVCZFpZTXpUZTlaZjdGdk15ZWZJd2I4YXB5QXlH?oc=5",
      "source": "Seeking Alpha"
+    },
+    {
+     "n": 9,
+     "title": "因應全球記憶體暴漲 惠普擬導入中國記憶體供應鏈並轉向長期合約",
+     "url": "https://news.cnyes.com/news/id/6691041",
+     "source": "鉅亨網"
+    },
+    {
+     "n": 2,
+     "title": "美股隨油價大跌減輕通膨疑慮而止跌 下周輪由甲骨文、美光解答AI疑慮",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5KclFkaXg4UVBYVXlzZExKWHlwQWN4aFBkMHBkUS1rX2cyajBDSFJEbFp4eDg0OVFuSk8wOHpiTk9KYU1NNm5RYWgyZWoxcmZ2?oc=5",
+     "source": "UDN"
     }
    ]
   },
   {
    "symbol": "BE",
-   "note": "收盤跌2.42%，受AI資本支出疑慮與升息、SpaceX合作期待降溫拖累，盤後小幅反彈。",
+   "note": "收盤跌2.42%，受AI資本支出放緩疑慮、聯準會偏鷹及SpaceX合作期待降溫拖累。",
    "sources": [
     {
      "n": 5,
@@ -189,7 +195,7 @@
      "source": "美股放大鏡"
     },
     {
-     "n": 13,
+     "n": 14,
      "title": "Bloom Energy shares fall amid Fed rate hike and fading SpaceX deal hopes",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdXZ5UVhiYi1MVHJ2RW0wXzhrVkh3dVdITE03eUw0Mk95aElLaE96dDltNXRSV2pqVUhTT0J1Q0FIUEtVb0ttNzJIQWVfLWhIWDdxYzN4bTZ0cmtDZHdvcHVjZ240WkRNdDM0M000S3RXdXItd3pQWER1M3hYQnJMT1NPNkFXclRtaWtKSGpQUWJrd202Yjg5ajMtS2cxUFVXZHpIa1haWE1IUDNQWHBCZU13YVFSN3I3NW0yeFhZMTEzdGhI?oc=5",
      "source": "StreetInsider"
@@ -198,18 +204,12 @@
   },
   {
    "symbol": "GEV",
-   "note": "收盤跌0.99%，摩根大通示警電力訂單見頂，一週跌18%，但也有人認為估值已回落。",
+   "note": "收盤跌0.99%，一週內大跌，有報導引述摩根大通示警電力訂單見頂，也有報導提到融資延遲。",
    "sources": [
     {
      "n": 4,
      "title": "GE Vernova Dropped 18% in a Week as JPMorgan Flags “Peaking Power Orders.” Time to Sell, or Load Up?",
      "url": "https://www.tikr.com/blog/ge-vernova-dropped-18-in-a-week-as-jpmorgan-flags-peaking-power-orders-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261211-295cpqh3&.tsrc=rss",
-     "source": "Yahoo Finance"
-    },
-    {
-     "n": 39,
-     "title": "Jim Cramer Buys GE Vernova Stock Below $700, 42% Off Its High",
-     "url": "https://247wallst.com/investing/2026/12/11/jim-cramer-buys-ge-vernova-stock-below-700-42-off-its-high/?.tsrc=rss",
      "source": "Yahoo Finance"
     },
     {
@@ -222,21 +222,21 @@
   },
   {
    "symbol": "CEG",
-   "note": "收盤跌3.10%。新聞清單沒有直接相關報導，可能受AI電力族群賣壓影響，但資料不足。",
+   "note": "收盤跌3.10%，與AI電力類股同步承壓；清單中沒有針對該股的直接新聞。",
    "sources": []
   },
   {
    "symbol": "NOK",
-   "note": "收盤跌0.93%，新聞多為AI網通比較與功能手機新品，對股價影響有限。",
+   "note": "收盤跌0.93%，新聞多為AI網路股比較與平價手機發表，沒有明確的股價催化劑。",
    "sources": [
     {
-     "n": 14,
+     "n": 15,
      "title": "Arista Networks vs Nokia: Which AI Networking Stock Is Better for Retirees?",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZmR2MFRIeE5IQzFiVFJMS2p1dGdFcTIxQWloM3lraXFyOWlWRVdpUXB0VU9WSE5IVHZqVmtlNmhlNl9JRURVN1A2cVBDbEp0R0tKN0ktSUdBb0FTUENTU3M1ZGh3YzBNc1dyNGpXWktNbGItMmwxSEY3YTduUnBZZFhYdlJUTHhsUHZTYVJsR1FWa2c2alE?oc=5",
      "source": "Yahoo Finance"
     },
     {
-     "n": 15,
+     "n": 16,
      "title": "Nokia Launches Four Affordable Feature Phones With AI Assistant",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTjgwcnEwZW0wd1l1VV9JcU5JaURub1ZETzhoRk9WUldxQVRmQk9PUVdDalhUUTVfSEdVR2daanlSNjBUbnF3Q19saXQzbDhONVBYZjBXbnZlam55WThwZmVYZHp3aGI1dzVjM0J6VGs2dldnSkJJQl9yZE9CaVRfMGZlSkNMX05DNm5GZDZXM1Y5TVU?oc=5",
      "source": "TechJuice"
@@ -247,22 +247,26 @@
  "watch_next": [
   {
    "when": "12/15（週一）起",
-   "what": "下週通膨資料與AI財報密集，市場關注是否緩解AI融資疑慮（CNBC報導）"
+   "what": "台股與亞股開盤，反映費半反彈能否延續；台積電ADR溢價+8.82%、SK海力士ADR溢價+46.40%"
   },
   {
-   "when": "12/18（週四）美股盤後，台灣時間約12/18清晨",
-   "what": "美光（MU）財報，市場預估EPS 38.29，美東12/17盤後公布"
+   "when": "下週（甲骨文財報）",
+   "what": "報導指甲骨文將與美光一起檢驗AI疑慮，確切時間清單未提供"
   },
   {
-   "when": "12/21（週一）",
+   "when": "12/18（週四）凌晨，美股盤後",
+   "what": "美光財報（日程為美東12/17盤後），EPS預估38.29"
+  },
+  {
+   "when": "12/21（週日）",
    "what": "韓國前20天出口初值，可觀察半導體出口"
   }
  ],
- "generated_at": "2026-12-12T06:34:33Z",
+ "generated_at": "2026-12-12T06:48:14Z",
  "model": "claude-sonnet-5-5",
  "news_count": 40,
  "usage": {
-  "input_tokens": 6198,
-  "output_tokens": 1315
+  "input_tokens": 6176,
+  "output_tokens": 1339
  }
 }

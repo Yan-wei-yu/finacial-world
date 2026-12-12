@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T06:34:33Z",
+ "generated_at": "2026-12-12T06:48:14Z",
  "holdings": [
   {
    "symbol": "NOK",
@@ -1311,7 +1311,7 @@
    },
    "as_of": "2026-12-11T21:00:01Z",
    "high_52w": 380.78,
-   "low_52w": 225.43,
+   "low_52w": 225.44,
    "history": [
     {
      "d": "2026-09-14",
@@ -1577,8 +1577,8 @@
    "symbol": "^IXIC",
    "name": "NASDAQ Composite",
    "price": 23587.96,
-   "prev_close": 23334.3,
-   "change": 253.66,
+   "prev_close": 23334.34,
+   "change": 253.62,
    "change_pct": 1.09,
    "currency": "USD",
    "market_state": "CLOSED",
