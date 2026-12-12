@@ -67,6 +67,23 @@
         "風電部門（特別是離岸風電）虧損是拖累",
         "季報（美股盤前公布）、自由現金流與庫藏股"
       ]
+    },
+    {
+      "symbol": "CEG",
+      "cost": null,
+      "name": "Constellation Energy",
+      "name_zh": "Constellation Energy 核電",
+      "kind": "Stock",
+      "exchange": "NASDAQ",
+      "tv_symbol": "NASDAQ:CEG",
+      "aliases": ["Constellation Energy", "星座能源"],
+      "topics": ["nuclear power", "nuclear plant", "nuclear plants", "核電", "核能", "Three Mile Island", "三哩島", "PJM", "capacity auction", "Vistra", "Talen Energy", "small modular reactor"],
+      "drivers": [
+        "核電廠和科技巨頭的供電長約（如微軟重啟三哩島、Meta 簽 Clinton 核電廠）",
+        "電力批發價格與 PJM 容量拍賣結果",
+        "收購 Calpine 後的天然氣發電整合",
+        "季報（美股盤前公布）與核能政策、資料中心共址供電的監管"
+      ]
     }
   ]
 }

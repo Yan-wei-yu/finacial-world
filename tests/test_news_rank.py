@@ -94,6 +94,15 @@ def test_classify_ge_vernova_news_maps_to_gev(rules):
     assert "GEV" in by_topic["symbols"]
 
 
+def test_classify_constellation_news_maps_to_ceg(rules):
+    by_name = classify("Constellation Energy signs nuclear power deal with hyperscaler", "", [], [], rules)
+    by_topic = classify("美國核電廠延役，科技巨頭搶簽核能長約", "", [], [], rules)
+
+    assert by_name["symbols"][0] == "CEG"
+    assert "holdings" in by_name["categories"]
+    assert "CEG" in by_topic["symbols"]
+
+
 def test_classify_macro_and_case_sensitive_acronyms(rules):
     assert "macro" in classify("Fed signals rate cut as CPI cools", "", [], [], rules)["categories"]
     assert "macro" not in classify("Investors fed up with delays", "", [], [], rules)["categories"]
