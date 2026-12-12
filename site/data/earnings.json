@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T02:53:11Z",
+ "generated_at": "2026-12-12T06:34:33Z",
  "upcoming": [
   {
    "symbol": "MU",
@@ -36,10 +36,10 @@
    "date": "2027-01-22",
    "datetime": "2027-01-22T13:00:00Z",
    "session": "盤前",
-   "eps_est": 0.26614,
-   "eps_low": 0.25228,
+   "eps_est": 0.26153,
+   "eps_low": 0.24306,
    "eps_high": 0.28,
-   "rev_est": 70284488580.0,
+   "rev_est": 70367762030.0,
    "rev_currency": "SEK",
    "is_holding": false
   },
@@ -463,17 +463,17 @@
    {
     "datetime": "2026-04-22T10:00:00Z",
     "date": "2026-04-22",
-    "eps_est": 1.67,
-    "eps_actual": 2.01,
-    "surprise_pct": 20.38,
-    "suspect": false
+    "eps_est": 2.0,
+    "eps_actual": 17.44,
+    "surprise_pct": null,
+    "suspect": true
    },
    {
     "datetime": "2026-01-28T11:00:00Z",
     "date": "2026-01-28",
-    "eps_est": 3.14,
-    "eps_actual": 12.91,
-    "surprise_pct": 310.91,
+    "eps_est": 3.22,
+    "eps_actual": 13.39,
+    "surprise_pct": 316.08,
     "suspect": false
    }
   ],

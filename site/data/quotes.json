@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T02:53:11Z",
+ "generated_at": "2026-12-12T06:34:33Z",
  "holdings": [
   {
    "symbol": "NOK",
@@ -1311,7 +1311,7 @@
    },
    "as_of": "2026-12-11T21:00:01Z",
    "high_52w": 380.78,
-   "low_52w": 225.44,
+   "low_52w": 225.43,
    "history": [
     {
      "d": "2026-09-14",
@@ -1577,8 +1577,8 @@
    "symbol": "^IXIC",
    "name": "NASDAQ Composite",
    "price": 23587.96,
-   "prev_close": 23334.34,
-   "change": 253.62,
+   "prev_close": 23334.3,
+   "change": 253.66,
    "change_pct": 1.09,
    "currency": "USD",
    "market_state": "CLOSED",
@@ -2115,7 +2115,7 @@
     },
     {
      "d": "2026-12-11",
-     "c": 9167.8379
+     "c": 9167.8398
     }
    ],
    "source": "info",
@@ -2398,21 +2398,17 @@
   "NQ=F": {
    "symbol": "NQ=F",
    "name": "Nasdaq 100 Dec 26",
-   "price": 26348.5,
+   "price": 26322.5,
    "prev_close": 26015.0,
-   "change": 333.5,
-   "change_pct": 1.28,
+   "change": 307.5,
+   "change_pct": 1.18,
    "currency": "USD",
-   "market_state": "REGULAR",
+   "market_state": "CLOSED",
    "ext": null,
    "as_of": "2026-12-11T21:59:59Z",
    "high_52w": 31616.5,
    "low_52w": 22961.5,
    "history": [
-    {
-     "d": "2026-09-11",
-     "c": 29387.0
-    },
     {
      "d": "2026-09-14",
      "c": 29152.25
@@ -2667,7 +2663,7 @@
     },
     {
      "d": "2026-12-11",
-     "c": 26348.5
+     "c": 26322.5
     }
    ],
    "source": "info",
@@ -2687,6 +2683,10 @@
    "high_52w": 40.03,
    "low_52w": 13.38,
    "history": [
+    {
+     "d": "2026-09-11",
+     "c": 15.84
+    },
     {
      "d": "2026-09-14",
      "c": 17.1
@@ -2898,6 +2898,10 @@
     {
      "d": "2026-11-25",
      "c": 28.29
+    },
+    {
+     "d": "2026-11-26",
+     "c": 26.8
     },
     {
      "d": "2026-11-27",
@@ -3233,16 +3237,12 @@
    "change": -0.013,
    "change_pct": -0.01,
    "currency": "USD",
-   "market_state": "REGULAR",
+   "market_state": "CLOSED",
    "ext": null,
    "as_of": "2026-12-11T21:59:59Z",
    "high_52w": 105.76,
    "low_52w": 95.55,
    "history": [
-    {
-     "d": "2026-09-11",
-     "c": 99.12
-    },
     {
      "d": "2026-09-14",
      "c": 99.46
@@ -3497,7 +3497,7 @@
     },
     {
      "d": "2026-12-11",
-     "c": 105.493
+     "c": 105.51
     }
    ],
    "source": "info",
@@ -4594,14 +4594,14 @@
   "KRW=X": {
    "symbol": "KRW=X",
    "name": "USD/KRW",
-   "price": 1324.97,
+   "price": 1323.7,
    "prev_close": 1330.24,
-   "change": -5.27,
-   "change_pct": -0.4,
+   "change": -6.54,
+   "change_pct": -0.49,
    "currency": "KRW",
    "market_state": "CLOSED",
    "ext": null,
-   "as_of": "2026-12-11T22:21:25Z",
+   "as_of": "2026-12-12T03:30:51Z",
    "high_52w": 1587.7,
    "low_52w": 1308.56,
    "history": [
@@ -4864,6 +4864,10 @@
     {
      "d": "2026-12-11",
      "c": 1325.91
+    },
+    {
+     "d": "2026-12-12",
+     "c": 1323.7
     }
    ],
    "source": "info",
@@ -5987,10 +5991,10 @@
    "id": "adr-SKHY",
    "label": "SK 海力士 ADR 溢價",
    "note": "SKHY 相對首爾股價（1 ADR = 0.1 股）",
-   "value": 46.54,
+   "value": 46.4,
    "unit": "%",
    "adr_price": 128.85,
-   "implied_price": 87.93,
+   "implied_price": 88.01,
    "history": [
     {
      "d": "2026-10-30",
