@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T13:11:24Z",
+ "generated_at": "2026-12-13T05:14:56Z",
  "holdings": [
   {
    "symbol": "NOK",
@@ -1577,8 +1577,8 @@
    "symbol": "^IXIC",
    "name": "NASDAQ Composite",
    "price": 23587.96,
-   "prev_close": 23334.34,
-   "change": 253.62,
+   "prev_close": 23334.3,
+   "change": 253.66,
    "change_pct": 1.09,
    "currency": "USD",
    "market_state": "CLOSED",
@@ -1851,8 +1851,8 @@
    "symbol": "^SOX",
    "name": "PHLX Semiconductor",
    "price": 9167.838,
-   "prev_close": 8794.945,
-   "change": 372.893,
+   "prev_close": 8794.95,
+   "change": 372.888,
    "change_pct": 4.24,
    "currency": "USD",
    "market_state": "CLOSED",
@@ -2403,7 +2403,7 @@
    "change": 307.5,
    "change_pct": 1.18,
    "currency": "USD",
-   "market_state": "CLOSED",
+   "market_state": "REGULAR",
    "ext": null,
    "as_of": "2026-12-11T21:59:59Z",
    "high_52w": 31616.5,
@@ -3237,7 +3237,7 @@
    "change": -0.013,
    "change_pct": -0.01,
    "currency": "USD",
-   "market_state": "CLOSED",
+   "market_state": "REGULAR",
    "ext": null,
    "as_of": "2026-12-11T21:59:59Z",
    "high_52w": 105.76,
@@ -4601,7 +4601,7 @@
    "currency": "KRW",
    "market_state": "CLOSED",
    "ext": null,
-   "as_of": "2026-12-12T03:30:51Z",
+   "as_of": "2026-12-13T03:30:35Z",
    "high_52w": 1587.7,
    "low_52w": 1308.56,
    "history": [
@@ -4866,7 +4866,7 @@
      "c": 1325.91
     },
     {
-     "d": "2026-12-12",
+     "d": "2026-12-13",
      "c": 1323.7
     }
    ],

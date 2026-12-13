@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T13:11:24Z",
+ "generated_at": "2026-12-13T05:14:56Z",
  "upcoming": [
   {
    "symbol": "MU",
@@ -8,10 +8,10 @@
    "date": "2026-12-17",
    "datetime": "2026-12-17T21:00:00Z",
    "session": "盤後",
-   "eps_est": 38.2881,
+   "eps_est": 38.3243,
    "eps_low": 37.79,
    "eps_high": 40.2,
-   "rev_est": 61941998650.0,
+   "rev_est": 61987453200.0,
    "rev_currency": "USD",
    "is_holding": false
   },
@@ -360,18 +360,6 @@
    "eps_actual": 2.68,
    "surprise_pct": 8.28,
    "suspect": false
-  },
-  {
-   "symbol": "AMAT",
-   "name_zh": "應用材料",
-   "group": "semis",
-   "is_holding": false,
-   "datetime": "2026-11-12T21:00:00Z",
-   "date": "2026-11-12",
-   "eps_est": 4.05,
-   "eps_actual": 4.16,
-   "surprise_pct": 2.6,
-   "suspect": false
   }
  ],
  "history": {
@@ -463,17 +451,17 @@
    {
     "datetime": "2026-04-22T10:00:00Z",
     "date": "2026-04-22",
-    "eps_est": 1.67,
-    "eps_actual": 2.01,
-    "surprise_pct": 20.38,
-    "suspect": false
+    "eps_est": 2.0,
+    "eps_actual": 17.44,
+    "surprise_pct": null,
+    "suspect": true
    },
    {
     "datetime": "2026-01-28T11:00:00Z",
     "date": "2026-01-28",
-    "eps_est": 3.14,
-    "eps_actual": 12.91,
-    "surprise_pct": 310.91,
+    "eps_est": 3.22,
+    "eps_actual": 13.39,
+    "surprise_pct": 316.08,
     "suspect": false
    }
   ],

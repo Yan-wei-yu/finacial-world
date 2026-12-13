@@ -1,148 +1,112 @@
 {
- "headline": "油價大跌帶動費半強彈4.24%，但週線仍弱，AI融資疑慮未散",
+ "headline": "鷹派聯準會與AI融資疑慮壓抑科技股，費半仍逢低反彈",
  "mood": "中性",
- "mood_reason": "單日強彈、VIX回落，但週線收黑、鷹派聯準會與AI融資疑慮仍在",
+ "mood_reason": "費半大漲、VIX回落，但鷹派Fed與AI融資疑慮未解，美光財報前變數多",
  "key_points": [
   {
-   "title": "油價重挫、通膨疑慮降溫",
-   "detail": "國際油價重挫逾5%，一度見4個月低，減輕通膨擔憂，美股止跌；道瓊收黑，那指漲1.09%，費半大漲4.24%。",
-   "impact": "利多",
+   "title": "鷹派聯準會與AI融資憂慮壓抑情緒",
+   "detail": "新聞指聯準會升息、立場偏鷹，加上AI融資疑慮，美股本週一度重挫；市場認為短期震盪未止，分析師提醒勿重押單一板塊。",
+   "impact": "利空",
    "sources": [
     {
-     "n": 1,
-     "title": "美股隨油價大跌減輕通膨疑慮而止跌 下周輪由甲骨文、美光解答 AI 疑慮",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pdUNiVUtETThka3U0YnpoYThKNk5xdnBXX040Ukt4TVVBZDJvQlVMakZiRDRJZ2phLXB4cTBYSldibXF5WlNCdUxfczdyV0N4T2VsUWFNMi1jaGJr0gFiQVVfeXFMTksxVHY2VkxyQTJoYVRmNTJWeVBxTWNKSVZCVnd3YTYybWViV2J2SEF4T2FkYUkzazVGT2lLN0JyZVg1Sm5xaExWd1FqTUxNb3dhMkhFaHpaNWozTU12eENhVnc?oc=5",
-     "source": "經濟日報"
+     "n": 6,
+     "title": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
+     "url": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
+     "source": "CNBC"
     },
     {
-     "n": 8,
-     "title": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeW5RS2pLR2NvaFBYWFNHTlZmQ0hkQkx2SlQ5VFRfY2dfd3FRM1JWUWcwTnpGaHZUQUdGT1Y1b3BxbmUyVHRnc1lhelc1WEhYLUZ0Ylk0YWF4TWdpTFhPZWw0NmVZVlNCVHU1Y0dJSEJCbmJsTUlyNUF1MUgtWjgwZmltTkllMk52OGxBWWtaT25rSGFNRUtza3IyWVZWOHZ1eXA0?oc=5",
-     "source": "AP News"
+     "n": 11,
+     "title": "趁低吸納買盤撐起科技股 美股短期震盪恐未止 美聯儲放「鷹」疊加AI融資憂慮 分析籲勿重注單一板塊",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xa081Snl6Z29NUy10b0R6WTBweW5UVS16TU90MkxudXR2b0JicXFTTWptVW8zTUZ6djZwU0o1UG1PYkdjUGVLb2NYbWlVMHl5Tk9rN01BbHBCRm93WXd5dy1NUTNlYXBuTkJCdk1kNldxaWlPLVFv?oc=5",
+     "source": "香港文匯報"
     },
     {
-     "n": 12,
-     "title": "美股｜國際油價重挫逾5％ 道瓊收黑 費半強彈4.2％ 台積ADR漲2％",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iMmxhUlg2a0lVelpQNzJkcHdQUXQzRkpoUlJwVmZGT3pJZERGbkF5cTYzajhUS2RUVk1fUkZFcjJLOGVlYmN0Y3QtNEltTG9qbW1pdDI1dHNjM1g0dEZB?oc=5",
-     "source": "工商時報"
+     "n": 14,
+     "title": "Fed升息嚇趴美股，川普怒批扼殺經濟！游庭皓剖析「流動性枯竭」：頂多到明年3月",
+     "url": "https://news.google.com/rss/articles/CBMixgNBVV95cUxOTUNhNWx4d3Q5aTN3Q1YtSVBBVVhGcVRWVlFZcnZocmxqSExQekNndnY2OG54UW9TbTd5YU5pR2JnMWFBaF9lSTBxZnVHWnhaaXQxazBJak5yVnV1MEJvbTBWc3VaVmJqR3F5eXRSZ3RlVTNmSVhnSzdYeE5aSHNJYk9QamJhQmNGaFBrb05FRGZmTkNjYTRzdjZBdDRqWWRZdEIxcld2THNiUUxhTV9OQ3N2elFwNGVRaDlDZEkzVTFsOVZ3TTV2VkFsREJDeksxWENDSmpobGNtSkZrWXI1bDcwS0Q3TEI4MmlrV0ZEZjNBcFdybDByUlZfcVVlQTMwalg5R1JnSWpKdFRiaDB3TGJ0RzlFeVF3bl9NamVZdkMteHM3WndtenBIMEdwZWV4RTdvX0FzODFJdm5kQ1h2Zm9CY0xBWTRsYjF1RFFYUVZNXzFnMkNhb21ZckpYaDhIdFRPZ01HYVhOcGhjWDUwWkUwbDN5STRVWHp4cDJESzZHbkpKc0VxRjloRl9Qck4tZGtkTnRVWkVrakhfS1c2VDQ0bGdZMVE0eFZBSFJ5YTlRVnlkTGF3T3hueW5BZ3A5Q0tBbnZ3?oc=5",
+     "source": "Yahoo新聞"
     }
    ]
   },
   {
-   "title": "美光領軍晶片股反彈",
-   "detail": "美光盤中漲約6%至7%，博通同步反攻，帶動費半反彈。不過晶片股週線仍弱，那指終止連二週漲。",
-   "impact": "利多",
+   "title": "美光領漲，記憶體族群受關注",
+   "detail": "美光因LPDDR6樣品出貨大漲6.6%，帶動晶片股。但SemiAnalysis示警AI記憶體毛利率恐難維持、客戶已削減採購量。",
+   "impact": "中性",
    "sources": [
     {
+     "n": 13,
+     "title": "Micron Surges 6.6% on LPDDR6 Sample Shipments, Lifting New York Chip Stocks",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5meEdwSjdjQlc5Ym90dExXLTV2TkhaVFFGVkNPRDNoNzBYTTkteVhtbk5vdEVxVzhHWlo1c0hteFA0Yk9BMmZFMy0zSDktVWx0bXVNNjdLYVhxWjdzVnZOc3pmdk9uMnd4ZnhNWjZBRF9uWlFzT2c?oc=5",
+     "source": "BigGo Finance"
+    },
+    {
      "n": 2,
-     "title": "〈美股盤後〉晶片股反彈仍難翻身！道瓊、標普週跌逾3% 那指終止連二週漲",
-     "url": "https://news.cnyes.com/news/id/6690796",
+     "title": "AI記憶體毛利率衝上90%恐難持續？SemiAnalysis示警需求降溫、客戶已在削減採購量",
+     "url": "https://news.cnyes.com/news/id/6691577",
+     "source": "鉅亨網"
+    }
+   ]
+  },
+  {
+   "title": "美光、甲骨文財報成下週焦點",
+   "detail": "下週美光（12/17盤後）與甲骨文財報登場，被視為AI股的考驗；另有Anthropic 3.03億股解禁及四巫日，波動可能放大。",
+   "impact": "中性",
+   "sources": [
+    {
+     "n": 1,
+     "title": "下週美股大事一次看！Anthropic 3.03億股解禁、甲骨文美光財報登場、四巫日同步引爆",
+     "url": "https://news.cnyes.com/news/id/6691657",
      "source": "鉅亨網"
     },
     {
-     "n": 25,
-     "title": "科技權值股回神！美光狂漲6%、美股四指數漲多跌少 台積電ADR上揚2.07%",
-     "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxPZEZIRHpyTklmSTFwNW1PVEFuWGFtWlZ0eFlFNENOYmxPd2IzLVQwTDIzdjRXSDgzZ1lKQ1U2amVReTBWMkdCWU82QVhPNVNnNUk1RkhtMTIwRVNkcFcwVE1xSEpsbHgxTmlyakVNX0dGMm9fREhxS3dGazFFQzJQU01oYmJqV3B1MDQtVFBVRy1lQkM2bVZFQjdYT2x1Q2R6SmJsRFZNWGd0dk4zUlVSQjdDRV9Nei1DRzNnVmRhTnNwa002eFhCcmR0djNKZVh0WnhaSU9WN1R5Z0tsbHFtaGpPMzc2T3IxRUVsWmlZdHByMW4xZjhlXzVlQjRVNWhYZlNtamJESWxwdzFzZzFCOTF2T3ZBeEVCVzFyMzl2eTh3R2k5MEVnaVhUUnhCUXh2U2lGZ2hsZGx4cXpkMmtXN1MzTWktRkN3V3JqdUFHRlViUGFQTk42YTBSWmlsTE1YSjNpX2otbHRsZHdydzVXMEJQWTlhZDFLVkVha0UzdDNRcHpEUXdYS2JzV0VicDBIaExhRE1B?oc=5",
-     "source": "Yahoo股市"
-    },
-    {
-     "n": 30,
-     "title": "Micron Technology climbs 7% as semiconductor stocks move higher (MU:NASDAQ)",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcFE4ZkVhSTdyZGtuSFZWMGlRelFwYlJfeVhBelFiYi1LUF9ndUJ0NGtxdmhXOXVac1FXME92X2VVQnJES0pVejNQVHZCTjBkNlUyTjhRNk0zSk9MRWZUWjZvdmR5SHB6Z09TaXVYV0pfbmttNEhVWVhRamtYZjhnUm1DMk5BNC1wQkp0ZjVPdWVCZFpZTXpUZTlaZjdGdk15ZWZJd2I4YXB5QXlH?oc=5",
-     "source": "Seeking Alpha"
-    },
-    {
-     "n": 32,
-     "title": "美股盤中／費半反彈3.5% 博通、美光雙漲逾6%",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wU3hSdkJ4MjZ1TDR5Y3ZmOC1RS1hWTmRpT3FIcVZES1pfTWNDYkZXbHNJRmtpd3JaRkZ3U0NNbVlqY2c2ZkJkWmk5cFdRRW93STdmNERR?oc=5",
+     "n": 10,
+     "title": "美股一周前瞻／甲骨文、美光財報 AI股迎考驗",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DWjgyMTZZTGpzNm1EMWdqR3JhamFzbnAyUDBYX29uVWtXWkFHNWpUS1pOMzBQc3RKMFRMenRMT2tic29UVDhRTkxFZXRZN3BiZndUNkVR?oc=5",
      "source": "優分析 UAnalyze"
     }
    ]
   },
   {
-   "title": "AI融資疑慮與週線收黑",
-   "detail": "AI融資斷鏈、Nscale融資危機等消息壓抑科技股；報導稱道瓊、標普週跌逾3%，韓台股前一日重挫。",
+   "title": "輝達晶片租賃模式與中國風險",
+   "detail": "輝達改採AI晶片租賃以防堵轉運中國，分析師估2028年營收恐減246億美元；韓國擔憂記憶體訂單生變。國會也有要求黃仁勳下台的聲浪。",
    "impact": "利空",
    "sources": [
     {
-     "n": 2,
-     "title": "〈美股盤後〉晶片股反彈仍難翻身！道瓊、標普週跌逾3% 那指終止連二週漲",
-     "url": "https://news.cnyes.com/news/id/6690796",
+     "n": 26,
+     "title": "輝達改採AI晶片租賃模式防堵中國轉運！分析師估2028年營收恐減246億美元",
+     "url": "https://news.cnyes.com/news/id/6691562",
      "source": "鉅亨網"
     },
     {
-     "n": 21,
-     "title": "美股週線恐收黑！通膨疑慮＋AI融資斷裂壓力，科技股能否喘息？",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1EZ2pHeFFKaDkzckdienNQMGNiZEJiWDlweEI4MF80c0Qtckh5YWlTMWhFV2gxeUNMZTdfS0xmb1BUMUNYaURuYlU5Z1NyVnlkN3BEd0J3aEFFdzJRLUFXN3JjYU1ISTg?oc=5",
-     "source": "CMoney"
+     "n": 31,
+     "title": "輝達AI晶片「只租不賣」韓國好緊張！憂記憶體訂單添變數",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtenc4YV95TXJJRzdkdGt2VjhUcnVFTDIwMmliVFdGMUR0blgwcFJDOTBPTkJmZ0xTYnFTWW1iSXhKSGo1NVRWWVhtSlNsRzRTQkt4UkZkM1U?oc=5",
+     "source": "自由時報"
     },
     {
-     "n": 22,
-     "title": "華爾街周線收黑：通膨疑慮回籠、AI 融資斷鏈拋售潮引爆下殺",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yUzhyaE5sRGpiWS1xQ243RFA1bUdPa1JuV2c1OVF5R0l3bktLRjVNeGc2WUxtaEdEN0JPME1USG85emxhN3N1RXltcVJWNmZXcmg3ejhob014OS1fUXhDanNKV0tyRlE?oc=5",
-     "source": "CMoney"
-    },
-    {
-     "n": 33,
-     "title": "Samsung and SK Hynix Shares Tumble After Wall Street’s Tech Selloff on AI Financing Concerns",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTGZ0MWF1MGZud0FCLWVGRlVJX1M1OU9tQmhEaDc5V1lsazdIcU9pZFdkeG40VTVwMHVyUUVvRFFfRElXQzk0NHgxMVdSN0llellUV2FROVc2Njg0azZXSjVUbnhBbEVyamQxUGo3d0JtUlJFbldrR3RsSFdPZklHNXdXenl4dVJMdmpJdWp5VDJZb0trRnpJTDZiUQ?oc=5",
-     "source": "Yahoo Finance"
+     "n": 23,
+     "title": "國會要求黃仁勳下台聲浪升高！有哪些手段能迫使他離職？",
+     "url": "https://news.cnyes.com/news/id/6691565",
+     "source": "鉅亨網"
     }
    ]
   },
   {
-   "title": "聯準會鷹派與高利率陰影",
-   "detail": "多名官員釋出鷹派訊號，高盛預期2027年聯準會立場偏鷹；市場同時關注通膨數據，10年期美債殖利率仍在4.88%。",
-   "impact": "利空",
-   "sources": [
-    {
-     "n": 5,
-     "title": "Fed Officials Signal Hawkish Stance as Chinese ADRs and Chip Stocks Rally Together",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zTElTU0wtcF9zTFFDbzQzc3J5cGNzbVVDRFk5S3Z4VnRMeEFDN2F5RzFNbUhxRzFTcURuS1IzQzFqUk5VSnJib1k0b0tnZVk1dWpLeDhkaHlvM05XRDYxeEJ0M0dSWVUwYmtSZzVtY0hvWGNXWkE?oc=5",
-     "source": "BigGo Finance"
-    },
-    {
-     "n": 10,
-     "title": "Hawkish Fed outlook, AI policy and geopolitical risks to shape global markets in 2027: Goldman Sachs",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTmx2REphRGxDR1dxTzhXTTgtNEtpLXkzckphckhHcjVmN1IzaWx0czhoVkt5eGtDMlAzc1B2R0xBSEdWMlN1VEdmeGZGU0ZEWXF0VWV4OGFBNjJ1XzlqckVPR0RwSDdNZnhDLXFrelhKVGlzMWxVV1UtRGliOEY4MnJrekRrWFdZWVUzaS05NjlMeWpENXgycVhIOFMtZTVVcVpUYmlWSmc1NE5BUkVtSXZxLVFMMG9kOHEzNC02dkdFYm9FUzUybmhBM1V6X0tsSk9ZY0FjSjN0MWhrZGZ5eTRvYW4?oc=5",
-     "source": "ANI News"
-    },
-    {
-     "n": 17,
-     "title": "More inflation data, AI earnings next week as hopes of a year-end rally dim",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMndtcmU4RlJWVXZMQXVyV1ZTLWtoZGVGUjhQTmFHVlpaNXloMng5NjRPd25jei1WVWJRRUpJNE5abmY5ZXB4MWxLczBCQmdxWVhoWDBRZGdhQkNvMEo1WDhDMFppS2YtMEpVNzZnYTZUX3BEWmVXYTdTRWNjMjR1NVVkY1U0dTBPbXpNVkEwZWg?oc=5",
-     "source": "CNBC"
-    },
-    {
-     "n": 24,
-     "title": "台股重挫5.3%後美股急踩煞車！那斯達克勁揚1.1%穩住亞歐跌勢，AI籌資與高利率陰影未散| 國際中心| 財經",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBNeUxzRUVuQkF5bWJUWUg0a05vMjF0S3Z6c0g4eUFrUXZwZGhLdXdnajNZdkVqZzl1TnhscGwtdkJ4VnFXcDFCV0RNZE55QQ?oc=5",
-     "source": "風傳媒"
-    }
-   ]
-  },
-  {
-   "title": "下週美光、甲骨文財報成焦點",
-   "detail": "美光12/17盤後公布財報，與甲骨文一併被視為檢驗AI需求的關鍵；另有3.03億股解禁與四巫日干擾。",
+   "title": "HBM競爭與電力需求支撐AI題材",
+   "detail": "三星HBM市佔率升至35%，與SK海力士差距縮至9個百分點。資料中心2030年需約108GW電力，GE Vernova持有渦輪機存貨。",
    "impact": "中性",
    "sources": [
     {
-     "n": 1,
-     "title": "美股隨油價大跌減輕通膨疑慮而止跌 下周輪由甲骨文、美光解答 AI 疑慮",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pdUNiVUtETThka3U0YnpoYThKNk5xdnBXX040Ukt4TVVBZDJvQlVMakZiRDRJZ2phLXB4cTBYSldibXF5WlNCdUxfczdyV0N4T2VsUWFNMi1jaGJr0gFiQVVfeXFMTksxVHY2VkxyQTJoYVRmNTJWeVBxTWNKSVZCVnd3YTYybWViV2J2SEF4T2FkYUkzazVGT2lLN0JyZVg1Sm5xaExWd1FqTUxNb3dhMkhFaHpaNWozTU12eENhVnc?oc=5",
-     "source": "經濟日報"
+     "n": 35,
+     "title": "Samsung Electronics' HBM Share Hits 35%, Narrowing Gap With SK Hynix to 9 Percentage Points",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tMHdEV2NrNFNNRVFyMHpUOWlQNktqcDJCZm9ZV0xDVV9SVGRWOHpLVm5FM09iYTdVN1AxelRxcE84SS14dnJoa1ZEU3BkSC03N2EzV0swX3NGSkdhbFlsdFp2T3RRVHZfUEVLRENEZWZOenJNMkE?oc=5",
+     "source": "BigGo Finance"
     },
     {
-     "n": 20,
-     "title": "【即時新聞】美光(MU)與甲骨文(ORCL)下週公布財報！3.03億股解禁與四巫日影響美股走勢",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9iTHltcnNRMm1fZGJmTTdBaHJfUk1iMndZcjF0MXBtTUstdnc0d1R2dHpHazg3OW1ZVUZIMFkyWnI4Y1JSLW43UGZJdWZadXBxNTlNajYwaTQ?oc=5",
-     "source": "CMoney"
-    },
-    {
-     "n": 39,
-     "title": "馬斯克逆風看好記憶體行情 美光科技12月17日財報成多空試金石",
-     "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxPVTdTd0tlUmtScW9EM2pLRF9BREk3OXZSVHFTNjh1UmhnWVlmTUFWNmZTVEVLd1lLUGQzd3lLQ3ZfNHpIZjZLaTVSNmJZOUR1UmVjeHd0T0hpazN5dm1OREk0aXNpVGdKWjNTT0FUdElheTBNd2lwelNIRlZ5ak4tTUIzQUNjMTdBUnl1SHhBejB6cTVORm1VLTZDZHlkUG1jZ0FZb1lBSUpjbS1OQmJsV2lTRE9DVVN2Nk5uMHRBVXhWa2lPX25WNnhidTJVNDdLcjZ5am1seG00TTdkY25tTDRrRlhPR01PV2M2OWNPandfelhuczJvamdpYXlSTzlPdFB6NTFublg4UnBIb3REQ0ozX1ZKeFM3WjJGaExuVmJtVlltUWRwVmRXRDBvSWR2WlExaVBlMDZ4NEt5S28wOUxGc3V5Qm5lVXN5dldXazV1anlFOTdlYnFxeHBja2NzcG9CTVI3V0lvNVpiU1NkbkhxeWpUbFFhWG9ST1dILUs1QjhnRVJvcWFYbUlkZ2ZOWEZJSGNReUxla09hZ2lwcQ?oc=5",
-     "source": "商傳媒"
+     "n": 3,
+     "title": "US Data Centers Will Need “About 108 Gigawatts of Power” by 2030, per Squawk Pod Guest. GE Vernova Holds Turbines",
+     "url": "https://www.tikr.com/blog/us-data-centers-will-need-about-108-gigawatts-of-power-by-2030-per-squawk-pod-guest-ge-vernova-holds-turbines?ref=yahoofinance&tlnk=yf-261212-2w942jx6&.tsrc=rss",
+     "source": "Yahoo Finance"
     }
    ]
   }
@@ -150,95 +114,98 @@
  "holdings": [
   {
    "symbol": "DRAM",
-   "note": "記憶體ETF收漲1.84%，美光大漲帶動；12/17美光財報是下週焦點，中國2D記憶體屬長期題材。",
+   "note": "美光財報前受關注；LPDDR6消息偏正面，但記憶體毛利率與客戶削減採購的疑慮是變數。",
    "sources": [
     {
-     "n": 25,
-     "title": "科技權值股回神！美光狂漲6%、美股四指數漲多跌少 台積電ADR上揚2.07%",
-     "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxPZEZIRHpyTklmSTFwNW1PVEFuWGFtWlZ0eFlFNENOYmxPd2IzLVQwTDIzdjRXSDgzZ1lKQ1U2amVReTBWMkdCWU82QVhPNVNnNUk1RkhtMTIwRVNkcFcwVE1xSEpsbHgxTmlyakVNX0dGMm9fREhxS3dGazFFQzJQU01oYmJqV3B1MDQtVFBVRy1lQkM2bVZFQjdYT2x1Q2R6SmJsRFZNWGd0dk4zUlVSQjdDRV9Nei1DRzNnVmRhTnNwa002eFhCcmR0djNKZVh0WnhaSU9WN1R5Z0tsbHFtaGpPMzc2T3IxRUVsWmlZdHByMW4xZjhlXzVlQjRVNWhYZlNtamJESWxwdzFzZzFCOTF2T3ZBeEVCVzFyMzl2eTh3R2k5MEVnaVhUUnhCUXh2U2lGZ2hsZGx4cXpkMmtXN1MzTWktRkN3V3JqdUFHRlViUGFQTk42YTBSWmlsTE1YSjNpX2otbHRsZHdydzVXMEJQWTlhZDFLVkVha0UzdDNRcHpEUXdYS2JzV0VicDBIaExhRE1B?oc=5",
-     "source": "Yahoo股市"
+     "n": 13,
+     "title": "Micron Surges 6.6% on LPDDR6 Sample Shipments, Lifting New York Chip Stocks",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5meEdwSjdjQlc5Ym90dExXLTV2TkhaVFFGVkNPRDNoNzBYTTkteVhtbk5vdEVxVzhHWlo1c0hteFA0Yk9BMmZFMy0zSDktVWx0bXVNNjdLYVhxWjdzVnZOc3pmdk9uMnd4ZnhNWjZBRF9uWlFzT2c?oc=5",
+     "source": "BigGo Finance"
     },
     {
-     "n": 39,
-     "title": "馬斯克逆風看好記憶體行情 美光科技12月17日財報成多空試金石",
-     "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxPVTdTd0tlUmtScW9EM2pLRF9BREk3OXZSVHFTNjh1UmhnWVlmTUFWNmZTVEVLd1lLUGQzd3lLQ3ZfNHpIZjZLaTVSNmJZOUR1UmVjeHd0T0hpazN5dm1OREk0aXNpVGdKWjNTT0FUdElheTBNd2lwelNIRlZ5ak4tTUIzQUNjMTdBUnl1SHhBejB6cTVORm1VLTZDZHlkUG1jZ0FZb1lBSUpjbS1OQmJsV2lTRE9DVVN2Nk5uMHRBVXhWa2lPX25WNnhidTJVNDdLcjZ5am1seG00TTdkY25tTDRrRlhPR01PV2M2OWNPandfelhuczJvamdpYXlSTzlPdFB6NTFublg4UnBIb3REQ0ozX1ZKeFM3WjJGaExuVmJtVlltUWRwVmRXRDBvSWR2WlExaVBlMDZ4NEt5S28wOUxGc3V5Qm5lVXN5dldXazV1anlFOTdlYnFxeHBja2NzcG9CTVI3V0lvNVpiU1NkbkhxeWpUbFFhWG9ST1dILUs1QjhnRVJvcWFYbUlkZ2ZOWEZJSGNReUxla09hZ2lwcQ?oc=5",
-     "source": "商傳媒"
-    },
-    {
-     "n": 15,
-     "title": "China Wants To Challenge DRAM With Revolutionary 2D Memory Chips That Could Consume 99% Less Energy When Writing Data",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObXFBdVdaaVhVQWxnNTh6YXpSWnJ5MzdMTFhTT0RqZ1dIZFBTUV9rZElpWHg5WjhEZ0M0ckVmdU4taUpJSThLOU1JcFBZWkZGSEJ2MFdDODhqVzJHeThjUFZzdFdKd3JDWWtRLUNBS0RBUFZTb0tJMnducGYyWGwwVGlhR0c5bWRleXd2dDZZTTlieDU3LWx4VVJSU1AtX185c3JCQXRna0hzMVQ1UlJXNDhpNVdGWGRKdHhmMTcwWnNKU3poLUhRNzFvdnVqSE5oTHV6dNIB2gFBVV95cUxORmhfM0R6b1BSaUduaFJGdWI1a0NxcnFtdUc5NVktT2ZfVm5CT0ZxRzhUVDItMU9UZ0U4Vno0OUVoOUJIbVM5NVhfY3BXeEtPUGdFYnIzLUxHTGVVRUI0QWJFdG1YenFqeDlObFBsaVp5U2pKNGpvSzFrQkpldExpSkxmb3BCeTk4LXUxMFFSbjBfMlN2TTlKSjVoekRtRUgtNmcxLWpaNXNOcURGblVJQjJfcmt6MVRzMkpuVjVFZk5TS0ZPcHdldkI2US01dU1SWWVuZGdrUXNLdw?oc=5",
-     "source": "Wccftech"
+     "n": 2,
+     "title": "AI記憶體毛利率衝上90%恐難持續？SemiAnalysis示警需求降溫、客戶已在削減採購量",
+     "url": "https://news.cnyes.com/news/id/6691577",
+     "source": "鉅亨網"
     }
    ]
   },
   {
    "symbol": "BE",
-   "note": "收跌2.42%，受AI股回調拖累，年內漲幅仍逾一倍。",
+   "note": "6個交易日已跌約23%；SpaceX 4.3GW合作與納入S&P 500的買盤預期是題材，但評價疑慮仍在。",
    "sources": [
     {
-     "n": 4,
-     "title": "美股動向｜Bloom Energy跌6%受累AI股回調，年內仍飆逾倍 | 即時新聞 - 新聞",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcmw2WGEyYXdxUVlZQmZ3WnYxdEktQ2ZqbEp5Qzh2Z1lnRUZpOERSdlJETmFQUy1XNzJQNjE0NUp3ZlJjaTMwejI4SUpzbjc2MDlWR0dwRXptWkZudFVQRlhGc1hNWU5fSjR1LXZsRjI1QUoyNEtzbDFza0Q5MDY2XzdsaWRfR3FxQ2pyUGZLaEtrZ2gwN2FxY2FMOHBva3lx?oc=5",
-     "source": "etnet 經濟通"
+     "n": 25,
+     "title": "Bloom Energy Stock Has Fallen About 23% in 6 Trading Days. Here's Why I'm Not Buying.",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSi0wZkUtNTRwSmttNnRXYmFPUENzdEdWaXVmdUhFQi1WaW82TW9pV0pvOEgxWWdiTVlaX0JPTk5FV1ZSUmEza29RdEZ6My1HaXo4WHlBdG9MQzl0RmdFSS1xNmdEQ0VicXR4cXFObkZMdGNXWC1XSFlQZ0dXMXNoNDB0cWVOSzhTQ2dnYmE3U1lHLS02OVp1ZVJtdTZGNUFFcU4tZmJyMnF4dDRTWlE?oc=5",
+     "source": "Nasdaq"
     },
     {
-     "n": 34,
-     "title": "Bloom Energy (BE) Stock Sinks As Market Gains: Here's Why",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWDlUVXhQVXZhelh2alVLV3BiQllleFpaZzNiTVhCaVk3aVlaaDV4M1VxeGNnX08tNW9zSGdnSHQ2LUFFQjF5Q1FFZWxDWTF4RUtyc25zTzNsMFozdTRiZFc1RkpWSWRaMDdXYmxrX2VDbi1iQWV6MlEzdFhITFphcENtVU81Qko0TklxTg?oc=5",
+     "n": 9,
+     "title": "SpaceX's 4.3-Gigawatt Bloom Energy Plan Could Be Worth $14 Billion -- More Than 3 Times Bloom's 2026 Revenue. Here's Why I'm Still Not Chasing the Stock.",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNzlkQzItNkdEVUNqUUZZRzc5X2hfRERQSXdkeXF4Y0hpQldmQ1BGMG1Jc2o1NS1PaGNsTkFIMjF0UV94YTFHYThVZURNTWRpT0dGNGhCa1VuY0Y0ekFUOFp6N0JZSG9ITm9XYWlaY2JDdVZ1ZXVsbkhsdHdENXlXZmpIZ1QtQVExa2lGTWVDSktGRHFvT0h0TGoxbHd6ajZIbldrUHBvNjRlRS14bUVPckk4YU9zdVBkWXg5bQ?oc=5",
      "source": "Nasdaq"
+    },
+    {
+     "n": 12,
+     "title": "Bloom Energy’s S&P 500 Entry Could Bring A New Wave Of Buyers, Says Clear Street — Projects 20% Upside In BE Stock",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdUk0NWFwLUI5VlpTcHVsRHFfY0hRQkh0R2pOdmdWcDFQc0ZZb2p0VXBhLXdzSmQ5bWFNSWEtWDhMSmNMYktDaHY0bTdZN1J1S2JYLUozRFRySzRNRjMwVl9yanhyemY4SHVnM0pTY09qQmVYR1lOcEgzYkVmS2hKazhWX0FUcVJkQWd5NFQ4ZnZfak1POWNSZ24waHpFNGxFaDhKaWpreWpyV0Z0MVVpOC1YNUpNVmViRTljdlltMEVXOGJfdkE?oc=5",
+     "source": "Stocktwits"
     }
    ]
   },
   {
    "symbol": "GEV",
-   "note": "收跌0.99%，新聞聚焦引擎需求是否改變投資敘事。",
+   "note": "資料中心電力需求題材支撐，但需留意AI融資疑慮對相關資本支出的影響。",
    "sources": [
     {
-     "n": 9,
-     "title": "Did Engine Demand Just Shift GE Stock's Investment Narrative?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/did-engine-demand-just-shift-220956415.html?.tsrc=rss",
+     "n": 3,
+     "title": "US Data Centers Will Need “About 108 Gigawatts of Power” by 2030, per Squawk Pod Guest. GE Vernova Holds Turbines",
+     "url": "https://www.tikr.com/blog/us-data-centers-will-need-about-108-gigawatts-of-power-by-2030-per-squawk-pod-guest-ge-vernova-holds-turbines?ref=yahoofinance&tlnk=yf-261212-2w942jx6&.tsrc=rss",
      "source": "Yahoo Finance"
+    },
+    {
+     "n": 34,
+     "title": "Aurora Data Center Slows AI to Keep the Power Grid Stable",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Pc3VpQVB3eWREY0dyaFp0YXBQT1VzYUtOQjJLVTNsMGk1MFViZjlkMlZqVDgzYk1mTTBtYUoxYmhZM2tVT2JoTHFYczRUR3RVbXZkcGY2VXZvd241SEZSSnhfcXFLU3VPYWdVUw?oc=5",
+     "source": "IEEE Spectrum"
     }
    ]
   },
   {
    "symbol": "CEG",
-   "note": "收跌3.10%，與AI電力概念股走弱同步；清單中無直接個股新聞。",
-   "sources": [
-    {
-     "n": 16,
-     "title": "海力士台積電重創 累韓台股瀉5% 美數據中心股續捱沽 油價挫7%見4個月低 - 20261212 - 經濟",
-     "url": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxPSFJqVHBZOWMwRXdtWmFIVGFfMHVRaXhIMzE0eDRQQmItQ1NKUTBHYjdYelpkRHU5ckF3T0x5M1VLdXNlRl9XYTFSQy04ZlRCYXZaNWlWR0tvYzd4UXdEemJVT3JlWi1sQ0ZvVU9kUjJZclBCal9tTXpyaGNYWUJIZkZucXdtM1F0SlVwenpDNUQ5b0N6akdiUmE2SF9BOUlPUEpQdERndkM3M0daWWctMUxxV1BRYXItdFlaNjd4Y01zOExYT2ZLTll1Vld6R0lQV0JpS19wVEs0Q083N25jaUVodDhIZnREb05mR05QNHNZMTJrd2R2ejFZLVVXU0VTX1NZYVVReGc3eWk0SjFHZlBYczhtd19CUTRhVzJhSjJRZU03bllnZW0wZ0RNRkY4dERPaVFINF83SzB5TWIzU1VFRWk2dWItUG42Z1FQX3JWSVVkYVZmUUM5aWhlVE1VLXF5TXVVQUxhNjJsVTRIUnN0aXR0Mzg1cktJc19hNWh2NjlBQ0RaWkFBN0syU2xXR1ByMlpFMnhfbjBOSWJtUW8zeTFmMFFCRXRWUUJ2enRoY2FBU04yZ3VQYkxxanFPTEZkV3J3MlQzYWY0cFVZTDluakNXWUsxVWFFM1VUSFZ1Mlc0b3p1YVcyOHVfY2JGZ3Q5Mg?oc=5",
-     "source": "明報新聞網"
-    }
-   ]
+   "note": "今日提供的新聞中沒有直接相關報導，僅能看到收盤下跌3.10%。",
+   "sources": []
   },
   {
    "symbol": "NOK",
-   "note": "收跌0.93%，清單中無直接相關新聞。",
+   "note": "今日提供的新聞中沒有直接相關報導；下次財報為2027/1/28。",
    "sources": []
   }
  ],
  "watch_next": [
   {
-   "when": "12/13（週日）全天",
-   "what": "留意週末AI融資、油價與聯準會官員談話"
+   "when": "12/14–12/15",
+   "what": "Anthropic 3.03億股解禁與四巫日相關波動（確切時間依新聞[1]，資料不足）"
   },
   {
-   "when": "12/15（週一）",
-   "what": "亞股與台股開盤反應費半大漲及前期重挫"
+   "when": "12/16（週二）",
+   "what": "川習晚宴，美方不預期重大談判"
   },
   {
-   "when": "12/17（週四）美東盤後（台灣時間 12/18 清晨）",
-   "what": "美光財報，甲骨文財報也列為下週AI檢驗"
+   "when": "12/18（週四）",
+   "what": "歐洲央行預料升息1碼"
+  },
+  {
+   "when": "12/18 清晨（美東12/17盤後）",
+   "what": "美光財報，EPS預估38.32；甲骨文財報同週登場"
   }
  ],
- "generated_at": "2026-12-12T13:11:24Z",
+ "generated_at": "2026-12-13T05:14:56Z",
  "model": "claude-sonnet-5-5",
  "news_count": 40,
  "usage": {
-  "input_tokens": 6125,
-  "output_tokens": 1190
+  "input_tokens": 6031,
+  "output_tokens": 1301
  }
 }
