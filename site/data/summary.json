@@ -1,27 +1,27 @@
 {
- "headline": "鷹派聯準會與AI融資疑慮壓抑情緒，費半強彈、美光財報成焦點",
+ "headline": "費半大反彈4.24%，但升息與AI融資疑慮未散",
  "mood": "中性",
- "mood_reason": "費半大漲4.24%、VIX降溫，但聯準會升息與AI融資憂慮使震盪未止。",
+ "mood_reason": "費半強彈、VIX回落，但聯準會升息、記憶體見頂疑慮與美光財報待驗證",
  "key_points": [
   {
-   "title": "聯準會偏鷹，AI融資疑慮壓抑科技股",
-   "detail": "新聞指聯準會升息展望偏鷹，加上AI融資擔憂，美股一度重挫；分析師認為短期震盪恐未止，建議勿重押單一板塊。美債10年殖利率4.88%仍高。",
+   "title": "聯準會升息與鷹派訊號壓抑估值",
+   "detail": "新聞指聯準會升息、華許談話曾讓費半一度重挫約3%，市場擔憂流動性收緊。美債10年殖利率4.88%仍高，科技股震盪風險未除。",
    "impact": "利空",
    "sources": [
     {
-     "n": 6,
-     "title": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
-     "url": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
-     "source": "CNBC"
+     "n": 11,
+     "title": "快訊／華許1句話「費半慘崩3%」！科技股下挫 台指期跌327點",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAwa3FGVTdYS01PSFVyVDFRSWNQNnJUdTUzYThUYXlrSGF2Zl9rQWh4ZVBJbzZ1U3MzTDRmR2pfcklQSFNYSTFDTtIBTEFVX3lxTFBPNGdYZ0d5aTBpcFlKdnFKbGpZTTh6Zm5kQU1mVll2OTh4em9lbmxzUjRLSi1yQ2EyQWtIc3NKQVRPR2tKVHdLV2ZUUWU?oc=5",
+     "source": "三立新聞"
     },
     {
-     "n": 11,
+     "n": 13,
      "title": "趁低吸納買盤撐起科技股 美股短期震盪恐未止 美聯儲放「鷹」疊加AI融資憂慮 分析籲勿重注單一板塊",
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xa081Snl6Z29NUy10b0R6WTBweW5UVS16TU90MkxudXR2b0JicXFTTWptVW8zTUZ6djZwU0o1UG1PYkdjUGVLb2NYbWlVMHl5Tk9rN01BbHBCRm93WXd5dy1NUTNlYXBuTkJCdk1kNldxaWlPLVFv?oc=5",
      "source": "香港文匯報"
     },
     {
-     "n": 15,
+     "n": 17,
      "title": "Fed升息嚇趴美股，川普怒批扼殺經濟！游庭皓剖析「流動性枯竭」：頂多到明年3月",
      "url": "https://news.google.com/rss/articles/CBMixgNBVV95cUxOTUNhNWx4d3Q5aTN3Q1YtSVBBVVhGcVRWVlFZcnZocmxqSExQekNndnY2OG54UW9TbTd5YU5pR2JnMWFBaF9lSTBxZnVHWnhaaXQxazBJak5yVnV1MEJvbTBWc3VaVmJqR3F5eXRSZ3RlVTNmSVhnSzdYeE5aSHNJYk9QamJhQmNGaFBrb05FRGZmTkNjYTRzdjZBdDRqWWRZdEIxcld2THNiUUxhTV9OQ3N2elFwNGVRaDlDZEkzVTFsOVZ3TTV2VkFsREJDeksxWENDSmpobGNtSkZrWXI1bDcwS0Q3TEI4MmlrV0ZEZjNBcFdybDByUlZfcVVlQTMwalg5R1JnSWpKdFRiaDB3TGJ0RzlFeVF3bl9NamVZdkMteHM3WndtenBIMEdwZWV4RTdvX0FzODFJdm5kQ1h2Zm9CY0xBWTRsYjF1RFFYUVZNXzFnMkNhb21ZckpYaDhIdFRPZ01HYVhOcGhjWDUwWkUwbDN5STRVWHp4cDJESzZHbkpKc0VxRjloRl9Qck4tZGtkTnRVWkVrakhfS1c2VDQ0bGdZMVE0eFZBSFJ5YTlRVnlkTGF3T3hueW5BZ3A5Q0tBbnZ3?oc=5",
      "source": "Yahoo新聞"
@@ -29,96 +29,108 @@
    ]
   },
   {
-   "title": "費半強彈，美光LPDDR6消息帶動",
-   "detail": "費半上漲4.24%，美光因LPDDR6樣品出貨一度大漲6.6%，帶動晶片股反彈；台積電ADR漲約2%。",
-   "impact": "利多",
+   "title": "美光財報12/17盤後成記憶體關鍵",
+   "detail": "美光將於12/17盤後公布財報，EPS預估38.32。市場關注記憶體景氣是否見頂，並同步關注甲骨文財報與AI投資情緒。",
+   "impact": "中性",
    "sources": [
     {
-     "n": 13,
-     "title": "Micron Surges 6.6% on LPDDR6 Sample Shipments, Lifting New York Chip Stocks",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5meEdwSjdjQlc5Ym90dExXLTV2TkhaVFFGVkNPRDNoNzBYTTkteVhtbk5vdEVxVzhHWlo1c0hteFA0Yk9BMmZFMy0zSDktVWx0bXVNNjdLYVhxWjdzVnZOc3pmdk9uMnd4ZnhNWjZBRF9uWlFzT2c?oc=5",
-     "source": "BigGo Finance"
+     "n": 4,
+     "title": "AI股重挫後再迎3大考驗！甲骨文、美光下週公布財報 盧特尼克17日赴國會談晶片出口管制",
+     "url": "https://news.google.com/rss/articles/CBMiigRBVV95cUxPbU8xbUExcHByRk1heEhLNFZXSWVQbm5qNU5BZFZZNEFCZURqRW5fM1JUZjllVGVVcVhacEE5SkY0cU9uVFZMLUxISDJ4UHN0SFhuR25zcUtDdV9PcjFqbzVkcllSQ0d1WjJNb1dSNXJPMTZUTVdsc0tPVkw0LUw4cklSdVBMTVBMV2xjU2lsd2dWb3NLb0xrNmZfLWgzNnlsU0hjcnJfU2tCUGRTUVZTNHg1NkdwajdnTzk0U1NuWUlKLV9JYlpDQTlkOGlSeURhaFpCYWVKOS1GU0hFMFRhMmw5eFVFM1UtSmJNYmtsQ2tmTHRTck5NVmVWMDNvWVQ1MUV4TVB5QjlIQVNYUmFnSG1BQ2lFd3NvN0ZVWWY5R3kzYUxiSHptd0NBSVd0ZmpiOHpvYThsYmdxSTFxZVhzcFV5cnNJdG1wT0p3U2hZN19kYmZNWlROTHlCS3NXS2R6YTk4M3UwdGJLMXUwOWpaUGRjSnc3alFyS1N6bkZmcGFPUUQ4amJFREFvNUdXS0tOdTZObFFnZzFxZXNpbEk1ZTVkZ05hQTJaYURTdkpUUVExOGkzV0R1aXpjZUxwaG9Pel9XcDlnbi1NcU5qdHdvcHBxckZBV3pKc2lGcWtXc0dUczIxaEx0M1ctdWg5VUtheTJyQkR3TDlLUHVZS3g4UXJvcVdiQmFHQkE?oc=5",
+     "source": "Yahoo股市"
     },
     {
-     "n": 29,
-     "title": "費半反彈 台積電 ADR 漲2% 美股本周盯四數據",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5sYk1fcUZBajhjblVCLXBaSWlaT1FfendYZTFqSkhxb0NLeU03TXRSQnlTNFVObGhjamlwRTlVTUhfZWhJSVZvOVRWcHpyTGVCVjNXYWNhZU4zaGM30gFiQVVfeXFMTTlUbF9YOVJNdVdOb0dqWWJYd1VKdmpYdE13UjZiSEZXVG5OR2FubWhyZm9NbDZfaVZ4cGNSTWZIb0F1cjVkWElENjdGUWpmTS1CX09ubDZKVFFRTlhYTmE0RFE?oc=5",
-     "source": "經濟日報"
+     "n": 10,
+     "title": "美股前瞻：投資人依舊深陷悲觀情緒 美光財報、盧特尼克作證受矚目",
+     "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxNSmZ4V3lOdzNocE00UTBaS2xXTnhDRVZ1VmZtMjNIQnNlbmhCbXltcmtsYUhqQzVJZG5DWVNFdTZ2d3lnUHZybDg3U19yT19pc1Q5WHB2OWthOHhGcnBuOGlsR3VGT1c3d2R3azhSZHBOQWFfMm1aWmEwQkduNm1VRzEzb0RFWDBtU0t1ZVZDQmxXdW5HLU9VRTY1V19sVnMxNHdQcGZ0VWE0TWNjN2ttS0haa1NfOEFRU1BUdjg5NzJ0WGNQbDJTOW9XTG1rbFgxdmtaNDVWVU9NdUJROElNWmVud3VZQWdfOUd0ZDNwdUJLUFF1cEE0dXJfRk5aM01SdDRPOVdTOVdPT1EyQ1JoaFlUeTUxWDZkaTNWcEtmXzNKck5vaGlGU0VSTDBDM0tCTVE4NW16bEZTQ1dnWmFiVDdZbGRhR2U4SmIxVm1XVVVQT2VINW5wNWlyR0tXa09NZi1MSjRwNjZLNUozQnZSNFNmWFlBek9IZjlhV3BxR3g1YmwzUTlUdkJUdFVTcXpHWmQ1dVJzblJHOTFLSXdCVDZRRFRjOEU?oc=5",
+     "source": "Yahoo新聞"
+    },
+    {
+     "n": 12,
+     "title": "美股一周前瞻／甲骨文、美光財報 AI股迎考驗",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DWjgyMTZZTGpzNm1EMWdqR3JhamFzbnAyUDBYX29uVWtXWkFHNWpUS1pOMzBQc3RKMFRMenRMT2tic29UVDhRTkxFZXRZN3BiZndUNkVR?oc=5",
+     "source": "優分析 UAnalyze"
+    },
+    {
+     "n": 15,
+     "title": "美光發布財報，執行長會如何解讀記憶體市場前景？本週投資人得留意這3件事",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB4RXA2WkJpT1pmNnpFMURIMEljQ1B2QmpxbkZEYlJqeWJ6WGNZWGJrZkRwXzBlV0hJX1hWY1RoVVpPcnBOLTdGNDE2RTZjU3Btb0NDMk5MMTlBMENsZC1aTmJBd0kxaU9wWTZyUFNhek1UWHdTNGVkWTEycw?oc=5",
+     "source": "財訊"
     }
    ]
   },
   {
-   "title": "美光財報12/17登場，記憶體高毛利受檢驗",
-   "detail": "美光與甲骨文財報將檢驗AI需求。SemiAnalysis警示AI記憶體毛利率逼近90%恐難持續，客戶已在削減採購量。",
-   "impact": "中性",
+   "title": "記憶體見頂疑慮升溫",
+   "detail": "有報導稱NAND兩週跌30%、DRAM合約價漲幅收斂；SemiAnalysis示警毛利率難維持、客戶削減採購量。SK海力士ADR溢價達46.4%，波動風險高。",
+   "impact": "利空",
    "sources": [
     {
      "n": 1,
-     "title": "下週美股大事一次看！Anthropic 3.03億股解禁、甲骨文美光財報登場、四巫日同步引爆",
-     "url": "https://news.cnyes.com/news/id/6691657",
-     "source": "鉅亨網"
-    },
-    {
-     "n": 2,
      "title": "AI記憶體毛利率衝上90%恐難持續？SemiAnalysis示警需求降溫、客戶已在削減採購量",
      "url": "https://news.cnyes.com/news/id/6691577",
      "source": "鉅亨網"
     },
     {
-     "n": 10,
-     "title": "美股一周前瞻／甲骨文、美光財報 AI股迎考驗",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DWjgyMTZZTGpzNm1EMWdqR3JhamFzbnAyUDBYX29uVWtXWkFHNWpUS1pOMzBQc3RKMFRMenRMT2tic29UVDhRTkxFZXRZN3BiZndUNkVR?oc=5",
-     "source": "優分析 UAnalyze"
+     "n": 9,
+     "title": "Signals Emerge That Memory Chip Rally Has Peaked: NAND Falls 30% in Two Weeks, DRAM Contract Price Gains Narrow",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84Zld4VEtvYVdoc254VThqR29VVXJLY21wMVNRZmVKdFZaUkVteWFNVG9fQlIwMWhXSU5mNHpaYVdqN3FrRzB4b2NpdEQtV3QweHF3X2FnU1RxMG9lV3FHa01zOWdNc2tSUjlzd0luT1VBeEsxOWc?oc=5",
+     "source": "BigGo Finance"
+    },
+    {
+     "n": 36,
+     "title": "The Shadow Cast by Semiconductor Leveraged Products: Hong Kong-Listed SK Hynix 2x Product Plunges More Than 80%",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4WkU3aXMybW9JUzJocl96V0E1eWk3MzV6TWhWcFpjY21xM3V5R2tlWDBSaEZvRkk1V0VUUnJqelBmazVpZUJmMmpjaVVISmhDeU5jQnR0amZfb083ZE5wODVNREhqRmVoUlJsREltd2djSVc4Smc?oc=5",
+     "source": "BigGo Finance"
     }
    ]
   },
   {
-   "title": "輝達面臨中國轉運與政策風險",
-   "detail": "輝達改採AI晶片租賃模式以防堵中國轉運，分析師估2028年營收恐減246億美元；另有國會要求黃仁勳下台的聲浪。",
+   "title": "出口管制與政策不確定性",
+   "detail": "盧特尼克12/17赴國會談晶片出口管制；輝達改採晶片租賃模式防堵中國轉運，並有國會要求黃仁勳下台的聲浪。",
    "impact": "利空",
    "sources": [
     {
-     "n": 22,
+     "n": 4,
+     "title": "AI股重挫後再迎3大考驗！甲骨文、美光下週公布財報 盧特尼克17日赴國會談晶片出口管制",
+     "url": "https://news.google.com/rss/articles/CBMiigRBVV95cUxPbU8xbUExcHByRk1heEhLNFZXSWVQbm5qNU5BZFZZNEFCZURqRW5fM1JUZjllVGVVcVhacEE5SkY0cU9uVFZMLUxISDJ4UHN0SFhuR25zcUtDdV9PcjFqbzVkcllSQ0d1WjJNb1dSNXJPMTZUTVdsc0tPVkw0LUw4cklSdVBMTVBMV2xjU2lsd2dWb3NLb0xrNmZfLWgzNnlsU0hjcnJfU2tCUGRTUVZTNHg1NkdwajdnTzk0U1NuWUlKLV9JYlpDQTlkOGlSeURhaFpCYWVKOS1GU0hFMFRhMmw5eFVFM1UtSmJNYmtsQ2tmTHRTck5NVmVWMDNvWVQ1MUV4TVB5QjlIQVNYUmFnSG1BQ2lFd3NvN0ZVWWY5R3kzYUxiSHptd0NBSVd0ZmpiOHpvYThsYmdxSTFxZVhzcFV5cnNJdG1wT0p3U2hZN19kYmZNWlROTHlCS3NXS2R6YTk4M3UwdGJLMXUwOWpaUGRjSnc3alFyS1N6bkZmcGFPUUQ4amJFREFvNUdXS0tOdTZObFFnZzFxZXNpbEk1ZTVkZ05hQTJaYURTdkpUUVExOGkzV0R1aXpjZUxwaG9Pel9XcDlnbi1NcU5qdHdvcHBxckZBV3pKc2lGcWtXc0dUczIxaEx0M1ctdWg5VUtheTJyQkR3TDlLUHVZS3g4UXJvcVdiQmFHQkE?oc=5",
+     "source": "Yahoo股市"
+    },
+    {
+     "n": 29,
      "title": "國會要求黃仁勳下台聲浪升高！有哪些手段能迫使他離職？",
      "url": "https://news.cnyes.com/news/id/6691565",
      "source": "鉅亨網"
     },
     {
-     "n": 25,
+     "n": 32,
      "title": "輝達改採AI晶片租賃模式防堵中國轉運！分析師估2028年營收恐減246億美元",
      "url": "https://news.cnyes.com/news/id/6691562",
-     "source": "鉅亨網"
-    },
-    {
-     "n": 31,
-     "title": "《路透》揭黃樂離職後仍操手Megaspeed業務！輝達走私風暴核心人物遭中國公司內鬥逼退",
-     "url": "https://news.cnyes.com/news/id/6691728",
      "source": "鉅亨網"
     }
    ]
   },
   {
-   "title": "三星縮小HBM差距，記憶體競爭升溫",
-   "detail": "三星HBM市占率約35%，與SK海力士差距縮至9個百分點；韓國兩大廠市值比降至七個月低點，反映市場對AI獲利的疑慮。",
-   "impact": "中性",
+   "title": "AI敘事轉向推論，需求仍有支撐",
+   "detail": "報導指AI重心由訓練轉向推論，SanDisk稱資料中心需求強勁；三星縮小與SK海力士在HBM的差距。",
+   "impact": "利多",
    "sources": [
     {
-     "n": 20,
-     "title": "Samsung narrows HBM market share gap with SK hynix to 9 points",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DdUpGUU5hRTFDQjlKUU5YS0JfeTZIekwzLU5xM2RKU2lqckNkT2NTVVZST1JXcG0tX2RjQ2lDcDhJVF96Zmc4NmpFM0o2S05rSGV3VkF5dUhIc3dDa192bFd6YjNRdV9IcHFINFJIT2w2SUFQWHFpVnJB0gGOAUFVX3lxTE9oTHZ4c1RQU1BSZy1mZ1psZ1BVUE1nZTZJV29lZlN0bmpzM3ZTb0lVb3FYek1pVWlJcnZBQWRZWkZJaFN4dnVPQzdFZEczTEJoWllBc05CMHFodm80dkdTTEhkZFpaTTFTZnB5V0Q4aVNnbndLQ3pJbEFvZ0dMV3ZNTEx3eTlSMWpYZ1o0dkE?oc=5",
-     "source": "Chosunbiz"
-    },
-    {
-     "n": 36,
-     "title": "Samsung Electronics' HBM Share Hits 35%, Narrowing Gap With SK Hynix to 9 Percentage Points",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tMHdEV2NrNFNNRVFyMHpUOWlQNktqcDJCZm9ZV0xDVV9SVGRWOHpLVm5FM09iYTdVN1AxelRxcE84SS14dnJoa1ZEU3BkSC03N2EzV0swX3NGSkdhbFlsdFp2T3RRVHZfUEVLRENEZWZOenJNMkE?oc=5",
+     "n": 2,
+     "title": "AI Supremacy Shifts From 'Training' to 'Inference' — AMD, Dell, SanDisk, Bloom Energy and Anthropic Rise",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52aE9DU2ZMaVlzSDdndUJ6eG1rMlRYb09IRUVzdnI5d0drdFJ1ZURxNHJpMGRVOVpxYW9tRmNJT3F3bUlrVGRWeEwyMC1jb2RCYWFpVUswdVNDRXBZdzJsZWRqZ29rN18zZGZ2UzNXdkFOSXRZUXc?oc=5",
      "source": "BigGo Finance"
     },
     {
-     "n": 38,
-     "title": "Samsung and SK Hynix Market Cap Ratio Hits Seven-Month Low Amid AI Profitability Concerns",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeTdTTTdWbU04cFVkZm9tRGxFdjdybEh2b2NrbXRsd0x3SVFiZHoxQ0RQR19YcG9nbmJrblduandxbTJ6Skx3VUpYT182LVVKTHRCNXN3RTMtc0FEWnRKMExLMHdxT0hSTTNaYm83aGhBdWU2U3oyTUsxMnZVUTNoNEVXN1VrMElteUdfWWhn?oc=5",
-     "source": "조선일보"
+     "n": 22,
+     "title": "Sandisk Sees Strong AI Data Center Demand as Consumer Market Softens",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZ1F6UExLMEVnbzRZck0wS2o3aThuVGsyUTI2UzNWN1VVTzZzSEVpdHRzMFVSSWxHRi05OWt2REoycGcxZVM4WnpFbG5oVjljaDFxVkoxaEY4aHFMX0IybHJQV1R2b25LcFktQndIdG1PeGpNaU55TWxyQV83S2Rwc0tkclI2RUpSRDMxcG0xRnBpSE95WVlPM09SZjE0dw?oc=5",
+     "source": "Nasdaq"
+    },
+    {
+     "n": 25,
+     "title": "Gap between SK, Samsung in HBM market share narrows to single digits",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNE9iN25OdG4wQllEWlVEMzJzWXdFVzFQRXB6TjFRTnlTd0gxbi0wX0YwOEFLb014QnV6aGtnMmFCMG1wS3BnblhFSGU2Y2JGX1JXcEdwWGFzUy14cW9UWVljLVVFUkUtM0hZcTV3eVN6TVJ5c0JIY1VpMnY1bEs4NWhkdFJjeEs3WnhsSEZNcXVtd1ZZdDdPcDByZ0h2MkJaaV8zcEo2UWdRVVphc0trbEM3Q2FScTlpWGx2ZlhYN0dWUHJpalHSAcsBQVVfeXFMUFlxT2NtcUdrX1hBejJGVk5DVmRrNFp3Y09yZ2RmVFRyazBuYTJURi00YUE4cnJlbUl1SWpwbkVBd0RLMHE3UVd2Z1JWUGRCN19WQzU1SmcwLVY1R1A2eV9JdUprblhsVUlqV0h4M2hDakVxbVJUX2JiVllsamRzV3dOSU9ROExjY3ZvMkNMTVpzc3M3VzM4REFQalNmSHAxR3VYUTRyS2N4OGRPZy1pbVNlRl9MVUFMT3VQQnIxSExxb1NLNk9jN1pqdnM?oc=5",
+     "source": "The Korea Times"
     }
    ]
   }
@@ -126,104 +138,93 @@
  "holdings": [
   {
    "symbol": "DRAM",
-   "note": "收盤上漲1.84%，美光財報與記憶體毛利率能否維持是焦點，三星追趕HBM也值得留意。",
+   "note": "持有記憶體ETF，受美光財報及記憶體見頂疑慮雙向牽動，收盤+1.84%。",
    "sources": [
     {
-     "n": 2,
+     "n": 1,
      "title": "AI記憶體毛利率衝上90%恐難持續？SemiAnalysis示警需求降溫、客戶已在削減採購量",
      "url": "https://news.cnyes.com/news/id/6691577",
      "source": "鉅亨網"
     },
     {
-     "n": 13,
-     "title": "Micron Surges 6.6% on LPDDR6 Sample Shipments, Lifting New York Chip Stocks",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5meEdwSjdjQlc5Ym90dExXLTV2TkhaVFFGVkNPRDNoNzBYTTkteVhtbk5vdEVxVzhHWlo1c0hteFA0Yk9BMmZFMy0zSDktVWx0bXVNNjdLYVhxWjdzVnZOc3pmdk9uMnd4ZnhNWjZBRF9uWlFzT2c?oc=5",
+     "n": 9,
+     "title": "Signals Emerge That Memory Chip Rally Has Peaked: NAND Falls 30% in Two Weeks, DRAM Contract Price Gains Narrow",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84Zld4VEtvYVdoc254VThqR29VVXJLY21wMVNRZmVKdFZaUkVteWFNVG9fQlIwMWhXSU5mNHpaYVdqN3FrRzB4b2NpdEQtV3QweHF3X2FnU1RxMG9lV3FHa01zOWdNc2tSUjlzd0luT1VBeEsxOWc?oc=5",
      "source": "BigGo Finance"
     },
     {
-     "n": 20,
-     "title": "Samsung narrows HBM market share gap with SK hynix to 9 points",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DdUpGUU5hRTFDQjlKUU5YS0JfeTZIekwzLU5xM2RKU2lqckNkT2NTVVZST1JXcG0tX2RjQ2lDcDhJVF96Zmc4NmpFM0o2S05rSGV3VkF5dUhIc3dDa192bFd6YjNRdV9IcHFINFJIT2w2SUFQWHFpVnJB0gGOAUFVX3lxTE9oTHZ4c1RQU1BSZy1mZ1psZ1BVUE1nZTZJV29lZlN0bmpzM3ZTb0lVb3FYek1pVWlJcnZBQWRZWkZJaFN4dnVPQzdFZEczTEJoWllBc05CMHFodm80dkdTTEhkZFpaTTFTZnB5V0Q4aVNnbndLQ3pJbEFvZ0dMV3ZNTEx3eTlSMWpYZ1o0dkE?oc=5",
-     "source": "Chosunbiz"
+     "n": 4,
+     "title": "AI股重挫後再迎3大考驗！甲骨文、美光下週公布財報 盧特尼克17日赴國會談晶片出口管制",
+     "url": "https://news.google.com/rss/articles/CBMiigRBVV95cUxPbU8xbUExcHByRk1heEhLNFZXSWVQbm5qNU5BZFZZNEFCZURqRW5fM1JUZjllVGVVcVhacEE5SkY0cU9uVFZMLUxISDJ4UHN0SFhuR25zcUtDdV9PcjFqbzVkcllSQ0d1WjJNb1dSNXJPMTZUTVdsc0tPVkw0LUw4cklSdVBMTVBMV2xjU2lsd2dWb3NLb0xrNmZfLWgzNnlsU0hjcnJfU2tCUGRTUVZTNHg1NkdwajdnTzk0U1NuWUlKLV9JYlpDQTlkOGlSeURhaFpCYWVKOS1GU0hFMFRhMmw5eFVFM1UtSmJNYmtsQ2tmTHRTck5NVmVWMDNvWVQ1MUV4TVB5QjlIQVNYUmFnSG1BQ2lFd3NvN0ZVWWY5R3kzYUxiSHptd0NBSVd0ZmpiOHpvYThsYmdxSTFxZVhzcFV5cnNJdG1wT0p3U2hZN19kYmZNWlROTHlCS3NXS2R6YTk4M3UwdGJLMXUwOWpaUGRjSnc3alFyS1N6bkZmcGFPUUQ4amJFREFvNUdXS0tOdTZObFFnZzFxZXNpbEk1ZTVkZ05hQTJaYURTdkpUUVExOGkzV0R1aXpjZUxwaG9Pel9XcDlnbi1NcU5qdHdvcHBxckZBV3pKc2lGcWtXc0dUczIxaEx0M1ctdWg5VUtheTJyQkR3TDlLUHVZS3g4UXJvcVdiQmFHQkE?oc=5",
+     "source": "Yahoo股市"
     }
    ]
   },
   {
    "symbol": "BE",
-   "note": "一週內約下跌23%，新聞提到SpaceX 4.3GW的合作規劃，以及進入S&P 500的潛在買盤。",
+   "note": "近6個交易日已跌約23%，有SpaceX 4.3GW合作題材，但評論看法分歧。",
    "sources": [
     {
-     "n": 9,
+     "n": 8,
      "title": "SpaceX's 4.3-Gigawatt Bloom Energy Plan Could Be Worth $14 Billion -- More Than 3 Times Bloom's 2026 Revenue. Here's Why I'm Still Not Chasing the Stock.",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNzlkQzItNkdEVUNqUUZZRzc5X2hfRERQSXdkeXF4Y0hpQldmQ1BGMG1Jc2o1NS1PaGNsTkFIMjF0UV94YTFHYThVZURNTWRpT0dGNGhCa1VuY0Y0ekFUOFp6N0JZSG9ITm9XYWlaY2JDdVZ1ZXVsbkhsdHdENXlXZmpIZ1QtQVExa2lGTWVDSktGRHFvT0h0TGoxbHd6ajZIbldrUHBvNjRlRS14bUVPckk4YU9zdVBkWXg5bQ?oc=5",
      "source": "Nasdaq"
     },
     {
-     "n": 12,
-     "title": "Bloom Energy’s S&P 500 Entry Could Bring A New Wave Of Buyers, Says Clear Street — Projects 20% Upside In BE Stock",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdUk0NWFwLUI5VlpTcHVsRHFfY0hRQkh0R2pOdmdWcDFQc0ZZb2p0VXBhLXdzSmQ5bWFNSWEtWDhMSmNMYktDaHY0bTdZN1J1S2JYLUozRFRySzRNRjMwVl9yanhyemY4SHVnM0pTY09qQmVYR1lOcEgzYkVmS2hKazhWX0FUcVJkQWd5NFQ4ZnZfak1POWNSZ24waHpFNGxFaDhKaWpreWpyV0Z0MVVpOC1YNUpNVmViRTljdlltMEVXOGJfdkE?oc=5",
-     "source": "Stocktwits"
-    },
-    {
-     "n": 24,
+     "n": 31,
      "title": "Bloom Energy Stock Has Fallen About 23% in 6 Trading Days. Here's Why I'm Not Buying.",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSi0wZkUtNTRwSmttNnRXYmFPUENzdEdWaXVmdUhFQi1WaW82TW9pV0pvOEgxWWdiTVlaX0JPTk5FV1ZSUmEza29RdEZ6My1HaXo4WHlBdG9MQzl0RmdFSS1xNmdEQ0VicXR4cXFObkZMdGNXWC1XSFlQZ0dXMXNoNDB0cWVOSzhTQ2dnYmE3U1lHLS02OVp1ZVJtdTZGNUFFcU4tZmJyMnF4dDRTWlE?oc=5",
      "source": "Nasdaq"
+    },
+    {
+     "n": 2,
+     "title": "AI Supremacy Shifts From 'Training' to 'Inference' — AMD, Dell, SanDisk, Bloom Energy and Anthropic Rise",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52aE9DU2ZMaVlzSDdndUJ6eG1rMlRYb09IRUVzdnI5d0drdFJ1ZURxNHJpMGRVOVpxYW9tRmNJT3F3bUlrVGRWeEwyMC1jb2RCYWFpVUswdVNDRXBZdzJsZWRqZ29rN18zZGZ2UzNXdkFOSXRZUXc?oc=5",
+     "source": "BigGo Finance"
     }
    ]
   },
   {
    "symbol": "GEV",
-   "note": "資料中心2030年需要約108GW電力，渦輪機需求題材持續，但收盤仍下跌0.99%。",
+   "note": "被列為AI熱潮外的防禦型成長股，1/27盤前公布財報。",
    "sources": [
     {
-     "n": 3,
-     "title": "US Data Centers Will Need “About 108 Gigawatts of Power” by 2030, per Squawk Pod Guest. GE Vernova Holds Turbines",
-     "url": "https://www.tikr.com/blog/us-data-centers-will-need-about-108-gigawatts-of-power-by-2030-per-squawk-pod-guest-ge-vernova-holds-turbines?ref=yahoofinance&tlnk=yf-261212-2w942jx6&.tsrc=rss",
+     "n": 33,
+     "title": "3 Defensive Growth Stocks for Investors Looking Past AI Hype",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPR21JVm45UGJWUW5pOUdhM2NCa203QmFtN1BJel9sMGJCdk92SVp4ZE1aS1FWdnJZZmZMaFk0TnVrbGVpMkhhaE1sVklkR2Y4UGl2QWdjTXJockF1RWJqU21oQWk1eFA2TG1DeEktS2QwVDczN2FwQ3BBdkFMRFplMG5Pb3NvakZDU3Uxbm5FR1YzREE1WjA0WXVWUEpMZ21EMWc?oc=5",
      "source": "Yahoo Finance"
-    },
-    {
-     "n": 35,
-     "title": "Aurora Data Center Slows AI to Keep the Power Grid Stable",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Pc3VpQVB3eWREY0dyaFp0YXBQT1VzYUtOQjJLVTNsMGk1MFViZjlkMlZqVDgzYk1mTTBtYUoxYmhZM2tVT2JoTHFYczRUR3RVbXZkcGY2VXZvd241SEZSSnhfcXFLU3VPYWdVUw?oc=5",
-     "source": "IEEE Spectrum"
     }
    ]
   },
   {
-   "symbol": "CEG",
-   "note": "收盤下跌3.10%，提供的新聞未直接提及個股，僅受大盤與AI融資情緒影響。",
-   "sources": []
-  },
-  {
    "symbol": "NOK",
-   "note": "提供的新聞未直接提及諾基亞，下次財報為2027/1/28。",
+   "note": "本批新聞無直接影響，下次財報為1/28盤前。",
    "sources": []
   }
  ],
  "watch_next": [
   {
-   "when": "12/14（週一）起",
-   "what": "新聞指美股每週5天、每天23小時交易，留意輝達、美光夜盤動向"
+   "when": "12/15 21:30",
+   "what": "美國PPI，預期核心月增0.2%、整體-0.2%"
   },
   {
-   "when": "12/16 晚間至12/17 凌晨",
-   "what": "歐洲央行本週四（12/18）升息預期前，留意通膨與能源價格消息"
+   "when": "12/16 21:30",
+   "what": "美國零售銷售，預期整體0.0%、核心-0.1%"
   },
   {
-   "when": "12/18 凌晨（美東12/17盤後）",
-   "what": "美光財報，EPS預估38.32，關注記憶體毛利率與需求說法"
+   "when": "12/17 21:30",
+   "what": "費城聯儲製造業指數；盧特尼克赴國會談晶片出口管制"
   },
   {
-   "when": "12/16（週二）",
-   "what": "川普與習近平於G20晚宴會面，美方不預期有重大談判"
+   "when": "12/18 凌晨（美光12/17盤後財報）",
+   "what": "美光財報與展望，EPS預估38.32"
   }
  ],
- "generated_at": "2026-12-13T05:24:37Z",
+ "generated_at": "2026-12-13T13:11:21Z",
  "model": "claude-sonnet-5-5",
  "news_count": 40,
  "usage": {
-  "input_tokens": 6021,
-  "output_tokens": 1354
+  "input_tokens": 6104,
+  "output_tokens": 1216
  }
 }

@@ -1,105 +1,105 @@
 {
- "generated_at": "2026-12-13T05:24:37Z",
+ "generated_at": "2026-12-13T13:11:21Z",
  "week": [
   {
-   "title": "Treasury Sec Bessent Speaks",
-   "title_zh": "Treasury Sec Bessent Speaks",
-   "country": "USD",
-   "country_label": "美國",
-   "impact": "Medium",
-   "datetime": "2026-12-08T14:30:00Z",
-   "forecast": null,
-   "previous": null
-  },
-  {
-   "title": "Federal Funds Rate",
-   "title_zh": "聯邦基金利率決議",
+   "title": "Core PPI m/m",
+   "title_zh": "核心 PPI 月增率",
    "country": "USD",
    "country_label": "美國",
    "impact": "High",
-   "datetime": "2026-12-09T19:00:00Z",
-   "forecast": "4.25%",
-   "previous": "4.00%"
-  },
-  {
-   "title": "FOMC Economic Projections",
-   "title_zh": "FOMC 經濟預測（點陣圖）",
-   "country": "USD",
-   "country_label": "美國",
-   "impact": "High",
-   "datetime": "2026-12-09T19:00:00Z",
-   "forecast": null,
-   "previous": null
-  },
-  {
-   "title": "FOMC Statement",
-   "title_zh": "FOMC 聲明",
-   "country": "USD",
-   "country_label": "美國",
-   "impact": "High",
-   "datetime": "2026-12-09T19:00:00Z",
-   "forecast": null,
-   "previous": null
-  },
-  {
-   "title": "FOMC Press Conference",
-   "title_zh": "FOMC 記者會",
-   "country": "USD",
-   "country_label": "美國",
-   "impact": "High",
-   "datetime": "2026-12-09T19:30:00Z",
-   "forecast": null,
-   "previous": null
-  },
-  {
-   "title": "Core CPI m/m",
-   "title_zh": "核心 CPI 月增率",
-   "country": "USD",
-   "country_label": "美國",
-   "impact": "High",
-   "datetime": "2026-12-10T13:30:00Z",
+   "datetime": "2026-12-15T13:30:00Z",
    "forecast": "0.2%",
    "previous": "0.3%"
   },
   {
-   "title": "Core CPI y/y",
-   "title_zh": "核心 CPI 年增率",
+   "title": "PPI m/m",
+   "title_zh": "PPI 月增率",
    "country": "USD",
    "country_label": "美國",
    "impact": "High",
-   "datetime": "2026-12-10T13:30:00Z",
-   "forecast": "2.9%",
-   "previous": "2.6%"
+   "datetime": "2026-12-15T13:30:00Z",
+   "forecast": "-0.2%",
+   "previous": "0.3%"
   },
   {
-   "title": "CPI m/m",
-   "title_zh": "CPI 月增率",
+   "title": "Core Retail Sales m/m",
+   "title_zh": "核心零售銷售月增率",
    "country": "USD",
    "country_label": "美國",
    "impact": "High",
-   "datetime": "2026-12-10T13:30:00Z",
+   "datetime": "2026-12-16T13:30:00Z",
    "forecast": "-0.1%",
-   "previous": "0.4%"
+   "previous": "0.6%"
   },
   {
-   "title": "CPI y/y",
-   "title_zh": "CPI 年增率",
+   "title": "Retail Sales m/m",
+   "title_zh": "零售銷售月增率",
    "country": "USD",
    "country_label": "美國",
    "impact": "High",
-   "datetime": "2026-12-10T13:30:00Z",
-   "forecast": "3.7%",
-   "previous": "3.7%"
+   "datetime": "2026-12-16T13:30:00Z",
+   "forecast": "0.0%",
+   "previous": "0.2%"
   },
   {
-   "title": "FOMC Member Waller Speaks",
-   "title_zh": "FOMC 委員 Waller 談話",
+   "title": "Philly Fed Manufacturing Index",
+   "title_zh": "費城聯儲製造業指數",
    "country": "USD",
    "country_label": "美國",
    "impact": "Medium",
-   "datetime": "2026-12-11T19:00:00Z",
+   "datetime": "2026-12-17T13:30:00Z",
+   "forecast": "11.8",
+   "previous": "6.3"
+  },
+  {
+   "title": "BOJ Policy Rate",
+   "title_zh": "日本央行利率決議",
+   "country": "JPY",
+   "country_label": "日本",
+   "impact": "High",
+   "datetime": "2026-12-18T03:30:00Z",
+   "forecast": "<1.50%",
+   "previous": "<1.25%"
+  },
+  {
+   "title": "Monetary Policy Statement",
+   "title_zh": "貨幣政策聲明",
+   "country": "JPY",
+   "country_label": "日本",
+   "impact": "High",
+   "datetime": "2026-12-18T03:30:00Z",
    "forecast": null,
    "previous": null
+  },
+  {
+   "title": "BOJ Press Conference",
+   "title_zh": "日本央行記者會",
+   "country": "JPY",
+   "country_label": "日本",
+   "impact": "High",
+   "datetime": "2026-12-18T06:30:00Z",
+   "forecast": null,
+   "previous": null
+  },
+  {
+   "title": "Revised UoM Consumer Sentiment",
+   "title_zh": "密大消費者信心（終值）",
+   "country": "USD",
+   "country_label": "美國",
+   "impact": "Medium",
+   "datetime": "2026-12-18T15:00:00Z",
+   "forecast": "55.8",
+   "previous": "55.7"
+  },
+  {
+   "title": "Revised UoM Inflation Expectations",
+   "title_zh": "Revised UoM Inflation Expectations",
+   "country": "USD",
+   "country_label": "美國",
+   "impact": "Medium",
+   "datetime": "2026-12-18T15:00:00Z",
+   "forecast": null,
+   "previous": "3.5%"
   }
  ],
  "upcoming": [
