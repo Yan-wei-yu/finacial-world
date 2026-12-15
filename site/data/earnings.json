@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T13:10:57Z",
+ "generated_at": "2026-12-15T10:50:29Z",
  "upcoming": [
   {
    "symbol": "MU",
@@ -8,10 +8,10 @@
    "date": "2026-12-17",
    "datetime": "2026-12-17T21:00:00Z",
    "session": "盤後",
-   "eps_est": 38.36483,
+   "eps_est": 38.44403,
    "eps_low": 37.79,
    "eps_high": 40.2,
-   "rev_est": 62069271380.0,
+   "rev_est": 62160857510.0,
    "rev_currency": "USD",
    "is_holding": false
   },
@@ -39,7 +39,7 @@
    "eps_est": 0.26153,
    "eps_low": 0.24306,
    "eps_high": 0.28,
-   "rev_est": 70367762030.0,
+   "rev_est": 70360762030.0,
    "rev_currency": "SEK",
    "is_holding": false
   },
@@ -67,7 +67,7 @@
    "eps_est": 15.38838,
    "eps_low": 14.84,
    "eps_high": 16.11,
-   "rev_est": 14815250410.0,
+   "rev_est": 14815131580.0,
    "rev_currency": "EUR",
    "is_holding": false
   },
@@ -137,7 +137,7 @@
    "eps_est": 8.95129,
    "eps_low": 8.21087,
    "eps_high": 9.597,
-   "rev_est": 130197848810000.0,
+   "rev_est": 129876641910000.0,
    "rev_currency": "KRW",
    "is_holding": false
   },
@@ -151,7 +151,7 @@
    "eps_est": 0.24892,
    "eps_low": 0.21,
    "eps_high": 0.27,
-   "rev_est": 15617554360.0,
+   "rev_est": 15617278600.0,
    "rev_currency": "USD",
    "is_holding": false
   },
@@ -162,10 +162,10 @@
    "date": "2027-01-28",
    "datetime": "2027-01-28T13:00:00Z",
    "session": "盤前",
-   "eps_est": 0.17049,
+   "eps_est": 0.1699,
    "eps_low": 0.146,
-   "eps_high": 0.18746,
-   "rev_est": 6300895670.0,
+   "eps_high": 0.18332,
+   "rev_est": 6300862670.0,
    "rev_currency": "EUR",
    "is_holding": true
   },
@@ -235,7 +235,7 @@
    "eps_est": 2.49111,
    "eps_low": 2.36,
    "eps_high": 2.8,
-   "rev_est": 244976337530.0,
+   "rev_est": 244964608360.0,
    "rev_currency": "USD",
    "is_holding": false
   },
@@ -260,7 +260,7 @@
    "date": "2027-02-10",
    "datetime": "2027-02-10T21:00:00Z",
    "session": "盤後",
-   "eps_est": 7.14367,
+   "eps_est": 7.14381,
    "eps_low": 7.0,
    "eps_high": 7.51,
    "rev_est": 12486089980.0,
@@ -451,17 +451,17 @@
    {
     "datetime": "2026-04-22T10:00:00Z",
     "date": "2026-04-22",
-    "eps_est": 1.67,
-    "eps_actual": 2.01,
-    "surprise_pct": 20.38,
-    "suspect": false
+    "eps_est": 2.0,
+    "eps_actual": 17.44,
+    "surprise_pct": null,
+    "suspect": true
    },
    {
     "datetime": "2026-01-28T11:00:00Z",
     "date": "2026-01-28",
-    "eps_est": 3.14,
-    "eps_actual": 12.91,
-    "surprise_pct": 310.91,
+    "eps_est": 3.22,
+    "eps_actual": 13.39,
+    "surprise_pct": 316.08,
     "suspect": false
    }
   ],
