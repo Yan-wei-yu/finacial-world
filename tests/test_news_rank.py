@@ -76,22 +76,13 @@ def test_classify_topic_links_memory_news_to_dram_etf(rules):
     assert "semis" in result["categories"]
 
 
-def test_classify_bloom_energy_news_maps_to_be(rules):
-    by_name = classify("Bloom Energy shares climb on new data center order", "", [], [], rules)
-    by_topic = classify("燃料電池需求升溫，AI 資料中心搶電", "", [], [], rules)
+def test_classify_alphabet_news_maps_to_goog(rules):
+    by_name = classify("Alphabet shares rise as Google Cloud growth accelerates", "", [], [], rules)
+    by_topic = classify("Waymo expands robotaxi service to new cities", "", [], [], rules)
 
-    assert by_name["symbols"] == ["BE"]
+    assert by_name["symbols"][0] == "GOOG"
     assert "holdings" in by_name["categories"]
-    assert "BE" in by_topic["symbols"]
-
-
-def test_classify_ge_vernova_news_maps_to_gev(rules):
-    by_name = classify("GE Vernova lifts outlook on gas turbine backlog", "", [], [], rules)
-    by_topic = classify("西門子能源上調財測，燃氣渦輪訂單爆滿", "", [], [], rules)
-
-    assert by_name["symbols"][0] == "GEV"
-    assert "holdings" in by_name["categories"]
-    assert "GEV" in by_topic["symbols"]
+    assert "GOOG" in by_topic["symbols"]
 
 
 def test_classify_constellation_news_maps_to_ceg(rules):
