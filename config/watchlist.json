@@ -26,8 +26,8 @@
   ],
   "earnings_watch": [
     {"symbol": "NOK", "name_zh": "諾基亞", "group": "holding", "rev_currency": "EUR"},
-    {"symbol": "BE", "name_zh": "Bloom Energy", "group": "holding", "rev_currency": "USD"},
     {"symbol": "CEG", "name_zh": "Constellation Energy", "group": "holding", "rev_currency": "USD"},
+    {"symbol": "GOOG", "name_zh": "Alphabet", "group": "holding", "rev_currency": "USD"},
     {"symbol": "MU", "name_zh": "美光", "group": "memory", "rev_currency": "USD"},
     {"symbol": "SKHY", "name_zh": "SK 海力士", "group": "memory", "rev_currency": "KRW"},
     {"symbol": "005930.KS", "name_zh": "三星電子", "group": "memory", "rev_currency": "KRW"},
@@ -43,7 +43,6 @@
     {"symbol": "AMAT", "name_zh": "應用材料", "group": "semis", "rev_currency": "USD"},
     {"symbol": "LRCX", "name_zh": "科林研發", "group": "semis", "rev_currency": "USD"},
     {"symbol": "MSFT", "name_zh": "微軟", "group": "capex", "rev_currency": "USD"},
-    {"symbol": "GOOGL", "name_zh": "Alphabet", "group": "capex", "rev_currency": "USD"},
     {"symbol": "AMZN", "name_zh": "亞馬遜", "group": "capex", "rev_currency": "USD"},
     {"symbol": "META", "name_zh": "Meta", "group": "capex", "rev_currency": "USD"},
     {"symbol": "ERIC", "name_zh": "易利信", "group": "peer", "rev_currency": "SEK"},

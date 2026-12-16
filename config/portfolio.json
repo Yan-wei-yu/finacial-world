@@ -35,23 +35,6 @@
       ]
     },
     {
-      "symbol": "BE",
-      "cost": null,
-      "name": "Bloom Energy",
-      "name_zh": "Bloom Energy 燃料電池",
-      "kind": "Stock",
-      "exchange": "NYSE",
-      "tv_symbol": "NYSE:BE",
-      "aliases": ["Bloom Energy", "布魯姆能源"],
-      "topics": ["fuel cell", "fuel cells", "solid oxide", "SOFC", "燃料電池", "onsite power", "behind-the-meter", "AI power demand", "data center power", "資料中心電力", "AI電力"],
-      "drivers": [
-        "AI 資料中心供電需求：燃料電池可在現場發電，不必等電網併網",
-        "大型合作與訂單進度（如 Brookfield、AEP、Oracle 等）",
-        "營收成長、毛利率與產能擴張",
-        "天然氣價格、美國能源政策與稅收抵減；季報在美股盤後公布"
-      ]
-    },
-    {
       "symbol": "CEG",
       "cost": null,
       "name": "Constellation Energy",
@@ -66,6 +49,23 @@
         "電力批發價格與 PJM 容量拍賣結果",
         "收購 Calpine 後的天然氣發電整合",
         "季報（美股盤前公布）與核能政策、資料中心共址供電的監管"
+      ]
+    },
+    {
+      "symbol": "GOOG",
+      "cost": null,
+      "name": "Alphabet",
+      "name_zh": "Alphabet（Google）",
+      "kind": "Stock",
+      "exchange": "NASDAQ",
+      "tv_symbol": "NASDAQ:GOOG",
+      "aliases": ["Alphabet", "Google", "谷歌"],
+      "topics": ["Gemini", "Google Cloud", "YouTube", "Waymo", "DeepMind", "TPU", "TPUs", "search ads", "搜尋廣告"],
+      "drivers": [
+        "Google Cloud 營收成長與 AI 資本支出",
+        "Gemini 和其他 AI 模型的競爭，以及搜尋廣告會不會被侵蝕",
+        "自研 TPU AI 晶片與對外供應",
+        "反壟斷官司與監管；季報在美股盤後公布"
       ]
     }
   ]
