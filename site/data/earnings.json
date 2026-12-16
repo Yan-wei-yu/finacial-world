@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T11:01:12Z",
+ "generated_at": "2026-12-16T13:11:15Z",
  "upcoming": [
   {
    "symbol": "MU",
@@ -25,7 +25,7 @@
    "eps_est": 5.1641,
    "eps_low": 5.102,
    "eps_high": 5.28,
-   "rev_est": 1710372945580.0,
+   "rev_est": 1711755995810.0,
    "rev_currency": "TWD",
    "is_holding": false
   },
@@ -120,7 +120,7 @@
    "date": "2027-01-27",
    "datetime": "2027-01-27T21:00:00Z",
    "session": "盤後",
-   "eps_est": 4.85284,
+   "eps_est": 4.85298,
    "eps_low": 4.78,
    "eps_high": 4.97073,
    "rev_est": 96690198770.0,
@@ -176,7 +176,7 @@
    "date": "2027-02-02",
    "datetime": "2027-02-02T21:00:00Z",
    "session": "盤後",
-   "eps_est": 2.93078,
+   "eps_est": 2.93236,
    "eps_low": 2.72,
    "eps_high": 3.05,
    "rev_est": 17056738549.0,
@@ -204,10 +204,10 @@
    "date": "2027-02-03",
    "datetime": "2027-02-03T21:00:00Z",
    "session": "盤後",
-   "eps_est": 3.25312,
+   "eps_est": 3.24875,
    "eps_low": 2.89611,
    "eps_high": 3.72,
-   "rev_est": 142300270830.0,
+   "rev_est": 142267911850.0,
    "rev_currency": "USD",
    "is_holding": false
   },
@@ -288,7 +288,7 @@
    "date": "2027-02-24",
    "datetime": "2027-02-24T13:00:00Z",
    "session": "盤前",
-   "eps_est": 2.43636,
+   "eps_est": 2.43536,
    "eps_low": 2.15,
    "eps_high": 3.0702,
    "rev_est": 8485124100.0,

@@ -1,136 +1,148 @@
 {
- "headline": "AI疑慮加聯準會鷹派，費半重挫3%，期貨小幅反彈",
+ "headline": "AI融資疑慮壓抑科技股，美光財報與零售數據成焦點",
  "mood": "中性",
- "mood_reason": "費半大跌3.07%且利率疑慮未解，但那指期貨回升0.34%，今晚PPI待驗證",
+ "mood_reason": "前一日收黑、年漲幅清零，但期貨走高、恐慌指數回落，等美光財報",
  "key_points": [
   {
-   "title": "AI投資疑慮加聯準會轉鷹，費半重挫",
-   "detail": "費半收跌3.07%、那指跌1.18%。分析師指AI投資熱潮與聯準會升息疑慮，讓負面情緒持續。亞股週二也跌至近三周新低，避險資金轉向美元與美債。",
+   "title": "AI融資疑慮與利率不確定性拖累收盤",
+   "detail": "那指前一日收跌0.87%、費半跌0.52%，道瓊與那指今年漲幅清零。市場擔憂AI融資與獲利預估，加上聯準會偏鷹預期。",
    "impact": "利空",
    "sources": [
     {
-     "n": 10,
-     "title": "AI熱潮及聯準會升息引發投資人疑慮美股收盤挫跌| 證券",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE01UTJ1aEczOTJXTHdiT3o4emc2VmVKVThJQTg5aFV3Q3NwUVpHRzZlVmJKMlFXNHZGRjV0S0xMbmUyeVRwNFFIbkZrVzlkdm52S2lESVZSUnZNRVQ5M2c?oc=5",
+     "n": 16,
+     "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
+     "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
+     "source": "CNBC"
+    },
+    {
+     "n": 17,
+     "title": "道瓊、那斯達克今年漲幅「清零」！從抄底到逢高出場 市場風向變了？",
+     "url": "https://news.cnyes.com/news/id/6695057",
+     "source": "鉅亨網"
+    },
+    {
+     "n": 21,
+     "title": "AI發展與利率走向籠罩不確定性 美股收盤盡墨 | 證券",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8tZVRkVENXRVphdXMwd3FrVGI1cU9zdUdnTlJEekx0aThPbFpLUFZ6WUlvMkhzNWFWRjA3N3Jsb0JJVE5QblB6MEpJWjU3Q2IzNXhjak1zQXA2Z1ZrX2c?oc=5",
      "source": "中央社 CNA"
     },
     {
-     "n": 31,
-     "title": "費城半導體指數挫跌3.07%！美股4大指數全面收低，分析師指AI投資熱潮與聯準會升息讓負面情緒揮之不去| 中央社 | 財經",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Nc0tyNVJFZjNYSTZrelpNNkVMRTlvVFVLa1NacHBjdEVsVFV5TGIwWFhGdEtoR0VZVE5ZTDEwbkhMSlpqTV9STThOVWkydw?oc=5",
-     "source": "風傳媒"
-    },
-    {
-     "n": 13,
-     "title": "聯準會鷹派+科技股拋售 華爾街憂慮美股重現2018年底暴跌行情",
-     "url": "https://news.cnyes.com/news/id/6694092",
-     "source": "鉅亨網"
-    },
-    {
-     "n": 14,
-     "title": "Asian Stocks Fall as Fed Rate-Hike Concerns, AI Jitters Weigh",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORDM0Nmx1MUliOUIzVlRMR0tXVDROZWpDZVdUeTZJMEthVWRJWVM0VkZCRUFTRmdldS12bnhvdVRMQkVQcnVCZ2dyNjFvaFJXc2xEZVlEMTIwcElxeVVRdVdhaElfcDJxWmZDbHV2WE5idXdUUkJUMVFyaHc2TG1rR1dxZlpXeWhlRXRKdnN3VzNCOE9GdlEwck9IeGhaUHl3S2lQMm8zaw?oc=5",
-     "source": "WSJ"
+     "n": 19,
+     "title": "《金融時報》引爆AI融資警訊、聯準會放鷹！台股月內急跌逾1,600點 揭密全球經濟與地緣政治「三大連環風暴」",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBMcVN4T21idVJrVVYtVUo3aHBWdUZtZVgwcjJ1SlRiZWM0T2VEdFJYaVdoUGhwejQ3a0tPSG1hZXZKSDVQRUNN?oc=5",
+     "source": "台灣新聞雲"
     }
    ]
   },
   {
-   "title": "AI泡沫示警升溫",
-   "detail": "美銀示警AI熱潮恐重演2008年次貸危機，小摩估熊市恐蒸發25兆美元。市場也擔憂美股重現2018年底的暴跌行情。",
-   "impact": "利空",
-   "sources": [
-    {
-     "n": 15,
-     "title": "AI熱潮恐重演2008年次貸危機！美銀示警、小摩估熊市恐蒸發25兆美元",
-     "url": "https://news.cnyes.com/news/id/6693603",
-     "source": "鉅亨網"
-    },
-    {
-     "n": 13,
-     "title": "聯準會鷹派+科技股拋售 華爾街憂慮美股重現2018年底暴跌行情",
-     "url": "https://news.cnyes.com/news/id/6694092",
-     "source": "鉅亨網"
-    }
-   ]
-  },
-  {
-   "title": "記憶體族群：長線題材與短線修正並存",
-   "detail": "SK海力士傳赴日設廠，並稱容量與價格競爭已結束。小摩則大砍三巨頭目標價，路透報導記憶體價格2028年起恐下滑。韓股外資大賣，KOSPI跌破5000點。",
+   "title": "美光財報前記憶體需求分歧",
+   "detail": "美光12/17盤後公布財報。大摩估HBM合約價明年有望翻倍，但PC與手機買氣偏弱；SK海力士一度重挫，並傳出YMTC擴產壓力。",
    "impact": "中性",
    "sources": [
     {
-     "n": 32,
-     "title": "SK Hynix to build semiconductor facility in Japan, Nikkei reports",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM0JNaFdCaGxnMXRpbzBRbTd6Q1Fpc2ZXanNBNmZ2UTF0bTViYUllckRYWlpCSEZPSWx6WmxQaFRLNzE1NUpGVGwzbk55TER4dG0zdUloc2N6UzBNd2o2aG5fS2VLbVoyWFFfVURNY0NINFdKS3UyQnJPNHNlMUI3SFdzbGRvczlPWDBCZHdwRmVTQzBKTzBRS1RQdjMxeXptbUVEd1pramJKZHZ4SzFuc2tKbw?oc=5",
-     "source": "Reuters"
-    },
-    {
-     "n": 25,
-     "title": "宣告AI記憶體典範轉移 SK海力士：容量與價格競爭已結束",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1nMDZrMzVZQzlWcTZONU9sUmthdUQ5dV9kcmRTTjdLczlLNWc1YlRiQlowcU9zUGt2NW5tYXdXa2hGcjR5SThPa3lYSXJQems?oc=5",
+     "n": 3,
+     "title": "美光財報前記憶體需求兩樣情！PC與手機買氣偏弱 大摩估HBM合約價翻倍",
+     "url": "https://news.cnyes.com/news/id/6694795",
      "source": "鉅亨網"
     },
     {
-     "n": 38,
-     "title": "小摩大砍記憶體三巨頭目標價 估NAND明年見頂、HBM再旺2年",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBPOXFQS1BObHlXUkRkbHFaRXQ4ZVFfcnBEZXc0YnNfcE9kWHRXc3AwbTFPRzNVY3cyeENhWWNFb0VBNFRTYlg4Z3lmYjFCenc?oc=5",
-     "source": "鉅亨網"
+     "n": 36,
+     "title": "長約到期迎漲價窗口大摩：美光HBM售價明年有望翻倍美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOU2tIWTJLRFZoTDRDeUZHa2tob2dnemNKZURuWVNBa2R2XzAxTE1BeE53dUZjdjB1RkFFTER5aHhWb0VXVE9fQWdRS3RRTkJueEJ1Xy1PLWt5ODVxODVJa1IzZXQ4THkwTzlJVHdBazV5b18zSkVHd1VXZnJqRDI5U2tON2QxR1Z2VEE?oc=5",
+     "source": "AAstocks"
     },
     {
-     "n": 19,
-     "title": "Memory chip prices set to slide from 2028 as supply outpaces demand",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMExJOE55VEhzNkNYVFpPekJaaDd3SlVvSFNJekl4ZXZsN1BRd3RLUW5uYklEd3gyemJ0anJjSWRJbkV0WkdsWDltTEw3NzdzdTk2Z1JFX3VPaDNJVy1mazJDRG5WTDNGRW5meFdlNWNNMnkzaGN2bWZzMXEwZ1pBS09BRFQxMDVWWmc5NHAtMzlVRTRiS05JMGdEdWFNeTZ6MTlmV3VR?oc=5",
-     "source": "Reuters"
+     "n": 12,
+     "title": "SK Hynix Sinks 7%, GE Vernova Down 7% as AI Financing Fears and YMTC Expansion Hit Memory",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMkpvZWZ1LVpuSTZjV0hodEN1QmJLUUJHT2NPREFsWW1nUEdUbmVabVpWVWdVQnRWOENzY05sbDdmM20xVjFOMVNXUG9tejlTbEI4YmZzREplbjJIeE9rR2ctczd5b04ycnZZWUthRmxOTzhfeUNYbmVVS0RzUnRxUTVjS1BZWWttTVNKc1dZcld4VlVZT25hUmZVZDJxeXdPSW16UWs5V0VYQnozWWNVQmt3?oc=5",
+     "source": "TIKR.com"
+    },
+    {
+     "n": 34,
+     "title": "美股前瞻 | 三大股指期貨齊漲 “恐怖數據”今晚揭曉 美光盤後公佈業績",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVmNlVjEwT1dMRWxnWGkxdG5idDNKT2xtYmNFbFQ5ZVJHT3RZWEhpREhOb2Vfdi01LUlZM0REX1hYY0VxaTJfSU93RTJOX0dJR3BuVTNBZmFMZnMteDFZRVRVM1RKQjNodm1BVER3endWZjNIbjZ4UlNOSkhaTWhoa3B4OG5jZTlrNjM1aQ?oc=5",
+     "source": "AAstocks"
     }
    ]
   },
   {
-   "title": "輝達中國出貨暫停",
-   "detail": "CNBC引述消息人士，輝達暫停符合美國出口規定的AI晶片對中國出貨。另有中國高管在輝達晶片案遭起訴後辭職。",
+   "title": "輝達與AI獲利預期遭質疑",
+   "detail": "知名投資人Niles出清輝達持股，稱AI獲利預估需調降；輝達市值蒸發的報導也加重情緒。另有報導指中國海光推出AI新品。",
    "impact": "利空",
    "sources": [
     {
      "n": 26,
-     "title": "Nvidia halts China shipments of AI chips that comply with U.S. export rules, sources say",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOFNHdi16WDl1Z3Nna1V5dkZ1Nm03RnpoNzJHUTNNbHlBclFaY3NmWDA4MENtQjhyYzhYLUYxY0xIb0hOSFZLaUg4dWhEY2tLejBCY25NVlJKU3doc2pqREVCd1d1X1VXaWRfMzk0WnBkeWx3WGdYVHFLb0tfMXFkMksxaTBGNkRXZE5tQnFNQmtfZU1WQVdkVEdEVEFHa2ZRMWM3TmIzeU5lRTBUQm1PMFBZRVVrVWZZVlZXQmF0b9IBxAFBVV95cUxQUklSd1V0bW9iRWxtTFRWeTdQTW0zNkhCREVZUHJwSkVwWTJBNmQ0bWFCdE9SdW52b3BiMEpPYjUzeGJteURlWF9kRGNuUDdUVmFoZUU5Nk9HVDk5Sml1dkJYRW5qZ1VKUEo0TTNwRWNoRU0yLXpGdGRfU1UtRHk0Q1hKbXlvejlUVl8zODNjLVVPVmd0TkpoT1VJcndieWh4SGtoMjV5RVFKR05hM1RRakhFbHdmbVNIcU1XZXVGNkJIazlr?oc=5",
-     "source": "CNBC"
+     "title": "知名投資人Niles出清輝達持股 稱AI獲利預估需調降",
+     "url": "https://news.cnyes.com/news/id/6695067",
+     "source": "鉅亨網"
     },
     {
-     "n": 40,
-     "title": "Chinese executive Shao resigns from Lettall days after US Nvidia-chip indictment",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSEsyN2pKTHZFanljbnR5eXBhNDkwVmp4N09fbzFtTTVwNE1OSDVpMUJKRThEOVJ0d0swcVBxRVRaUnVMUkVUSTRHM0VkNS1RbDdnQVVidm1PTnlDUFIxWDZDVFRwVFduT1dtekN6ckRNWFozS1pTdHpyajFyRlN2RDNabE14VXI5VWJWNXlWdDg4R3pJWmZTRHFkUFF4QVlIWFdrUngxaGI0UGhPVDFfRWhrYWhhME9jSjJ4OHJnUU4?oc=5",
-     "source": "Reuters"
+     "n": 29,
+     "title": "輝達市值蒸發2.9兆美元！川普揭力挺黃仁勳復職內幕：「我不想經歷大蕭條」",
+     "url": "https://news.cnyes.com/news/id/6694798",
+     "source": "鉅亨網"
+    },
+    {
+     "n": 6,
+     "title": "川普才說中國很快就有好晶片！海光發表AI新品 算力達輝達B300六至七成",
+     "url": "https://news.cnyes.com/news/id/6694781",
+     "source": "鉅亨網"
+    },
+    {
+     "n": 14,
+     "title": "財經名嘴：金髮女孩就是不再相信輝達了",
+     "url": "https://news.cnyes.com/news/id/6693861",
+     "source": "鉅亨網"
     }
    ]
   },
   {
-   "title": "AI電力題材相對抗跌",
-   "detail": "花旗調升GE Vernova，看好AI電力在手訂單。Bloom Energy受SpaceX燃料電池計畫帶動。兩者週一均收高。",
-   "impact": "利多",
+   "title": "中美晶片管制與地緣消息反覆",
+   "detail": "川普稱願向中國出口更多晶片，同時美議員促限制中國租用美國AI算力，日本設備股也面臨美國貿易限制風險。",
+   "impact": "中性",
    "sources": [
     {
-     "n": 7,
-     "title": "花旗調升評等 奇異維諾瓦開盤跳漲6%看好AI電力在手訂單衝2500億美元",
-     "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxOaGRUcjdOTWhlM0V3RENOZXlwbW1IOUVxamlTd2NaV09pV1lLLTkwdmtGT1c3V0VuMjZqTVBMVGdxNldQcVFOVm9OU1l1QmVSY2g4T3FOOTZJekgtZDNEbDRpT3g2amJqN1JnNW5aWHEwZUl2eHkwUVRXMWhSaHpyVmsySXhBUUpSSEpVNUJIODBTVUp6aXNKd09ia1pRUnRDblQ5SEhrakg1YU1iTFFFQ25pVUpDc2h1WHVuRTg0THVkbnhiOVA4RXNDcjlOT3ZzdUh6Z2JBSWtZYUdRdXVOWWV0REZHVTEweG12aEhFTzk1M1pYczVJMVdvdHJPU2ppc2RfU0xYc0NwaFRwcG9NaExrQWFxY0JWd2Z1bmJSSXJ1dkgyVmh2QUNOaTBHY2VzWm14UmNRYWxlVkJfVENQcHVsWDdyTl81UkM2WDNHQ0w5dmJNMWhrWThfLVQwUXJBQnZpVjhXTXFDc3dmX3NCU0ZNSnZpR3lhTlNrOC0xaG5DR18xUmZ5RDdCX1EzR21nUll1UUVWbzdSUW1RZktQbWZOME5TV3AyOXVHU0tJMVllLTBW?oc=5",
-     "source": "商傳媒 - SUN MEDIA"
+     "n": 35,
+     "title": "川習四會 陸官媒：川普稱美願向中國出口更多晶片",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMTQ2RUxUTWRHQXJLOTA0MmJsdDV3X0Z6bC1qUnN5M2h5Qno5UkRYNDlEVG9RVDYxNTBoMHZ4aFc5ZE1CTFQtX3ZENzVMZmQxbmozNmxVMXBral8tSlVLQW9fTThlc1RlRVlNUzdqRElvU1JsdFdtWG1hVktNS2RWTE5yWXgxMG1kX0wtMERFb3pzR051Wi1RYUVidU4?oc=5",
+     "source": "台視全球資訊網"
     },
     {
-     "n": 22,
-     "title": "GE Vernova Rises 4% on Citi Upgrade as Analyst Says Stock Is “Discounting Materially Slower Growth”",
-     "url": "https://www.tikr.com/blog/ge-vernova-rises-4-on-citi-upgrade-as-analyst-says-stock-is-discounting-materially-slower-growth?ref=yahoofinance&tlnk=yf-261214-96vpw3w3&.tsrc=rss",
-     "source": "Yahoo Finance"
+     "n": 30,
+     "title": "美議員促川普限制中國租用美國AI算力！籲重啟出口管制新規",
+     "url": "https://news.cnyes.com/news/id/6694788",
+     "source": "鉅亨網"
     },
     {
-     "n": 3,
-     "title": "Bloom Energy Stocks Climb 3.63% on SpaceX's 4.3-Gigawatt Fuel Cell Plan",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-stocks-climb-3-174732632.html?.tsrc=rss",
-     "source": "Yahoo Finance"
+     "n": 27,
+     "title": "China-Exposed Japan Chip Gear Stocks at Risk on US Trade Curbs",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVmFUQV85Q2I1am1RRnQ2WThYV1MteDlwaGFTOWdMQVc0cmNLdHVzdWdKMDc3cVIxMm0zOVZtSldmSm1kdHl5bE5PdGJSQkZlQ0U4eF9YWVpxWDV3ZVY2WkxJdUdwNHVCY0R4ZjZFVDJFcFdseE5KUm1yNWRnX0pJaUIwcmRLalNRSnpkMDd0S3ZCMjNNVTNFa2Z4TlVzT3dfckFBQ2h2R3hxU0tzQjByZHhEQQ?oc=5",
+     "source": "Bloomberg"
+    }
+   ]
+  },
+  {
+   "title": "零售銷售與期貨反彈",
+   "detail": "今晚21:30公布零售銷售，預期持平、核心為-0.1%。那指期貨上漲1.45%，恐慌指數回落，但美元與殖利率偏高。",
+   "impact": "中性",
+   "sources": [
+    {
+     "n": 34,
+     "title": "美股前瞻 | 三大股指期貨齊漲 “恐怖數據”今晚揭曉 美光盤後公佈業績",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVmNlVjEwT1dMRWxnWGkxdG5idDNKT2xtYmNFbFQ5ZVJHT3RZWEhpREhOb2Vfdi01LUlZM0REX1hYY0VxaTJfSU93RTJOX0dJR3BuVTNBZmFMZnMteDFZRVRVM1RKQjNodm1BVER3endWZjNIbjZ4UlNOSkhaTWhoa3B4OG5jZTlrNjM1aQ?oc=5",
+     "source": "AAstocks"
     },
     {
-     "n": 28,
-     "title": "Bloom Energy surges 18% on SpaceX deal; Nasdaq rises 1.45%",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVW9mUHdXN2Z4VVBSVjRQRXhlQlIyNHpIVnE3NnFEMm1RR0lWSTQtVnBqUVJSazNaRThXLVQwamc5UlA0Q3BCWi1BSUpfQ2ZKUTlFcWpmRE4xaHZGUUcxOTlVcjA1Z19HT2RXZEFXVG5YWElkY1pKVExhdHZTV2RsQnZHR3dIbHl0SnhpNXMwUWtyZnlGMW93WkY2a0ZOOGVTR05vZnVvaVV5UERSUG5yUnBoMVk?oc=5",
-     "source": "scanx.trade"
+     "n": 33,
+     "title": "Nasdaq 100 Forecast: NDX rebounds despite hawkish Fed expectations & AI concerns",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWWFjdFg2QVhuLXdnUzdRWUxwUjYzWTZTNWxyb1ZNUXVyQ2g2eHJhdVpBTWFJLWsyQUgtMmJZTHNwc2tISGVrTy1PejRzcXgxV0xzTURadUVaLTNwYVNWX192c2xzYzBxeW5oR2NXdEZGR2FacTN4VlhMM1h4VDZ1M3ZrWDhsTG45MDhZVy1kNG9GXzZWNTJoajFOZGFFY3JjbHpEbUM0M2FEd0xFcjlrQ3psYmJKOEdkSzAwQmNVNTh5M2VQZV96aA?oc=5",
+     "source": "www.stonex.com"
+    },
+    {
+     "n": 39,
+     "title": "【財經縱覽】：聯準會「三把手」稱AI推升通脹！黃金反彈受阻3700、標普500跌破6900，輝達跌超3%",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1bEduV0l3Sndqb0FBdWV1Nkp2V3NRZDdVMzVsVTRKaTFXZ0Z0Vy1rZDV3LTBHcFJxOWtHR0t0eTJFZmwxaGJuaUZWbUhIZ0RydV9PX2FWMVNqTHA3NVJoWU1lSXdfRHF3bzZZdEl3ZjRDRUFsWklzXzlZNjJYY0E?oc=5",
+     "source": "Mitrade"
     }
    ]
   }
@@ -138,134 +150,134 @@
  "holdings": [
   {
    "symbol": "DRAM",
-   "note": "收盤跌2.38%，隨記憶體股承壓。小摩下調目標價、2028年價格轉弱的報導是壓力，但盤前跌幅收斂。",
+   "note": "收盤跌2.26%、盤前反彈4.16%，走勢繫於美光財報與HBM價格預期。",
    "sources": [
     {
-     "n": 38,
-     "title": "小摩大砍記憶體三巨頭目標價 估NAND明年見頂、HBM再旺2年",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBPOXFQS1BObHlXUkRkbHFaRXQ4ZVFfcnBEZXc0YnNfcE9kWHRXc3AwbTFPRzNVY3cyeENhWWNFb0VBNFRTYlg4Z3lmYjFCenc?oc=5",
+     "n": 3,
+     "title": "美光財報前記憶體需求兩樣情！PC與手機買氣偏弱 大摩估HBM合約價翻倍",
+     "url": "https://news.cnyes.com/news/id/6694795",
      "source": "鉅亨網"
     },
     {
-     "n": 19,
-     "title": "Memory chip prices set to slide from 2028 as supply outpaces demand",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMExJOE55VEhzNkNYVFpPekJaaDd3SlVvSFNJekl4ZXZsN1BRd3RLUW5uYklEd3gyemJ0anJjSWRJbkV0WkdsWDltTEw3NzdzdTk2Z1JFX3VPaDNJVy1mazJDRG5WTDNGRW5meFdlNWNNMnkzaGN2bWZzMXEwZ1pBS09BRFQxMDVWWmc5NHAtMzlVRTRiS05JMGdEdWFNeTZ6MTlmV3VR?oc=5",
-     "source": "Reuters"
+     "n": 36,
+     "title": "長約到期迎漲價窗口大摩：美光HBM售價明年有望翻倍美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOU2tIWTJLRFZoTDRDeUZHa2tob2dnemNKZURuWVNBa2R2XzAxTE1BeE53dUZjdjB1RkFFTER5aHhWb0VXVE9fQWdRS3RRTkJueEJ1Xy1PLWt5ODVxODVJa1IzZXQ4THkwTzlJVHdBazV5b18zSkVHd1VXZnJqRDI5U2tON2QxR1Z2VEE?oc=5",
+     "source": "AAstocks"
     },
     {
-     "n": 29,
-     "title": "美國半導體股重挫，KOSPI跌破5000點大關…SK海力士大跌逾4%",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE16TXA5Zk9mdWpmMWYwU0lxR1F3djRxSzBUS1VtNlV3QnNTZEt1OTFjNFMtbEd4VkpaY0xTcTYyZlc3WElSVHRMc2pBYWh4SDZvTGV5S0VnM2ZVYmh3NF9ER1d0MGNnQ1dBbHVKZng3d0NaZnFaX29hYUNR?oc=5",
-     "source": "BigGo 財經"
+     "n": 34,
+     "title": "美股前瞻 | 三大股指期貨齊漲 “恐怖數據”今晚揭曉 美光盤後公佈業績",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVmNlVjEwT1dMRWxnWGkxdG5idDNKT2xtYmNFbFQ5ZVJHT3RZWEhpREhOb2Vfdi01LUlZM0REX1hYY0VxaTJfSU93RTJOX0dJR3BuVTNBZmFMZnMteDFZRVRVM1RKQjNodm1BVER3endWZjNIbjZ4UlNOSkhaTWhoa3B4OG5jZTlrNjM1aQ?oc=5",
+     "source": "AAstocks"
     }
    ]
   },
   {
-   "symbol": "GEV",
-   "note": "收盤漲2.72%，花旗調升評等並看好AI電力訂單。",
+   "symbol": "NOK",
+   "note": "有輝達與T-Mobile的AI-RAN測試，以及英國電信合作延長至2034年等利多消息，盤前上漲2.69%。",
    "sources": [
     {
-     "n": 7,
-     "title": "花旗調升評等 奇異維諾瓦開盤跳漲6%看好AI電力在手訂單衝2500億美元",
-     "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxOaGRUcjdOTWhlM0V3RENOZXlwbW1IOUVxamlTd2NaV09pV1lLLTkwdmtGT1c3V0VuMjZqTVBMVGdxNldQcVFOVm9OU1l1QmVSY2g4T3FOOTZJekgtZDNEbDRpT3g2amJqN1JnNW5aWHEwZUl2eHkwUVRXMWhSaHpyVmsySXhBUUpSSEpVNUJIODBTVUp6aXNKd09ia1pRUnRDblQ5SEhrakg1YU1iTFFFQ25pVUpDc2h1WHVuRTg0THVkbnhiOVA4RXNDcjlOT3ZzdUh6Z2JBSWtZYUdRdXVOWWV0REZHVTEweG12aEhFTzk1M1pYczVJMVdvdHJPU2ppc2RfU0xYc0NwaFRwcG9NaExrQWFxY0JWd2Z1bmJSSXJ1dkgyVmh2QUNOaTBHY2VzWm14UmNRYWxlVkJfVENQcHVsWDdyTl81UkM2WDNHQ0w5dmJNMWhrWThfLVQwUXJBQnZpVjhXTXFDc3dmX3NCU0ZNSnZpR3lhTlNrOC0xaG5DR18xUmZ5RDdCX1EzR21nUll1UUVWbzdSUW1RZktQbWZOME5TV3AyOXVHU0tJMVllLTBW?oc=5",
-     "source": "商傳媒 - SUN MEDIA"
+     "n": 10,
+     "title": "Nokia, T-Mobile, and NVIDIA AI-RAN trial brings edge AI to LA",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcmNldjdBeWVLWkV2RUxsYUxoZzhnT1plMTNOZ0U4RWU0X05ac21sZlF4Snh2Rm5kN1JZb1d0THFJSER6akJCbmZIeTFFZzZITkI2ZVhYYnk1R3A3czNUaXNrZ2dhUHBvLUp2QlVub3F6dUJGbmV3YTF0UGVpajBoSg?oc=5",
+     "source": "IoT News"
     },
     {
-     "n": 22,
-     "title": "GE Vernova Rises 4% on Citi Upgrade as Analyst Says Stock Is “Discounting Materially Slower Growth”",
-     "url": "https://www.tikr.com/blog/ge-vernova-rises-4-on-citi-upgrade-as-analyst-says-stock-is-discounting-materially-slower-growth?ref=yahoofinance&tlnk=yf-261214-96vpw3w3&.tsrc=rss",
+     "n": 11,
+     "title": "BT, Nokia Extend Strategic Partnership Through 2034 to Strengthen UK IP Core Network & AI Readiness",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbHhDOWxGbWpXU2FFQWFpWE9UQkc5dXNzM2NQakVib09sRHpxbmVwZGdLRmFRU2s3UU1EWDZFQXIzZjdQdUVoWGhJREZ3LVZuVy15QUpfcTFBWURIODhLVFZpTml6aDZTbE9TaGxQWXVmVmVUc1VYTGJzVFZCSWM2bDBxZm5vNnJfcHo1VC1URDRCYV9aeXEzUlp4X1dvZnB6TnZOb19ZOG9zTk0wMXNIZkh1YnlEODZRZTFEZ3ZiYTB4YklVRThueFo4UF93d2wtLXdzSzZScm10a0xCMmVLODJId01vZw?oc=5",
+     "source": "The Fast Mode"
+    },
+    {
+     "n": 9,
+     "title": "What Does Nokia (HLSE:NOKIA) Winning Long Term AI Network Deals Mean Now?",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ1c5Y1FNT2ZLNFNuWi1YdElYSHJJbkY4ZUdSVVVWMXgwbmt4UmFSRVFqVlJJLXYwN3lpNlNVSVJEUTdVNWpCeEN0anFMODQtZ0JCM0RodThPTExXYTk4T1czaGo4aEx5RXdTQ2FhbFBtYzRlakVVelFQSWNHMTBHNXFUWDFvQi1CcnlIUU5oaElpYnI1YzVhUA?oc=5",
      "source": "Yahoo Finance"
     }
    ]
   },
   {
    "symbol": "BE",
-   "note": "收盤漲0.40%，SpaceX燃料電池計畫是題材，機構關注度也升溫。",
+   "note": "今年大漲但近一週回檔，盤前上漲5.14%，市場關注能否回到190美元。",
    "sources": [
     {
-     "n": 3,
-     "title": "Bloom Energy Stocks Climb 3.63% on SpaceX's 4.3-Gigawatt Fuel Cell Plan",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-stocks-climb-3-174732632.html?.tsrc=rss",
+     "n": 7,
+     "title": "Bloom Energy Is Up 107% This Year but Has Tumbled 8% in the Past Week. What Will It Take to Get BE Stock Back to $190?",
+     "url": "https://247wallst.com/investing/2026/12/15/bloom-energy-is-up-107-this-year-but-has-tumbled-8-in-the-past-week-what-will-it-take-to-get-be-stock-back-to-190/?.tsrc=rss",
      "source": "Yahoo Finance"
     },
     {
-     "n": 9,
-     "title": "Bloom Energy (BE) Draws Fresh Institutional Attention As AI Data Center Power Theme Builds",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUTJTckU4RUNfODhxWS1oVFpWS0ttd29UZGNSU2pjQmM2MzlLdEgzcmExQm9uZ01fVjVSby1iTWhzcmhvVlhtX0h0UmlfWGJUaXRuOEEzYVp1d3NxLXdENFFma1hpRVdkSWQwZlpSUEd4UUtGcDZtb0FsS3BVZDI0NjBGb2s4SnZVQ1czYkh3WFpOc283dU91R0hVUTJaUTJkTHJkbQ?oc=5",
+     "n": 8,
+     "title": "Are Bloom Energy Stock's Early Signs Still There?",
+     "url": "https://www.trefis.com/stock/be/articles/635261/are-bloom-energy-stock-s-early-signs-still-there/2026-12-16?.tsrc=rss",
      "source": "Yahoo Finance"
+    }
+   ]
+  },
+  {
+   "symbol": "GEV",
+   "note": "宣布在俄亥俄州投資3.5億美元建廠，股息加倍，但AI融資疑慮曾造成股價波動。",
+   "sources": [
+    {
+     "n": 25,
+     "title": "美股異動｜GE Vernova盤前漲逾2% 將在美國俄亥俄州投資3.5億美元建設新工廠",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRTdObkZuQkppQ3F6ODJKVFBUQVV6WndTR1Racy10Z0V4cmdDbUFzUk54ekpVZHpaakc0SVhJOUhzNWxqTnkyd0NvaU4yX1hfMEFCZlJrSUM5VUFlaVhVekJFd1B5WVJaV3JLcHZSZHhFM0xPVDM3YUJpRWlvUHlFSG5yYmJlTW9DLXc?oc=5",
+     "source": "AAstocks"
+    },
+    {
+     "n": 31,
+     "title": "GE Vernova Doubles Dividend and Appoints CEO Scott Strazik Chair of the Board",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdWtWaEdrdS03ZUtFTjYxTENfRmFHNTJZelRLd1lTZ05jcUZqZTlLNDBIVGxDUGdJQmpFWGZTLUliMEJza1NPVDJBbmUxdHVjYzU2SXhpMjJBRl93OE9MUzRubVB5dUpmdEgxM2FPNEthYzg5cFZXaURkRTNRSlQyUGV2YVNDWjJULS0xb1dBTnJnSExVTzM3Mw?oc=5",
+     "source": "Yahoo Finance"
+    },
+    {
+     "n": 12,
+     "title": "SK Hynix Sinks 7%, GE Vernova Down 7% as AI Financing Fears and YMTC Expansion Hit Memory",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMkpvZWZ1LVpuSTZjV0hodEN1QmJLUUJHT2NPREFsWW1nUEdUbmVabVpWVWdVQnRWOENzY05sbDdmM20xVjFOMVNXUG9tejlTbEI4YmZzREplbjJIeE9rR2ctczd5b04ycnZZWUthRmxOTzhfeUNYbmVVS0RzUnRxUTVjS1BZWWttTVNKc1dZcld4VlVZT25hUmZVZDJxeXdPSW16UWs5V0VYQnozWWNVQmt3?oc=5",
+     "source": "TIKR.com"
     }
    ]
   },
   {
    "symbol": "CEG",
-   "note": "收盤漲4.32%。報導稱AI電力交易回穩，沒有明顯新的公司利多。",
+   "note": "收盤漲2.79%，技術面關注253.63美元壓力。",
    "sources": [
     {
-     "n": 12,
-     "title": "Constellation Energy Gains as AI-Power Trade Stabilizes, With No Major New Company Catalyst Evident",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZEJuWTJqV1duRjlUUi14dndoLXNFci1EbmxFZHkwc0h4QmQwdy1WdkRrTENOblFmVmhoLUVQNlJRUmd2VTY2SllYZVczVHVVWVFNWGF4Y2tHTk5Wb3RldUVsLUJXekZXbDB2N1M1MU9jcUpQUU50WkRrQW45VHpCaDFNZ1V6Qi1WMUhkeDBQZGplblA2eFNKaUh3RDJHbkVLTWltWS1yOWpvM25RQ2hoWmNOTkpYdmtqRmxKRVpfMUIzdERNZ2pua3JnYS1GbzA?oc=5",
-     "source": "Quiver Quantitative"
-    },
-    {
-     "n": 21,
-     "title": "盤中速報 - 星座能源(CEG-US)大漲5.01%，報237.26美元",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJLXVST0phR0o0ZHZ5UzNNNk53SFVwTExyR1pZWFpSbjlleTk1N0Fka2Q1M2hCeWpRdzEtMWlOLVRnQUNVWF9IcUp6NWRaaGVNTG1lclc2UEdjUUZsTnE4UEluUEk?oc=5",
-     "source": "TradingView"
-    }
-   ]
-  },
-  {
-   "symbol": "NOK",
-   "note": "收盤小漲0.27%。BT延長合作至2034年屬正面，但裁員205人。",
-   "sources": [
-    {
-     "n": 8,
-     "title": "BT Expands Nokia Network Deal Through 2034 to Boost IP Core Capacity for AI and Cloud Traffic",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQd2ZUdlRrYTVXQ3VYdFJkS0RiV3FZRm8wWHlObGl4MS02WWtMamt6UDFrdlRPVFJpaWc2c3JJNUxoUXY1WU02TGNXLWNYOHJHZUpnZThaRXV4bE4zYmRJVjBBa3o3MUtlaG5PSXhMRjk2S0ZNdWNXeE05eE9saGV6bTdMM0PSAYwBQVVfeXFMTThoUVp4WVVydm5IN2lZRjBGZEI5NVlJUFRzYXdQR3lmaXJjZ3AzUGdEZHVacndNbkhTZjZuYzgwTVcxdEd0Q2ItVlZzakxuLVdkSU5iYkNvcHZFQncyWmRmbTNYU3Y0TGQ3MTNYY2lsZHdlRnlJQUVEU1J3bjdBalFNaHhUMGU3dzB6aGg?oc=5",
-     "source": "TelecomLead"
-    },
-    {
-     "n": 37,
-     "title": "BT and Nokia expand strategic partnership to boost network capacity and performance",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM1QyRFJyeDdmY1VZcTJ1b3VRVXVVbzMxVXdrai1STXNrOE15WVVqQXFvU3lMR3lIUjZVREk0clVRY0xQZEtoekMyT2pYbmo1RGJoa1FBTzAxUmt4OWVYRG5hUEJRY2Q5WmozRDloeUl5Tzh2SU9LcVFWM05PSHVzVGpxcHVUQm9DWHpVcFI5a3RmdzgwVmhxQmxpdGRVS2pDZlp5Z2FIUEZGRmNvYkRtZ2dBTDJsUQ?oc=5",
-     "source": "Nokia"
-    },
-    {
-     "n": 11,
-     "title": "Nokia cuts 205 jobs in Finland",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSU5BWmJ1c21mTlh5bXJYSXhhOGRLWHF5WVR6MWJlSVZlRGpuM2xmN3BkMDdwc2tBeTFWZUJTOXJaUUFzYTlTVmhQek1YLUphTEVuWW1BbDYtMFNjWm8wSUp2SDRhTGo3UFRUZng3aGF2d29BeWpQcFE4S2ZLdHMxUnhCU2xjdTk4S1B0UFhCQQ?oc=5",
-     "source": "Reuters"
+     "n": 40,
+     "title": "Constellation Energy shares technical analysis: Rally eyes $253.63 resistance as momentum persists",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUnhSX0UyZ2xvWXlkSmszbUVQQ0VtZGUwd1phNjk3WmJqVjhtV2hnQVptSUEwWXlSU091ay1VRU5ucVV0V2tkMXJoVXcwU2FBQ1VkT2pPOXE1YTFRSEp0dmNZYmc2MmY5NjgtN05nc0k3T1V6MkNJNUhnZkhGaGI4NUUxTnc5ZWFhV1BESWJUcDdQZ1l1OUc0?oc=5",
+     "source": "Traders Union"
     }
    ]
   }
  ],
  "watch_next": [
   {
-   "when": "12/15 21:30",
-   "what": "美國PPI與核心PPI，檢驗聯準會升息疑慮"
-  },
-  {
    "when": "12/16 21:30",
-   "what": "美國零售銷售"
-  },
-  {
-   "when": "12/18 11:30",
-   "what": "日本央行利率決議"
-  },
-  {
-   "when": "12/18 05:00前後（12/17 美股盤後）",
-   "what": "美光財報，EPS預估38.44"
+   "what": "美國零售銷售（預期0.0%）與核心零售銷售（預期-0.1%）"
   },
   {
    "when": "12/17 21:30",
-   "what": "費城聯儲製造業指數"
+   "what": "費城聯儲製造業指數（預期12.3）"
+  },
+  {
+   "when": "12/17 美股盤後",
+   "what": "美光財報（EPS預估38.44），留意HBM與需求說明"
+  },
+  {
+   "when": "12/18 11:30",
+   "what": "日本央行利率決議，14:30記者會"
+  },
+  {
+   "when": "12/18 23:00",
+   "what": "密大消費者信心終值與通膨預期"
   }
  ],
- "generated_at": "2026-12-15T11:01:12Z",
+ "generated_at": "2026-12-16T13:11:15Z",
  "model": "claude-sonnet-5-5",
  "news_count": 40,
  "usage": {
-  "input_tokens": 6086,
+  "input_tokens": 6103,
   "output_tokens": 1314
  }
 }
