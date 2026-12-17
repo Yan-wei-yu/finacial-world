@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T21:57:24Z",
+ "generated_at": "2026-12-17T06:42:08Z",
  "upcoming": [
   {
    "symbol": "MU",
@@ -25,7 +25,7 @@
    "eps_est": 5.1641,
    "eps_low": 5.102,
    "eps_high": 5.28,
-   "rev_est": 1711755995810.0,
+   "rev_est": 1711756495810.0,
    "rev_currency": "TWD",
    "is_holding": false
   },
@@ -95,7 +95,7 @@
    "eps_est": 8.71875,
    "eps_low": 8.23,
    "eps_high": 9.65,
-   "rev_est": 75177889320.0,
+   "rev_est": 75172740390.0,
    "rev_currency": "USD",
    "is_holding": false
   },
@@ -109,7 +109,7 @@
    "eps_est": 4.85298,
    "eps_low": 4.78,
    "eps_high": 4.97073,
-   "rev_est": 96690198770.0,
+   "rev_est": 96690191080.0,
    "rev_currency": "USD",
    "is_holding": false
   },
@@ -274,9 +274,9 @@
    "date": "2027-02-24",
    "datetime": "2027-02-24T21:00:00Z",
    "session": "盤後",
-   "eps_est": -0.38833,
+   "eps_est": -0.395,
    "eps_low": -0.59,
-   "eps_high": -0.19,
+   "eps_high": -0.21,
    "rev_est": 191905790.0,
    "rev_currency": "USD",
    "is_holding": false
