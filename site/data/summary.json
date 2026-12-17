@@ -1,21 +1,21 @@
 {
- "headline": "川普鬆口對陸晶片出口，費半飆6%，美光財報待揭曉",
+ "headline": "科技股強彈、費半大漲逾7%，美光財報待揭曉",
  "mood": "偏多",
- "mood_reason": "費半大漲、那指期貨走高，但殖利率高檔、AI泡沫疑慮仍在",
+ "mood_reason": "費半大漲7.73%、VIX大降，但10年債殖利率近5%與AI泡沫疑慮仍在",
  "key_points": [
   {
-   "title": "對陸晶片出口鬆綁預期帶動費半大漲",
-   "detail": "川普願擴大對陸出口晶片，費半收盤大漲約6%，美光漲7.9%，SK海力士ADR大漲9.27%。S&P 500小跌，顯示資金集中在半導體。",
+   "title": "晶片股受美中出口鬆綁預期推升",
+   "detail": "新聞指川普願擴大對陸出口晶片，前一交易日費半漲約6%、美光漲7.9%、SK海力士ADR漲9.27%。今日費半再漲7.73%，SK海力士ADR溢價達48.15%。",
    "impact": "利多",
    "sources": [
     {
-     "n": 11,
+     "n": 16,
      "title": "美股收盤／川普願擴大對陸出口晶片 費半飆6% 美光大漲7.9%",
      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8yMS0zN3ZXUHN5bWlDRWFHQUoxVDJvY0NabDJaekNPdXBKSHBUMDZzVFVVVTJueUdTUm5wYmx0clBGX3ZqckJXMGFTS0tFRGFY?oc=5",
      "source": "UDN"
     },
     {
-     "n": 12,
+     "n": 17,
      "title": "Chip Stocks Jump on Hopes for U.S.-China Semiconductor Cooperation; SK Hynix ADR Gains 9.27%",
      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE16bXVzUThnUTd2VXVEY1JIZFRvWXE5ZjdzbHpVLUxsVUY4U01xZzVTT0hwMUdjM0o5a3pyUXd3X2J0aUVMWUtNdDdMZnZnMlR1cDN6Uw?oc=5",
      "source": "bloomingbit"
@@ -23,185 +23,176 @@
    ]
   },
   {
-   "title": "美光盤後財報成今晚焦點",
-   "detail": "美光今晚盤後公布財報，EPS預估38.44。記憶體股已大漲，財報與展望將左右隔日費半和記憶體族群走勢。",
+   "title": "美光財報接棒登場",
+   "detail": "美光財報排定12/17盤後，EPS預估38.44，是記憶體族群的關鍵事件。早盤報導稱科技股領軍、那指連兩日反彈。財報結果資料中未提供。",
    "impact": "中性",
    "sources": [
     {
-     "n": 11,
-     "title": "美股收盤／川普願擴大對陸出口晶片 費半飆6% 美光大漲7.9%",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8yMS0zN3ZXUHN5bWlDRWFHQUoxVDJvY0NabDJaekNPdXBKSHBUMDZzVFVVVTJueUdTUm5wYmx0clBGX3ZqckJXMGFTS0tFRGFY?oc=5",
-     "source": "UDN"
+     "n": 1,
+     "title": "〈美股早盤〉科技股領軍！那指連兩日反彈 美光財報接棒登場",
+     "url": "https://news.cnyes.com/news/id/6697102",
+     "source": "鉅亨網"
+    },
+    {
+     "n": 4,
+     "title": "Nvidia, Anthropic, Micron, Alphabet, Moderna, Accenture, and More Stocks That Explain Today’s Market",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TMXVHMVdjVXg3MDYwNHUwN1k3UmhjTnY0MFVKZzBueDRPbG9JMTRFYl9Nd1hhYzdjY2FLd20wNWwwYXpNSFJPSk02NF9oTGpGNVF3WDM4SEhFcFVRR0RKX2ptbW8?oc=5",
+     "source": "Barron's"
     }
    ]
   },
   {
-   "title": "AI投資回報疑慮與泡沫論未散",
-   "detail": "聯準會副主席警告，若AI回報跟不上成本，股市恐重挫。市場也討論AI泡沫與OpenAI募資不順，12月S&P 500已跌約5%。",
+   "title": "AI推升通膨與利率疑慮",
+   "detail": "高盛的Goolsbee警告AI帶來「危險」通膨風險，AI熱潮也推升美國進口成本創紀錄。美債10年殖利率4.98%，估值面承壓。",
    "impact": "利空",
    "sources": [
     {
-     "n": 37,
-     "title": "連Fed都出聲了！副主席警告：AI回報若跟不上成本 股市恐重挫",
-     "url": "https://news.cnyes.com/news/id/6695914",
-     "source": "鉅亨網"
+     "n": 19,
+     "title": "AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
+     "url": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
+     "source": "MarketWatch"
     },
     {
-     "n": 18,
+     "n": 21,
+     "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+     "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+     "source": "CNBC"
+    }
+   ]
+  },
+  {
+   "title": "AI泡沫與衰退擔憂未散",
+   "detail": "高盛將美國衰退機率升至20%，也有專家警告AI泡沫若破裂，Fed可能被迫轉向降息。報導稱S&P 500 12月一度累計下跌約5%。",
+   "impact": "利空",
+   "sources": [
+    {
+     "n": 35,
      "title": "2000年網路泡沫災難將重演？專家：若AI泡沫明年破 Fed恐被迫由升息轉為緊急降息",
      "url": "https://news.cnyes.com/news/id/6696638",
      "source": "鉅亨網"
     },
     {
-     "n": 8,
-     "title": "AI圈風向驟變！曾萬眾搶投的OpenAI 最新一輪200億美元融資竟陷募資困境",
-     "url": "https://news.cnyes.com/news/id/6696192",
-     "source": "鉅亨網"
-    },
-    {
-     "n": 32,
+     "n": 36,
      "title": "標普500恐創1941年來首見年底連四黑！12月已跌5% 多頭寄望耶誕行情救市",
      "url": "https://news.cnyes.com/news/id/6696465",
      "source": "鉅亨網"
-    }
-   ]
-  },
-  {
-   "title": "利率與總經風險偏高",
-   "detail": "高盛把美國衰退機率升至20%，並提到Fed升息拖累。美債10年殖利率4.89%、美元走強，對科技股估值形成壓力。",
-   "impact": "利空",
-   "sources": [
+    },
     {
-     "n": 35,
+     "n": 37,
      "title": "高盛預警：美國衰退機率上升至20% AI投資降溫+Fed升息拖累明年經濟",
      "url": "https://news.cnyes.com/news/id/6696193",
      "source": "鉅亨網"
-    },
-    {
-     "n": 36,
-     "title": "美元攀至關稅宣布以來高點，連8週走揚，美國利率優勢與AI資金流入支撐",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lR0h5elBBeUdEeUF0d2JJUTAya1VHZVVIQXZhYzBCWGN6VGVkUDh3cFlweE5HLVVOUC1YZjd2WS1feGZuZnRtWVBsUjhvNHNDOEtiVk5OZ052YVE3Q3NtNzJOa2E4cklqNmdMTXJWd29WOGNkQmNPRk13?oc=5",
-     "source": "BigGo 財經"
-    },
-    {
-     "n": 38,
-     "title": "貝森特砲轟Fed太常看後照鏡！憂升息過頭恐傷經濟 加劇美股賣壓",
-     "url": "https://news.cnyes.com/news/id/6696055",
-     "source": "鉅亨網"
     }
    ]
   },
   {
-   "title": "Google面臨監管與和解事件",
-   "detail": "Google與FTC達成10億美元和解，允許學校關閉AI功能；四州也要求暫緩高風險AI開發。盤前Alphabet仍走高，金額對公司影響有限。",
-   "impact": "中性",
+   "title": "Alphabet推新AI資安模型走強",
+   "detail": "Google發布網路安全AI模型，另有五角大廈AI支出報導，Alphabet盤中漲逾4%。10億美元學校和解案為雜音。",
+   "impact": "利多",
    "sources": [
     {
-     "n": 13,
-     "title": "Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
-     "url": "https://www.cnbc.com/2026/12/16/google-to-pay-1-billion-let-schools-opt-out-of-ai-mode-in-ftc-settlement.html",
-     "source": "CNBC"
+     "n": 9,
+     "title": "美股異動｜谷歌A升超4%，發佈最強網絡安全AI模型",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PQ0N4cnlsRWpQdkFaXzI5UnljQ3ctaWtNTktZMHJldWhONEZyTVRQbVQ2a0hzSVNWd1ctVW15VnlycE9LZWU5WVl2VGpYTnB3SEtHc0VpY3BId3ZYWm1iOUpZNW9JcHBtNlE?oc=5",
+     "source": "TradingView"
     },
     {
-     "n": 30,
-     "title": "美四州跨黨派控告 OpenAI 與 Google 等巨頭 要求暫緩高風險 AI 開發",
-     "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxOb1dIa1FQRWstUmV6MEY5VW0xZzRvUXNZRGNBYmNPRTN5Y1BQSThDeDJIaXRKWmdNdmphdGgxNk4tb2lwM1IwbEZscGNZNkhPZ0FkalRqX0ZkbjBweTdNVE9rYUdpY2w1VDI0TWZLUzdUeG16MjU1ZzJXTG5qQTlKTGIzbUxNa2ZRS2hleTdPR3Y4TUhybWdBekxQejYzNUh3aWxuV3ppbXdGUG5laXVfb2lxSjc0TnZXSThObDNuaVVPa0k3SDlHY0xjVTNLOEpfN3U2WW81aHRBNUtGSnc4bmtJZEVLTXpjQVF4MjdsaFRtaWpuVk9LclBwbTNFSnQ4QV9Xd0xWYzVBOW05TEJKQk10bkc4clNIcEtERWRjXzZkbm1NbGxDT0lWb1RFWDZud3JwY21KNjl6eDN6UXVPZlByLXJ5MnFLZlBhcjFhNlc5SmFHcF9FYjZiYWtackNPTkczT1RjNFlmUlpKN1NaYWhZQ1B2eGIyc2JDSFYzU0hIVkVYcUd4SjRsVGRIdw?oc=5",
-     "source": "商傳媒 - SUN MEDIA"
+     "n": 31,
+     "title": "Alphabet stock rises on Pentagon AI spending reports",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSlJZRGtFY2RkWUdUajliaGU5M3BLNmJJenNoZ3pOckJ5U2dvYk9EdEs3dVNvYmJEUGZxTTBEek5EZFgzNjdDT3RXWFBVcEI1a3BUSEc0RElmbTNxSFJBYmFQTjB2c0pnRHRULU5LVXpaakxyaUJ0cDZRTTFvZlhkcHhjdTRXVC05UmhnNkxFek9kaUg3RENDdXROSlZLU0tRcHBVT3ZHSXZydw?oc=5",
+     "source": "StreetInsider"
+    },
+    {
+     "n": 18,
+     "title": "Here's Why Alphabet Shares Moved Higher Today",
+     "url": "https://www.fool.com/investing/2026/12/17/here-s-why-alphabet-shares-moved-higher-today/?.tsrc=rss",
+     "source": "Yahoo Finance"
     },
     {
      "n": 6,
-     "title": "Alphabet Stocks Move Lower 0.37% as Four States Sue to Pause High-Risk AI Models",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRUgtdzVzM1diWm5SOGZTUVVJdFRDRzloZFpJRWNCaWVGUEd3NWt0RHcxLVFLWWdSNThqRUs0X3pIbzNxZ0dLZDFlZm50QWdvNlF1akRheXUyVXlWMHRIWGNyN0M3aHJ6Rm9YZGxPbVJEbGpEVFJXaHRSaUN1c09VVndwSFJFZmtmX1FtdHR0TGphNDRRXzdUcGhFTFkyZnJYVXdhTmZTNlRqeHQ5YU5yTkNINUF1T3JCbFBQbWNmUDZ6aU0taEtwT2Yyakh5ZU80VDc4a2VB?oc=5",
-     "source": "TradingView"
+     "title": "Google同意美國學校關閉AI功能 10億美元和解金創新高紀錄",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVdmhiNHNDaWxOZDBmMFVyeXFvZnQ2emh3OVVYSmpLVjVtVWFmTXNOS0VnYUNyM29NbS1icmgzVi12WGtBaUlGMW1wRE1ERmpRWlZZWF9UYWNXSVk2bE9vUGE4Mm9rNmM?oc=5",
+     "source": "上報Up Media"
     }
    ]
   }
  ],
  "holdings": [
   {
-   "symbol": "DRAM",
-   "note": "記憶體族群受晶片出口鬆綁預期與美光大漲帶動，收盤大漲7.53%。今晚美光財報會影響走勢。",
-   "sources": [
-    {
-     "n": 11,
-     "title": "美股收盤／川普願擴大對陸出口晶片 費半飆6% 美光大漲7.9%",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8yMS0zN3ZXUHN5bWlDRWFHQUoxVDJvY0NabDJaekNPdXBKSHBUMDZzVFVVVTJueUdTUm5wYmx0clBGX3ZqckJXMGFTS0tFRGFY?oc=5",
-     "source": "UDN"
-    },
-    {
-     "n": 12,
-     "title": "Chip Stocks Jump on Hopes for U.S.-China Semiconductor Cooperation; SK Hynix ADR Gains 9.27%",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE16bXVzUThnUTd2VXVEY1JIZFRvWXE5ZjdzbHpVLUxsVUY4U01xZzVTT0hwMUdjM0o5a3pyUXd3X2J0aUVMWUtNdDdMZnZnMlR1cDN6Uw?oc=5",
-     "source": "bloomingbit"
-    }
-   ]
-  },
-  {
    "symbol": "GOOG",
-   "note": "與FTC達成10億美元和解，另有四州AI訴訟。同時有TPU供應鏈與Gemini新產品消息，盤前仍走高。",
+   "note": "發布資安AI模型、傳五角大廈AI支出，收漲4.79%。",
    "sources": [
-    {
-     "n": 13,
-     "title": "Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
-     "url": "https://www.cnbc.com/2026/12/16/google-to-pay-1-billion-let-schools-opt-out-of-ai-mode-in-ftc-settlement.html",
-     "source": "CNBC"
-    },
-    {
-     "n": 30,
-     "title": "美四州跨黨派控告 OpenAI 與 Google 等巨頭 要求暫緩高風險 AI 開發",
-     "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxOb1dIa1FQRWstUmV6MEY5VW0xZzRvUXNZRGNBYmNPRTN5Y1BQSThDeDJIaXRKWmdNdmphdGgxNk4tb2lwM1IwbEZscGNZNkhPZ0FkalRqX0ZkbjBweTdNVE9rYUdpY2w1VDI0TWZLUzdUeG16MjU1ZzJXTG5qQTlKTGIzbUxNa2ZRS2hleTdPR3Y4TUhybWdBekxQejYzNUh3aWxuV3ppbXdGUG5laXVfb2lxSjc0TnZXSThObDNuaVVPa0k3SDlHY0xjVTNLOEpfN3U2WW81aHRBNUtGSnc4bmtJZEVLTXpjQVF4MjdsaFRtaWpuVk9LclBwbTNFSnQ4QV9Xd0xWYzVBOW05TEJKQk10bkc4clNIcEtERWRjXzZkbm1NbGxDT0lWb1RFWDZud3JwY21KNjl6eDN6UXVPZlByLXJ5MnFLZlBhcjFhNlc5SmFHcF9FYjZiYWtackNPTkczT1RjNFlmUlpKN1NaYWhZQ1B2eGIyc2JDSFYzU0hIVkVYcUd4SjRsVGRIdw?oc=5",
-     "source": "商傳媒 - SUN MEDIA"
-    },
     {
      "n": 9,
-     "title": "聯發科傳擬混搭台積CoWoS與英特爾EMIB！Google TPU v10有望率先試水溫",
-     "url": "https://news.cnyes.com/news/id/6696014",
-     "source": "鉅亨網"
-    }
-   ]
-  },
-  {
-   "symbol": "NOK",
-   "note": "新聞包括與中國車廠的專利協議、芬蘭反無人機採購與AI-RAN布局，也有5G競爭挫折的報導。",
-   "sources": [
-    {
-     "n": 33,
-     "title": "Nokia discloses patent deal with Chinese carmaker",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xZGZtQW5wY2xqdnJRalZycVJqZjdjTmctSHFTb202ejRubGFXeXZobWVKRFhZekRCSXJzX0RMMzZfbC1jVEVCTDA2cnVfVndIU3FJVWZpWUQxU1NSU1cyeElweDBaNTRuaURQU0VoZlF2ZkN5UkJFRUgtWEo?oc=5",
-     "source": "Scandasia"
+     "title": "美股異動｜谷歌A升超4%，發佈最強網絡安全AI模型",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PQ0N4cnlsRWpQdkFaXzI5UnljQ3ctaWtNTktZMHJldWhONEZyTVRQbVQ2a0hzSVNWd1ctVW15VnlycE9LZWU5WVl2VGpYTnB3SEtHc0VpY3BId3ZYWm1iOUpZNW9JcHBtNlE?oc=5",
+     "source": "TradingView"
     },
     {
-     "n": 34,
-     "title": "Finland Taps Northrop Grumman, Saab, Nokia for $88M Counter-Drone Shield on Russia",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT3lBakdzRmlUMlZDWldXR3A0WFZkbVNUYWh2Y01Sb2JuUTJnYnE0WFd0RHJfMzFtNTNUcGxlcFl2V01ZREpCcGo4ajFLX1ZsNkNwUW5mQXVadkswU2pWS0hBQXpKSzlxcG44cEF1MnNJRm9sYnBYV196V0d5VzhMUVNxb0VKa216dWdYR2xRZVJxbFI3a1pKdDdTUlJJcklweTYw?oc=5",
-     "source": "The SOFX Report"
-    },
-    {
-     "n": 14,
-     "title": "Marvell can avoid doomsday in 5G after Nokia, Samsung setbacks",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ3dLc0hjZ2VrTklQQngxZ1RYQUZlQVo1aG50M3JtcHBRVnF0WDdtZzR3TzcwZ2lpeVJkYk95eEVWMnVhcmRGM2pMaFpZaE9wNXFJOGVfZzVJTmVRd3VWSFJrLTZSUFRWcm90TWxkTTV4UExkUl9wM01qUjhYdk4zeDN4aTdhblJQRXlXMlFYdEdHbldiRjRCcQ?oc=5",
-     "source": "Light Reading"
+     "n": 31,
+     "title": "Alphabet stock rises on Pentagon AI spending reports",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSlJZRGtFY2RkWUdUajliaGU5M3BLNmJJenNoZ3pOckJ5U2dvYk9EdEs3dVNvYmJEUGZxTTBEek5EZFgzNjdDT3RXWFBVcEI1a3BUSEc0RElmbTNxSFJBYmFQTjB2c0pnRHRULU5LVXpaakxyaUJ0cDZRTTFvZlhkcHhjdTRXVC05UmhnNkxFek9kaUg3RENDdXROSlZLU0tRcHBVT3ZHSXZydw?oc=5",
+     "source": "StreetInsider"
     }
    ]
   },
   {
    "symbol": "CEG",
-   "note": "清單中沒有CEG的直接新聞，只能參考AI與大盤情緒。",
-   "sources": []
+   "note": "AI電力股反彈，並啟動AI核電營運「阿特拉斯計畫」，收漲5.29%。",
+   "sources": [
+    {
+     "n": 8,
+     "title": "Constellation Energy Stocks Gain 4.85% as AI Power Names Bounce",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/constellation-energy-stocks-gain-4-175133998.html?.tsrc=rss",
+     "source": "Yahoo Finance"
+    },
+    {
+     "n": 33,
+     "title": "星座能源啟動「阿特拉斯計畫」，以人工智慧優化核電運營 作者 Investing.com",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40ang1M201WllFejFYOU5ReGVnX0taOEUwSzJKWmtNMzhEY3d0RjBoemgwaTV4WmY1U09ISkJOSjczbVduclhFUTBqb0w5YjI4ODdKbi1tMkFhclYwSU9Vek1EbjhRdzhZblJBbzIzV2o?oc=5",
+     "source": "Investing.com 香港 - 股市報價& 財經新聞"
+    }
+   ]
+  },
+  {
+   "symbol": "DRAM",
+   "note": "記憶體族群受晶片股走強與美光財報預期帶動，收漲5.56%；中國AI業者壓縮記憶體訂單為變數。",
+   "sources": [
+    {
+     "n": 16,
+     "title": "美股收盤／川普願擴大對陸出口晶片 費半飆6% 美光大漲7.9%",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8yMS0zN3ZXUHN5bWlDRWFHQUoxVDJvY0NabDJaekNPdXBKSHBUMDZzVFVVVTJueUdTUm5wYmx0clBGX3ZqckJXMGFTS0tFRGFY?oc=5",
+     "source": "UDN"
+    },
+    {
+     "n": 32,
+     "title": "China’s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3M1VFNUbnhzcmllV2NobHRseTkzTVExaGQzQm9XeXRIWU40dXREdmdQZ0pMR2dWNTlnY0wwUlQ1eE1hNXhWenhXZUZ0b2JDc25VX0dNQjJ6NzdPNU9YczZiMTc3QnRsQ1BjZ3RzVXdqQmdicWE0bWdJVWd6VTVIVWQtTXJ6RmdmYU04RUpyS2NQVWpSRkNZbUtjcDJ1T24yU0NtbjZR?oc=5",
+     "source": "The Information"
+    }
+   ]
+  },
+  {
+   "symbol": "NOK",
+   "note": "與BT簽長期合約，新聞聚焦網路業務成長，收漲5.27%。",
+   "sources": [
+    {
+     "n": 20,
+     "title": "Can Nokia's Long-Term BT Deal Drive Growth in Its Networking Business?",
+     "url": "https://finance.yahoo.com/technology/articles/nokias-long-term-bt-deal-153500208.html?.tsrc=rss",
+     "source": "Yahoo Finance"
+    }
+   ]
   }
  ],
  "watch_next": [
   {
-   "when": "12/17 21:30",
-   "what": "費城聯儲製造業指數（預期12.3，前值6.3）"
-  },
-  {
-   "when": "12/17 美股盤後",
-   "what": "美光財報，EPS預估38.44，留意展望與記憶體報價"
+   "when": "12/18 早盤",
+   "what": "市場消化美光財報與指引，觀察記憶體與費半反應"
   },
   {
    "when": "12/18 11:30",
-   "what": "日本央行利率決議（預期<1.50%）與14:30記者會"
+   "what": "日本央行利率決議，預期政策利率<1.50%"
   },
   {
    "when": "12/18 23:00",
@@ -209,14 +200,14 @@
   },
   {
    "when": "12/21",
-   "what": "韓國前20天出口初值（含半導體）"
+   "what": "韓國前20天出口初值，觀察半導體出口"
   }
  ],
- "generated_at": "2026-12-17T13:11:04Z",
+ "generated_at": "2026-12-17T18:27:32Z",
  "model": "claude-sonnet-5-5",
  "news_count": 40,
  "usage": {
-  "input_tokens": 6079,
-  "output_tokens": 1253
+  "input_tokens": 14195,
+  "output_tokens": 2404
  }
 }
