@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T18:27:32Z",
+ "generated_at": "2026-12-17T18:41:42Z",
  "categories": {
   "holdings": "我的持股",
   "semis": "半導體／AI",
@@ -8,6 +8,164 @@
   "market": "美股大盤"
  },
  "items": [
+  {
+   "id": "335e9315c46eeb78",
+   "title": "Jim Cramer: SK Hynix’s Rally “Will Gun the Microns.” Korea Just Handed Micron a Running Start",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPU1ZmS3o4TXcxSnRzcFEtU1JqQVRhTUhTcjN4aHdfVnFMSmdwaVJGUVU4OHE2WTVrRGhGTjBvY0Z1NEhKYUlPWlFaQUhudTM4NzFHV1Eybjg3YkJiRTQ2aWhSZFk5bjhoMkNvSlpmSUZGWjZ3NVRja0VjU1l2b2lHdG45OE0xWThwa0F1eVJ6MFI3OXllOUhXdkQ1SjRmMXdXV1I1dXZHQnpHLXZ1cVRuQTJmZzVRSmVkekFySUFUYTRlTkMxcFA3aUs2MFI0R1E2Q215ZlNjR1FQYV9XbzFxY1dDNnR6ODZxYmJj?oc=5",
+   "source": "TIKR.com",
+   "published": "2026-12-17T18:39:14Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-hynix",
+   "categories": [
+    "holdings",
+    "semis",
+    "market"
+   ],
+   "symbols": [
+    "DRAM"
+   ],
+   "base_score": 7.5,
+   "source_bonus": 0.0,
+   "score": 7.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-17T18:41:42Z"
+  },
+  {
+   "id": "836d2380f7f74a7d",
+   "title": "Meta Has 55 Buy Ratings and Just One Sell, and It’s Up 10% in a Month. Here’s What Wall Street Expects",
+   "url": "https://247wallst.com/investing/2026/12/17/meta-has-55-buy-ratings-and-just-one-sell-and-its-up-10-in-a-month-heres-what-wall-street-expects/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "published": "2026-12-17T18:33:21Z",
+   "summary": "A $9.89B legal settlement dragged down Meta's earnings, yet the ad business underneath kept accelerating. Free cash flow has turned negative, though, and the AI buildout keeps getting pricier. Can the ad engine keep paying the bills?",
+   "lang": "en",
+   "feed": "yh-goog",
+   "categories": [
+    "holdings",
+    "semis",
+    "market"
+   ],
+   "symbols": [
+    "GOOG"
+   ],
+   "base_score": 6.5,
+   "source_bonus": 0.0,
+   "score": 6.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-17T18:41:42Z"
+  },
+  {
+   "id": "1c9dda6ca4520af5",
+   "title": "【02:32 即時新聞】Alphabet(GOOGL)勁揚5%／即時價279.3美元 AI影片工具與租約利多激勵",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNEdjMkFYcUc3bjNGMm15dzVRSjViMWtkQkFRQjVUOWpYSDlQTzlIX2RCNlVsZC1BYldYMHlBSnJEUFFHczZQWkRKbXlGRGIxc2hLZVpzTzI1dk9HeU8tSG5oQlFncGdqak95UXVLbEx2Wi02eDFxNUQzSkoxWC1RLUhsQ2JzY0IxV0tabjZUbk9HTVlO?oc=5",
+   "source": "美股放大鏡",
+   "published": "2026-12-17T18:32:42Z",
+   "summary": "",
+   "lang": "zh",
+   "feed": "gn-zh-goog",
+   "categories": [
+    "holdings",
+    "semis"
+   ],
+   "symbols": [
+    "GOOG"
+   ],
+   "base_score": 9.0,
+   "source_bonus": 0.0,
+   "score": 9.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-17T18:41:42Z"
+  },
+  {
+   "id": "1e1eda04c688fa43",
+   "title": "違反兒童隱私法 Google支付10億美元與FTC和解",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4ybUloZjJlTnhJVDg0SkRIaGlsV2s0SVlzQm50MlJFcHhNZkpDLXJNOXN2OFlYaUR0TlVhVGN4bHdIMzd4c3FqeFZ5aWxYMDhlYlZvQWhUMm00VGNlS2R5OG9WZ0IxbkpjemNRVlFPWnpFQmxP?oc=5",
+   "source": "UDN",
+   "published": "2026-12-17T18:32:02Z",
+   "summary": "",
+   "lang": "zh",
+   "feed": "gn-zh-goog",
+   "categories": [
+    "holdings"
+   ],
+   "symbols": [
+    "GOOG"
+   ],
+   "base_score": 6.0,
+   "source_bonus": 0.0,
+   "score": 6.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-17T18:41:42Z"
+  },
+  {
+   "id": "18ba0efcd5e04116",
+   "title": "Google Gemini for Mac makes computer use free for personal accounts",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdkJVODNidlFHdWlqN2RYTlFXTjdJenp3RXJ1bExvdlZpMFNMb3BTSkNsVUw4bnAzVjN6aDgyXzNaZlZyNFRudmNQeE93b2N5aWhTT01hcHo0NWFRcEI2SnU4X3RsSWlkaEJIOTJqTG83Z1ZfY1NTSE5CTVlLeTNIUXhBSnBYQnRBN2c3czVNOWpvbEllYk1PSzVKZ1o0Wi1QMEcta0hOc9IBrAFBVV95cUxNQzAtOEg1d1pBdUJFdTYyX29XeGxmSmhJUmF5UW5hamN1aXVUOHFCWnR0YldURUY3eUFlTy1rajNvXzlKS1FrN0tVRE10cnFUWjB1WHNyM2JrOGdQQ0hMeHo3WUZVdEFQbWJQV3hPVFVaNWVsVHR4ZXVpaERyaVNqZXpLWURTRmNGT293NHZjblhsMGV6TUhUWmFMQjQ1b1VtcGQxeFIxMzJvWGIw?oc=5",
+   "source": "MacDailyNews",
+   "published": "2026-12-17T18:30:28Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-goog",
+   "categories": [
+    "holdings"
+   ],
+   "symbols": [
+    "GOOG"
+   ],
+   "base_score": 6.0,
+   "source_bonus": 0.0,
+   "score": 6.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-17T18:41:42Z"
+  },
+  {
+   "id": "745280ac5b4ae992",
+   "title": "輝達盤中飆逾10%！單日市值有望增逾3千億美元 兩位美國部長說了什麼？",
+   "url": "https://news.cnyes.com/news/id/6697499",
+   "source": "鉅亨網",
+   "published": "2026-12-17T18:30:23Z",
+   "summary": "盧特尼克稱不認為黃仁勳知悉走私晶片或危害國安，輝達盤中漲約10%。 商務部核准輝達向中國實體售出約12.7萬顆H200，議員質疑Megaspeed列黑名單太遲。 貝森特稱未來可望放行更先進AI晶片銷中，輝達中國市場占單季營收9.5%。",
+   "lang": "zh",
+   "feed": "cnyes-us",
+   "categories": [
+    "semis",
+    "world"
+   ],
+   "symbols": [],
+   "base_score": 5.5,
+   "source_bonus": 1.0,
+   "score": 6.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-17T18:41:42Z"
+  },
+  {
+   "id": "b842406da5ea0fc4",
+   "title": "A Massive $26M Nokia Call Bet Sparks Debate Ahead of Earnings",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNUh0NGNmUmxwc2FQVFpGQVdiRlBvcGVsNEVnR1MxTm5sV0xJNzhwaHVrSEM3Q1JfSzNZSDFQSTJfbkNENzkzdFpEQ0lvS3lRZ2ZEWjdEOHVBa3NBTHgwZTB4a25DVW1DVVdYRk1STHJjVmlFUVBwVExqU3hkVG5sRXRMaURTcWs0czJOVi1pLVJSTllCWmpaczUzeTJKWFZLdkZwM0tLcw?oc=5",
+   "source": "Barchart.com",
+   "published": "2026-12-17T18:30:02Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-nok",
+   "categories": [
+    "holdings"
+   ],
+   "symbols": [
+    "NOK"
+   ],
+   "base_score": 6.0,
+   "source_bonus": 0.0,
+   "score": 6.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-17T18:41:42Z"
+  },
   {
    "id": "7302c5f011e261ce",
    "title": "China’s Military Orders Nvidia AI Chips for Robots and Drones Despite U.S. Bans | The 10-Point for Dec. 16",
@@ -28,6 +186,47 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-17T18:27:32Z"
+  },
+  {
+   "id": "f49b2b6b19a5f917",
+   "title": "We used AI to plan a trip to Italy on our Social Security budget — and saved hundreds of dollars",
+   "url": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-17T18:26:00Z",
+   "summary": "Artificial intelligence helped us hammer out accommodations, transportation, activities, tours and restaurants",
+   "lang": "en",
+   "feed": "mw-top",
+   "categories": [
+    "semis"
+   ],
+   "symbols": [],
+   "base_score": 3.0,
+   "source_bonus": 1.0,
+   "score": 4.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-17T18:41:42Z"
+  },
+  {
+   "id": "dee12882e7896392",
+   "title": "Nvidia shares jump as Lutnick defends China chip controls",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONmJLemlPaE03SzVpaGVvSWNBaGZ3SDZ4MXZMa09fc2pjVW9FZ292WGl5aEZlQ3hQNHVOSTB6REdoNUl3MGIwMFNXN2diZG16eFM0WHdMV3ZMWGhMd3FydU9VWTJlR3VUTVA1SVhHSmVfOHRCYWJyRUloWHgwdE5ZSkQ1T0NhRk16RzgtZEJvNlhaZFpzYmlWM0RkcXZzOFE2N2dBb2xfSVQ?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-17T18:24:10Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-ai",
+   "categories": [
+    "semis",
+    "world"
+   ],
+   "symbols": [],
+   "base_score": 5.5,
+   "source_bonus": 1.0,
+   "score": 6.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-17T18:41:42Z"
   },
   {
    "id": "fa1aaa03cce572c9",
@@ -71,6 +270,27 @@
    "first_seen": "2026-12-17T18:27:32Z"
   },
   {
+   "id": "eed6837fe0eb3a84",
+   "title": "LPL看2027年債市：AI資本支出降溫，中期美債殖利率有望走低",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZamlZY282RV9nN1lNMGdvVExJRGFLT2ZDcUdwTkhTWGRCOFdvaG55MTNpLThLeFpuN0R5NUJ4VnJRbWVkT0R4UnZvRGNIOGNJVTJ0a3I0RzgzYVlVRmZxT2R3dlU0dFBsRHRYbDM1MlFvNDhlY2JCZ193?oc=5",
+   "source": "BigGo 財經",
+   "published": "2026-12-17T18:15:00Z",
+   "summary": "",
+   "lang": "zh",
+   "feed": "gn-zh-macro",
+   "categories": [
+    "semis",
+    "macro"
+   ],
+   "symbols": [],
+   "base_score": 6.0,
+   "source_bonus": 0.0,
+   "score": 6.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-17T18:41:42Z"
+  },
+  {
    "id": "24e2662b400b1538",
    "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
    "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
@@ -110,6 +330,28 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-17T18:27:32Z"
+  },
+  {
+   "id": "6d4fd0ff0f54e8ac",
+   "title": "Why Did Lululemon Go Quiet On Last Year's Goal?",
+   "url": "https://www.trefis.com/stock/lulu/articles/635809/why-did-lululemon-go-quiet-on-last-year-s-goal/2026-12-17?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "published": "2026-12-17T18:12:04Z",
+   "summary": "Today's big story: Is Google’s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
+   "lang": "en",
+   "feed": "yh-goog",
+   "categories": [
+    "holdings"
+   ],
+   "symbols": [
+    "GOOG"
+   ],
+   "base_score": 6.0,
+   "source_bonus": 0.0,
+   "score": 6.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-17T18:41:42Z"
   },
   {
    "id": "8652d3db8c59a138",
@@ -157,26 +399,6 @@
    "first_seen": "2026-12-17T18:27:32Z"
   },
   {
-   "id": "f21be80d1aebcb7f",
-   "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
-   "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
-   "source": "CNBC",
-   "published": "2026-12-17T18:03:06Z",
-   "summary": "The bipartisan bill, known as the Connected Vehicle Security Act of 2026, marks a significant protectionist step for the country's automotive industry.",
-   "lang": "en",
-   "feed": "cnbc-top",
-   "categories": [
-    "world"
-   ],
-   "symbols": [],
-   "base_score": 2.5,
-   "source_bonus": 1.0,
-   "score": 3.5,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-17T18:27:32Z"
-  },
-  {
    "id": "3fd80df1bac6f980",
    "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
    "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
@@ -195,6 +417,26 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-17T18:27:32Z"
+  },
+  {
+   "id": "abd862efcc81e84c",
+   "title": "Lutnick expects indictment of key figure in Nvidia scandal, faces fiery Senate criticism",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMjgzZE03NmFIYUtfSlVEWXNhaGtaTm1iejItVGtNaGp6aW1LUGVVMUtndXVtYTdQTmljamRINmVZZ1JCb1JmbmZJUXE5Nkd4aTc5RVh4aFJoTmxHa2ZlTzJlekdybUdjX2VCcnV0Y1VlVjh3b0Fid2VSbHltS3NLYjh4bkpEdlZOYU5xYzdsQzdmRm9FOUx6Vkk4cmdLdlNXZGh2c3d1QjN0VjNiTzVKZVFGZw?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-17T17:58:09Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-ai",
+   "categories": [
+    "semis"
+   ],
+   "symbols": [],
+   "base_score": 3.0,
+   "source_bonus": 1.0,
+   "score": 4.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-17T18:41:42Z"
   },
   {
    "id": "7423f3d99feb7ad1",
@@ -368,26 +610,6 @@
    "base_score": 4.5,
    "source_bonus": 0.0,
    "score": 4.5,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-17T18:27:32Z"
-  },
-  {
-   "id": "cf8ebc7ab4f8591f",
-   "title": "House votes to override Trump veto of Epstein files bill as DOJ plans to challenge law",
-   "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
-   "source": "CNBC",
-   "published": "2026-12-17T17:40:41Z",
-   "summary": "Trump vetoed a bill that would let Epstein survivors sue over withheld records.",
-   "lang": "en",
-   "feed": "cnbc-top",
-   "categories": [
-    "world"
-   ],
-   "symbols": [],
-   "base_score": 2.5,
-   "source_bonus": 1.0,
-   "score": 3.5,
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-17T18:27:32Z"
@@ -623,6 +845,27 @@
    "first_seen": "2026-12-17T18:27:32Z"
   },
   {
+   "id": "fc2943dd65e5455b",
+   "title": "Stocks Rally on Strength in Chipmakers",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DZ280NG4wTzlONzl6VlN3RXZyRXV5NVJENVA0LWhCSHdSMk1DU2dZWHlWZ05xbm01WVZ0eEIxbXJmcTZ0dUlKZFhxbVgwaE9OR0NYU0RqX08wN3N5cElIUFFzdm9kTVhVNEFKNy01WkZFQQ?oc=5",
+   "source": "Nasdaq",
+   "published": "2026-12-17T17:13:00Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-market",
+   "categories": [
+    "semis",
+    "market"
+   ],
+   "symbols": [],
+   "base_score": 4.5,
+   "source_bonus": 0.0,
+   "score": 4.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-17T18:41:42Z"
+  },
+  {
    "id": "24abba04bf267a21",
    "title": "Traders brace for more rate hikes as ECB and BoE flag inflation risks",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONlYxLWpEMllWb3diNHVxTFJFdGFMRkNkMEk1NzFBemxUbXNweWpnaDlFUkxqSWJwRTB2Sk93WGtldXlvRDY4VHhndU90Rk1jNzFtV2JBcGFrc1Y5bllycC1ZWGM5MU9BMWNQY09wdk84bzJIQjRMOThlOHVydkhad2I4ZU1DbW80czdQNEh4Tl81amtyeU12dDg4R2t3dUlGVEdUMVdWTTludHc?oc=5",
@@ -642,6 +885,26 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-17T18:27:32Z"
+  },
+  {
+   "id": "22c8091d983d13ac",
+   "title": "Top Democrat probes whether DOJ, FBI shielded Nvidia CEO in chip-smuggling case",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVWRfaG1iZzZjaXIxc0lSdEhyYXRVT1VTQjhKdEQycDRUMGU1RmZGMWxUV0pETlczVDhEQlFSTlBpY2JoZEpsampLRFBWR2VzTDg4Y3lmUTJRVjBkanhHNkthdkpjMUFrbEd0SFdCNUk3dWhPS3loZU5QSm5ET1d2a2NnSU5iTUp5QmExd2cxR05rQ1cyTlZqVXF0OVpGY0xUVXdoWWtOWUI0VlZVSHo3cG81RUc3ZVNhM21TNFdmOEN3bnRsbXQw?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-17T17:11:26Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-ai",
+   "categories": [
+    "semis"
+   ],
+   "symbols": [],
+   "base_score": 3.0,
+   "source_bonus": 1.0,
+   "score": 4.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-17T18:41:42Z"
   },
   {
    "id": "290fc4f192d4d719",
@@ -728,6 +991,26 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-17T18:27:32Z"
+  },
+  {
+   "id": "4205b7037102ff95",
+   "title": "Nvidia Stock Gets a Boost From Lutnick’s Senate Grilling",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR001S2pGdGdaNHR4UzhKc1NEY0U1eHkyQVp3RGlyc2xDc1B4QkpoYUU5bHljNE9lbW5mdWZzZUVsdUozeXd5UVJmV2pfUjJKX0hrTF9GM0RxdXNRN0xsc2NrVmlZZ1ZQcmExaXlHOFg3bDZZLWZJQlZQQlVuQW5TM013?oc=5",
+   "source": "Barron's",
+   "published": "2026-12-17T17:04:00Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-ai",
+   "categories": [
+    "semis"
+   ],
+   "symbols": [],
+   "base_score": 3.0,
+   "source_bonus": 1.0,
+   "score": 4.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-17T18:41:42Z"
   },
   {
    "id": "d187f5cf82593763",
@@ -936,6 +1219,29 @@
    "first_seen": "2026-12-17T18:27:32Z"
   },
   {
+   "id": "66d31959f3777e55",
+   "title": "Micron Technology to open $25B semiconductor facility in Marcy",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObXIxVG1XMjY0eHBQTVNtWFl3NWJZOXdhV1FOVTFORG8tYTM2V3gyMkF1VlhRbVJiQllldDBRa0g5WUR2ck9BbTE1N0V4TTBld0JYZnVmbzlXWkxtZE1yX0Q2d3RlSzdsRmh3OGpVclNpZmdfZUZZdWxNNXBQdG5UYmdSc3JJb0gtc3JwSnpLdzZnR1o4S0hWemxGb3ZZUUx2M2xVNDMwQ2d2VGl4MV9raEJnRnN6QmljNEROSGc0dEpwa28?oc=5",
+   "source": "Utica Observer Dispatch",
+   "published": "2026-12-17T16:52:00Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-semis",
+   "categories": [
+    "holdings",
+    "semis"
+   ],
+   "symbols": [
+    "DRAM"
+   ],
+   "base_score": 6.0,
+   "source_bonus": 0.0,
+   "score": 6.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-17T18:41:42Z"
+  },
+  {
    "id": "657520e34ce50d83",
    "title": "黃仁勳傳訊抱怨400億美元飛了！盧特尼克國會爆料：出口管制害的",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB3aTVVQjRwSkhMMUhPTGl5Mktsbkx4eGF6REg2RDlaWlFyVDBiMk5kZlpCQlNMekZlUlpjVFlrTmtWanhYa1pabTB5cXM5dzVOR19Nakl6ZHZ2dVJEWXfSAUtBVV95cUxORFlyV0o1M2VMSlR2MmxERmhsdFpMOXJvZnlkQmI0d2R0MjRiNU9GMTZkbi1HMDZFSk4tZVcyanNWRVByczYxQTdvNms?oc=5",
@@ -1026,6 +1332,29 @@
    "first_seen": "2026-12-17T18:27:32Z"
   },
   {
+   "id": "805e6bfbc9b3019d",
+   "title": "Baird Sees 90% Upside for Micron on Strong Memory Demand",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdFpUYmtSb3hPYW5MTkZZdm5Fd2R0dFN1ejV1eW45c1A0RDhHVHdKemtSbmprSlhGaWpZQ1ZsU0RGYjJaQlNqSGVJTFJrUjdVYlNIc2d0dEE3OUVVRTU2LW1HaHhoZnlyOHZVb3JxTl9YalRYTlNndkM5YWxrT2NOVjhIV05KZEVHbFN1SDROeGVEdl9GU1g5T1pCckQ1dTVWOF9kLVpTVlQ3dmZWX0luMEpiY05HUQ?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-17T16:45:52Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-memory",
+   "categories": [
+    "holdings",
+    "semis"
+   ],
+   "symbols": [
+    "DRAM"
+   ],
+   "base_score": 6.0,
+   "source_bonus": 0.0,
+   "score": 6.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-17T18:41:42Z"
+  },
+  {
    "id": "e0102494fcffd8e2",
    "title": "盤中速報 - Alphabet公司(C)(GOOG-US)大漲5.03%，報275.14美元",
    "url": "https://news.cnyes.com/news/id/6697451",
@@ -1052,6 +1381,27 @@
     }
    ],
    "first_seen": "2026-12-17T18:27:32Z"
+  },
+  {
+   "id": "a81bfa34b4fbc67d",
+   "title": "Howard Lutnick Is Moving More Stocks Than Just Nvidia",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcTBQUjMxTEJsYndDNGFIZUdabFZNRjI4eDY2MGtueUVITi1Tb2x3TEtMbUZ4alNkbUI4YklveFBUdW40SGZIUm9oTEp3bXc2aFZxUHh4VmdoN2RlR0IzWnFNX0hZSmJ0aWZLU0ttUEdfX2JkX1ltV1pxaE5NRUFucVNNd0dONHhnM09jUHlqeVg?oc=5",
+   "source": "Barron's",
+   "published": "2026-12-17T16:37:00Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-ai",
+   "categories": [
+    "semis",
+    "market"
+   ],
+   "symbols": [],
+   "base_score": 4.5,
+   "source_bonus": 1.0,
+   "score": 5.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-17T18:41:42Z"
   },
   {
    "id": "db72f648d5fdf81c",
@@ -1099,6 +1449,29 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-17T18:27:32Z"
+  },
+  {
+   "id": "7a21f10898681216",
+   "title": "Alibaba, Tencent, and ByteDance Seek to Reduce South Korean Memory Chip Orders as Shifts in AI Computing Demand Disrupt Long-Term Procurement Plans",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWDJrdTI1d2p2SnFieW4ydEhNMXRhc19ienlOcFUydEFpWDNrNEgxelVGVFAyWXlpSEI3UU1IZjExYXhyVWtqNExJZmFsM1RDQVJxZ1l4NlJOZlAzV0ZuZm43WVpOc0JjZzc3cGJNN0kwbmlXdmxLRFpnLWV4Z1NYdXp2TXV4MTFTOERNWUdGa0pEQWZEV1h6Q0lyRjZiZkpveWxzejBRTTZqNzA?oc=5",
+   "source": "富途牛牛",
+   "published": "2026-12-17T16:28:00Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-memory",
+   "categories": [
+    "holdings",
+    "semis"
+   ],
+   "symbols": [
+    "DRAM"
+   ],
+   "base_score": 6.0,
+   "source_bonus": 0.0,
+   "score": 6.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-17T18:41:42Z"
   },
   {
    "id": "2fad8f54dc51e800",
@@ -1207,6 +1580,27 @@
    "first_seen": "2026-12-17T18:27:32Z"
   },
   {
+   "id": "11a138a383be1ed2",
+   "title": "晶片輸中禁令千瘡百孔！盧特尼克遭圍剿 竟怪到「他」頭上",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QdXh4MjJ2SlJoLUpNRzZYNmZjUFcyazUybV9RUE5CVGY0bzNMV0w1MnFvUEpRV1pGNF9wdnc0WlM3cUdsMGJLTXJSb3QyRmRvX0Q1Nl9ybnI?oc=5",
+   "source": "自由時報",
+   "published": "2026-12-17T16:11:42Z",
+   "summary": "",
+   "lang": "zh",
+   "feed": "gn-zh-world",
+   "categories": [
+    "semis",
+    "world"
+   ],
+   "symbols": [],
+   "base_score": 5.5,
+   "source_bonus": 0.0,
+   "score": 5.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-17T18:41:42Z"
+  },
+  {
    "id": "38ed4bc3377eba12",
    "title": "谷歌不再「讓一千朵花綻放」：謝爾蓋·布林靠晶片分配權改寫AI路線",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE85STVNQVl0VmdwX01OV0xlM1lMVG9zWUNyM1ppaUpLWmtPVjdvTlRfZVdTTFNsZkRONUZ3WC01MnhER2JDR1E1N0tvMVlsUGM?oc=5",
@@ -1227,34 +1621,6 @@
    "score": 10.0,
    "coverage": 1,
    "also": [],
-   "first_seen": "2026-12-17T18:27:32Z"
-  },
-  {
-   "id": "eb5168d1fb3814ad",
-   "title": "盤中速報 - 星座能源(CEG-US)大漲5.02%，報264.64美元",
-   "url": "https://news.cnyes.com/news/id/6697432",
-   "source": "鉅亨網",
-   "published": "2026-12-17T16:06:11Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "cnyes-world",
-   "categories": [
-    "holdings",
-    "market"
-   ],
-   "symbols": [
-    "CEG"
-   ],
-   "base_score": 7.5,
-   "source_bonus": 1.0,
-   "score": 9.0,
-   "coverage": 2,
-   "also": [
-    {
-     "source": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VRllkNzdtUExIM3JKa1lJX2NQTjRwNS1MQVM0OEJsM2IwMGR6Y2pYWjFVeE1zQ0tMUU5zcFhuSVZ0a25tYklzdlJLUjBPMkZWcjdMQlhGa0tMaUJNLUFrajQwUmY?oc=5"
-    }
-   ],
    "first_seen": "2026-12-17T18:27:32Z"
   },
   {
@@ -1876,6 +2242,27 @@
    "first_seen": "2026-12-17T18:27:32Z"
   },
   {
+   "id": "c350ea7b29d3ee70",
+   "title": "Are Chip Stocks Near a Bottom? Bank of America Lists 3 Things That Must Happen",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xb0dGRU9fcTRUMkt3QkdiblhDRU5ETnN1eGdJcmdHdjg1eUN0T29iVEdaTnphNVVhMk1ZTmh5V2FTT1hvLWVLZzV5emVmOGNBNjhJbV90UGc5VElJRDN4dVQwSU5qR3dHWjFtNw?oc=5",
+   "source": "BeInCrypto",
+   "published": "2026-12-17T15:16:19Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-semis",
+   "categories": [
+    "semis",
+    "market"
+   ],
+   "symbols": [],
+   "base_score": 4.5,
+   "source_bonus": 0.0,
+   "score": 4.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-17T18:41:42Z"
+  },
+  {
    "id": "c33cdf2a39edfcfc",
    "title": "美股早盤／晶片股帶領大盤勁揚 輝達漲逾8%",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE52dUZmelFGWnVGazdoNlBMdEZTTHlJbDJ2OXpoQ1lUSWxfQzRSU3dpMDJkTWszU1Byc056VGRBR0d3bUwtWHpXdE5jMm9VT0ht?oc=5",
@@ -2402,9 +2789,14 @@
    "symbols": [],
    "base_score": 5.5,
    "source_bonus": 1.0,
-   "score": 6.5,
-   "coverage": 1,
-   "also": [],
+   "score": 7.0,
+   "coverage": 2,
+   "also": [
+    {
+     "source": "Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZkhzc3hvWEUtQ3RKNWRCR1ZvTERGQU1ta1NyNm9rcHBDN3lpYnlaQWo4Zk5GajhjTS13TndVcDFSOGFjZ1lYMUpZQkE3ZXJla1V3dGx1RC1aUzVrSjFIczRuazhPZ09HSWdfdTBHcU9IaGE0Q0o1emk3cDFQRE5ORmR5TmpJRzhPZ2tqTVhXSVpQNXVydHozS0MteEg2MTQ1SmkzZjZ4cmMxVmZzMlNjdzlIQQ?oc=5"
+    }
+   ],
    "first_seen": "2026-12-17T18:27:32Z"
   },
   {
@@ -2639,26 +3031,6 @@
    "first_seen": "2026-12-17T18:27:32Z"
   },
   {
-   "id": "92f448c477cdf2fd",
-   "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
-   "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
-   "source": "CNBC",
-   "published": "2026-12-17T14:30:01Z",
-   "summary": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
-   "lang": "en",
-   "feed": "cnbc-top",
-   "categories": [
-    "semis"
-   ],
-   "symbols": [],
-   "base_score": 3.0,
-   "source_bonus": 1.0,
-   "score": 4.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-17T18:27:32Z"
-  },
-  {
    "id": "dcb272732f28c9ee",
    "title": "Alphabet: Why Its Nearly 8% Preferred Dividend Is A Strong Buy (GOOGN) (GOOGM)",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUWFBMlRlYUtISktBVTBmWFFmc25CZzhVYWhoRWI3Z3VtbXBhZEJ1Z2RGdUFnekRwR3RPc3NUUXBucXVvQVR5dG9vdmZTeF9HUUVLN281Ti1zaF9wbmhENHJTR29OUlNHN3ViNUNSQzFIT0JsTUo0WHZNRGNSOGtuQm5CUW9pWF9wQVJ6TW1IOU1MbWtHbWNETDI5alA?oc=5",
@@ -2698,26 +3070,6 @@
    "base_score": 8.5,
    "source_bonus": 1.0,
    "score": 9.5,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-17T18:27:32Z"
-  },
-  {
-   "id": "a03539faeddfc53e",
-   "title": "澳洲11月失業率意外下降 交易員微調明年降息預期 | 國際焦點 | 國際",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94aUF5UlMxN3Z1TXZJajlBYVAyWmVXYjJhYnQtZmxVenJ5SUc5aTV1WC1PNVp5WDh5V0piVTNvZ3EtbkhQd2ttaFE3bDZSY21EV21MNmwwaG8wZw?oc=5",
-   "source": "經濟日報",
-   "published": "2026-12-17T14:23:31Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-macro",
-   "categories": [
-    "macro"
-   ],
-   "symbols": [],
-   "base_score": 3.0,
-   "source_bonus": 1.0,
-   "score": 4.0,
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-17T18:27:32Z"
@@ -2817,26 +3169,6 @@
    "first_seen": "2026-12-17T18:27:32Z"
   },
   {
-   "id": "c8e3568a8c8c0c9e",
-   "title": "不必等降息！抗震首選非投等債 這檔第9次月配0.085元最後買進日曝光",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXelg5ZXVPV3NIN2NDeGNwMkZmcVlQbTZyOFhrSzdLNFl3aXZ5OGNHN0ZEVnB0QzhrdkZlVlIwNjlPWkQ1MDZxcEd6U1VsYkk?oc=5",
-   "source": "鉅亨網",
-   "published": "2026-12-17T14:12:07Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-macro",
-   "categories": [
-    "macro"
-   ],
-   "symbols": [],
-   "base_score": 3.0,
-   "source_bonus": 1.0,
-   "score": 4.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-17T18:27:32Z"
-  },
-  {
    "id": "73686fc621a0b100",
    "title": "Nebius vs. Alphabet: Why David Tepper Chased Neoclouds and Slashed Search",
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQSXVNVnNNOEUtOU5HczRadXJsZ0JLNVM5RExWekthM1NlQnBMbDIwcmtNQmMweFRfMWY2NXZ4cm1nUHFGS3R1YU14QzVBZzA2WkxkQWY2RVc2WFZjcDJMaHFCNjdyRHNOYkp2TXktSkhGdktTMmFiOWFSMm10UWRTOWJHQTVCSktuVW42QmZlWER5Ny1aNkZWS0tRNVQwUERFT0RDcTBra0prRmlrM1drSVBySXlDcWN6dDlxZjVPN25BQWVpSDFnRWJzV0xWQzdlMFhQX09KOG03N3p0TVpndW5GNEtXczQ3cUx4NTNB?oc=5",
@@ -2904,26 +3236,6 @@
    "first_seen": "2026-12-17T18:27:32Z"
   },
   {
-   "id": "3f1780646694af69",
-   "title": "Fed’s Goolsbee Says Fed-Rate Path Depends on Disinflation Pace",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTktfbDg3M2tELUI3d0dUUF93S0pRcGY5amxFaUhJMjdScU5scEpRcVhRblRqNXVrWkpoYlBFRUJsSXgtU2NjZUphRm5yRTNqUG94aC1KQm96eXB0WHlMVFRNMTlGSHhaMlFoNGNxWk9JY3hVN3FDNzBYUDdISHNvSUVCWV9RWWxlR181V3JEQ2l2Y1k3ellNWjBXS0FQaE9qUGFKOGJ4MkNfUnZBSEkyZURLVQ?oc=5",
-   "source": "Bloomberg",
-   "published": "2026-12-17T14:06:23Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-macro",
-   "categories": [
-    "macro"
-   ],
-   "symbols": [],
-   "base_score": 3.0,
-   "source_bonus": 1.0,
-   "score": 4.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-17T18:27:32Z"
-  },
-  {
    "id": "3a635b2ce74a2558",
    "title": "China’s Tech Giants Want New Terms On Memory Chips",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNlF0QkxONVhVel9IdWU3WWRDWTdDcmg5NFd6MXp3ZW9RUnZSOV81Y2o1YTFlaDNScEQtbC1DVzVQZ3htSWF4Y2VFamxXMkVqUzgyX1RRcWpkc0NScmZqQU92TFMyeTN2WnFfbWdPVFBmR2ZlNG9ham55a2hWOEJsRnlPRUU?oc=5",
@@ -2948,44 +3260,25 @@
    "first_seen": "2026-12-17T18:27:32Z"
   },
   {
-   "id": "e11e793286df9b67",
-   "title": "聯準會哈瑪克：2027年還需再升息幾次，降低通膨仍是首要任務",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1YkFxREVFVjdBdm1FUVh4YnVoUTlraWMxZWxzZ0ZSM0U3MUkzWkYwVXhuWWxHSWNadDZXMHJBZUxlSjYzRVZYSFlFMm1RQmc?oc=5",
-   "source": "鉅亨網",
-   "published": "2026-12-17T14:05:09Z",
+   "id": "d376779daf1e6b6f",
+   "title": "Lutnick to face tough questions as Nvidia scandal threatens Trump’s second term agenda",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY3VqNXBiVTIxR0tBQWExX3R3N1BkSXhLeWFVbmg0em5XTjN6cndGclVYYXFCQXlScF9WNXRlUkhSN0t6M29MenA2aFk0ZS1BcllLQVZrOVBkMlB3czdtN3V3aVM0NVNuNTcycGNUdWRObnY2b2QzQjQ3QXVhQ1hXenB1SnJWUlNReGh1QXB1QW9BUjRSRUdZakhKNmxKQ2c?oc=5",
+   "source": "NBC News",
+   "published": "2026-12-17T14:05:00Z",
    "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-macro",
+   "lang": "en",
+   "feed": "gn-en-ai",
    "categories": [
-    "macro"
+    "semis",
+    "world"
    ],
    "symbols": [],
-   "base_score": 3.0,
-   "source_bonus": 1.0,
-   "score": 4.0,
+   "base_score": 5.5,
+   "source_bonus": 0.0,
+   "score": 5.5,
    "coverage": 1,
    "also": [],
-   "first_seen": "2026-12-17T18:27:32Z"
-  },
-  {
-   "id": "341119d0e74ca81a",
-   "title": "聯準會古爾斯比：不應預設利率路徑，通膨仍是首要關注點",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE45b0U1dk1SQWFKRklUQU1UbWdxMzM1RWhBMVpYaW9PR1VDdnVvLUlxSnA1ZzF3clJFdEtzLWQ0UXA1VTdDWldfMGFQVFZjdTg?oc=5",
-   "source": "鉅亨網",
-   "published": "2026-12-17T14:05:04Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-macro",
-   "categories": [
-    "macro"
-   ],
-   "symbols": [],
-   "base_score": 3.0,
-   "source_bonus": 1.0,
-   "score": 4.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-17T18:27:32Z"
+   "first_seen": "2026-12-17T18:41:42Z"
   },
   {
    "id": "3524f5f57c5fadd5",
@@ -3049,6 +3342,30 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-17T18:27:32Z"
+  },
+  {
+   "id": "0e80e669b617de42",
+   "title": "美股｜英偉達領漲晶片股 美光業績成下一焦點",
+   "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOUTRoeE9JaXdSWWR1TXhjNk9MYUZnYUI4MHp2MllxZS10MEJpdGpJSDVkVXJBQnZPS1JMZFVqcW91bm5LN0xfanVrQU1tT0x6bG1xbnE3aklxMEFTQjZzdm9kLXgtWU0xR3F2Mkx3a251Mm40R245TlM2ZDI4ZW9ieTNfbnpMLXdsS1pLRy14QmZfU19zSHd4XzQwUmVzeVBqM1dHNXZ2dUJrMHZNZWlidHlyaXNsZVRGVVNwUTJlVDd3QlRhNkRfUE55OGtFWHo1WlczSU44SnF3TzVXQWpGWlN4UGpYeEVDT3FOcWtxLTRSQ2ViSVNFTkhEeTVFVjZuWmR5OTFjSE10WmlSWFBjV3IzV0x0X0Y4V08xUGNXbWpyU0Q2R2pvaXZtWF84WXl0d21sWG92MWE4UQ?oc=5",
+   "source": "Yahoo 財經",
+   "published": "2026-12-17T14:00:53Z",
+   "summary": "",
+   "lang": "zh",
+   "feed": "gn-zh-market",
+   "categories": [
+    "holdings",
+    "semis",
+    "market"
+   ],
+   "symbols": [
+    "DRAM"
+   ],
+   "base_score": 7.5,
+   "source_bonus": 0.0,
+   "score": 7.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-17T18:41:42Z"
   },
   {
    "id": "79f663c6e66a3d7b",
@@ -3395,12 +3712,16 @@
    "symbols": [],
    "base_score": 5.5,
    "source_bonus": 0.0,
-   "score": 6.0,
-   "coverage": 2,
+   "score": 6.5,
+   "coverage": 3,
    "also": [
     {
      "source": "ABC News - Breaking News, Latest News and Videos",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb05VX0trRmdTaXdXdUFZWngwS2N5RXl3YWlDdVY3U1hGT0ctdE1kX19oRXUyNDRfNFhtODk1LXVWSHpiY2VCUUpwTUdlRFpycmRfNmpoak0tTnltRWFadnFBY28tZC05WlBXeko4NlFyWVFnalM0ZmpnNFBDVkRBYjQ5cGNPNG9sUjZzWXJkQk81V0dNbEpaM3Q1R3BRUF9FdldhZE1vY3ZtSmRLdXBROEVn0gG3AUFVX3lxTE9TYWdmeHZIZEtZUDJGeUNkNk5mRU9vNXJuZDFscF9fME1zTkhHcjNuN09NZ0ZZX1kwQUZ5ZjRGdnJTUC1uMlQzOWZuekZUUlZvVGFfSXlDckJCQV9wMThtWmowUk9lY0U4NE0yUUR5NzZUM2pKaDFiWWdqcjhVQzlhNVU2Wm9mWnFsd0tKUFh6ZXhpTUItXzVGRlYySDlaLV9YMW1ITHRVNlJXNjJHemlqX0lqREhuVQ?oc=5"
+    },
+    {
+     "source": "New York Post",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOGl2LWc2UlhXRVNtVzFEbE1wajM3ZFV6RHhiaUJrb050QUt5d1hqc25peFFzTUxQdU95MGpCTEdrRV9XcWpGMFRmTGpiU19hR2lLdnJFbjBsemVoOGFXM0U0QWxtaU44bFlfeGhHTFlVSGpvQTBCcVlmN0tZekJJZVVJZ0ZsWU5SNzJTcmJzUG8yNVdvOTFrY2xRaHVEUzRNT0VZU01hTkdTUXhlcXlHeVZpQWk0bjRfZnp2TkRB?oc=5"
     }
    ],
    "first_seen": "2026-12-17T18:27:32Z"
@@ -4917,6 +5238,27 @@
    "first_seen": "2026-12-17T13:11:04Z"
   },
   {
+   "id": "19d088b240f1ddbb",
+   "title": "美指輝達高階AI晶片自台灣走私中國 經濟部：數起案件司法調查中",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwdW5zWENkMGZsMnUwcjNZUDBXVFNybW1uWGN4QlpJNGxWN3Zqekl0QVRDTEl5WmZvUC1LZExVeUtzLUxEOVNjOWNOQ2g1NEs0R2VfVFdCd1dGaGlkQ2VZ0gFkQVVfeXFMT0ZmZkh2UlFQWDFRZDNESHdzZGdIRTlIMi1nOEQwWF91b1BMUUttcUE0TU1IdXRQRlFDMXcyT1lQY3J4OEZTakpycVFkS0R3c0M2d3dmV3ItWlJfVHpDaVhKQmZzdg?oc=5",
+   "source": "自由財經",
+   "published": "2026-12-17T10:42:43Z",
+   "summary": "",
+   "lang": "zh",
+   "feed": "gn-zh-world",
+   "categories": [
+    "semis",
+    "world"
+   ],
+   "symbols": [],
+   "base_score": 5.5,
+   "source_bonus": 0.0,
+   "score": 5.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-17T18:41:42Z"
+  },
+  {
    "id": "09537206c52ffc19",
    "title": "Atos named a Leader in the 2026 ISG Provider Lens® Google Cloud Partner Ecosystem study – Europe",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFY2OE5YSktaV1UzUG45V3BDWHNuT29GN2V2cUVYSWNtVlNuTTZIY3FDT3Y4T2RzWUxhcEI0XzlQekxVVW5vdktadVY0azVLbkdrNS0ydjVfTXY1QU81RlR6cUFERDdkdTIwZ0puZjFGbFFrOTEwUVNBUjZCQnZRZTRsbDA2WUJwMHFnRTEwUDBnU1ZabUV2b0pxREZBNTFSVU1oX29CRENYaEVsZkJpZGlR?oc=5",
@@ -5458,29 +5800,6 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-17T18:27:32Z"
-  },
-  {
-   "id": "7c7313a579ba2dc9",
-   "title": "AMZN, GOOGL, NVDA, MU In Focus: AI Capex Growth To Slow Substantially Next Year, Morningstar Says",
-   "url": "https://stocktwits.com/news-articles/markets/equity/amzn-googl-nvda-mu-in-focus-ai-capex-growth-to-slow-substantially-next-year-morningstar-says/cNdcBM2Racz?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "published": "2026-12-17T08:57:29Z",
-   "summary": "AI capex will grow 30% to $1.2 trillion next year, with the pace slowing for the first time since 2023.",
-   "lang": "en",
-   "feed": "yh-goog",
-   "categories": [
-    "holdings",
-    "semis"
-   ],
-   "symbols": [
-    "GOOG"
-   ],
-   "base_score": 5.0,
-   "source_bonus": 0.0,
-   "score": 5.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-17T13:11:04Z"
   },
   {
    "id": "8705418e8b25ffe9",
@@ -6267,27 +6586,6 @@
    "first_seen": "2026-12-17T06:42:08Z"
   },
   {
-   "id": "9c87a9152abe1f29",
-   "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
-   "url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
-   "source": "CNBC",
-   "published": "2026-12-17T06:00:01Z",
-   "summary": "With AI demand showing no signs of slowing, customers are assessing how to ensure data centers get built amid the changing financing environment.",
-   "lang": "en",
-   "feed": "cnbc-top",
-   "categories": [
-    "semis",
-    "market"
-   ],
-   "symbols": [],
-   "base_score": 4.5,
-   "source_bonus": 1.0,
-   "score": 5.5,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-17T06:42:08Z"
-  },
-  {
    "id": "10b183b6fe967934",
    "title": "SK hynix unveils platform to design HBM for different AI services",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9IQWhJeHVGbzJQTTBUN0FFSktRYW5YWVFmYUJaMG9CYmk4OFl2M3lxTlJMMFlMN2hWN1I2d1NabnBLQlUtLVRTcUFKOEJmcm9kY3g1cHE5d2xmZVB1UHBSbjl6WXdiMmxJdkVLTHpoaENlV1JrNXJtbUR30gGOAUFVX3lxTE1UUnJXQVJUamFUMXF6UkFtanRJUHRjYUVvUTQ4TnplMnJmOF9NTG9BRHdmNjdXZmlua0VmbWdBZmpuSDJRd2U1Nk1tMjNwbFhCdnRQa3hsdVo1MnB1T2VBTnJZOFVqNjdoc0pSUGExUE5jd2RhYzYwY194NFNtcnctVzdQdVl4NHlzWWZyWnc?oc=5",
@@ -6372,27 +6670,6 @@
    "base_score": 6.0,
    "source_bonus": 0.0,
    "score": 6.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-17T06:42:08Z"
-  },
-  {
-   "id": "07615daa78f832f5",
-   "title": "Stock futures climb as S&P 500 fights to maintain 2026 gains: Live updates",
-   "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
-   "source": "CNBC",
-   "published": "2026-12-17T05:41:55Z",
-   "summary": "Traders are digesting the tech-led rebound while concerns about rate hikes and cybersecurity continued to weigh on sentiment.",
-   "lang": "en",
-   "feed": "cnbc-top",
-   "categories": [
-    "macro",
-    "market"
-   ],
-   "symbols": [],
-   "base_score": 4.5,
-   "source_bonus": 1.0,
-   "score": 5.5,
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-17T06:42:08Z"
@@ -7034,29 +7311,6 @@
    "first_seen": "2026-12-17T06:42:08Z"
   },
   {
-   "id": "0dd3175f8d4e27a3",
-   "title": "SK Hynix targets custom memory chips with new design strategy",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRGFWMVRST1B2OVgwbkJmeUNxOV9MRW1GVDZaT0tEUVFmZnNVS25TSVY3Q3c5bzJDa1M1N3ZwTUhWVE1tLWFYWl9OSmdudkhieVFST1NpRlRFRDgwakF6R3lyTDZ3NkV5VF9LSUhTQ1hiNUhnTmN6eldXU0VoUURNVm5na3c0R3V6bGE0UA?oc=5",
-   "source": "digitimes",
-   "published": "2026-12-17T04:06:36Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-hynix",
-   "categories": [
-    "holdings",
-    "semis"
-   ],
-   "symbols": [
-    "DRAM"
-   ],
-   "base_score": 6.0,
-   "source_bonus": 0.0,
-   "score": 6.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-17T06:42:08Z"
-  },
-  {
    "id": "001db4610d9b23d7",
    "title": "AMD Jumps 9.3% and Chip Stocks Rally After Beijing Says Trump Is Willing to Export More Chips to China",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOWV1TDJ6TTFxX3A4OEFOVWtXWFFFMjVtS1RadHFSVHF2V3V5ZnRlWFA1NUt0VW94UlpnTXloWXJnTTB4b0xuZmEtUW5GS1VVUkhhN1owYm9ONTFpSVBZSXhBQ1lvWkY0bWxGS0tSdzNITXNtdDBoWGNLZkkydU1OX0xXVVJtV3dZaDdN?oc=5",
@@ -7074,50 +7328,6 @@
    "base_score": 7.0,
    "source_bonus": 0.0,
    "score": 7.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-17T06:42:08Z"
-  },
-  {
-   "id": "1ec9cd21e5642a03",
-   "title": "Google 推出全雙工模型 Gemini Live Duplex 1，能邊看邊聽邊說",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdE9QUHpvbHpLVVYyckNXb0ZDaHl4aDMydzRpM3JvQW1kVW9UR0wwbmh2OWVhdk1YbVNZS1o4SnM2WTZ0ck1vd2Q2bTJUVU5PREtxTWlMZlRuYlhBeFJ6RjA2YzczUHFQRHVKU1RWbkdBT0pvdUJLeHFub28tVG9WeVVqekJ4QUtURUlSWE5VaE83ck5qVDNoWjRpRDJEOERtbWl4bGlyTlNubUlMdDFN?oc=5",
-   "source": "TechNews 科技新報",
-   "published": "2026-12-17T04:04:46Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-goog",
-   "categories": [
-    "holdings"
-   ],
-   "symbols": [
-    "GOOG"
-   ],
-   "base_score": 6.0,
-   "source_bonus": 0.0,
-   "score": 6.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-17T06:42:08Z"
-  },
-  {
-   "id": "5ad61996b3a3c87d",
-   "title": "Gemini Live 迎來重大升級！Google 推出全雙工即時對話與資安模型 Gemini Titanium",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIWUNHNDNWVkpDTGJYUEpCQ2NwR2JxTW5hb1FTYi0xdEp2TG1Hd2lNUHZjOVMxb2J2SnBueVFTQnVpZU9vczVZQUxpZXJiMHRCOXJzWGY0VXNVa3duMEkwSlJ3VDd4REk?oc=5",
-   "source": "mashdigi.com",
-   "published": "2026-12-17T04:00:46Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-goog",
-   "categories": [
-    "holdings"
-   ],
-   "symbols": [
-    "GOOG"
-   ],
-   "base_score": 6.0,
-   "source_bonus": 0.0,
-   "score": 6.0,
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-17T06:42:08Z"
@@ -7147,50 +7357,6 @@
    "first_seen": "2026-12-17T06:42:08Z"
   },
   {
-   "id": "755b9470f7a5556a",
-   "title": "蘋果（AAPL）為何提前向美光買記憶體？約 85 億美元合作涵蓋自研 5G 數據機用料",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBva2xGOXI1MDZQN0NQV0d2Mm9mVnh4QlNmM0RudWRyZU5FUlBTS0VIbF9ZOThYS3BlYzJaTUNtQTh2UEhGcG41LW5GVjZVcTF6czd2OTkxaWV0amNSMDZUdXR6Q3VGUQ?oc=5",
-   "source": "口袋證券",
-   "published": "2026-12-17T03:56:32Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-memory",
-   "categories": [
-    "holdings",
-    "semis"
-   ],
-   "symbols": [
-    "DRAM"
-   ],
-   "base_score": 6.0,
-   "source_bonus": 0.0,
-   "score": 6.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-17T06:42:08Z"
-  },
-  {
-   "id": "af82c85136594ae5",
-   "title": "美國聯準會恐低估2027年轉向降息的風險，AI股急跌引發金融不安再起疑慮",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE00ME15QUh5RFNWMEJGb08xWFZjTVB6RUZRVmFWTE5JSzlkRThrcTVKZkswdVZ0c3U1U0FaaXdjV2dZUUtsa3F6ZHFkUGVYaDdpMVZtYjh6SHdlZWIyYi1YM09Pa1RtZGt0azczV0lLcFJ5X1NzRzRuT0tB?oc=5",
-   "source": "BigGo 財經",
-   "published": "2026-12-17T03:55:00Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-macro",
-   "categories": [
-    "semis",
-    "macro"
-   ],
-   "symbols": [],
-   "base_score": 6.0,
-   "source_bonus": 0.0,
-   "score": 6.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-17T06:42:08Z"
-  },
-  {
    "id": "425a3742d2a3c5fc",
    "title": "AI開發者的電腦鬆口氣 Google修正Antigravity爆寫SSD問題",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUmJHamxsZVlYeF8wcHhqVTNWVzMtMWpsaHI4NGJ6UWRkWmhEbEduOG9vNTd4OTZPSDA1a3VnZmJybXBPRVhCb3RJSW9YUjllRDdCa0stMlFQVTlXLTJsNGZScHJodnN2ZkZkclRMZUhQS0JkRGctZ295bUstT2ZIODZqeE1OSGY4UXo1a3pCZ3U?oc=5",
@@ -7214,11 +7380,11 @@
    "first_seen": "2026-12-17T18:27:32Z"
   },
   {
-   "id": "920d77d9a2d9de85",
-   "title": "蘋果砸85億美元鎖定美光本土記憶體供貨 分析師：美中記憶體市場走勢分化",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ZNkxHdkdrclBscHh3ZF9PSGdIYXVlVjhjTkViZFFyMTZUeGU2MGdMWDVrcUM0RUw5bm1PMTRIOHVrTHQ0N1VLUEkyT0lLRjNhdWp0SmdTTklLOThwSzB2aktlNjlCdw?oc=5",
-   "source": "鏡週刊Mirror Media",
-   "published": "2026-12-17T03:40:00Z",
+   "id": "cdebadc7a944d64c",
+   "title": "美光與 Apple 擴大合作夥伴關係 攜手推動美國製造記憶體",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oXzctaVVQS3VoQXlnMEh4VDJxWjMxTWxaNENDX2wxRmQxaFYweEJhQ2dxTWNQWXFFRkxqR0hnbE16Y2ZNMnJrMmpHSmwyWThaU3JrbzNocE9QQdIBX0FVX3lxTFBZNGVrczlVcm5RU3BkZU1CZXBBbnZrZXdUbmEtN0t3ZHVSdl9MdXN3SlhvWU5rMHdlcF9fa1JBamRHakhxTkRQN2Fza2dpYVJ1c1FYVEVnbUlJQkJCWjFN?oc=5",
+   "source": "經濟日報",
+   "published": "2026-12-17T03:50:49Z",
    "summary": "",
    "lang": "zh",
    "feed": "gn-zh-memory",
@@ -7230,11 +7396,11 @@
     "DRAM"
    ],
    "base_score": 6.0,
-   "source_bonus": 0.0,
-   "score": 6.0,
+   "source_bonus": 1.0,
+   "score": 7.0,
    "coverage": 1,
    "also": [],
-   "first_seen": "2026-12-17T06:42:08Z"
+   "first_seen": "2026-12-17T18:41:42Z"
   },
   {
    "id": "4a134253150477dc",
@@ -7253,29 +7419,6 @@
    "base_score": 5.5,
    "source_bonus": 1.0,
    "score": 6.5,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-17T06:42:08Z"
-  },
-  {
-   "id": "4d35e9eb22a2b8f3",
-   "title": "鈺創布局AI記憶體，搶攻邊緣資料中心商機",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdWhNSTY3M19kSHdHRzJTakV4clhPbXJLWHhHWGRDY2JMV1cxclZ4Zm9OSlNwUnpyT2JwOUNqNTJrY1JLZFZ6a2tISnk5eHhSS3ZYNEhaQjJVSVJrME5LcEZsS3dUTk9INHRsYmZ4bzJjeUdwLVdTVkR4TEdsYkZXMVRtaE5hN2FBcGhBTUVrU1g4dw?oc=5",
-   "source": "台視全球資訊網",
-   "published": "2026-12-17T03:35:20Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-memory",
-   "categories": [
-    "holdings",
-    "semis"
-   ],
-   "symbols": [
-    "DRAM"
-   ],
-   "base_score": 6.0,
-   "source_bonus": 0.0,
-   "score": 6.0,
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-17T06:42:08Z"
@@ -7651,27 +7794,6 @@
    "first_seen": "2026-12-17T18:27:32Z"
   },
   {
-   "id": "4cedab3b195d7ebf",
-   "title": "AI風向明年大變？民主黨發布《AI權利法案》 十點監管藍圖劍指任何AI安全與資料中心爭議",
-   "url": "https://news.cnyes.com/news/id/6696182",
-   "source": "鉅亨網",
-   "published": "2026-12-17T02:10:09Z",
-   "summary": "Jeffries公布《AI Bill of Rights》，以10點原則勾勒民主黨2027年AI監管路線圖 要求AI可被人工關閉、發布前須獨立安全測試，企業須為危害公共安全負責 並納入兒童、IP、資料中心、Token費用等規範；法案仍面臨川普否決權阻礙",
-   "lang": "zh",
-   "feed": "cnyes-world",
-   "categories": [
-    "semis",
-    "world"
-   ],
-   "symbols": [],
-   "base_score": 5.5,
-   "source_bonus": 1.0,
-   "score": 6.5,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-17T06:42:08Z"
-  },
-  {
    "id": "040be8f8acfdd2c1",
    "title": "美光財報料展現強勁成長 華爾街卻緊張不安？",
    "url": "https://news.cnyes.com/news/id/6696078",
@@ -7792,27 +7914,6 @@
    "base_score": 9.0,
    "source_bonus": 0.0,
    "score": 9.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-17T06:42:08Z"
-  },
-  {
-   "id": "4f1457e28784a0b5",
-   "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
-   "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
-   "source": "CNBC",
-   "published": "2026-12-17T01:22:57Z",
-   "summary": "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.",
-   "lang": "en",
-   "feed": "cnbc-top",
-   "categories": [
-    "semis",
-    "world"
-   ],
-   "symbols": [],
-   "base_score": 5.5,
-   "source_bonus": 1.0,
-   "score": 6.5,
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-17T06:42:08Z"
@@ -7953,6 +8054,38 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-17T06:42:08Z"
+  },
+  {
+   "id": "eb5168d1fb3814ad",
+   "title": "盤中速報 - 星座能源(CEG-US)大漲5.02%，報264.64美元",
+   "url": "https://news.cnyes.com/news/id/6697432",
+   "source": "鉅亨網",
+   "published": "2026-12-17T00:06:00Z",
+   "summary": "",
+   "lang": "zh",
+   "feed": "cnyes-world",
+   "categories": [
+    "holdings",
+    "market"
+   ],
+   "symbols": [
+    "CEG"
+   ],
+   "base_score": 7.5,
+   "source_bonus": 1.0,
+   "score": 9.5,
+   "coverage": 3,
+   "also": [
+    {
+     "source": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VRllkNzdtUExIM3JKa1lJX2NQTjRwNS1MQVM0OEJsM2IwMGR6Y2pYWjFVeE1zQ0tMUU5zcFhuSVZ0a25tYklzdlJLUjBPMkZWcjdMQlhGa0tMaUJNLUFrajQwUmY?oc=5"
+    },
+    {
+     "source": "永豐金證券",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tTkh5X2o0NXlSMnVpRjduUXlQbTZzSGtzRWVQVU42dWpJSnNDbTV3NDhHQ1c2eTlUa2hfQXVQZVJSeU9BUlczdm1NWWNQaVJpcmNTNWlrbUM2SF9JY1VRcTdpb1pEVm4wRFVmX09hVWpHVEZ0Zmc?oc=5"
+    }
+   ],
+   "first_seen": "2026-12-17T18:27:32Z"
   },
   {
    "id": "15a1c0b860356115",
@@ -8698,6 +8831,29 @@
    "first_seen": "2026-12-16T21:46:00Z"
   },
   {
+   "id": "74a6c81d7e855b89",
+   "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+   "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+   "source": "CNBC",
+   "published": "2026-12-16T19:15:44Z",
+   "summary": "The AGs are seeking mandatory independent safety oversight and protections for whistleblowers, among other safety measures.",
+   "lang": "en",
+   "feed": "cnbc-tech",
+   "categories": [
+    "holdings",
+    "semis"
+   ],
+   "symbols": [
+    "GOOG"
+   ],
+   "base_score": 9.0,
+   "source_bonus": 1.0,
+   "score": 10.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-17T18:41:42Z"
+  },
+  {
    "id": "d5d768d8a170f689",
    "title": "美國四州告OpenAI、Google 要求高風險AI先過獨立安全審查",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NYTJxUU9xZ1dFUEludlVKSmlIRGM1TGctMmtFVVBqNTdyZmRTWUZ2TzFOOG80czZmLXNOWkxJZUtHXzVIZi1aUmNMM0NKSkl0Y0d1R253?oc=5",
@@ -8911,92 +9067,6 @@
    "first_seen": "2026-12-16T21:46:00Z"
   },
   {
-   "id": "4778e4247017d407",
-   "title": "Apple announces $8.5 billion deal with Micron for memory",
-   "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
-   "source": "CNBC",
-   "published": "2026-12-16T17:10:02Z",
-   "summary": "Micron will manufacture specialty memory for Apple's cellular modems at its facility in Virginia.",
-   "lang": "en",
-   "feed": "cnbc-tech",
-   "categories": [
-    "holdings",
-    "semis"
-   ],
-   "symbols": [
-    "DRAM"
-   ],
-   "base_score": 6.0,
-   "source_bonus": 1.0,
-   "score": 9.0,
-   "coverage": 5,
-   "also": [
-    {
-     "source": "KBOI",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWWVfXzFtXy1nOWc3QlhXUnBqcnBOQmJTdnc3VW9PcVBGNzBuRjI0M2V4bnZ2Z1VIck5xbHJQc1ZTNjVzdlpFT0IwTlYtWEV6VThDckszNEVxNUtNQXlNWHc0OGRUR0RWUWNoRmVkbll6MnRVMkZua2lKOTN3Y2o1dW1aSlN0STFlVmc?oc=5"
-    },
-    {
-     "source": "Startup Fortune",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5NZG9MOXhkTjk2dWFJcUFwOHRhWmpkd09YSHZEMkN1YzZGWmtZNEk5ajNmci1TaEtkSzEtNDJ1OUVLWjNBazNCNlE2YkZLMnNxYnJaVTFRcTVMVTNMcGJZYndTM1h0UGd6OWlra1VoSm5yZ1U5RFdFTHZwWWNaQQ?oc=5"
-    },
-    {
-     "source": "Dataconomy",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeG9LWndYU0E3c0QzVHZkOENmOXJ3OVA5WW5mR2kxWHZiSDRtM1BaT292Wk9wUUk4NmxYSmw4aGoxR3JPR2lDNXR5UlVFMmN4ZDIydThmNlNDTjdVdk4xeGhzaGJiNFFhWTJOb0IwdWhpMFg0WFJNUzZROTkxYXlzdElWZ2ZRR0pVVW5sQXdR?oc=5"
-    },
-    {
-     "source": "grafa.com",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNGVpN1NSTEZsZGpsRXpUQ0xyT1hfbWhBN241YlN4WTFtWFRDMnFUY3RnWVlLRTRSMHdTaVpHX3lRQTJ3eGthQTNLWHdDb3VtLWlodlA4WnpSYnh0QlFWZHA2QlJuY0NMWmd6cnRvelhTOEZYOHRmTGlEZ2dvZnAzNTRKeUMwcWRadUExdkt1b19UX2VPT0E?oc=5"
-    }
-   ],
-   "first_seen": "2026-12-17T18:27:32Z"
-  },
-  {
-   "id": "2734db88f8988c65",
-   "title": "AI Agents Reach a \"Decision Model\" Milestone as Google and NVIDIA Simultaneously Launch New Models",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aVVVjR3J4WjFDQS1vLXNIWFE1QjJxaC1QMFRFMkZNdHRIUldJUjNqQ1A0aGR6X3V3X2RYRlhoMzVQLTZ2SEY1b0hYeWhVa1lLcXNyMjlOLUh6bjF3Sjg4LW95R1Q4NWxKN21ycm9rWEhGM1hqMVE?oc=5",
-   "source": "mashdigi.com",
-   "published": "2026-12-16T17:02:14Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-goog",
-   "categories": [
-    "holdings",
-    "semis"
-   ],
-   "symbols": [
-    "GOOG"
-   ],
-   "base_score": 9.0,
-   "source_bonus": 0.0,
-   "score": 9.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-16T21:46:00Z"
-  },
-  {
-   "id": "10bb72205c2b2fa9",
-   "title": "【即時新聞】Alphabet(GOOGL)面臨AI監管壓力！斥資10億美元與FTC和解，同意開放學校關閉Gemini",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzYkd4V0VnRUhwRTFDRjhuZmhTQk1TUU10VDdnRnlwZk9pSTN0bllQM3pJUGtrSWYyZTFTWEdGVEV6MW1mUjk4QTZXR0VnY1JWWTNuUGxaeVdOQkEybGxFRUpsT1dXaEU?oc=5",
-   "source": "CMoney",
-   "published": "2026-12-16T16:59:51Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-goog",
-   "categories": [
-    "holdings",
-    "semis"
-   ],
-   "symbols": [
-    "GOOG"
-   ],
-   "base_score": 9.0,
-   "source_bonus": 0.0,
-   "score": 9.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-16T21:46:00Z"
-  },
-  {
    "id": "c7aeeb00af0583b8",
    "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
    "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
@@ -9067,82 +9137,6 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-16T21:46:00Z"
-  },
-  {
-   "id": "41859f583fc7459b",
-   "title": "蘋果攜手美光砸85億美元！自研5G數據機將用美製記憶體 美光股價漲約6%",
-   "url": "https://news.cnyes.com/news/id/6695416",
-   "source": "鉅亨網",
-   "published": "2026-12-16T16:04:58Z",
-   "summary": "蘋果與美光承諾投入85億美元，為蘋果自研5G數據機開發專用記憶體，美光股價漲約6%。 美光將斥資逾10億美元擴建維吉尼亞州廠，預計2028年投產，首度在美製造LPDDR5X記憶體。蘋果將部分關稅退稅款投入合作，計畫預計支撐當地逾3,100個工作機會。",
-   "lang": "zh",
-   "feed": "cnyes-us",
-   "categories": [
-    "holdings",
-    "semis",
-    "world"
-   ],
-   "symbols": [
-    "DRAM"
-   ],
-   "base_score": 8.5,
-   "source_bonus": 1.0,
-   "score": 9.5,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-16T21:46:00Z"
-  },
-  {
-   "id": "ab267256f0bd97b5",
-   "title": "Google同意付10億美元和解 家長與學校可關閉AI搜尋",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11MUNuUmpQMjdNUmxqUlFzN3FlV2JTdmhtelFtdzFQM2t4cU50cDRkNVQzbzhFYUhTRmxTYkZkWFhYeGJSU1BCVDJhN1dXRW5icWxOT2tn?oc=5",
-   "source": "優分析 UAnalyze",
-   "published": "2026-12-16T16:01:00Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-goog",
-   "categories": [
-    "holdings",
-    "semis"
-   ],
-   "symbols": [
-    "GOOG"
-   ],
-   "base_score": 9.0,
-   "source_bonus": 0.0,
-   "score": 9.5,
-   "coverage": 2,
-   "also": [
-    {
-     "source": "LINE TODAY",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mVEtVVjhVc0ZEZ19lLVJINkNvZ0VPZWdkTVVzaVhjZU5haEJXemR5RjBXRm9Yc2dfblFjdmxuOTdzY0VsUGxrY2RDbWcyX0oybHRndXVB?oc=5"
-    }
-   ],
-   "first_seen": "2026-12-16T21:46:00Z"
-  },
-  {
-   "id": "a4ea57ab3c8b6c2d",
-   "title": "【美股盤前】「AI央行」上線！輝達、Google、Anthropic齊放水",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUTVNY19xQUhtRVNEWHF2RXhaZHJUckpOd1pyUWFKeENNU2VmYnU1SlhUVDR1OWZlalExMWdmaE1WVDNXZ0JNZjEtZTk0RVJiYWp3eDQyZHJpaDVJVnJjOHZhWDZ4NlRycklfNTFWd3MzaGZueS1IcW52OWZtOG90Um1qMTV1TlVVRGVUV3dTajJSRW53Wk9xLWpVOE14Z3ZRUDIxWkl3UlVXSGlWb0tTbG5lYVFZQmZDRnpBRWhjcXRLSkVDbE11U2R1Q0F6em94ejhyQkluLVNSSGs?oc=5",
-   "source": "Yahoo新聞",
-   "published": "2026-12-16T13:15:00Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-market",
-   "categories": [
-    "holdings",
-    "semis",
-    "market"
-   ],
-   "symbols": [
-    "GOOG"
-   ],
-   "base_score": 10.5,
-   "source_bonus": 0.0,
-   "score": 10.5,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-16T15:18:02Z"
   },
   {
    "id": "6442ecdbd886ad7f",
