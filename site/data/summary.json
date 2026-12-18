@@ -1,33 +1,33 @@
 {
- "headline": "科技股強彈、費半大漲8.65%，美光財報與通膨疑慮並存",
+ "headline": "科技股大漲、費半飆8.65%，但期貨回落、美光出口管制隱憂浮現",
  "mood": "中性",
- "mood_reason": "指數大漲但那指期貨回落1%，通膨與10年期殖利率4.97%壓抑追價氣氛",
+ "mood_reason": "費半單日大漲，但那指期貨轉弱、10年債殖利率近5%，記憶體有中國需求隱憂",
  "key_points": [
   {
-   "title": "美光財報支撐記憶體，但出貨與需求有雜音",
-   "detail": "美光上季營收創新高、毛利率直逼87%，執行長稱記憶體供給仍吃緊；但也示警出口管制與中國需求疲弱。富國銀行下調美光評等。",
+   "title": "美光財報強勁，但出口管制與中國需求拖累",
+   "detail": "美光上季營收創高、毛利率逼近87%，執行長稱記憶體供給仍吃緊；但也示警出口管制與中國需求疲弱，報導指股價轉跌，富國也調降評等。",
    "impact": "中性",
    "sources": [
     {
-     "n": 4,
+     "n": 2,
      "title": "美光財報》上季營收創新高、毛利率直逼87％ 執行長稱記憶體供給依然吃緊",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB6VEtMaWVyTGxlVWJkTk9Db2h5YWZuRXV1UEdSTHJNZmFNUkZ4R3JVWDRRb0I5SVBMc3JIMlJpeVlUVDRfdmhDSExmM3ZISDFNRnNvbTNybXJ4cW1jaU5TbWVGTzVndzY4dE54b0tEOEtMbjJDNkljTFA2Yw?oc=5",
      "source": "財訊"
     },
     {
-     "n": 12,
+     "n": 11,
      "title": "美光示警出口管制和中國需求疲弱記憶體晶片市場承壓| 國際",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZeEFHelI3ZkxmbjNWUXhyNmV3RXE3WjV4T0tlSWNuVkphMnhJRGhWUThpR2RWbXRuVldYX21HY1FWX1otNXFram1IZ2cyaVdQYk9tS3NURGtrQUVSLUlR?oc=5",
      "source": "中央社 CNA"
     },
     {
-     "n": 13,
+     "n": 12,
      "title": "富國銀行2027年8檔半導體首選出爐！超微與博通入列 美光為何遭降評？",
      "url": "https://news.cnyes.com/news/id/6697574",
      "source": "鉅亨網"
     },
     {
-     "n": 15,
+     "n": 14,
      "title": "Micron flags pressure on chip demand from export controls, China weakness",
      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjBfSTVZaGxKWTVNczluN0ZIQ09xUFNNRXlsY2JUTVFPV21PTjd3dENJaWk1X3A5UC1jMjhnTDhERENQMzVoekVrbFlwUFM2ZUhMSXJxVENLcWdUbS1rSUIyMzc2aGExTHRxOWVfSXFWUzVHbTEyNzliLS04cC1TMmRZUnoyZ05DZ0ZDcUU4Y1B1TE1KSjN6djdDd1RBaHZRdWhac0ZqTDQ2a3RSa3lzckJjdHFLcG9DbVlwdTk3VS1FdmdWdEFXbTlOQ3g5M3d2?oc=5",
      "source": "Reuters"
@@ -35,143 +35,155 @@
    ]
   },
   {
-   "title": "AI 概念股反彈，Alphabet、核電股走強",
-   "detail": "那指連兩日反彈。Alphabet因TPU每美元產出token優於輝達GB300的說法上漲約5%；AI電力股如Constellation Energy同步反彈。",
-   "impact": "利多",
+   "title": "中國業者擬減少記憶體採購",
+   "detail": "Tom's Hardware 報導，中國AI業者在長約下尋求降低DRAM與NAND採購量。華為明年AI晶片出貨目標逾200萬顆，記憶體仍偏緊。",
+   "impact": "利空",
    "sources": [
     {
-     "n": 1,
-     "title": "〈美股早盤〉科技股領軍！那指連兩日反彈 美光財報接棒登場",
-     "url": "https://news.cnyes.com/news/id/6697102",
+     "n": 36,
+     "title": "Chinese AI hyperscalers seek to reduce memory purchases under long-term commitments — 3D NAND and DRAM demand sinks due to tight US chip export restrictions",
+     "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPNi1icXFBMXNhRU9yTm90bzZRdzg5UDJCOV9PNjRtakhQYVVETzc4b0hyWGIySkxIV05zMURYOF9sRUdhSmJkSkN3TWdLYWl5Qno5N0swM3RVdnl4LWI1OVB3MDN4dVJYX2N4OThXZjV2bFgwaEJlNG9kYjFJVkFnS3lUMkc3ZWF4QlhWOFV4X1cwRVkyc2diNjcta1NkcDJUdWV1YXI5X2dCbFJiZGJVMUhMMTlucHBTVTlFNVlJQXU0bjRTaTQ4aXNyN1MtalhsRV9DOEVTTXJGTXFjeHY4aEg4dzBaV2EyRmtPN1F5OEVUMnVqNlNHbWtseVd2eU55X0tjRmVzOHJTY1Yza25uT25ldUxtTm1wNUU4ZVNHa3dYdU91SXpYQWdn?oc=5",
+     "source": "Tom's Hardware"
+    },
+    {
+     "n": 15,
+     "title": "記憶體缺到請客戶自備！華為明年AI晶片出貨拚破200萬顆 搶輝達中國市占",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBlVmJRbkR2TXNVUnl5U2RFeFp6anlzaU1uR0tDT2c4N19QRG9QX3lZYzJaSzljbEQtcFRMaHZoTGlzcnFoUmRVV2VMY1hCdG8?oc=5",
      "source": "鉅亨網"
+    }
+   ]
+  },
+  {
+   "title": "Alphabet因TPU效率題材走強",
+   "detail": "Alphabet 收盤漲逾5%，報導提到TPU每美元token產出最高為輝達GB300的3.24倍；大摩也談到Anthropic算力與Google的關係。盤前因10億美元和解案下跌逾1%。",
+   "impact": "中性",
+   "sources": [
+    {
+     "n": 8,
+     "title": "Alphabet Soars 5% in AI Rally as Its TPU Delivers “Up to 3.24x” the Tokens per Dollar of Nvidia’s GB300",
+     "url": "https://www.tikr.com/blog/alphabet-soars-5-in-ai-rally-as-its-tpu-delivers-up-to-3-24x-the-tokens-per-dollar-of-nvidias-gb300?ref=yahoofinance&tlnk=yf-261217-g49w673j&.tsrc=rss",
+     "source": "Yahoo Finance"
+    },
+    {
+     "n": 7,
+     "title": "大摩測算：2028年，Anthropic 80%算力將用於訓練，Google是最大助力| 美股",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4zMTMyZGV1QTlrUlNWMy1hUlg3ZmxzTHM0bTVuTW42a3Y0NmhaYjdJazA0VDNJMkFzWUhyV3JjNjRKTHhITThJeg?oc=5",
+     "source": "鉅亨號"
     },
     {
      "n": 5,
+     "title": "大摩：Anthropic與谷歌競賽算力資源先輸一籌美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYkhRY3VpbWs4cHhfS09SSDh6NVRBVXMtWGRkSVlLd0dnbF81SlUtNmFybDVfUGk2OHRBLVJack0wS2ZpYk40Um5VQWlJVTVtM1hIRndqMVpQaWpjRk5uMkttTE50Znc2dUZPT1pZTF8wYUN0eXNWNjhMSTk1Tl9CUkVPWGtZTzNjVnc?oc=5",
+     "source": "AAstocks"
+    },
+    {
+     "n": 3,
+     "title": "美股異動｜谷歌盤前跌逾1% 同意支付10億美元和解罰款，允許學校禁用搜索AI功能",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdXpVTkF0X1hNNlRWYUJhcnRUSlpxQ25uMjZiQTJtTFFaS3hVcmF6Z09SYXVDMDVZQmExT3hrMklvbmQ3SENSTFAtY05JM0lXVkVvQjJaZWFQS29ZcS14VmEyTzVPU2V3M09qalR6NmlnSkNCdFZmWmFocUpnYXNUTDZVQWFReGhZbEE?oc=5",
+     "source": "AAstocks"
+    }
+   ]
+  },
+  {
+   "title": "利率偏高壓抑估值",
+   "detail": "高盛指通膨未明顯降溫前，Fed難靠降息撐盤；有Fed官員示警明年可能還要升息。美債10年殖利率4.97%，日銀也表示將視數據決定是否續升息。",
+   "impact": "利空",
+   "sources": [
+    {
+     "n": 34,
+     "title": "「聯準會看跌選擇權」不靈了！高盛警告：通膨未明顯降溫前 Fed難降息撐美股",
+     "url": "https://news.cnyes.com/news/id/6697870",
+     "source": "鉅亨網"
+    },
+    {
+     "n": 40,
+     "title": "川普不滿華許未降息Fed官員示警：明年還要升息- 國際",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zTUxVZGJiOUVoaTcyUllVUE9RTXpPb1BWTWZXY0kxUjJpTkVqX0Nvc3luVHVFQUpERGVTRm5OUUdyVVk1Vm5xQldLUEJUVjFPRkJIS3N6dFBQQzhjVThv?oc=5",
+     "source": "工商時報"
+    },
+    {
+     "n": 16,
+     "title": "日銀總裁：未來仍根據每次會議時數據 審視是否繼續升息",
+     "url": "https://news.cnyes.com/news/id/6698058",
+     "source": "鉅亨網"
+    }
+   ]
+  },
+  {
+   "title": "AI電力股隨AI類股反彈",
+   "detail": "Constellation Energy 隨AI電力概念股反彈走高；台股盤後報導也提到輝達暫時過關，激勵台美股齊揚。",
+   "impact": "利多",
+   "sources": [
+    {
+     "n": 4,
      "title": "Constellation Energy Stocks Gain 4.85% as AI Power Names Bounce",
      "url": "https://finance.yahoo.com/markets/stocks/articles/constellation-energy-stocks-gain-4-175133998.html?.tsrc=rss",
      "source": "Yahoo Finance"
     },
     {
-     "n": 7,
-     "title": "Alphabet Soars 5% in AI Rally as Its TPU Delivers “Up to 3.24x” the Tokens per Dollar of Nvidia’s GB300",
-     "url": "https://www.tikr.com/blog/alphabet-soars-5-in-ai-rally-as-its-tpu-delivers-up-to-3-24x-the-tokens-per-dollar-of-nvidias-gb300?ref=yahoofinance&tlnk=yf-261217-g49w673j&.tsrc=rss",
-     "source": "Yahoo Finance"
-    }
-   ]
-  },
-  {
-   "title": "AI 帶動通膨疑慮升溫",
-   "detail": "芝加哥聯銀總裁古爾斯比警告AI造成「危險」的通膨威脅；AI熱潮推升美國關鍵進口品成本。高盛稱通膨未降溫前，聯準會難降息撐市。",
-   "impact": "利空",
-   "sources": [
-    {
-     "n": 21,
-     "title": "AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
-     "url": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
-     "source": "MarketWatch"
-    },
-    {
-     "n": 22,
-     "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-     "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-     "source": "CNBC"
-    },
-    {
-     "n": 30,
-     "title": "「聯準會看跌選擇權」不靈了！高盛警告：通膨未明顯降溫前 Fed難降息撐美股",
-     "url": "https://news.cnyes.com/news/id/6697870",
-     "source": "鉅亨網"
-    }
-   ]
-  },
-  {
-   "title": "記憶體景氣循環與AI投資估值受質疑",
-   "detail": "商業周刊提醒高毛利背後的景氣循環風險；瑞銀示警2027年AI投資陷阱，看對AI也可能買錯股。",
-   "impact": "利空",
-   "sources": [
-    {
-     "n": 10,
-     "title": "瑞銀示警2027年AI投資新陷阱：看對AI也可能買錯股 稀缺實體資產反成贏家",
-     "url": "https://news.cnyes.com/news/id/6697793",
-     "source": "鉅亨網"
-    },
-    {
-     "n": 11,
-     "title": "記憶體越賺錢，投資人越該擔心？美光87%毛利率背後的景氣循環考驗",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95VFNpWUR1TDVzRk13Q3BFWkRSR0lHR0k1ZzNKUDJpSXlSV0F4ODlWZDhZbzNDQVlQYUJSdUt4V0FlaS04QzFBZUZuMDhVZ1lGUElfTzBKSjllN0pCNzJNZW1ZNVZDdw?oc=5",
-     "source": "商業周刊"
-    }
-   ]
-  },
-  {
-   "title": "美股在高檔，但期貨偏弱",
-   "detail": "美股創新高、散戶獲利了結；那指期貨-1.00%，反映短線追價力道趨保守。",
-   "impact": "中性",
-   "sources": [
-    {
      "n": 39,
-     "title": "AI推升美股創74.9兆美元新高 散戶提領獲利硬扛頑固通膨",
-     "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNUDZRTWpCTGJWcUVHUGRnRTMxYjM0dHA1VDVod0xKV1lXZWptTXZiRFdfVlZCTElIRUc3azF4dVpHVE9NVUxra1BoM2Y2QmJydURidUdVbWI3Nzc2YV9ydUVCUDBMbVE5eEt1MjRsdjBRZUpFeDlWR1FHTkI4M0xhX2U1UFJrM3g5LThCYjhBbHF0ZXZnMklRWW9sWHR4eklJUVJ6bDFBOW9YekE0eEVndS10R3hKZk9Gankwc2dVb3hKUlJzX3BEcng5NklMQ2ZIcnpCdnpZbWJMeFVzelNqV1U2dWEzdllkNy1LblRwb1RLN09HQkVXY0VFZ1dta2lVT1U4b2w1amZpUzYyRVdnS1pNblRYSTdiVF9SMXN6aFlnQ0ZjeWdTSDJnLTFGek5yWE56TmxwS0pVODRqWEdRQWVQVTloT21nSGVQWTdybUd1R0gwbHJnLVRyeURBZXpITmJpcldWekhfVWFT?oc=5",
-     "source": "Yahoo股市"
+     "title": "【1218台股盤後】輝達暫時過關激勵台美股齊揚，挑戰月線差一步！央行升息半碼外資回頭買超208億元，營收亮眼法人買鎖定【長華*】【聯發科】【天鈺】｜豐雲學堂2026 年 12 月",
+     "url": "https://news.google.com/rss/articles/CBMinAZBVV95cUxPVDBDb0NSWWI2RGpVMFJ4akFDS3RaZUt1a2tyMC1IY0VMZTRSR0NHRVRBNDJjMlFnbmhDNE5ybEdwTHJ1Rk5feF9yOW1vUjFzakM1M1A0SmZSQnBGWjhOaDFhSWs2MV9DNXFKWlRPazJTUElTeXZ6a05Rc0N0WGhXQkdXWXhKZnJ6cUQ2bFhrY3VtaG5YeHI1ODdkb05YYnZQVVd3Z2J6RjlFd01ZTGh6X3p4bDJtSjZVYzJMbnVYd3Y1SDRRWG9GMHN3RDJlWG9WOHNkS0NkSS1Rek0yRFJ6Q1lSR1pQZDlQMWRyX0p5am9IZjlXVnduZUtocDdKbHEzNF92MlhwQmZDTDlIWGRpYjBwNWUxM1c2TmcwRFFPZmw5aWZmRVFpV1NTakpmOU5ZdlJkeDY0d3g5UlpSeWxaTHNXb2ttZVE5UTN2a2E2ZTBET1VjT2h4eFc2WGJQb2N3cmRldmZ2c013TXpYdng0MkJDU0E5aFVJX1JKdmFGdVE5ZmdTT2hXZ25BamJmQS1tZy1aQ2VQQWx2LTQtTkNNMzNTVHp4ZmVBMmdEWEJseVJJUzBIVHUteTU3bFZjbXlZSWxUelVIdkwtWGx3bnJhbk5vS3N1WXFsWEhHMExlSUNkem9Sc28ycTZUNVNmMVBUcHNBTzlUOGY2QzA1TkhxVVBkejZ0bjR0QnJlUTUyVGl5LXBSUWpKamViQnZYMzNfTlFDYUdWLWYzNTRZZDA4cXJCOTlDT3k1Ymlsd1pWemNVZnJjc05va1V4Z0NnbEtVZHdQTDNDbWhhdnVGeFRaeEVkSEFZQW1IdW14QVNWbXhlNGk2RHdsUDNtNzJvSk85aHMydVktOUZBRjZoaC1CZ19oOUdfOTVlamZzNTR0QXBTNGwtT0h1b2hKMTAtdjg4OWZaWVpHaUxfeG0zcm5lUmM4WTNQTWVZM1BxVTBfSGVqaFpWVm1pSEctRWFKYUFTb2pETFlpQ1VWMjl4cnRVNncxanMxOFNvZzRoMXJiekVYSW9PWnp0OVF5cHc2anEwS3lMTE9XSjdtYndE?oc=5",
+     "source": "永豐金證券"
     }
    ]
   }
  ],
  "holdings": [
   {
-   "symbol": "DRAM",
-   "note": "美光營收與毛利率亮眼，但出口管制、中國需求與評等調降帶來雜音；盤後-4.53%。",
-   "sources": [
-    {
-     "n": 4,
-     "title": "美光財報》上季營收創新高、毛利率直逼87％ 執行長稱記憶體供給依然吃緊",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB6VEtMaWVyTGxlVWJkTk9Db2h5YWZuRXV1UEdSTHJNZmFNUkZ4R3JVWDRRb0I5SVBMc3JIMlJpeVlUVDRfdmhDSExmM3ZISDFNRnNvbTNybXJ4cW1jaU5TbWVGTzVndzY4dE54b0tEOEtMbjJDNkljTFA2Yw?oc=5",
-     "source": "財訊"
-    },
-    {
-     "n": 12,
-     "title": "美光示警出口管制和中國需求疲弱記憶體晶片市場承壓| 國際",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZeEFHelI3ZkxmbjNWUXhyNmV3RXE3WjV4T0tlSWNuVkphMnhJRGhWUThpR2RWbXRuVldYX21HY1FWX1otNXFram1IZ2cyaVdQYk9tS3NURGtrQUVSLUlR?oc=5",
-     "source": "中央社 CNA"
-    },
-    {
-     "n": 13,
-     "title": "富國銀行2027年8檔半導體首選出爐！超微與博通入列 美光為何遭降評？",
-     "url": "https://news.cnyes.com/news/id/6697574",
-     "source": "鉅亨網"
-    }
-   ]
-  },
-  {
    "symbol": "GOOG",
-   "note": "TPU效率說法與資安AI模型推升股價；FTC 10億美元和解與Gemini隱私爭議是變數。",
+   "note": "收盤受TPU與AI題材推升，盤前因10億美元和解、開放學校禁用搜尋AI功能而回落。",
    "sources": [
     {
-     "n": 7,
+     "n": 8,
      "title": "Alphabet Soars 5% in AI Rally as Its TPU Delivers “Up to 3.24x” the Tokens per Dollar of Nvidia’s GB300",
      "url": "https://www.tikr.com/blog/alphabet-soars-5-in-ai-rally-as-its-tpu-delivers-up-to-3-24x-the-tokens-per-dollar-of-nvidias-gb300?ref=yahoofinance&tlnk=yf-261217-g49w673j&.tsrc=rss",
      "source": "Yahoo Finance"
     },
     {
-     "n": 8,
-     "title": "美股異動｜谷歌A升超4%，發佈最強網絡安全AI模型",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PQ0N4cnlsRWpQdkFaXzI5UnljQ3ctaWtNTktZMHJldWhONEZyTVRQbVQ2a0hzSVNWd1ctVW15VnlycE9LZWU5WVl2VGpYTnB3SEtHc0VpY3BId3ZYWm1iOUpZNW9JcHBtNlE?oc=5",
-     "source": "TradingView"
+     "n": 3,
+     "title": "美股異動｜谷歌盤前跌逾1% 同意支付10億美元和解罰款，允許學校禁用搜索AI功能",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdXpVTkF0X1hNNlRWYUJhcnRUSlpxQ25uMjZiQTJtTFFaS3hVcmF6Z09SYXVDMDVZQmExT3hrMklvbmQ3SENSTFAtY05JM0lXVkVvQjJaZWFQS29ZcS14VmEyTzVPU2V3M09qalR6NmlnSkNCdFZmWmFocUpnYXNUTDZVQWFReGhZbEE?oc=5",
+     "source": "AAstocks"
     },
     {
-     "n": 34,
-     "title": "Google 付 10 億美元和解兒少隱私案，FTC 點名 Gemini 預設開啟、搜尋 AI 關不掉",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTVJTNlFtQlVDbWtfTlpoSmpTenNLZW9pbTFqLUhCZ19BZkRwVDh4OTl0eENJRmwxOXdyaGJBVHRndGwwOWxlX24zWDl4bUxjbHFQbUJMeWhGRHlIQWZxd3JVdDJuU0hvOFRQT1RfejVnT2lUV1hUQlprY3FXY1JsUXhfNE8yZw?oc=5",
-     "source": "TechOrange 科技報橘"
+     "n": 35,
+     "title": "谷歌讓步 紐約公校可關閉AI保留傳統搜尋",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SWnByZmpGa25pN3d3N3BaMmEwWlo2ZE85RkZxUHMxT2dPT3o5NHBiVmNQdE5JNFd4cWxlMXJ2bjZrTmFLbGV2Q0l2WThvYVVDNS1GSmxHTUYyNUJIbU85Q2ZB0gFnQVVfeXFMT180RzYwQWd5UG9ncnFjdmlnTUxCZmlLZ1dJM2tLYTUybmRGVzJxNXh2VVNMcno1MVBfZWYzdmpsUHdmeXVkS1lrWkhiYzlaRTFKMWxBeVRVU21lcU80NkRyb3lBcVYzdw?oc=5",
+     "source": "大紀元"
+    }
+   ]
+  },
+  {
+   "symbol": "DRAM",
+   "note": "收盤大漲，但盤前跌5.88%；美光示警出口管制與中國需求，同時稱供給仍緊，多空訊號並存。",
+   "sources": [
+    {
+     "n": 2,
+     "title": "美光財報》上季營收創新高、毛利率直逼87％ 執行長稱記憶體供給依然吃緊",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB6VEtMaWVyTGxlVWJkTk9Db2h5YWZuRXV1UEdSTHJNZmFNUkZ4R3JVWDRRb0I5SVBMc3JIMlJpeVlUVDRfdmhDSExmM3ZISDFNRnNvbTNybXJ4cW1jaU5TbWVGTzVndzY4dE54b0tEOEtMbjJDNkljTFA2Yw?oc=5",
+     "source": "財訊"
+    },
+    {
+     "n": 14,
+     "title": "Micron flags pressure on chip demand from export controls, China weakness",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjBfSTVZaGxKWTVNczluN0ZIQ09xUFNNRXlsY2JUTVFPV21PTjd3dENJaWk1X3A5UC1jMjhnTDhERENQMzVoekVrbFlwUFM2ZUhMSXJxVENLcWdUbS1rSUIyMzc2aGExTHRxOWVfSXFWUzVHbTEyNzliLS04cC1TMmRZUnoyZ05DZ0ZDcUU4Y1B1TE1KSjN6djdDd1RBaHZRdWhac0ZqTDQ2a3RSa3lzckJjdHFLcG9DbVlwdTk3VS1FdmdWdEFXbTlOQ3g5M3d2?oc=5",
+     "source": "Reuters"
+    },
+    {
+     "n": 36,
+     "title": "Chinese AI hyperscalers seek to reduce memory purchases under long-term commitments — 3D NAND and DRAM demand sinks due to tight US chip export restrictions",
+     "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPNi1icXFBMXNhRU9yTm90bzZRdzg5UDJCOV9PNjRtakhQYVVETzc4b0hyWGIySkxIV05zMURYOF9sRUdhSmJkSkN3TWdLYWl5Qno5N0swM3RVdnl4LWI1OVB3MDN4dVJYX2N4OThXZjV2bFgwaEJlNG9kYjFJVkFnS3lUMkc3ZWF4QlhWOFV4X1cwRVkyc2diNjcta1NkcDJUdWV1YXI5X2dCbFJiZGJVMUhMMTlucHBTVTlFNVlJQXU0bjRTaTQ4aXNyN1MtalhsRV9DOEVTTXJGTXFjeHY4aEg4dzBaV2EyRmtPN1F5OEVUMnVqNlNHbWtseVd2eU55X0tjRmVzOHJTY1Yza25uT25ldUxtTm1wNUU4ZVNHa3dYdU91SXpYQWdn?oc=5",
+     "source": "Tom's Hardware"
     }
    ]
   },
   {
    "symbol": "CEG",
-   "note": "隨AI電力概念股反彈走強；新聞僅提到反彈，未有個股專屬消息。",
+   "note": "收盤隨AI電力概念股反彈上漲，盤前小幅回落。",
    "sources": [
     {
-     "n": 5,
+     "n": 4,
      "title": "Constellation Energy Stocks Gain 4.85% as AI Power Names Bounce",
      "url": "https://finance.yahoo.com/markets/stocks/articles/constellation-energy-stocks-gain-4-175133998.html?.tsrc=rss",
      "source": "Yahoo Finance"
@@ -180,40 +192,33 @@
   },
   {
    "symbol": "NOK",
-   "note": "新聞僅提及與英國電信(BT)的長期合約對網路業務的潛在助益，無其他重大消息。",
-   "sources": [
-    {
-     "n": 17,
-     "title": "Can Nokia's Long-Term BT Deal Drive Growth in Its Networking Business?",
-     "url": "https://finance.yahoo.com/technology/articles/nokias-long-term-bt-deal-153500208.html?.tsrc=rss",
-     "source": "Yahoo Finance"
-    }
-   ]
+   "note": "提供的新聞中沒有直接相關消息；下次法說會為1/28盤前。",
+   "sources": []
   }
  ],
  "watch_next": [
   {
-   "when": "12/18 14:30",
-   "what": "日本央行記者會，留意利率決議後的政策說明"
-  },
-  {
    "when": "12/18 23:00",
-   "what": "密大消費者信心終值與通膨預期（前值3.5%）"
+   "what": "密大消費者信心終值與通膨預期"
   },
   {
-   "when": "12/21",
-   "what": "韓國前20天出口初值，觀察半導體需求"
+   "when": "12/21（週一）",
+   "what": "韓國前20天出口初值，可觀察半導體需求"
   },
   {
-   "when": "12/18 晚間至週末",
-   "what": "美光財報後的記憶體股走勢，以及通膨與降息預期變化"
+   "when": "接下來48小時",
+   "what": "美光出口管制與中國需求疑慮是否持續影響記憶體股"
+  },
+  {
+   "when": "接下來48小時",
+   "what": "Fed官員對升息的談話與美債10年殖利率走勢"
   }
  ],
- "generated_at": "2026-12-18T05:58:08Z",
+ "generated_at": "2026-12-18T13:11:28Z",
  "model": "claude-sonnet-5-5",
  "news_count": 40,
  "usage": {
-  "input_tokens": 6008,
-  "output_tokens": 1207
+  "input_tokens": 6119,
+  "output_tokens": 1231
  }
 }
