@@ -1,20 +1,6 @@
 {
- "generated_at": "2026-12-17T18:41:42Z",
+ "generated_at": "2026-12-18T05:58:08Z",
  "upcoming": [
-  {
-   "symbol": "MU",
-   "name_zh": "美光",
-   "group": "memory",
-   "date": "2026-12-17",
-   "datetime": "2026-12-17T21:00:00Z",
-   "session": "盤後",
-   "eps_est": 38.44403,
-   "eps_low": 37.79,
-   "eps_high": 40.2,
-   "rev_est": 62160857510.0,
-   "rev_currency": "USD",
-   "is_holding": false
-  },
   {
    "symbol": "TSM",
    "name_zh": "台積電",
@@ -50,10 +36,10 @@
    "date": "2027-01-27",
    "datetime": "2027-01-27T10:00:00Z",
    "session": "盤前",
-   "eps_est": 16447.146,
+   "eps_est": 16346.678,
    "eps_low": 15008.783,
    "eps_high": 18498.37,
-   "rev_est": 222687397110000.0,
+   "rev_est": 222150525110000.0,
    "rev_currency": "KRW",
    "is_holding": false
   },
@@ -123,7 +109,7 @@
    "eps_est": 8.95129,
    "eps_low": 8.21087,
    "eps_high": 9.597,
-   "rev_est": 129876641910000.0,
+   "rev_est": 129961435120000.0,
    "rev_currency": "KRW",
    "is_holding": false
   },
@@ -232,10 +218,10 @@
    "date": "2027-02-10",
    "datetime": "2027-02-10T21:00:00Z",
    "session": "盤後",
-   "eps_est": 7.14381,
+   "eps_est": 7.1233,
    "eps_low": 7.0,
    "eps_high": 7.51,
-   "rev_est": 12486089980.0,
+   "rev_est": 12468345610.0,
    "rev_currency": "USD",
    "is_holding": false
   },
@@ -294,9 +280,35 @@
    "rev_est": 130265250480.0,
    "rev_currency": "USD",
    "is_holding": false
+  },
+  {
+   "symbol": "AVGO",
+   "name_zh": "博通",
+   "group": "semis",
+   "date": "2027-03-03",
+   "datetime": "2027-03-03T21:00:00Z",
+   "session": "盤後",
+   "eps_est": 3.82818,
+   "eps_low": 3.53,
+   "eps_high": 3.91,
+   "rev_est": 38800472370.0,
+   "rev_currency": "USD",
+   "is_holding": false
   }
  ],
  "recent": [
+  {
+   "symbol": "MU",
+   "name_zh": "美光",
+   "group": "memory",
+   "is_holding": false,
+   "datetime": "2026-12-17T21:00:00Z",
+   "date": "2026-12-17",
+   "eps_est": 38.44,
+   "eps_actual": 39.93,
+   "surprise_pct": 3.87,
+   "suspect": false
+  },
   {
    "symbol": "CIEN",
    "name_zh": "Ciena",
@@ -319,18 +331,6 @@
    "eps_est": 3.83,
    "eps_actual": 3.91,
    "surprise_pct": 2.14,
-   "suspect": false
-  },
-  {
-   "symbol": "NVDA",
-   "name_zh": "輝達",
-   "group": "semis",
-   "is_holding": false,
-   "datetime": "2026-11-17T21:00:00Z",
-   "date": "2026-11-17",
-   "eps_est": 2.48,
-   "eps_actual": 2.68,
-   "surprise_pct": 8.28,
    "suspect": false
   }
  ],
