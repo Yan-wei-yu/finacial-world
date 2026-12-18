@@ -1,11 +1,11 @@
 {
- "headline": "那指靠科技股收漲，費半受美光財測拖累收黑",
+ "headline": "那指收漲1.49%、費半持平，美光降溫記憶體股，升息疑慮仍在",
  "mood": "中性",
- "mood_reason": "那指收紅、VIX 下滑，但費半走弱，聯準會偏鷹、10 年債殖利率近 5%。",
+ "mood_reason": "那指與S&P收紅、VIX降，但費半持平、記憶體股重挫，美債殖利率近5%且Fed偏鷹",
  "key_points": [
   {
-   "title": "美光財報亮眼但財測降溫，記憶體股承壓",
-   "detail": "美光上季營收創高、毛利率逼近 87%，執行長稱記憶體供給仍吃緊。但財測讓 AI 行情降溫，那指早盤一度開低，並示警出口管制與中國需求疲弱。",
+   "title": "美光財測降溫，記憶體股承壓",
+   "detail": "美光上季營收創高、毛利率直逼87%，執行長稱供給吃緊，但財測與出口管制、中國需求疲弱的示警降溫AI行情。讀者持有的DRAM ETF單日跌5.37%。",
    "impact": "利空",
    "sources": [
     {
@@ -29,16 +29,10 @@
    ]
   },
   {
-   "title": "聯準會官員偏鷹，升息疑慮升溫",
-   "detail": "紐約聯準銀行總裁威廉斯表示，AI 帶動的通膨可能需要更高利率。高盛也警告，通膨未降溫前聯準會難降息撐盤。10 年期美債殖利率 4.98%。",
+   "title": "Fed官員偏鷹，升息疑慮升溫",
+   "detail": "紐約Fed總裁威廉斯認為AI帶動的通膨可能需要更高利率；高盛也警告通膨未降溫前Fed難降息撐股市。美債10年殖利率4.98%。",
    "impact": "利空",
    "sources": [
-    {
-     "n": 37,
-     "title": "Goldman’s Kaplan Says Fed Must Face Inflation Before AI Pays Off",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaU5CWWgyUTQ3OXNSWDRmSVRGR0VUcGZZY284Vmp5aUNiSWZJcVlIc01kVXhSLTNyeWtuY3phRVhOMk1zR1VhSWxfWjdhdTRWUU82bnFOeDFoZHprZHlVbnJCY0VhUU9RNkhmdkFpUVBlcjFJcDZSbmtDS3dWS3JRSjRVQ3ZNcWpwbkdMVk9Tc2RCeW1IcDlsLVdwVnVQYWZlS3FCRDU4VEVGUmIwT0tYcm95NDlFUQ?oc=5",
-     "source": "Bloomberg.com"
-    },
     {
      "n": 39,
      "title": "AI需求先到、供給還沒跟上！紐約Fed總裁威廉斯估利率還得升",
@@ -56,31 +50,18 @@
      "title": "「聯準會看跌選擇權」不靈了！高盛警告：通膨未明顯降溫前 Fed難降息撐美股",
      "url": "https://news.cnyes.com/news/id/6697870",
      "source": "鉅亨網"
-    }
-   ]
-  },
-  {
-   "title": "全球央行緊縮氛圍",
-   "detail": "日銀總裁表示，會依每次會議的數據審視是否繼續升息。有報導指美歐日央行接連升息，市場關注對美元與風險資產的影響。",
-   "impact": "利空",
-   "sources": [
-    {
-     "n": 14,
-     "title": "美歐日央行接連升息 緊縮如何影響美元與風險資產？",
-     "url": "https://news.cnyes.com/news/id/6698235",
-     "source": "鉅亨網"
     },
     {
-     "n": 16,
-     "title": "日銀總裁：未來仍根據每次會議時數據 審視是否繼續升息",
-     "url": "https://news.cnyes.com/news/id/6698058",
-     "source": "鉅亨網"
+     "n": 37,
+     "title": "Goldman’s Kaplan Says Fed Must Face Inflation Before AI Pays Off",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaU5CWWgyUTQ3OXNSWDRmSVRGR0VUcGZZY284Vmp5aUNiSWZJcVlIc01kVXhSLTNyeWtuY3phRVhOMk1zR1VhSWxfWjdhdTRWUU82bnFOeDFoZHprZHlVbnJCY0VhUU9RNkhmdkFpUVBlcjFJcDZSbmtDS3dWS3JRSjRVQ3ZNcWpwbkdMVk9Tc2RCeW1IcDlsLVdwVnVQYWZlS3FCRDU4VEVGUmIwT0tYcm95NDlFUQ?oc=5",
+     "source": "Bloomberg.com"
     }
    ]
   },
   {
-   "title": "Google 推低價 Gemini 模型，AI 競爭轉向價格",
-   "detail": "Gemini Helium 主打更快、更便宜的程式開發應用。Google 同時以 10 億美元和解，並調整 AI 政策，短線消息面好壞互見。",
+   "title": "Google推低價Gemini Helium，AI競爭轉向價格",
+   "detail": "Google推出主打更快、更便宜的Gemini Helium，並以10億美元和解、調整AI政策。Alphabet收漲1.12%，市場也在關注其算力支出能否回收。",
    "impact": "中性",
    "sources": [
     {
@@ -102,16 +83,35 @@
      "source": "Yahoo Finance"
     },
     {
-     "n": 4,
-     "title": "美股異動｜谷歌盤前跌逾1% 同意支付10億美元和解罰款，允許學校禁用搜索AI功能",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdXpVTkF0X1hNNlRWYUJhcnRUSlpxQ25uMjZiQTJtTFFaS3hVcmF6Z09SYXVDMDVZQmExT3hrMklvbmQ3SENSTFAtY05JM0lXVkVvQjJaZWFQS29ZcS14VmEyTzVPU2V3M09qalR6NmlnSkNCdFZmWmFocUpnYXNUTDZVQWFReGhZbEE?oc=5",
-     "source": "AAstocks"
+     "n": 30,
+     "title": "Can Alphabet's Business Pay For Its Spending?",
+     "url": "https://www.trefis.com/stock/googl/articles/636721/can-alphabet-s-business-pay-for-its-spending/2026-12-18?.tsrc=rss",
+     "source": "Yahoo Finance"
     }
    ]
   },
   {
-   "title": "華為 AI 晶片擴產，記憶體供給吃緊",
-   "detail": "報導指華為明年 AI 晶片出貨拚破 200 萬顆，搶輝達中國市占，並提到記憶體缺貨。",
+   "title": "日銀與全球央行緊縮，留意美元與風險資產",
+   "detail": "日銀總裁表示將依每次會議數據決定是否繼續升息，報導指美歐日央行接連緊縮。美元指數106.28小漲，對風險資產形成壓力。",
+   "impact": "利空",
+   "sources": [
+    {
+     "n": 14,
+     "title": "美歐日央行接連升息 緊縮如何影響美元與風險資產？",
+     "url": "https://news.cnyes.com/news/id/6698235",
+     "source": "鉅亨網"
+    },
+    {
+     "n": 16,
+     "title": "日銀總裁：未來仍根據每次會議時數據 審視是否繼續升息",
+     "url": "https://news.cnyes.com/news/id/6698058",
+     "source": "鉅亨網"
+    }
+   ]
+  },
+  {
+   "title": "AI供應鏈題材分歧",
+   "detail": "華為明年AI晶片出貨拚破200萬顆，意圖搶輝達中國市占；富國2027年半導體首選含超微與博通，並下調美光評等。",
    "impact": "中性",
    "sources": [
     {
@@ -119,14 +119,32 @@
      "title": "記憶體缺到請客戶自備！華為明年AI晶片出貨拚破200萬顆 搶輝達中國市占",
      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBlVmJRbkR2TXNVUnl5U2RFeFp6anlzaU1uR0tDT2c4N19QRG9QX3lZYzJaSzljbEQtcFRMaHZoTGlzcnFoUmRVV2VMY1hCdG8?oc=5",
      "source": "鉅亨網"
+    },
+    {
+     "n": 13,
+     "title": "富國銀行2027年8檔半導體首選出爐！超微與博通入列 美光為何遭降評？",
+     "url": "https://news.cnyes.com/news/id/6697574",
+     "source": "鉅亨網"
     }
    ]
   }
  ],
  "holdings": [
   {
+   "symbol": "NOK",
+   "note": "收盤8.32、漲2.15%；Cramer認為股價自6月高點回落53%後是買點，這只是媒體看法，不構成建議。",
+   "sources": [
+    {
+     "n": 15,
+     "title": "Nokia Is Up 31% in a Year but 53% Off Its June High. Jim Cramer: “A Buy Right Here”",
+     "url": "https://www.tikr.com/blog/nokia-is-up-31-in-a-year-but-53-off-its-june-high-jim-cramer-a-buy-right-here?ref=yahoofinance&tlnk=yf-261218-p973f26f&.tsrc=rss",
+     "source": "Yahoo Finance"
+    }
+   ]
+  },
+  {
    "symbol": "DRAM",
-   "note": "收盤跌 6.13%，受美光財測降溫、出口管制與中國需求疲弱疑慮拖累。",
+   "note": "收盤42.02、跌5.37%，受美光財測降溫、出口管制與中國需求疲弱，以及景氣循環疑慮影響。",
    "sources": [
     {
      "n": 2,
@@ -141,6 +159,12 @@
      "source": "中央社 CNA"
     },
     {
+     "n": 12,
+     "title": "記憶體越賺錢，投資人越該擔心？美光87%毛利率背後的景氣循環考驗",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95VFNpWUR1TDVzRk13Q3BFWkRSR0lHR0k1ZzNKUDJpSXlSV0F4ODlWZDhZbzNDQVlQYUJSdUt4V0FlaS04QzFBZUZuMDhVZ1lGUElfTzBKSjllN0pCNzJNZW1ZNVZDdw?oc=5",
+     "source": "商業周刊"
+    },
+    {
      "n": 13,
      "title": "富國銀行2027年8檔半導體首選出爐！超微與博通入列 美光為何遭降評？",
      "url": "https://news.cnyes.com/news/id/6697574",
@@ -150,7 +174,7 @@
   },
   {
    "symbol": "GOOG",
-   "note": "收盤漲 1.01%，推出低價 Gemini Helium，但需支付 10 億美元和解金並調整 AI 功能政策。",
+   "note": "收盤278.37、漲1.12%；推出低價Gemini Helium，同時有10億美元和解與AI算力支出能否回收的討論。",
    "sources": [
     {
      "n": 1,
@@ -159,27 +183,15 @@
      "source": "Yahoo Finance"
     },
     {
-     "n": 4,
-     "title": "美股異動｜谷歌盤前跌逾1% 同意支付10億美元和解罰款，允許學校禁用搜索AI功能",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdXpVTkF0X1hNNlRWYUJhcnRUSlpxQ25uMjZiQTJtTFFaS3hVcmF6Z09SYXVDMDVZQmExT3hrMklvbmQ3SENSTFAtY05JM0lXVkVvQjJaZWFQS29ZcS14VmEyTzVPU2V3M09qalR6NmlnSkNCdFZmWmFocUpnYXNUTDZVQWFReGhZbEE?oc=5",
-     "source": "AAstocks"
-    },
-    {
      "n": 22,
      "title": "Google reverses major AI policy in $1 billion settlement",
      "url": "https://www.thestreet.com/latest-news/google-reverses-major-ai-policy-in-1-billion-settlement?.tsrc=rss",
      "source": "Yahoo Finance"
-    }
-   ]
-  },
-  {
-   "symbol": "NOK",
-   "note": "收盤漲 1.66%。報導指其一年漲 31%，但較 6 月高點回落 53%。",
-   "sources": [
+    },
     {
-     "n": 15,
-     "title": "Nokia Is Up 31% in a Year but 53% Off Its June High. Jim Cramer: “A Buy Right Here”",
-     "url": "https://www.tikr.com/blog/nokia-is-up-31-in-a-year-but-53-off-its-june-high-jim-cramer-a-buy-right-here?ref=yahoofinance&tlnk=yf-261218-p973f26f&.tsrc=rss",
+     "n": 30,
+     "title": "Can Alphabet's Business Pay For Its Spending?",
+     "url": "https://www.trefis.com/stock/googl/articles/636721/can-alphabet-s-business-pay-for-its-spending/2026-12-18?.tsrc=rss",
      "source": "Yahoo Finance"
     }
    ]
@@ -188,22 +200,22 @@
  "watch_next": [
   {
    "when": "12/21（週日）",
-   "what": "韓國前 20 天出口初值，可觀察半導體出口動能"
+   "what": "韓國前20天出口初值，可觀察半導體需求"
   },
   {
-   "when": "12/19 起下週",
-   "what": "聯準會官員談話與通膨數據，留意利率路徑預期"
+   "when": "12/19 週六至12/22 週一",
+   "what": "美股休市期間，留意Fed官員對通膨與利率的談話"
   },
   {
    "when": "12/31",
-   "what": "TrendForce DRAM／NAND 合約價公布"
+   "what": "TrendForce DRAM／NAND合約價，距今超過48小時"
   }
  ],
- "generated_at": "2026-12-18T18:08:36Z",
+ "generated_at": "2026-12-18T18:27:12Z",
  "model": "claude-sonnet-5-5",
  "news_count": 40,
  "usage": {
-  "input_tokens": 14075,
-  "output_tokens": 1864
+  "input_tokens": 6016,
+  "output_tokens": 1189
  }
 }
