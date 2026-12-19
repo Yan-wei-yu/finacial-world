@@ -1,142 +1,118 @@
 {
- "headline": "那指反彈1.92%、費半僅微漲，升息預期與AI資金疑慮壓抑追價",
+ "headline": "那指反彈收高、費半僅小漲，升息預期與AI資金疑慮未除",
  "mood": "中性",
- "mood_reason": "那指收漲但費半漲幅小，高盛稱反彈偏熊市反彈，升息預期升溫",
+ "mood_reason": "科技股連三紅且那指週漲5.5%，但高盛、BTIG示警屬熊市反彈，升息壓力仍在",
  "key_points": [
   {
-   "title": "升息預期升溫，美債殖利率逼近5%",
-   "detail": "紐約Fed總裁威廉斯再放鷹，市場估明年1月升息機率達85%；美債10年殖利率4.98%。前達拉斯Fed總裁也認為聯準會須先對抗通膨。",
-   "impact": "利空",
+   "title": "晶片急彈但高盛、BTIG示警反彈",
+   "detail": "報導稱半導體單日大漲8.7%、兩日漲15%。高盛與BTIG都認為走勢像熊市反彈，BTIG提醒別急著抄底。",
+   "impact": "中性",
    "sources": [
     {
-     "n": 38,
-     "title": "AI投資熱潮加劇通膨壓力！聯準會威廉斯再放鷹 市場估明年1月升息機率達85％",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84Ymp0M2otOHNlRUZXTHFCVFYyMWw4M29KcUtOcWMzZG9qX09HOEszSzJwNUloTGpWNnZkMXp6bVl6cmRzX0lYcVUzd2FZSjRQUUdBUlR4ZUh2TzJmazdN?oc=5",
-     "source": "工商時報"
-    },
-    {
-     "n": 40,
-     "title": "AI需求先到、供給還沒跟上！紐約Fed總裁威廉斯估利率還得升",
-     "url": "https://news.cnyes.com/news/id/6698714",
-     "source": "鉅亨網"
-    },
-    {
-     "n": 39,
-     "title": "AI紅利才寫到第1章！前達拉斯Fed總裁：聯準會得先打通膨",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFcWMwZzk5R3VhR2JtbG9haGdmbWs3VDNjNE1fWWNqZWlvS3p1enhGVDV6TU43Rmp1T3plRDQwSjI3T3JfVk5sbFBhTzRqZUU?oc=5",
-     "source": "鉅亨網"
-    },
-    {
-     "n": 37,
-     "title": "Goldman’s Kaplan Says Fed Must Face Inflation Before AI Pays Off",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaU5CWWgyUTQ3OXNSWDRmSVRGR0VUcGZZY284Vmp5aUNiSWZJcVlIc01kVXhSLTNyeWtuY3phRVhOMk1zR1VhSWxfWjdhdTRWUU82bnFOeDFoZHprZHlVbnJCY0VhUU9RNkhmdkFpUVBlcjFJcDZSbmtDS3dWS3JRSjRVQ3ZNcWpwbkdMVk9Tc2RCeW1IcDlsLVdwVnVQYWZlS3FCRDU4VEVGUmIwT0tYcm95NDlFUQ?oc=5",
-     "source": "Bloomberg.com"
-    }
-   ]
-  },
-  {
-   "title": "高盛：半導體單日大漲更像熊市反彈",
-   "detail": "半導體曾單日飆8.7%，高盛示警這波漲勢偏熊市反彈。經濟日報也引述分析師稱科技股反彈恐曇花一現，費半收盤僅漲0.14%。",
-   "impact": "利空",
-   "sources": [
-    {
-     "n": 4,
+     "n": 3,
      "title": "半導體單日狂飆8.7%！高盛示警：這波漲勢更像熊市反彈",
      "url": "https://news.cnyes.com/news/id/6699133",
      "source": "鉅亨網"
     },
     {
-     "n": 32,
-     "title": "美股早盤／美光摔9%引爆賣壓 費半跌2% 分析師：科技股反彈恐曇花一現",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE43M3gwNXhZZGM4ellydDVuYkJ5c0xQcF9KcUtqT0l1ZEZBSnBNcnY3QXpGMzBTYWtjTFFWNFlxZDExdXctUkxrLXdkXzNMaWhxakxoU0ZjalltcElo0gFiQVVfeXFMTXFCUmZ3bGFFcWczN1Q0LTRsVFZoVjRvcUhFY1lGaUdtdE9wVDkzbVR1aTVQQm84NzRjQnEzR2pJVUhndFdYTU10MmhScmxOandIYkdQUXIwb0tuSm4wX0EwVnc?oc=5",
+     "n": 28,
+     "title": "晶片兩日暴漲15% BTIG：別急著抄底！走勢酷似網路泡沫熊市反彈",
+     "url": "https://news.cnyes.com/news/id/6699128",
+     "source": "鉅亨網"
+    }
+   ]
+  },
+  {
+   "title": "聯準會升息預期偏鷹",
+   "detail": "威廉斯偏鷹，市場預估明年1月升息機率達85%。美債10年殖利率4.98%，美歐日央行也接連升息，壓抑高估值科技股。",
+   "impact": "利空",
+   "sources": [
+    {
+     "n": 36,
+     "title": "AI投資熱潮加劇通膨壓力！聯準會威廉斯再放鷹 市場估明年1月升息機率達85％",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84Ymp0M2otOHNlRUZXTHFCVFYyMWw4M29KcUtOcWMzZG9qX09HOEszSzJwNUloTGpWNnZkMXp6bVl6cmRzX0lYcVUzd2FZSjRQUUdBUlR4ZUh2TzJmazdN?oc=5",
+     "source": "工商時報"
+    },
+    {
+     "n": 37,
+     "title": "AI紅利才寫到第1章！前達拉斯Fed總裁：聯準會得先打通膨",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFcWMwZzk5R3VhR2JtbG9haGdmbWs3VDNjNE1fWWNqZWlvS3p1enhGVDV6TU43Rmp1T3plRDQwSjI3T3JfVk5sbFBhTzRqZUU?oc=5",
+     "source": "鉅亨網"
+    },
+    {
+     "n": 14,
+     "title": "美歐日央行接連升息 緊縮如何影響美元與風險資產？",
+     "url": "https://news.cnyes.com/news/id/6698235",
+     "source": "鉅亨網"
+    },
+    {
+     "n": 38,
+     "title": "華許決心繼續升息對抗通膨 令華爾街投資機構驚惶失措",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VRDFlM0dzN1V6VnlGcmExME8yNXBpMHpiTkNIRjBUYjd0bW4wdDhRNjhsc1Q1TVVLM3I1ai1FTlRsUlliWWhlZGdocXptZnRpQVhFQkgzQnV5cUF1VGxQOUNDSHRPczVuN3dBbzBmeDFxVFE5RE9ENTRjdmNoMmPSAWJBVV95cUxOTUpONlhVVHpJcDF3alpQS3hUTWhLQlRtZHVEa1l4ZUU4a0IybWlZb1g4Q0lVc2hMLVNUUmV2anFPQ3I0OVl0UHRkaWFIYjBQbEV2UXRXdVpSdTYtbkR6X3Fndw?oc=5",
      "source": "經濟日報"
     }
    ]
   },
   {
-   "title": "美光財測降溫AI行情，記憶體價格仍強",
-   "detail": "美光財測使早盤一度賣壓沉重，美光盤中曾跌9%。但美光證實市價已超越長約上限，記憶體供給仍吃緊；讀者持有的記憶體ETF收盤跌5.5%。",
+   "title": "美光財測失色，但記憶體價格強勁",
+   "detail": "美光盤前一度挫近6%，收盤重摔逾6%，並面臨出口管制風險。不過美光證實市價已超越長約上限。",
    "impact": "中性",
    "sources": [
     {
-     "n": 3,
-     "title": "〈美股早盤〉美光財測降溫AI行情 那指開低、周線仍有望收紅",
-     "url": "https://news.cnyes.com/news/id/6698471",
+     "n": 31,
+     "title": "〈美股盤後〉科技股領軍連3紅！道瓊飆逾600點 那指週漲5.5% 美光重摔逾6%",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE90eUdObEgyNHZ3Vk9pZks3bTVQcHZaM3BYRmduelhuVzg3VFBXVUZrblFqRml3RVBpN3BxelhTMWdMUTVLVllBOFlHSVFaczQ?oc=5",
      "source": "鉅亨網"
     },
     {
-     "n": 32,
-     "title": "美股早盤／美光摔9%引爆賣壓 費半跌2% 分析師：科技股反彈恐曇花一現",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE43M3gwNXhZZGM4ellydDVuYkJ5c0xQcF9KcUtqT0l1ZEZBSnBNcnY3QXpGMzBTYWtjTFFWNFlxZDExdXctUkxrLXdkXzNMaWhxakxoU0ZjalltcElo0gFiQVVfeXFMTXFCUmZ3bGFFcWczN1Q0LTRsVFZoVjRvcUhFY1lGaUdtdE9wVDkzbVR1aTVQQm84NzRjQnEzR2pJVUhndFdYTU10MmhScmxOandIYkdQUXIwb0tuSm4wX0EwVnc?oc=5",
-     "source": "經濟日報"
+     "n": 35,
+     "title": "美光財測失色盤前挫近6% 美股逢天量選擇權結算震盪",
+     "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQUkUwaVQ3eEpFeTlfalQ2OHdoUlo0ZWhNNEt3aWxLR1dkZ0czMm9WbHRxd1djcGRzekt1dlgwSmt2SEtIeG1sMldaZ0V4bS1IR0s1cjV1RFN6X2xPejVjbk1sM3Q1ZFFvTlhGeFJXZWxQbVdOUWJubl9hOTF1eW5lX1lodTU1YXhXbUlnUWd3RFVQRUNmMHJTSUc2VjFnNFJGeGd6OHZ2eGFGWEdqb0xxMHB1aWZsMXpWZGlfU1R3RlNiT1BKVUlpWmFCWXl1cW5TNkxNNWRJdEc0cThHZXZFWG05b3kzOVhFanFsWmFrUkRHbUxfYXVzSXdPbXFwRk8yUVk1STRqZkREa0YtckZQZnMwSWhJVGE3NDQ2SzFBVTJBeWkxWjdfOW5aMVpscXBXeE43YVhPX1RlMWRmSDdOa21mTkQ1Tk05S2hXdGo3eHZFcFFvazRUSTFiZVdIUGJ6czZLRkNB?oc=5",
+     "source": "Yahoo股市"
+    },
+    {
+     "n": 34,
+     "title": "美銀稱美光面臨出口管制風險惟供需動態有利美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWURIbjBpbGFNdVJMSUhONUZIVkZxMERQaHRvcWJjelJFMnI3bmdRVkJBWFZlS1BLNXMtSWRoZXQwcVMwZHQtT1J2dDc0Q3JYUHk1VmNkQzhTcWhTNTFnX3lXNTNXeDBwTVQ3NEttSkxwWkJTSlV6MHRrVmNRVFVYWlJ0Tl9xamRibXp3?oc=5",
+     "source": "AAstocks"
     },
     {
      "n": 10,
      "title": "記憶體價格衝破天花板！美光證實市價已超越長約上限",
      "url": "https://news.cnyes.com/news/id/6698440",
      "source": "鉅亨網"
-    },
-    {
-     "n": 7,
-     "title": "記憶體缺到請客戶自備！華為明年AI晶片出貨拚破200萬顆 搶輝達中國市占",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBlVmJRbkR2TXNVUnl5U2RFeFp6anlzaU1uR0tDT2c4N19QRG9QX3lZYzJaSzljbEQtcFRMaHZoTGlzcnFoUmRVV2VMY1hCdG8?oc=5",
-     "source": "鉅亨網"
     }
    ]
   },
   {
-   "title": "輝達與AI供應鏈雜音",
-   "detail": "小摩兩年來首度下調台積電CoWoS需求預測，原因包括輝達Rubin放量延後、Google TPU受限。輝達也被點名淪為表現最差的半導體股之一，AI資金疑慮同時存在。",
+   "title": "台積電CoWoS需求預測遭下修",
+   "detail": "小摩兩年來首度調降台積電CoWoS需求預測，原因是輝達Rubin放量延後、Google TPU受限。輝達也被點名是表現最差的半導體股之一。",
    "impact": "利空",
    "sources": [
     {
-     "n": 8,
+     "n": 6,
      "title": "小摩兩年來首降台積電CoWoS需求預測！輝達Rubin放量延後、Google TPU受限",
      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1iZnhuZW04LTRWM1lRU2NtSUxrcl95bkp6aHRkYWhtOVZja3VMakhtR21RWGM4SVByYzYzMmtsQmE4d1hyb19hUndsUXVEOHc?oc=5",
      "source": "鉅亨網"
     },
     {
-     "n": 11,
+     "n": 12,
      "title": "輝達如何從最熱門AI交易標的 淪為表現最差半導體股之一？",
      "url": "https://news.cnyes.com/news/id/6698719",
      "source": "鉅亨網"
-    },
-    {
-     "n": 36,
-     "title": "U.S. Stocks Slide on Inflation, Nvidia, AI Funding Fears",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQVJUSE9rVWhfcGY5Ny1HMUNCYmZoNkhycVFlSHk2bDBEWFlqU0gzaUVoSmQ4dEpMbktwc203NF92bjNVUlY1cElZalRzeWpxczNnM0hRSHhFZDAwUWhTaDFOcVhCMFBJdjJnYmtMNkdyTm9taVVEcnA3ekN6dVJSQlRhcmpsbHV2dGtpZ244QnFhVDA4ZGQtSjFwdDI3cTBLQVE?oc=5",
-     "source": "WSJ"
     }
    ]
   },
   {
-   "title": "Google推Gemini Helium，AI競爭轉向價格戰",
-   "detail": "Gemini Helium編碼成本降約3成，定價較OpenAI低25%，速度快2倍。Alphabet收漲1.21%。另有四州提告及DeepMind主管離職等雜音。",
+   "title": "對中晶片出口分歧傳化解",
+   "detail": "川普稱貝森特與盧特尼克已化解對中晶片出口分歧，可降低政策不確定性，但細節資料不足。",
    "impact": "利多",
    "sources": [
     {
-     "n": 2,
-     "title": "Google Launches Gemini Helium As A Lower-Cost AI Model Amid Pricing War With OpenAI, Anthropic",
-     "url": "https://stocktwits.com/news-articles/markets/equity/google-launches-gemini-helium-as-a-lower-cost-ai-model-amid-pricing-war-with-open-ai-anthropic/cNdduIkRa5k?.tsrc=rss",
-     "source": "Yahoo Finance"
-    },
-    {
-     "n": 9,
-     "title": "Google五周換新模型！Gemini Helium編碼成本砍3成 定價比OpenAI低25% 速度還快2倍！",
-     "url": "https://news.cnyes.com/news/id/6698989",
+     "n": 39,
+     "title": "貝森特、盧特尼克大和解？川普：雙方已化解對中晶片出口分歧",
+     "url": "https://news.cnyes.com/news/id/6699106",
      "source": "鉅亨網"
-    },
-    {
-     "n": 6,
-     "title": "Google launches Gemini Helium AI model that can cut coding costs",
-     "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
-     "source": "CNBC"
-    },
-    {
-     "n": 22,
-     "title": "Alphabet (GOOGL) Is Being Sued By Four States Over Advanced AI Development",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeHJwNE9MTzZUSGRmcGNCbWlUazhjTVVVY01KV2RSdTR4T2ZrYXdtM2tMRTVoUUNzazFNRllZS2NQZTVWNXIxSlBnbFZyaGt2V3B6d2V2TnFYdVJkaXZyNWNUbk9FOFpLUWowRTY0ZjdnWGZNTFRYSC1OQVVZTmMyNDZkT25adGp5UlB6NWJWT1FCTU91eGRtNHFB?oc=5",
-     "source": "Yahoo Finance"
     }
    ]
   }
@@ -144,7 +120,7 @@
  "holdings": [
   {
    "symbol": "GOOG",
-   "note": "Gemini Helium降低成本、搶攻企業市場，收盤漲1.21%、盤後再漲0.63%；但有四州提告與AI競爭、資本支出疑慮。",
+   "note": "推出低成本的Gemini Helium，有利搶攻企業市場；但同時有AI安全研究員離職與四州提告的消息。",
    "sources": [
     {
      "n": 2,
@@ -153,58 +129,58 @@
      "source": "Yahoo Finance"
     },
     {
-     "n": 9,
+     "n": 7,
      "title": "Google五周換新模型！Gemini Helium編碼成本砍3成 定價比OpenAI低25% 速度還快2倍！",
      "url": "https://news.cnyes.com/news/id/6698989",
      "source": "鉅亨網"
     },
     {
-     "n": 22,
-     "title": "Alphabet (GOOGL) Is Being Sued By Four States Over Advanced AI Development",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeHJwNE9MTzZUSGRmcGNCbWlUazhjTVVVY01KV2RSdTR4T2ZrYXdtM2tMRTVoUUNzazFNRllZS2NQZTVWNXIxSlBnbFZyaGt2V3B6d2V2TnFYdVJkaXZyNWNUbk9FOFpLUWowRTY0ZjdnWGZNTFRYSC1OQVVZTmMyNDZkT25adGp5UlB6NWJWT1FCTU91eGRtNHFB?oc=5",
-     "source": "Yahoo Finance"
+     "n": 5,
+     "title": "憂心AI安全疑慮Google再有工程師公開請辭| 全球財經| 全球",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBpZ2xmUGNCTzBzOFpZUHcxV1ZpbGNXUTZNS2w4RmFiQlRudjhONDF0eEhOWWhlc2hMUmpJMjkwTFV2MVFkSDFSUVNCUVhxckFHTzZoM0ZTV0VqeTVzYU1SOVZVVzRmVTRnVTR0ZzVEQW5nZjVyX3ByNFJlYw?oc=5",
+     "source": "UDN"
     },
     {
-     "n": 34,
-     "title": "Can Alphabet's Business Pay For Its Spending?",
-     "url": "https://www.trefis.com/stock/googl/articles/636721/can-alphabet-s-business-pay-for-its-spending/2026-12-18?.tsrc=rss",
+     "n": 23,
+     "title": "Alphabet (GOOGL) Is Being Sued By Four States Over Advanced AI Development",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeHJwNE9MTzZUSGRmcGNCbWlUazhjTVVVY01KV2RSdTR4T2ZrYXdtM2tMRTVoUUNzazFNRllZS2NQZTVWNXIxSlBnbFZyaGt2V3B6d2V2TnFYdVJkaXZyNWNUbk9FOFpLUWowRTY0ZjdnWGZNTFRYSC1OQVVZTmMyNDZkT25adGp5UlB6NWJWT1FCTU91eGRtNHFB?oc=5",
      "source": "Yahoo Finance"
     }
    ]
   },
   {
    "symbol": "DRAM",
-   "note": "收盤跌5.5%，受美光財測與賣壓拖累；記憶體價格高於長約上限屬基本面支撐。盤後小漲0.15%。",
+   "note": "收盤跌5.5%，與美光重摔同步；美光證實記憶體市價超越長約上限，另有出口管制風險。",
    "sources": [
     {
-     "n": 3,
-     "title": "〈美股早盤〉美光財測降溫AI行情 那指開低、周線仍有望收紅",
-     "url": "https://news.cnyes.com/news/id/6698471",
+     "n": 31,
+     "title": "〈美股盤後〉科技股領軍連3紅！道瓊飆逾600點 那指週漲5.5% 美光重摔逾6%",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE90eUdObEgyNHZ3Vk9pZks3bTVQcHZaM3BYRmduelhuVzg3VFBXVUZrblFqRml3RVBpN3BxelhTMWdMUTVLVllBOFlHSVFaczQ?oc=5",
      "source": "鉅亨網"
-    },
-    {
-     "n": 32,
-     "title": "美股早盤／美光摔9%引爆賣壓 費半跌2% 分析師：科技股反彈恐曇花一現",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE43M3gwNXhZZGM4ellydDVuYkJ5c0xQcF9KcUtqT0l1ZEZBSnBNcnY3QXpGMzBTYWtjTFFWNFlxZDExdXctUkxrLXdkXzNMaWhxakxoU0ZjalltcElo0gFiQVVfeXFMTXFCUmZ3bGFFcWczN1Q0LTRsVFZoVjRvcUhFY1lGaUdtdE9wVDkzbVR1aTVQQm84NzRjQnEzR2pJVUhndFdYTU10MmhScmxOandIYkdQUXIwb0tuSm4wX0EwVnc?oc=5",
-     "source": "經濟日報"
     },
     {
      "n": 10,
      "title": "記憶體價格衝破天花板！美光證實市價已超越長約上限",
      "url": "https://news.cnyes.com/news/id/6698440",
      "source": "鉅亨網"
+    },
+    {
+     "n": 34,
+     "title": "美銀稱美光面臨出口管制風險惟供需動態有利美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWURIbjBpbGFNdVJMSUhONUZIVkZxMERQaHRvcWJjelJFMnI3bmdRVkJBWFZlS1BLNXMtSWRoZXQwcVMwZHQtT1J2dDc0Q3JYUHk1VmNkQzhTcWhTNTFnX3lXNTNXeDBwTVQ3NEttSkxwWkJTSlV6MHRrVmNRVFVYWlJ0Tl9xamRibXp3?oc=5",
+     "source": "AAstocks"
     }
    ]
   },
   {
    "symbol": "NOK",
-   "note": "收盤漲2.45%、盤後再漲0.59%；新聞提到一年漲31%，但較6月高點回落53%。1/28 將公布財報。",
+   "note": "相關新聞只有推出四款平價功能手機，對股價影響有限；1/28盤前公布財報。",
    "sources": [
     {
-     "n": 14,
-     "title": "Nokia Is Up 31% in a Year but 53% Off Its June High. Jim Cramer: “A Buy Right Here”",
-     "url": "https://www.tikr.com/blog/nokia-is-up-31-in-a-year-but-53-off-its-june-high-jim-cramer-a-buy-right-here?ref=yahoofinance&tlnk=yf-261218-p973f26f&.tsrc=rss",
-     "source": "Yahoo Finance"
+     "n": 17,
+     "title": "Nokia Launches Four Affordable Feature Phones With AI Assistant",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTjgwcnEwZW0wd1l1VV9JcU5JaURub1ZETzhoRk9WUldxQVRmQk9PUVdDalhUUTVfSEdVR2daanlSNjBUbnF3Q19saXQzbDhONVBYZjBXbnZlam55WThwZmVYZHp3aGI1dzVjM0J6VGs2dldnSkJJQl9yZE9CaVRfMGZlSkNMX05DNm5GZDZXM1Y5TVU?oc=5",
+     "source": "TechJuice"
     }
    ]
   }
@@ -212,22 +188,18 @@
  "watch_next": [
   {
    "when": "12/21（週日）",
-   "what": "韓國前20天出口初值，觀察半導體出口"
+   "what": "韓國前20天出口初值，可觀察半導體出口"
   },
   {
-   "when": "12/20 起",
-   "what": "留意聯準會官員對升息與通膨的談話，以及美債10年殖利率是否站上5%"
-  },
-  {
-   "when": "12/31",
-   "what": "TrendForce DRAM／NAND 合約價公布（距今超過48小時）"
+   "when": "12/22 週一 美股盤前",
+   "what": "留意週末後對升息、AI資金與晶片出口政策的後續消息"
   }
  ],
- "generated_at": "2026-12-19T05:46:52Z",
+ "generated_at": "2026-12-19T13:11:09Z",
  "model": "claude-sonnet-5-5",
  "news_count": 40,
  "usage": {
-  "input_tokens": 5838,
-  "output_tokens": 1261
+  "input_tokens": 5843,
+  "output_tokens": 1052
  }
 }
