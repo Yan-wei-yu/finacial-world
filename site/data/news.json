@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T17:38:48Z",
+ "generated_at": "2026-12-19T17:57:02Z",
  "categories": {
   "holdings": "我的持股",
   "semis": "半導體／AI",
@@ -8,6 +8,28 @@
   "market": "美股大盤"
  },
  "items": [
+  {
+   "id": "197012ec7014cbef",
+   "title": "AI 投資疑慮緩解！美股連三漲 期待耶誕行情 本周盯 PCE 物價指數",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rZmhnWS1VTnloU0pwdE9RTkxUY2NLLWlvM20xQkM5Z0tNcjBCNHpFY3FaY0dDMlRkSmxnbnk1VGhlOW9hYWVsWG9hXzIxWVJVbkIzNjBVSzd2XzZFbldFZHkyZVhJWWZjYlZVOTB3Y2thaXB5TXd1V9IBYkFVX3lxTE9Va3ZsdTFETnoyR040T1otZWVMRm1MWUlHSGRfUmIxNmFic0hUemdILXAxUHhjcGZSSy1SWVdYbTE2ZGd1R1lneVowdTkxVWJJZy15SWZtY0VTYkZSX3M1aHpn?oc=5",
+   "source": "經濟日報",
+   "published": "2026-12-19T17:51:41Z",
+   "summary": "",
+   "lang": "zh",
+   "feed": "gn-zh-market",
+   "categories": [
+    "semis",
+    "macro",
+    "market"
+   ],
+   "symbols": [],
+   "base_score": 7.5,
+   "source_bonus": 1.0,
+   "score": 8.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-19T17:57:02Z"
+  },
   {
    "id": "c7322a8741f46599",
    "title": "Meet the new Gemini agent, built to stay steps ahead",
@@ -29,6 +51,56 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-19T17:38:48Z"
+  },
+  {
+   "id": "988bcb364f28cd12",
+   "title": "Berkshire Hathaway Owns $700 Million of SpaceX -- but It's Not What You Think",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaDZzaXlJMy1kSEJRSTVYRThkZDFCOEtZem1FMUkxR3B2aFVqOHpjSnNDM2RTaUp2WjJ1N1FVb2ZtXzFpMnM0QnU5VFI2SHFFNW1QN1NUXzZSTDFvUXRlSzlpUmJCRGVIN3hXcUJ0b2NUM1Roc1Njc2tWa3ZMQlhoT0NLOXNLNzRkbmJuUkVvOEF2YkphMzBzQ0V0LXhhQQ?oc=5",
+   "source": "Nasdaq",
+   "published": "2026-12-19T17:35:00Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-goog",
+   "categories": [
+    "holdings",
+    "market"
+   ],
+   "symbols": [
+    "GOOG"
+   ],
+   "base_score": 2.0,
+   "source_bonus": 0.0,
+   "score": 2.5,
+   "coverage": 2,
+   "also": [
+    {
+     "source": "Yahoo Finance",
+     "url": "https://www.fool.com/investing/2026/12/19/berkshire-hathaway-owns-usd700-million-of-spacex-but-it-s-not-what-you-think/?.tsrc=rss"
+    }
+   ],
+   "first_seen": "2026-12-19T17:57:02Z"
+  },
+  {
+   "id": "dec5c008ac9d843b",
+   "title": "明年可能會有超5,000 萬部新手機使用回收記憶體？價格瘋漲逼廠商拆舊手機主板回收記憶體顆粒",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9DZW51XzFXbjdTQWh3Z1p2NW81T2V0QWNBQlhDYmM1RTdUM3prbVVKUTZEZW5pZVhJb0xOY01xTXhuUFFqampnV2l3am9ncDQyMVE?oc=5",
+   "source": "電腦王阿達",
+   "published": "2026-12-19T17:33:23Z",
+   "summary": "",
+   "lang": "zh",
+   "feed": "gn-zh-memory",
+   "categories": [
+    "holdings"
+   ],
+   "symbols": [
+    "DRAM"
+   ],
+   "base_score": 3.0,
+   "source_bonus": 0.0,
+   "score": 3.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-19T17:57:02Z"
   },
   {
    "id": "6521a762a0f7153f",
@@ -118,6 +190,26 @@
    "first_seen": "2026-12-19T17:38:48Z"
   },
   {
+   "id": "2eb9a9ad7374e27a",
+   "title": "Nvidia tightens export controls ahead of Huang's Congress grilling",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4yUHc5U3J1Zk5sdjY0ZDdfbUIycHdVbkxRb1JMd1QwOEgxTThSMzZidkx0blF5RmtzdjBmSzVTNVROS3JmSjJFT1RoQQ?oc=5",
+   "source": "AFP.com",
+   "published": "2026-12-19T16:50:50Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-ai",
+   "categories": [
+    "semis"
+   ],
+   "symbols": [],
+   "base_score": 3.0,
+   "source_bonus": 0.0,
+   "score": 3.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-19T17:57:02Z"
+  },
+  {
    "id": "379cc49f6acdfefb",
    "title": "TSMC makes another massive US investment with $22.6 billion move",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcy00N0x4Y1ZDMkN0dDR4MmN3dFdHQl84aUt6OHg1RnBFYXdWSkh3UUd1VTd0b1JyS3FNVlBfY0g5RV9rd0dhNWdTdnAwRWRqWmxYcU1OZk80YlZUcy01NG1WNllNeW5QRm8xTlpEeldPSUxYNUgtdHhlLWZhVmlBYXlxOWxSaFVaQUE?oc=5",
@@ -136,6 +228,28 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-19T17:38:48Z"
+  },
+  {
+   "id": "a06edc3c3e8b6cf0",
+   "title": "Google 研究團隊利用 Cogentic 系統破解數學難題並突破整數因式分解速度限制",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfc2dfeV9YLS1taDdOcGkzZWZxMGRCLUdaZXJUQWpJbFlKSlNnTGxvOGY0NkZfYTJldVlKa2dHVGpLSjlidk4zWi10WmdlMUFjSnpWU2tkN3BmOVdnZ21HM25OWUhMUQ?oc=5",
+   "source": "TechRitual",
+   "published": "2026-12-19T16:46:52Z",
+   "summary": "",
+   "lang": "zh",
+   "feed": "gn-zh-goog",
+   "categories": [
+    "holdings"
+   ],
+   "symbols": [
+    "GOOG"
+   ],
+   "base_score": 6.0,
+   "source_bonus": 0.0,
+   "score": 6.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-19T17:57:02Z"
   },
   {
    "id": "ea47b265dfe621d5",
@@ -271,6 +385,27 @@
    "first_seen": "2026-12-19T17:38:48Z"
   },
   {
+   "id": "30341d96d472665f",
+   "title": "Wall St Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-19T16:08:09Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-macro",
+   "categories": [
+    "macro",
+    "market"
+   ],
+   "symbols": [],
+   "base_score": 4.5,
+   "source_bonus": 1.0,
+   "score": 5.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-19T17:57:02Z"
+  },
+  {
    "id": "89e4ede5fc13d2b6",
    "title": "美光 FY27Q1 法說會：每週營收季增 26%，HBM 擠壓產能讓一般型 DRAM 比 HBM 更賺錢",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5uQ2ZBY3k4emp1a1pPRzFRSWZMbVFHRkE0OFVxSjlMSDFGRTA4RDR5dWdSeTRnSTZaa2pRakZEZDhXVjdsenFKMUJheDZkR0QzclpmTE9zb1Q1d2JTTkU1WjBRSzQ?oc=5",
@@ -379,6 +514,28 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-19T17:38:48Z"
+  },
+  {
+   "id": "788dea43097fe0c1",
+   "title": "Google Cloud’s CRO on Running a 16,000-Person Sales Org With Flat Headcount for 3 Years: Quarterly Planning, Pass/Fail Technical Training, and Reps Who Must Use What They Sell",
+   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPeV9EQWVvTlJHVlVhamU5azU0NUZ3ZVBCVVI1bml4S2VBNjZkbnBTc2VvcVMyQ2o1RWtMNHlWNjI0NVRqMnRBeFBoN1NrSUJaVTNyTUp5d3FRQ1VmNllXak04SE43YlJ5U0FTM1ZaSGZPMTFVM2JWaGhEX1NVby14bHpFMlJjYU1CLVYzMEpGd056M01VemhUOFBMRjE0U1hLRklPY2ljRHhGc2MzbnhNQXJacEZ0dXFpMVBPRE5MZTJvZEJuX2xEaEhtVlJWYmFZbUI0aWxlSlhoOExDdThBMmUwb0ZVMGdVRWZMMWZBSlJzWGR1V0JyTzNUN0haTTJaRVloN0UxMXF6MWJiT0V6eXlmN2xYa1c1cXFNUnBXRQ?oc=5",
+   "source": "www.saastr.com",
+   "published": "2026-12-19T15:55:50Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-goog",
+   "categories": [
+    "holdings"
+   ],
+   "symbols": [
+    "GOOG"
+   ],
+   "base_score": 6.0,
+   "source_bonus": 0.0,
+   "score": 6.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-19T17:57:02Z"
   },
   {
    "id": "35fbaaff60bdcf45",
@@ -576,6 +733,29 @@
    "first_seen": "2026-12-19T17:38:48Z"
   },
   {
+   "id": "08610f394ca7ba6b",
+   "title": "Google 推出新一代 AI 模型 Gemini Helium 提升性能並降低任務成本",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PbGhqUkF6b19BY2dVVUV5WjA3Sml1QlBIV2ozd0xCTmFrVmtyTm9QaHJTU20ydzFadW96QlptTUx2Tm0tQXlPZzVJNVE4UnJCODZ3cHZkVHM5LWpMU3ZnMVI2QUkwUQ?oc=5",
+   "source": "TechRitual",
+   "published": "2026-12-19T15:11:15Z",
+   "summary": "",
+   "lang": "zh",
+   "feed": "gn-zh-goog",
+   "categories": [
+    "holdings",
+    "semis"
+   ],
+   "symbols": [
+    "GOOG"
+   ],
+   "base_score": 9.0,
+   "source_bonus": 0.0,
+   "score": 9.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-19T17:57:02Z"
+  },
+  {
    "id": "11aceff094f67560",
    "title": "防火長城開「通道」 中國允大學師生有條件上Google等封禁網站| 國際焦點",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9qdkpJZ2lrU3pjaDRkX3lzQkdJd2s3YVMwVGdpd0R4WEY4UExxbWVpVEFFU2c1a2hYQmdQdUFUUEJpT1AxQXZldFZuNXp4U0syRTdhSnF3YlZ5eVI0?oc=5",
@@ -729,6 +909,27 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-19T17:38:48Z"
+  },
+  {
+   "id": "6708326d3f1abc21",
+   "title": "Nvidia Is Having Its Worst Year Since 2022. History Says This Is What Happens Next.",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWXJFdXkwTkFvSFJMenRSQmV0UnE5X0VjTlQwUDZEYUQyZE9sUzRkcklzZVpDX3BXYk8xTDVCMFlzeG5VdUYyMXc1LVUwTUJrUG9UT21EeWJ0dHU3d001azNiODl4R3QzUGNobGpWLXlORWFlN2doUHZvbmlEMklHSnFzLW10OWk5OXo2Q3VlcDFLZGJCYWF2QndGRzU?oc=5",
+   "source": "Nasdaq",
+   "published": "2026-12-19T14:50:00Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-market",
+   "categories": [
+    "semis",
+    "market"
+   ],
+   "symbols": [],
+   "base_score": 3.6,
+   "source_bonus": 0.0,
+   "score": 3.6,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-19T17:57:02Z"
   },
   {
    "id": "238eaa65d22e35f3",
@@ -1040,9 +1241,14 @@
    "symbols": [],
    "base_score": 6.0,
    "source_bonus": 0.0,
-   "score": 6.0,
-   "coverage": 1,
-   "also": [],
+   "score": 6.5,
+   "coverage": 2,
+   "also": [
+    {
+     "source": "聚財網",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9Kdmptem15c3Bkb1RVdlZIaFJDdWtBMC1Edmh1ajMwc01fWFpSSTFJb3lUZUYydVFwdWZkbWg2TFdVYUYwVjNqY0NJT1k?oc=5"
+    }
+   ],
    "first_seen": "2026-12-19T17:38:48Z"
   },
   {
@@ -1282,11 +1488,11 @@
    "first_seen": "2026-12-19T17:38:48Z"
   },
   {
-   "id": "db7554704f028654",
-   "title": "Compare Nokia 1.4 vs Motorola Edge 70 Pro",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82TXpISVhOaWd4SjZuczJURG0yQk4yZXVvaFNqbnEzMU5ldE9uTzU3eGcydjRnSUVPdUhZaHRvQ3VGd0pQcHd1blBCRXBhYVlWREVkaWVWbkd4X0k3b3Y1dm1wVjZkUXZNcGhyd1pTNEw?oc=5",
+   "id": "ac375bf17eeff7b4",
+   "title": "Compare Nokia 6020 vs SEGO Epic Vision",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81dVg2VVlqcHRKRGVhWEtFMDNPTUNBMjV2eGRIY1BNUE4wTUs0N3R4Wnd5aGYzeDJ5cnhycUZqWVJzMF9sbmIySnVjTTdRWTFBMkVzX0lTY1dJRlNLQngwVVJHYUNzRTJRTEFCeg?oc=5",
    "source": "WhatMobile",
-   "published": "2026-12-19T13:28:17Z",
+   "published": "2026-12-19T13:27:51Z",
    "summary": "",
    "lang": "en",
    "feed": "gn-en-nok",
@@ -1301,7 +1507,7 @@
    "score": 6.0,
    "coverage": 1,
    "also": [],
-   "first_seen": "2026-12-19T17:38:48Z"
+   "first_seen": "2026-12-19T17:57:02Z"
   },
   {
    "id": "6c2828aac6f0ac50",
@@ -1346,6 +1552,28 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-19T17:38:48Z"
+  },
+  {
+   "id": "20363ae174ab38fc",
+   "title": "Compare Nokia 6210 Navigator vs Samsung Galaxy A08 128GB",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMXpBN1ZvMmh6MHQ0Nk5mUmpScDU5NlVtSHB4bXVkRXhlaXF0MkxSeWh2MWF3U1V4MVZWU3V6UEJBRG82bGZjcGJydnA1aHJaOTNudk9kdHVRV3l0bkRCXzZ3Q1ZRcWlYMnNxdlFJMHpOME83Q0ZYeGJhVl90cGt0SEF5SFQ?oc=5",
+   "source": "WhatMobile",
+   "published": "2026-12-19T13:24:21Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-nok",
+   "categories": [
+    "holdings"
+   ],
+   "symbols": [
+    "NOK"
+   ],
+   "base_score": 6.0,
+   "source_bonus": 0.0,
+   "score": 6.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-19T17:57:02Z"
   },
   {
    "id": "b2688a7cd532fc8d",
@@ -1428,9 +1656,14 @@
    ],
    "base_score": 9.0,
    "source_bonus": 0.0,
-   "score": 9.0,
-   "coverage": 1,
-   "also": [],
+   "score": 9.5,
+   "coverage": 2,
+   "also": [
+    {
+     "source": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQjhnWGx6MG5IeVRlR2ZwWG5xZERQcXV1T2xTLXpoaHFBOU1oNkVraURhWkFLZWhYcmwyRDV3N0xkdTNUWDZSeGJ3aWNPdmloUWdiZVBwT2s2Z3NtNmRnU3pGSXZMRzJJelJYbm12dmE3TVRkWnY3TC0tSDA0ek1oazJ6N0xfWU5rdVBlbzd6b3AtRkxwWmE0em1lOVdJRmxBaFctTzlXTmdNdkdfMUVwNnBzdnJQMG5RVTVUM3RjOXpLOFdKOEE?oc=5"
+    }
+   ],
    "first_seen": "2026-12-19T17:38:48Z"
   },
   {
@@ -1481,6 +1714,28 @@
     }
    ],
    "first_seen": "2026-12-19T13:11:09Z"
+  },
+  {
+   "id": "79efa5bbd51008c2",
+   "title": "Compare Nokia X3 vs Xiaomi Redmi 17 5G",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hREpiU3hxOWtXQ0x3dUJYemRjREZRRzFXZTJTRngzdXc0anJNYXBDWUprY1d4YVpEVFczZFlOeG9xZFRPXzZiWE8ta2llQkhTdm1DVWlUdXVmb2M1TThWRm10bUdWQWg5X2xLWA?oc=5",
+   "source": "WhatMobile",
+   "published": "2026-12-19T13:03:40Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-nok",
+   "categories": [
+    "holdings"
+   ],
+   "symbols": [
+    "NOK"
+   ],
+   "base_score": 6.0,
+   "source_bonus": 0.0,
+   "score": 6.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-19T17:57:02Z"
   },
   {
    "id": "a69c0da3002f3aa1",
@@ -1720,6 +1975,28 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-19T13:11:09Z"
+  },
+  {
+   "id": "c56939888998b0c4",
+   "title": "Compare Nokia 5.2 vs Motorola Edge 70 Pro",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5hck92WkZrRmVyWWtIcXpHRDJubjRORkVxWlVveVI5OVpsWXphZ1NYQ3Z1dnN5bmlfdFF1ak5JTm1NNU5OZkVXSXlHRWFmVktXcHJJLWFrSEJRdGNHdTJra1BOcGZZc0xaYU02OVpPMUU?oc=5",
+   "source": "WhatMobile",
+   "published": "2026-12-19T12:49:00Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-nok",
+   "categories": [
+    "holdings"
+   ],
+   "symbols": [
+    "NOK"
+   ],
+   "base_score": 6.0,
+   "source_bonus": 0.0,
+   "score": 6.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-19T17:38:48Z"
   },
   {
    "id": "f2795e26b7174a2b",
@@ -2730,8 +3007,8 @@
    "symbols": [],
    "base_score": 3.0,
    "source_bonus": 1.0,
-   "score": 5.5,
-   "coverage": 4,
+   "score": 6.0,
+   "coverage": 5,
    "also": [
     {
      "source": "Richmond Register",
@@ -2744,6 +3021,10 @@
     {
      "source": "WTOP News",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVklBUmh2NjNYbDIxU213STZDZ180X1I0b3hiaGNZTFlnM1JVVnMwSURwa09WdngwdlRCVjctXzllaDlMNW5XT3RGd2M2XzZRUjB4ZnozaDFBbW90VzdUakxMNG1lOE9ITFY0NUM5a3Fsbk95dDd0aEtNZFB4WlJWR0xsUjdsTXNvd0V0Y29Mb1lzV0hhRWNUbTA4Q1podVAwWVZjUEJmX29hUjFDS19fMDMxOFFDejQ?oc=5"
+    },
+    {
+     "source": "Jacksonville Journal-Courier",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRlZOVFJNaFh4emZabkRDTlRKckI0VWFkcmo5aFJOaWxWbmJBU2lmb3M0dWxHVWQ4c0V5TEpFdXpwakhJMXpXRHhsbEVaQUVjd1BSdmk2VEFiZmRJT3Z2Z0FDcEc1UER4UEl1U1ZQU0J2U3hYaVNCMjd3Z2hOVnMxRkJPcEpTanR6ZnNmRE5nbjZXQXhMcjRqbk96WE56eTdhb040c3UxYTc?oc=5"
     }
    ],
    "first_seen": "2026-12-19T13:11:09Z"
@@ -3848,27 +4129,6 @@
    "first_seen": "2026-12-19T05:46:52Z"
   },
   {
-   "id": "e80c78f469fb33d0",
-   "title": "德晉、優必達台灣都上榜！美國出口管制黑名單新增47個，台灣占12筆，聽證隔天生效",
-   "url": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxOWE5UM0ZscXpqS28tdUxKLTN2S0hITE92VnJURFBuS2UxQmtSaFgzcnRYY3Z3YmNvb0JqWExLZEpJS0p6U0JkZE5xYlVvWDgzWDdxWnc0N0U5a0FQRG9MTTZGTW42NDd6a0hSVmVrdEM3NkVPRWxvUnJlUjgwNFV4WTNvbmg2dVFmZWpSMENQcS1kV01xYlR0Qm5zZVhFVGxtT25lUVFLUVo0SWluLUFXaHJpZUlZbE50dWZyeFFHVk90d2dxR1g1NGZUSWRteTZRYkNGMVFQT3hfZnFuZDRvR2xVelJyNmpVVnpJZkxreFp0MlZPaDJNU1EtNXhDRjc3Q2xHU3llQlZENXNib25XWi1JRlZIYlFfaUlDTThjTElVZTJTa1NZMmxjSDJseG4yNGh4cFYxQ01GSFBMaTlSY1lwcWF0RG1VanhiSTBvZzhfQS1uTjlXRW1oRklobnFPS3V0cER2UzQwa3JrUFFjQUhIU2p3WGE4R3d5ZXZ4ZGozWmRMZ3ktSF84Z1UzTHhwMWttNFZaV2pBT05OeHJnSXpqNVBaQTd3a3ZIQ3U3TG5nU3JCZVIyNE5NN09INGsxTG4zZmdjbDBGSGpxTDdnYjZZcEVrNjJGdnl1Yll3?oc=5",
-   "source": "Yahoo新聞",
-   "published": "2026-12-19T04:27:06Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-world",
-   "categories": [
-    "semis",
-    "world"
-   ],
-   "symbols": [],
-   "base_score": 4.0,
-   "source_bonus": 0.0,
-   "score": 4.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-19T05:46:52Z"
-  },
-  {
    "id": "a0fc187f32ad3b43",
    "title": "美商務部公布最新出口管制名單 台灣12個實體入列",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5tbHhYLWw0c01iWENFX21VaTlfejVwR0VBR1ZQcjRIdlE3UjMtdHRuMDhWdEZGTHhiaGRJVDA0bDUzQkc2R05Bb1RqYTlUOWs?oc=5",
@@ -3913,27 +4173,6 @@
    "base_score": 9.0,
    "source_bonus": 0.0,
    "score": 9.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-19T05:46:52Z"
-  },
-  {
-   "id": "3f4351731a7bc5e4",
-   "title": "輝達晶片走私台廠遭列名！ 德晉喊冤「積極尋求移出清單」",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DYkdaNnZ0SVdqVko0VW5HQ3dDSjUwbjRldDBENDVXQXVXWDBRTGd2N3RFYUtuaWJRVU9aWHE0N1FodFIxZE83elNpUWcwc2lXdXfSAVBBVV95cUxPVnNHWS01bVgzZm9IeElmbk9VdnM1dHhIek05T0EwZXNLVHZWbDBkdXl1amFxOVd6eWczMTFiamdmTDdMSFlZRW5jaWJtMExBTA?oc=5",
-   "source": "ETtoday財經雲",
-   "published": "2026-12-19T04:22:00Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-world",
-   "categories": [
-    "semis",
-    "world"
-   ],
-   "symbols": [],
-   "base_score": 4.0,
-   "source_bonus": 0.0,
-   "score": 4.0,
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-19T05:46:52Z"
@@ -5088,27 +5327,6 @@
    "first_seen": "2026-12-19T05:46:52Z"
   },
   {
-   "id": "17bcc934d82a03b6",
-   "title": "那斯達克雙日強彈6.5% Meta等3檔AI強勢股領跑美股",
-   "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNbVFkZWpQOWRQeWladDUwZnhwZHlORzlrOHlaNlhmS1l0V09hUzR5N0xkZFJUTGFNNVh1d2I1Vmd6QmVXRGNHWWJ4RmNJZGY2c05UdDNoMkt0ZEpQU2daTHBudXJsVEJncGhTbUloNmFrTHhaZ0RYMlUyblZqazZzWFlnR1QzRHEzWkg4My1weUVEc09kNTNvZFo0TTI2b1JxMVZnR2wtZG85QkhkMkxMdk9ZY2JwUm1MaGQxUWUwRk1BOHgxN3RmdFYtSlhmWXpuNHZHdXdRaUluOVk1M3NOZDdTOWRYajlHTVNIZmpTQ04zSWRYNHk5REtwdHFNbGF3aElndUU1VzZkMndnYmNBREc1QlprMDhnanlFZnVLdHNfRTY0ekNucXk4bHozZFYzdGVHQjZR?oc=5",
-   "source": "Yahoo股市",
-   "published": "2026-12-19T01:11:47Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-market",
-   "categories": [
-    "semis",
-    "market"
-   ],
-   "symbols": [],
-   "base_score": 4.5,
-   "source_bonus": 0.0,
-   "score": 4.5,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-19T13:11:09Z"
-  },
-  {
    "id": "62c7b5ba7082f751",
    "title": "美股連3紅！道瓊勁揚600點、輝達3天飆逾18％ 美光示警重挫逾6％拖累費半- 國際",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuX1NNUTNlLUVKRjZ4eExnZ0d3LWJybUZJLXZGc3NfNUpqVmRZa3EtanNCVzk1VmFnNEwzVjltWTlUTTFDWDltallxZnpzeDhrV0lDdmswQnVpSnByX1U1a2Y3T2I3UEhLMWc?oc=5",
@@ -6150,6 +6368,52 @@
    "first_seen": "2026-12-19T13:11:09Z"
   },
   {
+   "id": "0351a447dec76855",
+   "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+   "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+   "source": "CNBC",
+   "published": "2026-12-18T21:27:34Z",
+   "summary": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
+   "lang": "en",
+   "feed": "cnbc-tech",
+   "categories": [
+    "holdings",
+    "semis"
+   ],
+   "symbols": [
+    "DRAM"
+   ],
+   "base_score": 6.0,
+   "source_bonus": 1.0,
+   "score": 7.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-19T17:57:02Z"
+  },
+  {
+   "id": "c7662c6f74b85979",
+   "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+   "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+   "source": "CNBC",
+   "published": "2026-12-18T21:26:06Z",
+   "summary": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
+   "lang": "en",
+   "feed": "cnbc-top",
+   "categories": [
+    "holdings",
+    "semis"
+   ],
+   "symbols": [
+    "DRAM"
+   ],
+   "base_score": 6.0,
+   "source_bonus": 1.0,
+   "score": 7.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-19T17:57:02Z"
+  },
+  {
    "id": "1d83cb4255f5182c",
    "title": "Nokia Wins 12 New Wi-Fi Licensing Deals in 2026, Bringing Automotive Roster to 20 as Fitch Lifts Cre",
    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSmNhenVNT1F0U1pRVUhRT0hUNVVZQV9oQTM0UGozdDlvT3RsbkxZc2VaeF9nb0lHN1M5emNhYUl0Njk5R01YcGlMZ2oya29UcEZVSFVTNnBPTTh3cW5JWGJsYnVSOGxyclkxQU1WM0t2bkZieWRLSTFERFZiQ2NEb2IyeFVPOFJmM25MSkQtSk52bWo4SlVOam1QOG9lYWtPMG90ZW4zTDFIOUJaYVl3Mk1KOUNCVlIzd19kejJJODB2NDhTN0JCX0lNcE9DM21XXzRNUW9qSEV3cEZWLVh4WUpESkprUGdEeUdzOVVKbnJPTWNPdWF6VXBQWQ?oc=5",
@@ -6414,53 +6678,6 @@
    "score": 6.0,
    "coverage": 1,
    "also": [],
-   "first_seen": "2026-12-19T05:46:52Z"
-  },
-  {
-   "id": "7538df5c149cde0f",
-   "title": "Fed偏鷹川普降息夢碎- 全球財經- 工商時報",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBja0VwY3NZV0x0QW9WcDRfNGZkZm9hV1czZjRSREpFbkpoVFd6RXg4ZmY0ckxIUWJXcnBPNU1PcWtzS3VuNm1vSFFpUDA4UUVKWnR1VWdjSUVpUlg0VURUUXdTbFJjUFBqQlpR?oc=5",
-   "source": "中時新聞網",
-   "published": "2026-12-18T20:10:00Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-macro",
-   "categories": [
-    "macro",
-    "world"
-   ],
-   "symbols": [],
-   "base_score": 5.5,
-   "source_bonus": 0.0,
-   "score": 5.5,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-19T05:46:52Z"
-  },
-  {
-   "id": "d87d53ae5ddcd511",
-   "title": "美出口管制黑名單驚見智邦英文名！華運遭列管 智邦去年拍板4.54億元租倉案",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5yaGdfeDFfb2JITFVpOG45QTAtZmRCME5CZEhDd2ZHdEtFY0twY1FucVV3ZXA4MktZdjN0STVIRy0xNzZ3bDRSc0ptRQ?oc=5",
-   "source": "鉅亨網",
-   "published": "2026-12-18T20:02:54Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-world",
-   "categories": [
-    "semis",
-    "world"
-   ],
-   "symbols": [],
-   "base_score": 4.0,
-   "source_bonus": 1.0,
-   "score": 5.5,
-   "coverage": 2,
-   "also": [
-    {
-     "source": "Yahoo股市",
-     "url": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxNLUNlQzQtaE0wZFlZR2dCRXhzX080NW9MMEc4dlpPYVJvbnpGN0NYMkM5QmQ2RlpIVlJldVBXT2tGUDZpYkd6SHVRQXJldGptb3o5Yl95YWZEdGtSUmxIOHlUd3EyMkp2dzBzdnU4ZXNnYmpTc0tacW5fQklvVHB2bElBM0tGSGFPNEw1ZkNmYTJZbV9OZjExRnlTWHR4VzRTTHg2Qm50R1pyUGE0dDJxZ21icHJDTGdoSS0zNWFOdnNIZEdSVTNHTDVFU0dhcF9PZGVOMllyUlhTLXB5LTFLT2pMNk93Z3VmQnNPTmkwTXQtS05Mb2JxbnFnemhjUUV5TEF4Z3hMLVRXanpWMDJwbkN5QUJ5Q2R1czgxeDBiQjBXNTh6UjR1eG5nSlpQd0hrLUFEMkpnNldUem1VSVQ3QlpqOEIyVWYyYXR1c1FETFBrbWtnS3FkcW9CeURGSFpPYVUwV1ozckNlRG1OTXZYcTZhcTE1SzhRdUVBWHZxX3BtZmt2eE5nZnZXcmVROThHUDI2MEo1MkxDWE9PUzZ2TlB6RTFZckVnOE1jUXV2cHJwZTdQQlF0aDRKWm5XVzZRQW5mS0RpSVNzS3g1ajktWXJueTBlb3c?oc=5"
-    }
-   ],
    "first_seen": "2026-12-19T05:46:52Z"
   },
   {
@@ -6989,28 +7206,6 @@
    "first_seen": "2026-12-18T18:08:36Z"
   },
   {
-   "id": "50a5861f70328add",
-   "title": "Four Nokia execs to depart amid disagreements with CEO - report",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObnpwc3UySU5DejVkcEJWRUNvMDdya1Vhek9xcnlsSENZLVp5bFNUeHRWcGtCcHJ4YS14YmlSVlQwTGpoazFteWxPbndpeTY0ZFVtY01BSXJDSGdLUGR4MU0yT1JQWWhEWV9qa2hyYTNJendmVGpYUGpYSHVkY0owWjlQUUlUa1lnV0FJX0VETzl6LTg1ZFhDX0tRWjh2VUM3Y2JoVjlablg?oc=5",
-   "source": "Data Center Dynamics",
-   "published": "2026-12-18T18:04:52Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-nok",
-   "categories": [
-    "holdings"
-   ],
-   "symbols": [
-    "NOK"
-   ],
-   "base_score": 6.0,
-   "source_bonus": 0.0,
-   "score": 6.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-18T18:08:36Z"
-  },
-  {
    "id": "f4211969788a7071",
    "title": "美歐日央行接連升息 緊縮如何影響美元與風險資產？",
    "url": "https://news.cnyes.com/news/id/6698235",
@@ -7052,117 +7247,6 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-18T18:08:36Z"
-  },
-  {
-   "id": "f2429ed16acc445e",
-   "title": "Google 發表新模型Gemini Helium：取代只活一個月的Hydrogen，編碼成本自稱降逾兩成，速度最高提升兩倍",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iYXpFbFhadFU0aDlZdU43SVd6MXU2SnB1MjhnTkh5ZS1PNDU0OE1PY3RZb2JFOGU0T0dxQTNOTzVjMExjcnJ2RmNpTGlRODFkVEE?oc=5",
-   "source": "電腦王阿達",
-   "published": "2026-12-18T17:59:18Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-goog",
-   "categories": [
-    "holdings"
-   ],
-   "symbols": [
-    "GOOG"
-   ],
-   "base_score": 6.0,
-   "source_bonus": 0.0,
-   "score": 6.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-18T18:08:36Z"
-  },
-  {
-   "id": "465ed74208d12df2",
-   "title": "Micron’s $800 Billion Fantasy: Apple Deal And Q1 Earnings Won't Stop The Plunge (MU)",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMGdXdWMtNlFCMl9sNk5LNmRmMnMxT1NVRTd0UDMzeWhFX1hndURud01FMndpS01QR2xSZHBxOWVrSldIWE94bmx4OE9TOEZFcXd0YU1CM3hsWVp3bDhIVGFrTXNPdTJ5OXZIVnhSX29rbnVwRng1cklGQ3VXenRWUnQ3R3hBcDhtOGxnZFItX1l6Wjk3OHJJRVM2ZXh2U05tZzNlbTRCQVZTVVRpUU5Pbg?oc=5",
-   "source": "Seeking Alpha",
-   "published": "2026-12-18T17:50:36Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-hynix",
-   "categories": [
-    "holdings",
-    "semis"
-   ],
-   "symbols": [
-    "DRAM"
-   ],
-   "base_score": 6.0,
-   "source_bonus": 0.0,
-   "score": 6.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-18T18:08:36Z"
-  },
-  {
-   "id": "91b0459299a1f1a6",
-   "title": "Google 推出新模型 Gemini Helium！預設思考追平 Hydrogen 最高分，並成為新 Gemini agent 預設模型",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9NdlowV0NpWnB2aVprUTRhLVVLdXF5ZmJjbElTVktCSUNDaE9xOEZ4YmxZZ3JQcjF1c2JPLUdraWswbkxYdUtUMXdGc29TR1hRR2NXWXpSVHVrZmxGQk1wRGZ3Ukd6d0FlZlFkUy1remQ0TFhaMlRFZg?oc=5",
-   "source": "動區動趨",
-   "published": "2026-12-18T17:46:29Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-goog",
-   "categories": [
-    "holdings"
-   ],
-   "symbols": [
-    "GOOG"
-   ],
-   "base_score": 6.0,
-   "source_bonus": 0.0,
-   "score": 6.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-18T18:08:36Z"
-  },
-  {
-   "id": "a11b9381784b290d",
-   "title": "Google’s Gemini Helium Ties Opus 5.5 for Less in Benchmark",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOWo3S0lKZk1jZVF1Rml2U1dhV0NIeTVpU1BLS1dhTm1lOEdUVmdqTEROcHRjOE1oTUtsWXhiWTRqemxmTWxaRWlzdmFJd25obUR1djFSd09fOVU1aUpqZ0l0b09wM2lHcHJlZjZhclIzNUttaHNxWDhMSE1GUzZ6ZkhyUUw2ZzVrS2o1ZlJLSzYwQ0tpVW44?oc=5",
-   "source": "The Defiant",
-   "published": "2026-12-18T17:40:10Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-goog",
-   "categories": [
-    "holdings"
-   ],
-   "symbols": [
-    "GOOG"
-   ],
-   "base_score": 6.0,
-   "source_bonus": 0.0,
-   "score": 6.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-18T18:08:36Z"
-  },
-  {
-   "id": "2c72987fcdaa7152",
-   "title": "Scotland’s Most Famous Nokia Has Been Upgraded...",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMEJ4RkliU3pQdkVlTDAyUlpLYjRPOHBZRnhLQzYydjF0cm9oLWdraTc0alVlLVY0TF9XYXpfTjFkM1V2QmxPSGdMUVMzRVNURFhXZEFPaWs5c0k1TmJfMVBlV2ZYRzhxb3ZrMXBKeVB6NjktV3NFcmEtNkRxOHpiTXYtMVR4ZjQ1bS1rYmpZbTZ4UQ?oc=5",
-   "source": "Celtic news now - Celtic FC News",
-   "published": "2026-12-18T17:37:55Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-nok",
-   "categories": [
-    "holdings"
-   ],
-   "symbols": [
-    "NOK"
-   ],
-   "base_score": 6.0,
-   "source_bonus": 0.0,
-   "score": 6.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-19T05:46:52Z"
   },
   {
    "id": "78a9a6fc94d4c8ae",
@@ -7765,27 +7849,6 @@
    "base_score": 9.0,
    "source_bonus": 0.0,
    "score": 9.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-18T16:10:16Z"
-  },
-  {
-   "id": "00b9a2aeb57a79f3",
-   "title": "ECB policymakers clash over higher inflation forecasts, sources say",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tYWU4SzNZN0ZKc1E4MTBzcTdGNFRJV1BoSWJ1LUFKRUhfVUZVYjltMl92RDU4dS1tN0E3QkgwQUxURjQ4OURCS3BUa1dUR05LLXRGbDJjSmdrZjFGMUZsMUY2NG1Lc1E?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-18T15:35:12Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-macro",
-   "categories": [
-    "macro",
-    "world"
-   ],
-   "symbols": [],
-   "base_score": 5.5,
-   "source_bonus": 1.0,
-   "score": 6.5,
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-18T16:10:16Z"
@@ -8605,54 +8668,6 @@
    "base_score": 8.5,
    "source_bonus": 0.0,
    "score": 8.5,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-18T13:11:28Z"
-  },
-  {
-   "id": "06bdf482435027b9",
-   "title": "美股前瞻 | 三大股指期貨漲跌不一 美光績後下挫拖累AI硬件股 史上最大“三巫日”今晚駕到",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMTZ5TGpTWjZxd3JZdHVlMEx3b2l2RkVla1dSRWdHV01YWURkOTR0aWdhSF9zNEtnZ0JkVEljeUVtMWc2ZGh2NHcxQmdsX252T1J3Uy1oX1BWLWZZZTBEeFZ3ZzRoVUJXemVpaXo2T19Bbm1VRG1uOVp1VUJCZWtla1BpU3NIdHhVR2ZMVA?oc=5",
-   "source": "AAstocks",
-   "published": "2026-12-18T12:14:00Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-market",
-   "categories": [
-    "holdings",
-    "semis",
-    "market"
-   ],
-   "symbols": [
-    "DRAM"
-   ],
-   "base_score": 7.5,
-   "source_bonus": 0.0,
-   "score": 7.5,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-18T13:11:28Z"
-  },
-  {
-   "id": "d32fdaa01bbb802a",
-   "title": "States Sue To Stop AI Training. Nvidia Could Pay",
-   "url": "https://www.trefis.com/stock/nvda/articles/635442/four-states-sue-to-halt-the-most-advanced-ai-about-150-billion-of-nvidia-s-sales-is-for-te/2026-12-18?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "published": "2026-12-18T11:56:13Z",
-   "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
-   "lang": "en",
-   "feed": "yh-goog",
-   "categories": [
-    "holdings",
-    "semis",
-    "world"
-   ],
-   "symbols": [
-    "GOOG"
-   ],
-   "base_score": 7.5,
-   "source_bonus": 0.0,
-   "score": 7.5,
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-18T13:11:28Z"

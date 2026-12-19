@@ -1,12 +1,31 @@
 {
- "headline": "科技股連三紅，那指大漲，但升息與AI資本支出疑慮未解",
+ "headline": "美股連三漲，那指強彈但費半落後，升息與AI疑慮仍壓抑",
  "mood": "中性",
- "mood_reason": "指數反彈強勁，但費半漲幅收斂，且有升息預期、殖利率近5%、機構示警反彈",
+ "mood_reason": "指數連漲且VIX下滑，但費半漲幅小、升息預期與殖利率偏高",
  "key_points": [
   {
-   "title": "晶片急漲後，機構示警是熊市反彈",
-   "detail": "新聞稱半導體單日一度大漲8.7%，兩日漲約15%。高盛、BTIG都認為走勢像熊市反彈，不宜過度樂觀。費半昨日僅漲0.14%，動能已收斂。",
-   "impact": "利空",
+   "title": "AI投資疑慮緩解，美股連三漲",
+   "detail": "那指收24,888（+1.92%），S&P 500 +1.46%，VIX大降14.67%至17.39，市場期待耶誕行情，下週焦點轉向PCE物價指數。",
+   "impact": "利多",
+   "sources": [
+    {
+     "n": 29,
+     "title": "AI 投資疑慮緩解！美股連三漲 期待耶誕行情 本周盯 PCE 物價指數",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rZmhnWS1VTnloU0pwdE9RTkxUY2NLLWlvM20xQkM5Z0tNcjBCNHpFY3FaY0dDMlRkSmxnbnk1VGhlOW9hYWVsWG9hXzIxWVJVbkIzNjBVSzd2XzZFbldFZHkyZVhJWWZjYlZVOTB3Y2thaXB5TXd1V9IBYkFVX3lxTE9Va3ZsdTFETnoyR040T1otZWVMRm1MWUlHSGRfUmIxNmFic0hUemdILXAxUHhjcGZSSy1SWVdYbTE2ZGd1R1lneVowdTkxVWJJZy15SWZtY0VTYkZSX3M1aHpn?oc=5",
+     "source": "經濟日報"
+    },
+    {
+     "n": 34,
+     "title": "新ETF開募！中信台灣聚焦主押AI供應鏈ROE選股邏輯一次看00907永豐優息存股12月23日除息美國12月23日五大數據登場升息後PCE走向決定美股方向中油宣布汽柴油維持原價｜投資早知道",
+     "url": "https://news.google.com/rss/articles/CBMiygdBVV95cUxNWmpCQmhtdTdhOW5nT2psTmR1TW1RSHdFb0FaUHhwSi1qcjR3QVpjVVRLbEo0ekJUNF9BS3JrRmcya2QzcUozRDFMTTFXc3l1YTdyMENVcDhRZ08zXzFVZmFLR2RoRUpIUzl1OGlTRk4zVjJNQzBlc19XZmNBdGhxMVJWSjZrU2JKbXVuM2lpdHFPYjl3YjYxV3k4YXJ2d0VneDhkTlRNbFQzV2lkS2Zra3E4cG5QV0J0WXN4M2UtdU5vYmNjUmZYWV9CNm1rTmUyNV94TEhtemtrYlJUSXhYTmxWSjRzNTRHMHdScno5RDd4Nzl2X3ZJaGFsRzJjeWIyMkpWejNUYkgyd2xRcXhrN1drWmlxb3BpVUF4ZWtKb0VSNGxPdzV6V0swYlFiLUNmdG0wenBwZjRwbVN6anRRbUNlbU1FTEZXQVJ1djZZT0lvUEZsM2x1dUdtal9yeGNyWXBlQ0FvN2J6Sl92TGgzdjNuVTRfRUpOQTJ2MlhJRGNta0YyMXFMUzhRWUFrVmxNZmZIMG1ia3E5d1QxUVg3MzN4WUtYVUV3dFNucDFSdEs2Tl9scmwxbnZ3RWJfajJhZTZ4RVpqaVdRQlJKSGl2V21ldk5aSUJSbFZ5R0tmcnFReFhtWGp0N19tTm9WQ1U0N3hXR21XN3dYNVJxdFZNLVdyX2JEdnpDNFQ5cDZDdnBFVXdQX1BDdTdhdzdiWFVkd25tanFOV3Y0QkFzNW9ZSm5tQWgwMDZ4ekNIdE5WQmhrY21acGNlQmlWUUZVUHRTOXNVMUN6amdpbjVPMndrei1ZblNaWi12T0dPbUt1cVNVMEN6cVJGUEZNM3d6SzBMUWVHQjk1RFBtQWt2ZzZLbEdyOFhFbHVEczBRMjg2VHFoM0ZEVDVhem1TeXBmR2hMZWVXNmdBUHppNGZpd20yRDBTemxkRlRHQTNVVEYteEY3RFdrZTh2S2gzNlAtZGlDMDRPWHBKWUdSZ05rb3JrZjIwdzlWdGQyRWRMdjNUUjdGZ1BFdllZU3REMTdYWGZyU0I0aGZVdHdhMXdHb2x4eWN0NS1zbnFibzAxcV9wdHg1WWM2bTN4czJPWGcyMW5DOUJ4UmRyaFNxX2FwSWlXRWZPUC1RQkF5RHUtWmQ5d1NtOWNwY3ZsUDZnZHNPdHRiQmhneTFlczN6RmV5N1cwdGQ5dnRGa2swMm1kaHFKZlFXQTZiSTg3ZmNyV0JqR3g4a3FtbjFpXy1abi1qQzdYdlNtdlBjVDJtWG9CZ2J0NnhQUmRIWmRuY3lB?oc=5",
+     "source": "Yahoo股市"
+    }
+   ]
+  },
+  {
+   "title": "半導體急彈，但機構示警是熊市反彈",
+   "detail": "新聞提到半導體單日狂飆8.7%、兩日漲15%；高盛與BTIG都認為走勢像熊市反彈，提醒別急著抄底。但費半當日僅+0.14%。",
+   "impact": "中性",
    "sources": [
     {
      "n": 4,
@@ -15,7 +34,7 @@
      "source": "鉅亨網"
     },
     {
-     "n": 29,
+     "n": 31,
      "title": "晶片兩日暴漲15% BTIG：別急著抄底！走勢酷似網路泡沫熊市反彈",
      "url": "https://news.cnyes.com/news/id/6699128",
      "source": "鉅亨網"
@@ -23,8 +42,8 @@
    ]
   },
   {
-   "title": "升息預期升溫，殖利率偏高",
-   "detail": "威廉斯再偏鷹，市場估1月升息機率約85%。美債10年殖利率4.98%，美元指數106.44，對高估值科技股形成壓力。1/28將舉行FOMC。",
+   "title": "升息預期與高殖利率",
+   "detail": "威廉斯偏鷹，市場估明年1月升息機率達85%；美債10年殖利率4.98%，美元指數106.44，對高估值科技股形成壓力。",
    "impact": "利空",
    "sources": [
     {
@@ -34,28 +53,91 @@
      "source": "工商時報"
     },
     {
-     "n": 37,
+     "n": 38,
      "title": "華許決心繼續升息對抗通膨 令華爾街投資機構驚惶失措",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VRDFlM0dzN1V6VnlGcmExME8yNXBpMHpiTkNIRjBUYjd0bW4wdDhRNjhsc1Q1TVVLM3I1ai1FTlRsUlliWWhlZGdocXptZnRpQVhFQkgzQnV5cUF1VGxQOUNDSHRPczVuN3dBbzBmeDFxVFE5RE9ENTRjdmNoMmPSAWJBVV95cUxOTUpONlhVVHpJcDF3alpQS3hUTWhLQlRtZHVEa1l4ZUU4a0IybWlZb1g4Q0lVc2hMLVNUUmV2anFPQ3I0OVl0UHRkaWFIYjBQbEV2UXRXdVpSdTYtbkR6X3Fndw?oc=5",
      "source": "經濟日報"
     },
     {
-     "n": 32,
-     "title": "〈美股盤後〉科技股領軍連3紅！道瓊飆逾600點 那指週漲5.5% 美光重摔逾6%",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE90eUdObEgyNHZ3Vk9pZks3bTVQcHZaM3BYRmduelhuVzg3VFBXVUZrblFqRml3RVBpN3BxelhTMWdMUTVLVllBOFlHSVFaczQ?oc=5",
+     "n": 37,
+     "title": "AI通膨＋高赤字＋戰火夾擊 2027全球債市動盪恐成最大風險",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PLXNzczNsQzNqUFpFMVAyaEsxTXlfNS1FNUZxazZOWlFTbnZqRDVpVUktOVZ4N1MxWkEwMlFIcTVjSUdJbEhwdk1QQkVJV2lFcmZ5U0RzNG8?oc=5",
+     "source": "自由時報"
+    }
+   ]
+  },
+  {
+   "title": "AI供應鏈訊號分歧",
+   "detail": "小摩兩年來首度下調台積電CoWoS需求預測，指輝達Rubin放量延後、Google TPU受限；美光證實記憶體市價已超越長約上限。",
+   "impact": "中性",
+   "sources": [
+    {
+     "n": 11,
+     "title": "小摩兩年來首降台積電CoWoS需求預測！輝達Rubin放量延後、Google TPU受限",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1iZnhuZW04LTRWM1lRU2NtSUxrcl95bkp6aHRkYWhtOVZja3VMakhtR21RWGM4SVByYzYzMmtsQmE4d1hyb19hUndsUXVEOHc?oc=5",
+     "source": "鉅亨網"
+    },
+    {
+     "n": 14,
+     "title": "記憶體價格衝破天花板！美光證實市價已超越長約上限",
+     "url": "https://news.cnyes.com/news/id/6698440",
      "source": "鉅亨網"
     }
    ]
   },
   {
-   "title": "AI資本支出是支撐也是風險",
-   "detail": "高盛指出AI資本支出約占2026年S&P獲利成長一半，削減支出會衝擊整體指數。小摩也首度下調台積電CoWoS需求預測，Rubin放量延後。",
+   "title": "AI資本支出與安全疑慮",
+   "detail": "高盛稱AI資本支出約占2026年S&P獲利成長一半，一旦削減將衝擊全市場；Google多名研究員辭職並警告AI風險，另有州政府提告與參議院法案。",
    "impact": "利空",
    "sources": [
     {
      "n": 5,
      "title": "AI Capex Is “About Half of S&P Earnings Growth in 2026,” per Goldman. Any Capex Cut Hits the Whole Index",
      "url": "https://www.tikr.com/blog/ai-capex-is-about-half-of-sp-earnings-growth-in-2026-per-goldman-any-capex-cut-hits-the-whole-index?ref=yahoofinance&tlnk=yf-261219-mrh65fh9&.tsrc=rss",
+     "source": "Yahoo Finance"
+    },
+    {
+     "n": 3,
+     "title": "谷歌AI核心研究員辭職，警告可能發生“AI版切爾諾貝利” 美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbnZwd29KSmh5TkZkbzhtTHo5b0FoYVQ0elpGZWpqYTY0SHBmcUxqY2pwYmFGU2JRMGhRbm1WTEhCWjZlSk5GdXJERFlhWVRfc2lHRnNzTE9mMWZqeG9xdENyM1MtNExEVHZ0SzFndzNNeFZpTEk3WUNqZ2xSLVVHNHdEZEhuc3RiaXc?oc=5",
+     "source": "AAstocks"
+    },
+    {
+     "n": 28,
+     "title": "Alphabet (GOOGL) Is Being Sued By Four States Over Advanced AI Development",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeHJwNE9MTzZUSGRmcGNCbWlUazhjTVVVY01KV2RSdTR4T2ZrYXdtM2tMRTVoUUNzazFNRllZS2NQZTVWNXIxSlBnbFZyaGt2V3B6d2V2TnFYdVJkaXZyNWNUbk9FOFpLUWowRTY0ZjdnWGZNTFRYSC1OQVVZTmMyNDZkT25adGp5UlB6NWJWT1FCTU91eGRtNHFB?oc=5",
+     "source": "Yahoo Finance"
+    },
+    {
+     "n": 12,
+     "title": "Alphabet and Anthropic Could Face “a Strict Liability Standard” for AI Cyberattacks Under a Senate Bill",
+     "url": "https://www.tikr.com/blog/alphabet-and-anthropic-could-face-a-strict-liability-standard-for-ai-cyberattacks-under-a-senate-bill?ref=yahoofinance&tlnk=yf-261219-x8chq263&.tsrc=rss",
+     "source": "Yahoo Finance"
+    }
+   ]
+  }
+ ],
+ "holdings": [
+  {
+   "symbol": "GOOG",
+   "note": "收盤+1.21%、盤後再漲。Gemini Helium降低成本是題材，但研究員離職、四州提告與TPU受限需留意。",
+   "sources": [
+    {
+     "n": 7,
+     "title": "Google五周換新模型！Gemini Helium編碼成本砍3成 定價比OpenAI低25% 速度還快2倍！",
+     "url": "https://news.cnyes.com/news/id/6698989",
+     "source": "鉅亨網"
+    },
+    {
+     "n": 3,
+     "title": "谷歌AI核心研究員辭職，警告可能發生“AI版切爾諾貝利” 美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbnZwd29KSmh5TkZkbzhtTHo5b0FoYVQ0elpGZWpqYTY0SHBmcUxqY2pwYmFGU2JRMGhRbm1WTEhCWjZlSk5GdXJERFlhWVRfc2lHRnNzTE9mMWZqeG9xdENyM1MtNExEVHZ0SzFndzNNeFZpTEk3WUNqZ2xSLVVHNHdEZEhuc3RiaXc?oc=5",
+     "source": "AAstocks"
+    },
+    {
+     "n": 28,
+     "title": "Alphabet (GOOGL) Is Being Sued By Four States Over Advanced AI Development",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeHJwNE9MTzZUSGRmcGNCbWlUazhjTVVVY01KV2RSdTR4T2ZrYXdtM2tMRTVoUUNzazFNRllZS2NQZTVWNXIxSlBnbFZyaGt2V3B6d2V2TnFYdVJkaXZyNWNUbk9FOFpLUWowRTY0ZjdnWGZNTFRYSC1OQVVZTmMyNDZkT25adGp5UlB6NWJWT1FCTU91eGRtNHFB?oc=5",
      "source": "Yahoo Finance"
     },
     {
@@ -67,111 +149,29 @@
    ]
   },
   {
-   "title": "記憶體價格強，但相關股走勢分歧",
-   "detail": "美光證實市價已超越長約上限，價格面偏正面。不過美光收盤重摔逾6%，記憶體ETF DRAM也跌5.50%，顯示獲利了結壓力。",
-   "impact": "中性",
-   "sources": [
-    {
-     "n": 13,
-     "title": "記憶體價格衝破天花板！美光證實市價已超越長約上限",
-     "url": "https://news.cnyes.com/news/id/6698440",
-     "source": "鉅亨網"
-    },
-    {
-     "n": 32,
-     "title": "〈美股盤後〉科技股領軍連3紅！道瓊飆逾600點 那指週漲5.5% 美光重摔逾6%",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE90eUdObEgyNHZ3Vk9pZks3bTVQcHZaM3BYRmduelhuVzg3VFBXVUZrblFqRml3RVBpN3BxelhTMWdMUTVLVllBOFlHSVFaczQ?oc=5",
-     "source": "鉅亨網"
-    }
-   ]
-  },
-  {
-   "title": "中國晶片出口分歧化解、Google AI動態",
-   "detail": "川普稱雙方已化解對中晶片出口分歧，細節資料不足。Google推出Gemini Helium降低成本，但也有研究員離職示警AI安全，並有州政府提告。",
-   "impact": "中性",
-   "sources": [
-    {
-     "n": 38,
-     "title": "貝森特、盧特尼克大和解？川普：雙方已化解對中晶片出口分歧",
-     "url": "https://news.cnyes.com/news/id/6699106",
-     "source": "鉅亨網"
-    },
-    {
-     "n": 7,
-     "title": "Google五周換新模型！Gemini Helium編碼成本砍3成 定價比OpenAI低25% 速度還快2倍！",
-     "url": "https://news.cnyes.com/news/id/6698989",
-     "source": "鉅亨網"
-    },
-    {
-     "n": 3,
-     "title": "谷歌AI核心研究員辭職，警告可能發生“AI版切爾諾貝利” 美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbnZwd29KSmh5TkZkbzhtTHo5b0FoYVQ0elpGZWpqYTY0SHBmcUxqY2pwYmFGU2JRMGhRbm1WTEhCWjZlSk5GdXJERFlhWVRfc2lHRnNzTE9mMWZqeG9xdENyM1MtNExEVHZ0SzFndzNNeFZpTEk3WUNqZ2xSLVVHNHdEZEhuc3RiaXc?oc=5",
-     "source": "AAstocks"
-    },
-    {
-     "n": 27,
-     "title": "Alphabet (GOOGL) Is Being Sued By Four States Over Advanced AI Development",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeHJwNE9MTzZUSGRmcGNCbWlUazhjTVVVY01KV2RSdTR4T2ZrYXdtM2tMRTVoUUNzazFNRllZS2NQZTVWNXIxSlBnbFZyaGt2V3B6d2V2TnFYdVJkaXZyNWNUbk9FOFpLUWowRTY0ZjdnWGZNTFRYSC1OQVVZTmMyNDZkT25adGp5UlB6NWJWT1FCTU91eGRtNHFB?oc=5",
-     "source": "Yahoo Finance"
-    }
-   ]
-  }
- ],
- "holdings": [
-  {
-   "symbol": "GOOG",
-   "note": "收盤漲1.21%。Gemini Helium以低成本為題材，但AI安全人員離職、四州提告與參議院法案帶來監管風險。",
-   "sources": [
-    {
-     "n": 7,
-     "title": "Google五周換新模型！Gemini Helium編碼成本砍3成 定價比OpenAI低25% 速度還快2倍！",
-     "url": "https://news.cnyes.com/news/id/6698989",
-     "source": "鉅亨網"
-    },
-    {
-     "n": 3,
-     "title": "谷歌AI核心研究員辭職，警告可能發生“AI版切爾諾貝利” 美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbnZwd29KSmh5TkZkbzhtTHo5b0FoYVQ0elpGZWpqYTY0SHBmcUxqY2pwYmFGU2JRMGhRbm1WTEhCWjZlSk5GdXJERFlhWVRfc2lHRnNzTE9mMWZqeG9xdENyM1MtNExEVHZ0SzFndzNNeFZpTEk3WUNqZ2xSLVVHNHdEZEhuc3RiaXc?oc=5",
-     "source": "AAstocks"
-    },
-    {
-     "n": 27,
-     "title": "Alphabet (GOOGL) Is Being Sued By Four States Over Advanced AI Development",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeHJwNE9MTzZUSGRmcGNCbWlUazhjTVVVY01KV2RSdTR4T2ZrYXdtM2tMRTVoUUNzazFNRllZS2NQZTVWNXIxSlBnbFZyaGt2V3B6d2V2TnFYdVJkaXZyNWNUbk9FOFpLUWowRTY0ZjdnWGZNTFRYSC1OQVVZTmMyNDZkT25adGp5UlB6NWJWT1FCTU91eGRtNHFB?oc=5",
-     "source": "Yahoo Finance"
-    },
-    {
-     "n": 18,
-     "title": "Alphabet and Anthropic Could Face “a Strict Liability Standard” for AI Cyberattacks Under a Senate Bill",
-     "url": "https://www.tikr.com/blog/alphabet-and-anthropic-could-face-a-strict-liability-standard-for-ai-cyberattacks-under-a-senate-bill?ref=yahoofinance&tlnk=yf-261219-x8chq263&.tsrc=rss",
-     "source": "Yahoo Finance"
-    }
-   ]
-  },
-  {
    "symbol": "DRAM",
-   "note": "收盤跌5.50%。美光重摔，但記憶體市價已超過長約上限，價格與股價走勢分歧。",
+   "note": "收盤跌5.5%、盤後小幅回升。美光稱市價已超越長約上限，基本面仍有支撐，但半導體反彈持續性受質疑。",
    "sources": [
     {
-     "n": 13,
+     "n": 14,
      "title": "記憶體價格衝破天花板！美光證實市價已超越長約上限",
      "url": "https://news.cnyes.com/news/id/6698440",
      "source": "鉅亨網"
     },
     {
-     "n": 32,
-     "title": "〈美股盤後〉科技股領軍連3紅！道瓊飆逾600點 那指週漲5.5% 美光重摔逾6%",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE90eUdObEgyNHZ3Vk9pZks3bTVQcHZaM3BYRmduelhuVzg3VFBXVUZrblFqRml3RVBpN3BxelhTMWdMUTVLVllBOFlHSVFaczQ?oc=5",
+     "n": 4,
+     "title": "半導體單日狂飆8.7%！高盛示警：這波漲勢更像熊市反彈",
+     "url": "https://news.cnyes.com/news/id/6699133",
      "source": "鉅亨網"
     }
    ]
   },
   {
    "symbol": "NOK",
-   "note": "收盤漲2.45%。僅有推出平價AI功能手機的新聞，影響有限；1/28盤前公布財報。",
+   "note": "收盤+2.45%。新聞僅提到推出平價功能手機，對股價影響有限；1/28前後有財報。",
    "sources": [
     {
-     "n": 21,
+     "n": 22,
      "title": "Nokia Launches Four Affordable Feature Phones With AI Assistant",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTjgwcnEwZW0wd1l1VV9JcU5JaURub1ZETzhoRk9WUldxQVRmQk9PUVdDalhUUTVfSEdVR2daanlSNjBUbnF3Q19saXQzbDhONVBYZjBXbnZlam55WThwZmVYZHp3aGI1dzVjM0J6VGs2dldnSkJJQl9yZE9CaVRfMGZlSkNMX05DNm5GZDZXM1Y5TVU?oc=5",
      "source": "TechJuice"
@@ -182,22 +182,22 @@
  "watch_next": [
   {
    "when": "12/21（週日）",
-   "what": "韓國前20天出口初值，可觀察半導體需求"
+   "what": "韓國前20天出口初值，可觀察半導體出口"
   },
   {
-   "when": "12/22–12/23（週二至三）",
-   "what": "美國PCE等五大數據，將左右升息預期（新聞[33]提到12/23）"
+   "when": "12/22–12/24 週間",
+   "what": "PCE物價指數等美國數據，影響升息預期"
   },
   {
-   "when": "持續追蹤",
-   "what": "川普欲罷免聯準會理事庫克，哈塞特將提交調查報告"
+   "when": "12/23",
+   "what": "美國多項重要數據登場"
   }
  ],
- "generated_at": "2026-12-19T17:38:48Z",
+ "generated_at": "2026-12-19T17:57:02Z",
  "model": "claude-sonnet-5-5",
  "news_count": 40,
  "usage": {
-  "input_tokens": 5972,
-  "output_tokens": 1187
+  "input_tokens": 5971,
+  "output_tokens": 1116
  }
 }
