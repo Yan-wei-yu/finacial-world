@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T18:27:12Z",
+ "generated_at": "2026-12-19T05:46:52Z",
  "upcoming": [
   {
    "symbol": "TSM",
@@ -92,10 +92,10 @@
    "date": "2027-01-27",
    "datetime": "2027-01-27T21:00:00Z",
    "session": "盤後",
-   "eps_est": 4.85298,
+   "eps_est": 4.85089,
    "eps_low": 4.78,
-   "eps_high": 4.97073,
-   "rev_est": 96690191080.0,
+   "eps_high": 4.97,
+   "rev_est": 96665390130.0,
    "rev_currency": "USD",
    "is_holding": false
   },
@@ -207,7 +207,7 @@
    "eps_est": 2.49111,
    "eps_low": 2.36,
    "eps_high": 2.8,
-   "rev_est": 244964608360.0,
+   "rev_est": 245001670860.0,
    "rev_currency": "USD",
    "is_holding": false
   },
@@ -278,6 +278,20 @@
    "eps_low": 3.53,
    "eps_high": 3.91,
    "rev_est": 38800472370.0,
+   "rev_currency": "USD",
+   "is_holding": false
+  },
+  {
+   "symbol": "RGTI",
+   "name_zh": "Rigetti",
+   "group": "peer",
+   "date": "2027-03-04",
+   "datetime": "2027-03-04T21:00:00Z",
+   "session": "盤後",
+   "eps_est": -0.055,
+   "eps_low": -0.06,
+   "eps_high": -0.05,
+   "rev_est": 9232330.0,
    "rev_currency": "USD",
    "is_holding": false
   }
