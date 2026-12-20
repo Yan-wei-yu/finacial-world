@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T17:47:33Z",
+ "generated_at": "2026-12-20T17:58:23Z",
  "holdings": [
   {
    "symbol": "NOK",
@@ -2918,14 +2918,14 @@
   "TWD=X": {
    "symbol": "TWD=X",
    "name": "USD/TWD",
-   "price": 33.102,
+   "price": 33.103,
    "prev_close": 33.105,
-   "change": -0.003,
+   "change": -0.002,
    "change_pct": -0.01,
    "currency": "TWD",
    "market_state": "CLOSED",
    "ext": null,
-   "as_of": "2026-12-20T17:45:48Z",
+   "as_of": "2026-12-20T17:55:55Z",
    "high_52w": 33.299,
    "low_52w": 31.1187,
    "history": [
@@ -3191,7 +3191,7 @@
     },
     {
      "d": "2026-12-20",
-     "c": 33.102
+     "c": 33.103
     }
    ],
    "source": "info",
@@ -5541,7 +5541,7 @@
    "value": 10.62,
    "unit": "%",
    "adr_price": 355.06,
-   "implied_price": 320.98,
+   "implied_price": 320.97,
    "history": [
     {
      "d": "2026-11-06",
@@ -5667,7 +5667,7 @@
   }
  ],
  "fx": {
-  "USDTWD": 33.102
+  "USDTWD": 33.103
  },
  "errors": []
 }
