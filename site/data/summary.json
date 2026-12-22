@@ -1,147 +1,129 @@
 {
- "headline": "Alphabet帶動那指走高，費半逆勢收跌，殖利率5%壓抑",
+ "headline": "Alphabet帶動那指走高，費半受記憶體與出口管制拖累走弱",
  "mood": "中性",
- "mood_reason": "那指收漲但費半走弱，資金轉向軟體與雲端，10年期殖利率高檔",
+ "mood_reason": "那指與標普收漲，但費半下跌、那指期貨轉弱、10年債殖利率5.01%偏高。",
  "key_points": [
   {
-   "title": "Gemini新模型點火，科技股分化",
-   "detail": "Alphabet因新Gemini模型與連續AI發布走強，盤中一度漲約4%，收漲2.61%，帶動那指收漲0.52%；費半則下跌0.67%，盤中曾跌1.9%，出現逆勢走弱。",
-   "impact": "中性",
+   "title": "Alphabet連四漲，領軍科技股",
+   "detail": "Alphabet因新Gemini模型與密集推出AI產品，四個交易日累計上漲約一成，收盤漲2.61%，帶動那指收漲0.52%。摩根大通也將其列為2027年首選。",
+   "impact": "利多",
    "sources": [
     {
+     "n": 2,
+     "title": "Gemini Agent打通Gmail！Alphabet四日大漲10% 摩根大通列2027年首選",
+     "url": "https://news.cnyes.com/news/id/6701111",
+     "source": "鉅亨網"
+    },
+    {
      "n": 7,
+     "title": "Alphabet快速推出AI產品過去四個交易日股價累升一成美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNlg0SzZ6Z0xSX0tTbEE0WDR1OUxnbzVpZVhVQkNzRnRXNm1lenpxdEl6d25ueTBXOTNiYzlaVV9UQ080SDcwX2hTTHBOQjZRenZhNDk3UG5hT0syam9SSi1SbGZ5bHZqMVJOdzlSUDFaeEY1MzFyNzBKYmJ1aldBQUJ5RmZIbk1XbkdV?oc=5",
+     "source": "AASTOCKS.com"
+    },
+    {
+     "n": 8,
+     "title": "美股：新款AI模型＋美軍雲端訂單雙利多，Alphabet股價追高2.72%連四紅",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ2tpZXVPaTRRMXJxV3VKYkZuTGhJZmpKUVVpV1Q4TlVQVjFQYkl5ZHRVQk5obVE3RTdScmJ4STh2eUZJR3J3eE5vNU9yRkZ3bVhudmV2aUZxOXFscm0tQjcxcGNYb1FteExBMGpYaEM3YkNXaDFyaHJUTlpBSG5VTTlxdVFhMEN1?oc=5",
+     "source": "富聯網"
+    },
+    {
+     "n": 9,
+     "title": "Stock Market Today, Dec. 21: Google Parent Alphabet Rises on Praise for Gemini Helium AI Model",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-google-parent-alphabet-rises-on-praise-for-gemini-helium-ai-model/?.tsrc=rss",
+     "source": "Yahoo Finance"
+    }
+   ]
+  },
+  {
+   "title": "費半逆勢下跌，晶片出口管制添壓",
+   "detail": "費半收跌0.67%，盤中一度跌1.9%。SK海力士下跌4.5%，原因是美國晶片出口法案送交川普；MATCH法案也把管制延伸到HBM後段製程設備。中國同時約談兩大記憶體廠。",
+   "impact": "利空",
+   "sources": [
+    {
+     "n": 10,
      "title": "Google新AI模型掀成本戰 美股科技股領漲、費半逆勢走弱",
      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5BMHlBUWQxWkxVMXhVUkxEUm1vOUJIS2Y3X0pEZkdELVAxOHNJYUdnbDV5djBDN3FJN2pHUWpOelkyQnJsaklremNxa2VJWm8zUlRIc3oxU3dhWV9FSmJLY3VQVDV2OERkVmRtTjVaQ0lsVTBKa3UyVDNB?oc=5",
      "source": "BigGo 財經"
     },
     {
-     "n": 8,
+     "n": 11,
      "title": "美股盤中／道瓊漲近180點 Alphabet漲4%、費半跌1.9%",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pVTh3WjhhNHNHNkZFSm5FQU5yY0o5OVFCZ08tVnNjaFNLbXJEQTQ5Y1p4cmV6LXBOVUx2U1E5cVQyWVJHeUloZFZXbE54UEl4RmVJSFVn?oc=5",
      "source": "優分析 UAnalyze"
     },
     {
-     "n": 14,
-     "title": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV2RnZ1FyelBaWDJTNVFZaldTOElTQTIwMzJCa1h5LW43bVNrUnJrX2J4TnpPMUNtcEs4cFR6b0JPLUJWYmhueXhzSk95ekp5Rk1qbkR6MEpoSTRMM3plcnRyd3IxVlQtRHBid09hRy1rajE1VDlzcWFkaUtuT1EwblViVXBsZVpENlViaU1MQWR5eE1oZkMzZGpWT2NOWGNZcnN6VE16YXVzZFNhQUU0?oc=5",
-     "source": "MarketWatch"
+     "n": 16,
+     "title": "美國出手阻中國HBM自主化？ MATCH法案管制延伸至後段製程設備",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcWd1d2hyZExLRjZEM2ppZmtUVm54ODEwVmVHbjZjREFfdS1tT0pMRWlWRkFvUE12Q2lLSkxZdFRuN05oMVNaVjg4czl4aWJDcmJZZFA2cVlzOS1waUdpX1NxLVExbEdDbFlOZnJ2dVlaREJhc21LMXlVNjVmQ0NnTC1aTTBGVk4tem85VU93?oc=5",
+     "source": "DIGITIMES"
     },
     {
-     "n": 19,
-     "title": "Alphabet Stock Jumps as Google Unleashes New Gemini AI Model",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVlJTdmpTVV8xVk10WXVYMjhkUW9yM0J2ZVRzVHlRV1p0WkxlSmpteHNrTDVVd0xZUXZERHVMaUcwa3VQOHZoYWJZYi1wT2tPSnlwd3A5Vkk3YUVnNFpvUkFXQWk0STdkQ1RvN2l6ZXNmNS1DT19RTDZ1bnJtSWdhWEdLQnFfVTQtUG9JUE0tcm1LOVpVakFnTGtEQjJVZFU3ZHlWcVBNNXZ3aTA0MHpMbm1rbjlGLUFqelhkNQ?oc=5",
-     "source": "TradingView"
+     "n": 32,
+     "title": "China Summons Two Major Memory Chip Makers Amid U.S. Semiconductor Export Controls",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5YY0RQdFV5U3BCZTVVbEUzdldWZGloVHhDX0lKUFg0aDFwOWlHbExjcUVoNGRxcjE5TWNreXQweXVUaWVXcS1UeEdZYjhXaGg1Vl9KVlphczd5c3NlcUxYTTFvWk9jZGNzR00xdExB?oc=5",
+     "source": "news.sbs.co.kr"
     }
    ]
   },
   {
-   "title": "費半承壓：成本戰與晶片管制",
-   "detail": "新聞指Google新AI模型掀起成本戰，晶片股相對疲弱。另有美國參議院通過晶片出口管制，並傳出針對中國DRAM的TSV與混合鍵合設備加嚴管制，對記憶體與設備鏈偏負面。",
+   "title": "高殖利率與債券供給壓力",
+   "detail": "美債10年殖利率升至5.01%，美元指數也走強。2027年全球債券發行量恐創新高，AI與政府爭搶資金。油價上漲讓通膨風險重新受到關注。",
    "impact": "利空",
    "sources": [
-    {
-     "n": 7,
-     "title": "Google新AI模型掀成本戰 美股科技股領漲、費半逆勢走弱",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5BMHlBUWQxWkxVMXhVUkxEUm1vOUJIS2Y3X0pEZkdELVAxOHNJYUdnbDV5djBDN3FJN2pHUWpOelkyQnJsaklremNxa2VJWm8zUlRIc3oxU3dhWV9FSmJLY3VQVDV2OERkVmRtTjVaQ0lsVTBKa3UyVDNB?oc=5",
-     "source": "BigGo 財經"
-    },
-    {
-     "n": 16,
-     "title": "U.S. Senate tightens China AI chip regulations… Will Samsung Electronics and SK hynix's reliance on U.S. Big Tech increase?",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwTUliTk8zSjJ5NHR1NXBrYkFJWUJHQzN4cDdydFFkSDB6TV9YRFF4WjlIRUtGTkpmYmRSMTBRNjVmMzhGcm9lUDFvTkFNQlRJeWpKcHBLTTJqUnQxeFFlU1RSa0ZvT1ozakQxYlVjelA?oc=5",
-     "source": "머니투데이"
-    },
     {
      "n": 37,
-     "title": "China’s HBM Restrictions Weren’t Enough For The U.S. As It Now Targets Its Rival’s In-House DRAM Goals With Stricter Controls On TSV & Hybrid Bonding Tools",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAtRXQtMlNFMS15U3d5SFNIZTNXYWhqYUUzTC1hM0k3cXdUSWNlX3hxdXpST2hUUkRfdlJDQkc4ZFpuWVdmbVQ0cks2OVc0TGFhUTNQUWVXaHN1aUJPQ1I0QkhleGVIVnRaaWVSeEU4NmpCMnhzQWJJ0gF8QVVfeXFMT0xmTFpZVldwUmxPX0R6ckJGa2dnR0lZY21uZHdVY2FnUEpFSnRXT19aajhKNDNEM1g1c2x5aFlueWZHOVpiUkJ1QUpXdXNVSVdJelA3RnZ0TzBXLUN3TGF0V1JNOW1jX3A2MHNKemk1c3R5OC1CQVNCRHRGNg?oc=5",
-     "source": "Wccftech"
-    },
-    {
-     "n": 39,
-     "title": "Morning Brief: Chip Export Controls Pass US Senate; China Plans More Proactive Fiscal Policy; Australia Is Already in a ‘Mild Recession’",
-     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQd1U4am5QWnFQSHFYcEE3V3RxU1ZSOS12dGZTX0R0bzNZMjlDVWVRRFpGVkhBeExOUkJ6Nnl0dlFKWXlYVG50ZmpVSk1VbUtrdWMzTE8zWVYweHQwRzMwNzhabDdFU3p0c1ZaUHpKdklzSnFSV051V1pjTjZGQmQ3bHFobVpFd2xZUDloNWwwQUtySE9rZXM1NEhEUE1iTll6d24yNWpTcFYySkh4bDlnQjVNdF9jMWNNcDVZTDY5WERycTVWdzItZ0IybGJMSjZIeVZteHQ0Q1N3M1gzenU0XzRHZGV0eG1leWhSYkhJcEltQ1MyNUtXX1owcw?oc=5",
-     "source": "www.christophe-barraud.com"
-    }
-   ]
-  },
-  {
-   "title": "AI資本支出與估值疑慮",
-   "detail": "摩根大通與伯恩斯坦認為2027年AI資本支出將轉向信用紀律；也有人警告AI估值過高，並點名輝達風險。債券發行量預期創高，AI與政府搶資金。",
-   "impact": "利空",
-   "sources": [
-    {
-     "n": 11,
-     "title": "JPMorgan, Bernstein See AI Capex Boom Giving Way To Credit Discipline In 2027 — Meta, Google, Hyperscalers Better Placed To Reap Gain",
-     "url": "https://stocktwits.com/news-articles/markets/equity/jp-morgan-bernstein-see-ai-capex-boom-giving-way-to-credit-discipline-in-2027-meta-google-hyperscalers-better-placed-to-reap-gain/cNdQcNHRa3L?.tsrc=rss",
-     "source": "Yahoo Finance"
-    },
-    {
-     "n": 12,
-     "title": "Paul Isaac Warns Of AI Valuation Excesses, Flags Nvidia Risks While Eyeing Opportunities In Amazon, Alphabet, Energy And Gold Stocks",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMnl6UWJ3c0dtU01yc3RJRDRpa3RCak5ETmRtNTZpSlFRbm5TampVQTdhS1RYQ2g3M3R2YjRHc00yOFlNNXVZeE1wU3dEcXY3Yy1iaEhob2UyUnNWNldrUTZjY2VKSzlWQ09JNHNFMkVWVGFiNF9SRW81cWpHaWxOS3hVY0RTRjRWcG9kTURnNzByc1JZQ3E2aFFn?oc=5",
-     "source": "Yahoo Finance"
-    },
-    {
-     "n": 34,
      "title": "史上最大發債潮！AI與政府爭搶資金 全球2027年債券發行量恐創新高",
      "url": "https://news.cnyes.com/news/id/6700595",
      "source": "鉅亨網"
     },
     {
-     "n": 35,
-     "title": "資深策略師賣光股票 示警美股恐崩30%！他看到哪三大危機？",
-     "url": "https://news.cnyes.com/news/id/6700910",
-     "source": "鉅亨網"
+     "n": 40,
+     "title": "Gold Extends Loss as Rally in Crude Oil Revives Inflation Risks",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYjZ3QWgyTU9pU3FtMHFCODREQThKempoNFBEZlBOc19vZHdNdnBmajg1X1BMX0NOcHF1MjRsVGVud0w3b01UUENhWE5xUGFKZ3B6c2d6OEZpNkUtNUpKNUVFQ3ItTUVidkJQdUJmbDR0RVRzeXlPRHE1YWEzcHYtdkFUYnE5N2xJSDRUakxLanZzYTk2MGdMQXlROHpNQzdOVEg0UVB4djc5X3RrXzMzWHN3?oc=5",
+     "source": "Bloomberg.com"
     }
    ]
   },
   {
-   "title": "殖利率與通膨數據待檢驗",
-   "detail": "美債10年殖利率在5.01%，利率偏高。市場關注通膨與升息風險，核心PCE將於12/23公布，預期月增0.2%，前值0.3%。",
+   "title": "AI電力瓶頸浮現",
+   "detail": "PJM警告電力缺口達6,500兆瓦，明夏可能輪流停電。多家科技巨頭搶聘能源專家，顯示電力是AI擴張的限制。",
    "impact": "利空",
    "sources": [
     {
-     "n": 2,
-     "title": "Can Fed Hikes Stop Amazon's AI Build-Out?",
-     "url": "https://www.trefis.com/stock/amzn/articles/636900/can-fed-hikes-stop-the-ai-build-out-none-of-the-last-5-ended-that-way/2026-12-21?.tsrc=rss",
-     "source": "Yahoo Finance"
+     "n": 13,
+     "title": "美電網遭AI擠爆！PJM示警：電力缺口達6500兆瓦 資料中心熱潮恐釀明夏輪流停電",
+     "url": "https://news.cnyes.com/news/id/6701449",
+     "source": "鉅亨網"
     },
     {
-     "n": 33,
-     "title": "Wall Street higher as investors eye AI, inflation risks",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
-     "source": "Reuters"
-    },
-    {
-     "n": 36,
-     "title": "Nvidia, Anthropic, Stock Market, PCE | December 21 Barron's Daily",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeUdpbnkweGJ1cEV5bjNFYnVYMlVwSjd0U0JZOVprTUFUWURIQ0pIZm9oY25QUE9vWjhqd1VfeW54UHpLQjJTdmZ6U21aMjNmbGxsSXRPVDgyUkpDYlVUQ3BmYW9MVTFXQmZXaTdJWHdSWEVjQmVDeU9DckFqYmwxeQ?oc=5",
-     "source": "Barron's"
+     "n": 14,
+     "title": "電力成AI最大瓶頸！Anthropic開48.5萬美元年薪挖人 輝達微軟亞馬遜全在招能源專家",
+     "url": "https://news.cnyes.com/news/id/6701069",
+     "source": "鉅亨網"
     }
    ]
   },
   {
-   "title": "年末情緒仍有支撐",
-   "detail": "恐慌指數降至17.00，港股科技股大漲，也有報導指全球股市出現4年來首次買進訊號，但美銀Hartnett仍在場邊觀望。",
-   "impact": "利多",
+   "title": "大型券商看多，但也有人示警",
+   "detail": "摩根士丹利看好標普500在2027年底上看8,700點，並點名AI與半導體股。也有策略師示警股市恐大跌30%。市場觀點分歧。",
+   "impact": "中性",
    "sources": [
     {
-     "n": 1,
-     "title": "〈美股早盤〉年末行情有戲？科技股帶隊走高 三大指數挑戰連四漲",
-     "url": "https://news.cnyes.com/news/id/6700696",
-     "source": "鉅亨網"
-    },
-    {
      "n": 6,
-     "title": "〈港股盤後〉科技股領漲 恒指連二漲 恒科飆逾2.5%創三周最佳",
-     "url": "https://news.cnyes.com/news/id/6700354",
+     "title": "大摩喊進美股！首席策略師：多頭重新啟動 標普500還有20%漲幅",
+     "url": "https://news.cnyes.com/news/id/6701102",
      "source": "鉅亨網"
     },
     {
-     "n": 40,
-     "title": "全球股市4年來首現買進訊號 美銀Hartnett仍在場邊觀望下月4大關鍵日",
-     "url": "https://news.cnyes.com/news/id/6700080",
+     "n": 35,
+     "title": "大摩Wilson：美股修正告終！ 2027年底標普500上看8,700點 首選AI與半導體股",
+     "url": "https://news.cnyes.com/news/id/6701051",
+     "source": "鉅亨網"
+    },
+    {
+     "n": 38,
+     "title": "資深策略師賣光股票 示警美股恐崩30%！他看到哪三大危機？",
+     "url": "https://news.cnyes.com/news/id/6700910",
      "source": "鉅亨網"
     }
    ]
@@ -150,56 +132,68 @@
  "holdings": [
   {
    "symbol": "GOOG",
-   "note": "收漲2.61%至285.87，受新Gemini模型與AI發布帶動；盤後小漲0.19%。",
+   "note": "收盤上漲2.61%，受惠新Gemini模型與AI產品。不過AI搜尋可能侵蝕廣告點擊，義大利監管機構也展開調查，這些是風險。",
    "sources": [
     {
-     "n": 7,
-     "title": "Google新AI模型掀成本戰 美股科技股領漲、費半逆勢走弱",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5BMHlBUWQxWkxVMXhVUkxEUm1vOUJIS2Y3X0pEZkdELVAxOHNJYUdnbDV5djBDN3FJN2pHUWpOelkyQnJsaklremNxa2VJWm8zUlRIc3oxU3dhWV9FSmJLY3VQVDV2OERkVmRtTjVaQ0lsVTBKa3UyVDNB?oc=5",
-     "source": "BigGo 財經"
+     "n": 2,
+     "title": "Gemini Agent打通Gmail！Alphabet四日大漲10% 摩根大通列2027年首選",
+     "url": "https://news.cnyes.com/news/id/6701111",
+     "source": "鉅亨網"
     },
     {
-     "n": 19,
-     "title": "Alphabet Stock Jumps as Google Unleashes New Gemini AI Model",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVlJTdmpTVV8xVk10WXVYMjhkUW9yM0J2ZVRzVHlRV1p0WkxlSmpteHNrTDVVd0xZUXZERHVMaUcwa3VQOHZoYWJZYi1wT2tPSnlwd3A5Vkk3YUVnNFpvUkFXQWk0STdkQ1RvN2l6ZXNmNS1DT19RTDZ1bnJtSWdhWEdLQnFfVTQtUG9JUE0tcm1LOVpVakFnTGtEQjJVZFU3ZHlWcVBNNXZ3aTA0MHpMbm1rbjlGLUFqelhkNQ?oc=5",
-     "source": "TradingView"
+     "n": 5,
+     "title": "意大利監管機構對谷歌和微軟展開調查，涉及AI及Xbox遊戲服務美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVk13VHRFeWpaNU1UeTc2SzQzOW1NNlRYbmhYa2lhUjhIUzBHVFlSWFZuWWR0ZW10TzFNaHF4d0toakx3YjE2Z3JqTm96NUtVWS1wMFphdmdhR0J2dnJMbnlYZEJzWXVNeGVvYkVBcXUzYWlRTmgtLWphaHFMOEV2Uk1zYUJBYlo2elE?oc=5",
+     "source": "AAstocks"
     },
     {
-     "n": 31,
-     "title": "Alphabet Stock Rallies as Gemini Launch Reignites AI Optimism",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRGxfaXYwLWM2YTNvTm42RVNzYkl2eXFPeDVrcVlyZmNyVDhOdzN5anE0Ukc3dVZLQko4ZVpINERJNUdobU0wRV81Vnp4RkJXcFJQMThkc3ZDV0hPTVVWZ0xHOFJ6VlZBWUJ2MzUxSzdWYkFILVJBYVY4aUhVQ3REYWRRNktGOXc1ZzZHYUVaUXZLTl9FRkNxWDZxaWdlZm9fYTZmeDZ6ZDN1WDV6TGxPaHlOLVZMRlZnRnBWNkdoSQ?oc=5",
-     "source": "Benzinga"
+     "n": 8,
+     "title": "美股：新款AI模型＋美軍雲端訂單雙利多，Alphabet股價追高2.72%連四紅",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ2tpZXVPaTRRMXJxV3VKYkZuTGhJZmpKUVVpV1Q4TlVQVjFQYkl5ZHRVQk5obVE3RTdScmJ4STh2eUZJR3J3eE5vNU9yRkZ3bVhudmV2aUZxOXFscm0tQjcxcGNYb1FteExBMGpYaEM3YkNXaDFyaHJUTlpBSG5VTTlxdVFhMEN1?oc=5",
+     "source": "富聯網"
+    },
+    {
+     "n": 26,
+     "title": "AI回答擠壓「搖錢樹」，Google測試新廣告產品",
+     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQZlhFaXA0dWllOEJpUGtDMkhuay1fYnRQOVRNVzE2cDltY2dKc0JjSkRETFlFQlRMS3ExQzJ3bWQ5dnN2Rzl2eWZoU1FSd1IzTlRKZE1oRzhNSkdoeU41Vl9Nb0Z6b2VHajJINlZKaF9vazVIdkt0aXNqN2hPdGkwaVRPSWZSaWV6MFl5RnRDVTJOUnpOQTZ2cDVtZHVpT0stUEtjTjBOYUpUTDF4amFwYWNTcjIyWlpSLTZFbHNuMldaZmhKRGltT2xSOVRneHpHM1I4T3BUbTVNNlVvX0Y2ZlFuSEczX1RRbV82LVF6cmNIeEZVREtyZjhMc1hBQnVYaEo0?oc=5",
+     "source": "华尔街日报中文网"
     }
    ]
   },
   {
    "symbol": "DRAM",
-   "note": "收漲0.24%、盤後小跌0.21%。美國加嚴對中國DRAM設備管制，短線消息面有分歧；SK海力士ADR溢價達40.48%。",
+   "note": "盤後下跌1.36%。SK海力士下挫、美中晶片管制與中國約談記憶體廠，使記憶體族群消息面偏空。",
    "sources": [
     {
      "n": 16,
-     "title": "U.S. Senate tightens China AI chip regulations… Will Samsung Electronics and SK hynix's reliance on U.S. Big Tech increase?",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwTUliTk8zSjJ5NHR1NXBrYkFJWUJHQzN4cDdydFFkSDB6TV9YRFF4WjlIRUtGTkpmYmRSMTBRNjVmMzhGcm9lUDFvTkFNQlRJeWpKcHBLTTJqUnQxeFFlU1RSa0ZvT1ozakQxYlVjelA?oc=5",
-     "source": "머니투데이"
+     "title": "美國出手阻中國HBM自主化？ MATCH法案管制延伸至後段製程設備",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcWd1d2hyZExLRjZEM2ppZmtUVm54ODEwVmVHbjZjREFfdS1tT0pMRWlWRkFvUE12Q2lLSkxZdFRuN05oMVNaVjg4czl4aWJDcmJZZFA2cVlzOS1waUdpX1NxLVExbEdDbFlOZnJ2dVlaREJhc21LMXlVNjVmQ0NnTC1aTTBGVk4tem85VU93?oc=5",
+     "source": "DIGITIMES"
     },
     {
-     "n": 37,
-     "title": "China’s HBM Restrictions Weren’t Enough For The U.S. As It Now Targets Its Rival’s In-House DRAM Goals With Stricter Controls On TSV & Hybrid Bonding Tools",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAtRXQtMlNFMS15U3d5SFNIZTNXYWhqYUUzTC1hM0k3cXdUSWNlX3hxdXpST2hUUkRfdlJDQkc4ZFpuWVdmbVQ0cks2OVc0TGFhUTNQUWVXaHN1aUJPQ1I0QkhleGVIVnRaaWVSeEU4NmpCMnhzQWJJ0gF8QVVfeXFMT0xmTFpZVldwUmxPX0R6ckJGa2dnR0lZY21uZHdVY2FnUEpFSnRXT19aajhKNDNEM1g1c2x5aFlueWZHOVpiUkJ1QUpXdXNVSVdJelA3RnZ0TzBXLUN3TGF0V1JNOW1jX3A2MHNKemk1c3R5OC1CQVNCRHRGNg?oc=5",
-     "source": "Wccftech"
+     "n": 32,
+     "title": "China Summons Two Major Memory Chip Makers Amid U.S. Semiconductor Export Controls",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5YY0RQdFV5U3BCZTVVbEUzdldWZGloVHhDX0lKUFg0aDFwOWlHbExjcUVoNGRxcjE5TWNreXQweXVUaWVXcS1UeEdZYjhXaGg1Vl9KVlphczd5c3NlcUxYTTFvWk9jZGNzR00xdExB?oc=5",
+     "source": "news.sbs.co.kr"
+    },
+    {
+     "n": 33,
+     "title": "SK Hynix falls 4.5% and Kospi 1.8% as US chip export bill heads to Trump",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeFZ6WnBHcjIxZnhoOW1FZElid3o5OGZuR0lGUGZIcFdtdndwcjBKSHhBOVhETFZyeXJjYkRfSDJhMlh5UzlxTGZGdG9ZSUtmeWJJbUt5T3BOdHRMNUtPUjB4MDQtMHhiUlItRkJYdm1YZWh5d3llYmg2R2hsMkpOaXExdVFFQ3Z2SlVMcEhURThDUjg?oc=5",
+     "source": "MLQ.ai"
     }
    ]
   },
   {
    "symbol": "NOK",
-   "note": "收盤8.37、盤後持平，所給新聞沒有直接相關消息；下次財報為1/28盤前。",
+   "note": "提供的新聞中沒有直接相關報導。盤後小跌0.36%，下次財報在2027/1/28。",
    "sources": []
   }
  ],
  "watch_next": [
   {
    "when": "12/22 23:00",
-   "what": "經濟諮商會消費者信心，預期101.6，前值103.3"
+   "what": "美國經濟諮商會消費者信心（預期101.6，前值103.3）"
   },
   {
    "when": "12/23 21:30",
@@ -210,15 +204,15 @@
    "what": "日本央行總裁植田和男談話"
   },
   {
-   "when": "12/22 至 12/23",
-   "what": "留意費半能否止跌，以及晶片出口管制後續消息"
+   "when": "持續關注",
+   "what": "美國晶片出口法案進展與中國對記憶體廠的回應"
   }
  ],
- "generated_at": "2026-12-21T21:52:26Z",
+ "generated_at": "2026-12-22T07:06:18Z",
  "model": "claude-sonnet-5-5",
  "news_count": 40,
  "usage": {
-  "input_tokens": 5858,
-  "output_tokens": 1225
+  "input_tokens": 5851,
+  "output_tokens": 1233
  }
 }
