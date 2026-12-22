@@ -1,11 +1,11 @@
 {
- "headline": "美對中晶片管制升級，費半重挫4.9%，那指跌1.31%",
+ "headline": "對中晶片管制升級，費半重挫4.73%，那指跌1.27%",
  "mood": "偏空",
- "mood_reason": "晶片管制法案引發半導體賣壓，費半大跌，美債殖利率5.02%偏高，PCE待公布",
+ "mood_reason": "晶片管制法案引爆半導體賣壓，費半大跌，美債殖利率5.02%偏高，那指期貨續跌1.5%。",
  "key_points": [
   {
-   "title": "美國晶片管制法案升級，半導體遭殺",
-   "detail": "國會通過對中晶片管制法案，只差川普簽字。輝達盤前一度重挫5%，博通收盤前跌約4%，費半收跌4.90%。法案也延伸至後段製程設備。",
+   "title": "對中晶片管制法案觸發半導體賣壓",
+   "detail": "美國會通過對中晶片管制法案，只差川普簽字。輝達盤前一度重挫5%，SK海力士ADR報導下跌6%，費半收跌4.73%。",
    "impact": "利空",
    "sources": [
     {
@@ -21,41 +21,47 @@
      "source": "鉅亨網"
     },
     {
-     "n": 18,
+     "n": 19,
      "title": "美晶片管制法案只差川普簽字！為何歐盟不滿、南韓卻鬆口氣？",
      "url": "https://news.cnyes.com/news/id/6701810",
      "source": "鉅亨網"
     },
     {
-     "n": 22,
-     "title": "美國出手阻中國HBM自主化？ MATCH法案管制延伸至後段製程設備",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcWd1d2hyZExLRjZEM2ppZmtUVm54ODEwVmVHbjZjREFfdS1tT0pMRWlWRkFvUE12Q2lLSkxZdFRuN05oMVNaVjg4czl4aWJDcmJZZFA2cVlzOS1waUdpX1NxLVExbEdDbFlOZnJ2dVlaREJhc21LMXlVNjVmQ0NnTC1aTTBGVk4tem85VU93?oc=5",
-     "source": "DIGITIMES"
+     "n": 28,
+     "title": "SK hynix Sinks 6% on 331-0 China Chip Bill: “China Can’t Buy the Best Chips”",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQjhlNEJJSzd5cGlCZGhOZTRxd0FaYWhMTzEya09UM1p3MWthYXl1bDgyUWxGWEZDNm1mYVZ4Q3VOdXd4TTlwRWZRZDRVRjFkdE5neWhCVnRHRlc1eHVlV1lHT0NWYXJfNFNwUFRFTjFlaGJqV3doaXVqVVZ1d1lxaEtseVFiUHY4SWRkZDlB?oc=5",
+     "source": "Yahoo Finance"
     }
    ]
   },
   {
-   "title": "記憶體族群承壓",
-   "detail": "管制法案被指針對中國HBM自主化，DRAM ETF收跌4.77%。資料顯示南韓對法案反應相對鬆口氣，但SK海力士ADR溢價仍高達41.16%。",
+   "title": "管制延伸至HBM與後段設備",
+   "detail": "MATCH法案管制延伸到後段製程設備，目標是阻礙中國HBM自主化。記憶體族群受壓，美國HBM投資潮對韓國設備商則可能有商機。",
    "impact": "利空",
    "sources": [
     {
-     "n": 18,
-     "title": "美晶片管制法案只差川普簽字！為何歐盟不滿、南韓卻鬆口氣？",
-     "url": "https://news.cnyes.com/news/id/6701810",
-     "source": "鉅亨網"
+     "n": 17,
+     "title": "美國HBM投資潮雙面刃 韓設備商搶商機、記憶體雙雄中國廠兩難",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zanJfV0J5TmlRbjFNWHJfcUp4YkpnUEFMYlh2cjhpNUVuRXRhaDdkWkFZeEhHTl9pYzJVcWFOcFlISzdjTmtzX1FVMUlyWkJhdXJna1FOM0p3OGNxZUR0bWd4V2JDckxlZERv?oc=5",
+     "source": "DIGITIMES"
     },
     {
-     "n": 22,
+     "n": 23,
      "title": "美國出手阻中國HBM自主化？ MATCH法案管制延伸至後段製程設備",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcWd1d2hyZExLRjZEM2ppZmtUVm54ODEwVmVHbjZjREFfdS1tT0pMRWlWRkFvUE12Q2lLSkxZdFRuN05oMVNaVjg4czl4aWJDcmJZZFA2cVlzOS1waUdpX1NxLVExbEdDbFlOZnJ2dVlaREJhc21LMXlVNjVmQ0NnTC1aTTBGVk4tem85VU93?oc=5",
      "source": "DIGITIMES"
+    },
+    {
+     "n": 28,
+     "title": "SK hynix Sinks 6% on 331-0 China Chip Bill: “China Can’t Buy the Best Chips”",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQjhlNEJJSzd5cGlCZGhOZTRxd0FaYWhMTzEya09UM1p3MWthYXl1bDgyUWxGWEZDNm1mYVZ4Q3VOdXd4TTlwRWZRZDRVRjFkdE5neWhCVnRHRlc1eHVlV1lHT0NWYXJfNFNwUFRFTjFlaGJqV3doaXVqVVZ1d1lxaEtseVFiUHY4SWRkZDlB?oc=5",
+     "source": "Yahoo Finance"
     }
    ]
   },
   {
-   "title": "AI資本支出疑慮浮現",
-   "detail": "巴克萊調查顯示，多數投資人預期AI燒錢潮最晚2028年見頂；另有策略師警告明年標普500恐大跌。不過也有看多聲音。",
+   "title": "AI資本支出見頂疑慮",
+   "detail": "巴克萊調查顯示，多數投資人預期AI燒錢潮最晚2028年見頂。另有電網電力缺口，可能衝擊資料中心擴建。",
    "impact": "利空",
    "sources": [
     {
@@ -65,53 +71,22 @@
      "source": "鉅亨網"
     },
     {
-     "n": 33,
+     "n": 16,
+     "title": "美電網遭AI擠爆！PJM示警：電力缺口達6500兆瓦 資料中心熱潮恐釀明夏輪流停電",
+     "url": "https://news.cnyes.com/news/id/6701449",
+     "source": "鉅亨網"
+    },
+    {
+     "n": 35,
      "title": "GOOG Alphabet - Majority of investors see an AI capex cliff by 2028, Barclays survey shows - 股市爆料同學會",
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9pX3REYnpmTnREVXZGTEZ5M0V4Qy1qckZQOU9yOUl3eVh4eDJWZzlvSGd0N0pkaVVqQmpGeUItTXZmNXRhU1BiWmRrUGpZTjhzazhmcjhNWlY?oc=5",
      "source": "CMoney"
-    },
-    {
-     "n": 36,
-     "title": "從看好AI到清空持股！策略師揭3大警訊 標普500明年恐跌30%",
-     "url": "https://news.cnyes.com/news/id/6701527",
-     "source": "鉅亨網"
-    },
-    {
-     "n": 6,
-     "title": "大摩喊進美股！首席策略師：多頭重新啟動 標普500還有20%漲幅",
-     "url": "https://news.cnyes.com/news/id/6701102",
-     "source": "鉅亨網"
     }
    ]
   },
   {
-   "title": "核心PCE與GDP終值將公布",
-   "detail": "台灣時間12/23 21:30公布核心PCE月增率（預期0.2%，前值0.3%）與GDP終值。10年期美債殖利率5.02%偏高，油價上漲也再度引發通膨疑慮。",
-   "impact": "中性",
-   "sources": [
-    {
-     "n": 12,
-     "title": "【美股盤前1222】 Alphabet與Meta帶動漲勢？PCE將是觀察重點｜豐雲學堂 2026 年 12 月",
-     "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNUGNQaEU3c2JRUUpwOGZFdFdBVTNYdWRwdFFtSVhJazRFLU9lMkZtY2JRM2FlMmRzb2JXbk5MRFUyVkkwYXJKTy1NZVI4aDJlZDM4YjAyUW9waDFJXzdQRERWejZsTDhtbF9LVjdWSlhXUk1ralhyS2tIeUx4VWhNbGtRcTRDNUJ4clZWRnc0YTRWbkcxNEN4VTdQdnFTMjBKNFlISTVYRjMzRkpXYVU5eGpEWUNjcVoyMUt6akxYcVpBUUhSaXhPNkd2cG5TMmZqdjJLbEQzamV5UTFOS1hHb1d2MV9QaV9KQV9xNk1LVzdyTjdGdWx5MzBJWVZMRktDS01CTkRXM1ZmYmV4MlE1cHZqZ0FKak04cjVvQnlTT1FlT1hWa19BbUUtZE14eTQtTHpmTjFPZUZrT3lROE5neEw1dTBmUm1tZnh3MGZrWnVaZ2xNc2Rv?oc=5",
-     "source": "永豐金證券"
-    },
-    {
-     "n": 15,
-     "title": "【研究觀點1221】外資回頭助攻震盪反彈！美股休市前先迎接PCE 與 GDP 終值，AI 禁令加嚴下聚焦工業電腦軟硬整合與生技在地製造｜豐雲學堂2026 年 12 月",
-     "url": "https://news.google.com/rss/articles/CBMi0gVBVV95cUxQX0FUVFRIV2VJTmhTLUVnaGxRRzZiSVNPWlJDV0M0bndwZFdCTFdVeGxEUDBaY2prdlFXQ3dxLXdQYk5Lc2x5SzV3OG1wNTU4bGpQclY2T3A1czlkNnVBZC13Z1A0UDJYMU9YTzVuUWtBSVRxc3pSUmF1YWVzX0hOb1lNby1VUFE5RmhLZUYybFVoSFo0QnJZdHFjalRfMFdKY2sxa0E0elAtSzBCenZIdDctYkF1QTB5ZGhxN1NmaHMwVW1oSlhhenA4YXBnRnhHbVE1dlFoSHY1WFFYVnh0dWlwcF9pNk1wSWVBZFRETzlUSWhvQkswQ2NsU2NPdFJMLWNWUUU5OVBJSXpEUHZodWNEV2J0eW5Kb0htMDY3b0lfZzdNM0xXM2Q5RmxpZi1EMEFTRjkzWWI5SWdjZUx0bUtBRE9SQnJUNUpiNWFNYTVLaXAwd0M4NzNKTVkwUTVlVmJCVnZBLU9DYkdnN0FURXZ5MG9XcWx2aVFEenA3R1BucFU0OGNNYlUxWWdzUG9QM2lyUDUxUlYwUmpteHlpNmVWeGEtOGQtaHJ2S2wzQWJBQ252Q1k3UXExbnctTElmZFR5MnhNYUVWaDg1STZZcHBLeHU2UmlqSXdRV29DdUMxdDNvOUZ0OElIZVNWN1VxWmNtVFhrNkZyQ0FkeTl6S3M0QlRsRkw1Mms3XzhWdndEdjNNZ1dkbUg0SWlSUE4ybGV4TmQwc3d4ZVl3TVVaWG94em5yX1o2YmVJZlRPQWV0NE9qdmtYbHdEakdiR2lEeDhYTU9DZ2xCTHBWbWhKM2VlcTZMWEdUYzZjaXJxZmh2ZG1BRHdtOXkxTlpvWkRIbW1ENzlMRkE4UTZ3QlMtT1E3TEF1ZzZYOVlxWTJBSHBySnJrNFNqMy1vbWpfRGtScDF5M2hZSDVrN0o5UHQyVXJGWHNFdXVLdHI5V2VUYjVfQQ?oc=5",
-     "source": "永豐金證券"
-    },
-    {
-     "n": 40,
-     "title": "Gold Extends Loss as Rally in Crude Oil Revives Inflation Risks",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYjZ3QWgyTU9pU3FtMHFCODREQThKempoNFBEZlBOc19vZHdNdnBmajg1X1BMX0NOcHF1MjRsVGVud0w3b01UUENhWE5xUGFKZ3B6c2d6OEZpNkUtNUpKNUVFQ3ItTUVidkJQdUJmbDR0RVRzeXlPRHE1YWEzcHYtdkFUYnE5N2xJSDRUakxLanZzYTk2MGdMQXlROHpNQzdOVEg0UVB4djc5X3RrXzMzWHN3?oc=5",
-     "source": "Bloomberg.com"
-    }
-   ]
-  },
-  {
-   "title": "Alphabet走勢相對抗跌",
-   "detail": "Gemini新模型、車用及雲端合作帶動Alphabet近四個交易日大漲約10%，摩根大通列為2027年首選。收盤僅跌0.19%，但電力缺口與AI資本支出也是疑慮。",
+   "title": "Alphabet近期走強，抗跌",
+   "detail": "Gemini新模型與雲端訂單帶動Alphabet四日大漲約10%，摩根大通列為2027年首選。GOOG收盤僅跌0.16%，相對抗跌。",
    "impact": "利多",
    "sources": [
     {
@@ -127,24 +102,61 @@
      "source": "Kotak Neo"
     },
     {
-     "n": 16,
-     "title": "美電網遭AI擠爆！PJM示警：電力缺口達6500兆瓦 資料中心熱潮恐釀明夏輪流停電",
-     "url": "https://news.cnyes.com/news/id/6701449",
-     "source": "鉅亨網"
+     "n": 14,
+     "title": "美股：新款AI模型＋美軍雲端訂單雙利多，Alphabet股價追高2.72%連四紅",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ2tpZXVPaTRRMXJxV3VKYkZuTGhJZmpKUVVpV1Q4TlVQVjFQYkl5ZHRVQk5obVE3RTdScmJ4STh2eUZJR3J3eE5vNU9yRkZ3bVhudmV2aUZxOXFscm0tQjcxcGNYb1FteExBMGpYaEM3YkNXaDFyaHJUTlpBSG5VTTlxdVFhMEN1?oc=5",
+     "source": "富聯網"
+    }
+   ]
+  },
+  {
+   "title": "PCE與GDP終值將公布",
+   "detail": "美債10年殖利率5.02%偏高。台灣時間今晚21:30公布核心PCE與GDP終值，可能影響降息預期與科技股評價。",
+   "impact": "中性",
+   "sources": [
+    {
+     "n": 12,
+     "title": "【美股盤前1222】 Alphabet與Meta帶動漲勢？PCE將是觀察重點｜豐雲學堂 2026 年 12 月",
+     "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNUGNQaEU3c2JRUUpwOGZFdFdBVTNYdWRwdFFtSVhJazRFLU9lMkZtY2JRM2FlMmRzb2JXbk5MRFUyVkkwYXJKTy1NZVI4aDJlZDM4YjAyUW9waDFJXzdQRERWejZsTDhtbF9LVjdWSlhXUk1ralhyS2tIeUx4VWhNbGtRcTRDNUJ4clZWRnc0YTRWbkcxNEN4VTdQdnFTMjBKNFlISTVYRjMzRkpXYVU5eGpEWUNjcVoyMUt6akxYcVpBUUhSaXhPNkd2cG5TMmZqdjJLbEQzamV5UTFOS1hHb1d2MV9QaV9KQV9xNk1LVzdyTjdGdWx5MzBJWVZMRktDS01CTkRXM1ZmYmV4MlE1cHZqZ0FKak04cjVvQnlTT1FlT1hWa19BbUUtZE14eTQtTHpmTjFPZUZrT3lROE5neEw1dTBmUm1tZnh3MGZrWnVaZ2xNc2Rv?oc=5",
+     "source": "永豐金證券"
     },
     {
-     "n": 30,
-     "title": "GM Partners With Google Cloud To Bring Gemini-Powered AI Assistant To OnStar Vehicles",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQlozVXNHUUUxOWhpVlMxMXliU3RPTU14S1ZnZm1QYTNPeF8ybGlhMEZKc2Y1VDMtc1U3b24xa2VndmdQd1lseWt3N1ppaWplZmItX3FnVF9tTkpPZW80S3ViSTJOeXZNbk5zNjA4VTNlNnVhRWpkT3ZzTEdIY0M5UGJ0bXN5bDRwUTAwdFBDWDJsOWFTNU95a3dNeEs1TlA0cVJadnhLMEtQcGVKWWlpbXRYZ3dMdGRUSUFOdS1qVFYzRmdnZlZ3VjRmUWk2bTNmaVVYc2xja3FhVW1lbzd3?oc=5",
-     "source": "TradingView"
+     "n": 15,
+     "title": "【研究觀點1221】外資回頭助攻震盪反彈！美股休市前先迎接PCE 與 GDP 終值，AI 禁令加嚴下聚焦工業電腦軟硬整合與生技在地製造｜豐雲學堂2026 年 12 月",
+     "url": "https://news.google.com/rss/articles/CBMi0gVBVV95cUxQX0FUVFRIV2VJTmhTLUVnaGxRRzZiSVNPWlJDV0M0bndwZFdCTFdVeGxEUDBaY2prdlFXQ3dxLXdQYk5Lc2x5SzV3OG1wNTU4bGpQclY2T3A1czlkNnVBZC13Z1A0UDJYMU9YTzVuUWtBSVRxc3pSUmF1YWVzX0hOb1lNby1VUFE5RmhLZUYybFVoSFo0QnJZdHFjalRfMFdKY2sxa0E0elAtSzBCenZIdDctYkF1QTB5ZGhxN1NmaHMwVW1oSlhhenA4YXBnRnhHbVE1dlFoSHY1WFFYVnh0dWlwcF9pNk1wSWVBZFRETzlUSWhvQkswQ2NsU2NPdFJMLWNWUUU5OVBJSXpEUHZodWNEV2J0eW5Kb0htMDY3b0lfZzdNM0xXM2Q5RmxpZi1EMEFTRjkzWWI5SWdjZUx0bUtBRE9SQnJUNUpiNWFNYTVLaXAwd0M4NzNKTVkwUTVlVmJCVnZBLU9DYkdnN0FURXZ5MG9XcWx2aVFEenA3R1BucFU0OGNNYlUxWWdzUG9QM2lyUDUxUlYwUmpteHlpNmVWeGEtOGQtaHJ2S2wzQWJBQ252Q1k3UXExbnctTElmZFR5MnhNYUVWaDg1STZZcHBLeHU2UmlqSXdRV29DdUMxdDNvOUZ0OElIZVNWN1VxWmNtVFhrNkZyQ0FkeTl6S3M0QlRsRkw1Mms3XzhWdndEdjNNZ1dkbUg0SWlSUE4ybGV4TmQwc3d4ZVl3TVVaWG94em5yX1o2YmVJZlRPQWV0NE9qdmtYbHdEakdiR2lEeDhYTU9DZ2xCTHBWbWhKM2VlcTZMWEdUYzZjaXJxZmh2ZG1BRHdtOXkxTlpvWkRIbW1ENzlMRkE4UTZ3QlMtT1E3TEF1ZzZYOVlxWTJBSHBySnJrNFNqMy1vbWpfRGtScDF5M2hZSDVrN0o5UHQyVXJGWHNFdXVLdHI5V2VUYjVfQQ?oc=5",
+     "source": "永豐金證券"
     }
    ]
   }
  ],
  "holdings": [
   {
+   "symbol": "DRAM",
+   "note": "記憶體ETF收跌4.65%。管制法案與HBM相關消息直接衝擊記憶體族群，SK海力士ADR報導下跌6%。",
+   "sources": [
+    {
+     "n": 4,
+     "title": "輝達盤前重挫5%！美國會通過對中晶片管制法案 全球半導體股掀賣壓",
+     "url": "https://news.cnyes.com/news/id/6701814",
+     "source": "鉅亨網"
+    },
+    {
+     "n": 23,
+     "title": "美國出手阻中國HBM自主化？ MATCH法案管制延伸至後段製程設備",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcWd1d2hyZExLRjZEM2ppZmtUVm54ODEwVmVHbjZjREFfdS1tT0pMRWlWRkFvUE12Q2lLSkxZdFRuN05oMVNaVjg4czl4aWJDcmJZZFA2cVlzOS1waUdpX1NxLVExbEdDbFlOZnJ2dVlaREJhc21LMXlVNjVmQ0NnTC1aTTBGVk4tem85VU93?oc=5",
+     "source": "DIGITIMES"
+    },
+    {
+     "n": 28,
+     "title": "SK hynix Sinks 6% on 331-0 China Chip Bill: “China Can’t Buy the Best Chips”",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQjhlNEJJSzd5cGlCZGhOZTRxd0FaYWhMTzEya09UM1p3MWthYXl1bDgyUWxGWEZDNm1mYVZ4Q3VOdXd4TTlwRWZRZDRVRjFkdE5neWhCVnRHRlc1eHVlV1lHT0NWYXJfNFNwUFRFTjFlaGJqV3doaXVqVVZ1d1lxaEtseVFiUHY4SWRkZDlB?oc=5",
+     "source": "Yahoo Finance"
+    }
+   ]
+  },
+  {
    "symbol": "NOK",
-   "note": "受美國晶片法案拖累科技股氣氛，收盤跌2.81%。",
+   "note": "諾基亞收跌2.77%。報導指美國晶片法案拖累科技股情緒。",
    "sources": [
     {
      "n": 11,
@@ -155,26 +167,8 @@
    ]
   },
   {
-   "symbol": "DRAM",
-   "note": "晶片管制延伸至HBM與後段設備，記憶體族群承壓，ETF收跌4.77%。",
-   "sources": [
-    {
-     "n": 22,
-     "title": "美國出手阻中國HBM自主化？ MATCH法案管制延伸至後段製程設備",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcWd1d2hyZExLRjZEM2ppZmtUVm54ODEwVmVHbjZjREFfdS1tT0pMRWlWRkFvUE12Q2lLSkxZdFRuN05oMVNaVjg4czl4aWJDcmJZZFA2cVlzOS1waUdpX1NxLVExbEdDbFlOZnJ2dVlaREJhc21LMXlVNjVmQ0NnTC1aTTBGVk4tem85VU93?oc=5",
-     "source": "DIGITIMES"
-    },
-    {
-     "n": 4,
-     "title": "輝達盤前重挫5%！美國會通過對中晶片管制法案 全球半導體股掀賣壓",
-     "url": "https://news.cnyes.com/news/id/6701814",
-     "source": "鉅亨網"
-    }
-   ]
-  },
-  {
    "symbol": "GOOG",
-   "note": "Gemini與GM合作等利多支撐，近四日漲約10%，但也有AI資本支出與監管疑慮，收盤小跌0.19%。",
+   "note": "Alphabet收盤僅跌0.16%，近四日因Gemini與雲端利多大漲。AI資本支出疑慮與搜尋點擊減少的爭議仍是變數。",
    "sources": [
     {
      "n": 1,
@@ -189,16 +183,16 @@
      "source": "Kotak Neo"
     },
     {
-     "n": 30,
-     "title": "GM Partners With Google Cloud To Bring Gemini-Powered AI Assistant To OnStar Vehicles",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQlozVXNHUUUxOWhpVlMxMXliU3RPTU14S1ZnZm1QYTNPeF8ybGlhMEZKc2Y1VDMtc1U3b24xa2VndmdQd1lseWt3N1ppaWplZmItX3FnVF9tTkpPZW80S3ViSTJOeXZNbk5zNjA4VTNlNnVhRWpkT3ZzTEdIY0M5UGJ0bXN5bDRwUTAwdFBDWDJsOWFTNU95a3dNeEs1TlA0cVJadnhLMEtQcGVKWWlpbXRYZ3dMdGRUSUFOdS1qVFYzRmdnZlZ3VjRmUWk2bTNmaVVYc2xja3FhVW1lbzd3?oc=5",
-     "source": "TradingView"
+     "n": 26,
+     "title": "Deleted Google Cloud post says AI answers cut website clicks",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE03ZGwwUjFDZ2x5SlZkMDNsTVBFODJYVVI3Wm9oQ185R0R6bmotdHlsU1V3c1hONGt3aUFibXRQNnhIQVBuSFY5SS1oUE4zOE85cjFhRUxsd096dW1fVlhmZTQ1eXRUWlJMeEFrLUdjVzc4UQ?oc=5",
+     "source": "Emergent"
     },
     {
-     "n": 5,
-     "title": "意大利監管機構對谷歌和微軟展開調查，涉及AI及Xbox遊戲服務美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVk13VHRFeWpaNU1UeTc2SzQzOW1NNlRYbmhYa2lhUjhIUzBHVFlSWFZuWWR0ZW10TzFNaHF4d0toakx3YjE2Z3JqTm96NUtVWS1wMFphdmdhR0J2dnJMbnlYZEJzWXVNeGVvYkVBcXUzYWlRTmgtLWphaHFMOEV2Uk1zYUJBYlo2elE?oc=5",
-     "source": "AAstocks"
+     "n": 35,
+     "title": "GOOG Alphabet - Majority of investors see an AI capex cliff by 2028, Barclays survey shows - 股市爆料同學會",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9pX3REYnpmTnREVXZGTEZ5M0V4Qy1qckZQOU9yOUl3eVh4eDJWZzlvSGd0N0pkaVVqQmpGeUItTXZmNXRhU1BiWmRrUGpZTjhzazhmcjhNWlY?oc=5",
+     "source": "CMoney"
     }
    ]
   }
@@ -206,22 +200,26 @@
  "watch_next": [
   {
    "when": "12/23 21:30",
-   "what": "核心PCE月增率（預期0.2%）、GDP季增年率終值（預期4.3%）"
-  },
-  {
-   "when": "近期（日期未載明）",
-   "what": "川普是否簽署晶片管制法案"
+   "what": "美國核心PCE月增率（預期0.2%，前值0.3%）、GDP季增年率終值（預期4.3%）"
   },
   {
    "when": "12/24 09:05",
    "what": "日本央行總裁植田和男談話"
+  },
+  {
+   "when": "近期",
+   "what": "川普是否簽署對中晶片管制法案，及中國、輝達的後續反應"
+  },
+  {
+   "when": "12/31",
+   "what": "TrendForce公布DRAM／NAND合約價"
   }
  ],
- "generated_at": "2026-12-22T19:56:05Z",
+ "generated_at": "2026-12-22T20:03:27Z",
  "model": "claude-sonnet-5-5",
  "news_count": 40,
  "usage": {
-  "input_tokens": 5882,
-  "output_tokens": 1152
+  "input_tokens": 5860,
+  "output_tokens": 1195
  }
 }
