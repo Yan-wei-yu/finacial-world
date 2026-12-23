@@ -1,46 +1,102 @@
 {
- "headline": "費半重挫4.57%，晶片管制與記憶體裂痕壓抑科技股",
- "mood": "偏空",
- "mood_reason": "費半大跌，管制擴大與DDR5現貨轉弱，PCE待公布、殖利率偏高",
+ "headline": "PCE偏強、晶片開低，終場那指費半仍收漲",
+ "mood": "中性",
+ "mood_reason": "指數收漲、VIX降，但10年債5.03%、PCE偏強與出口管制疑慮壓抑",
  "key_points": [
   {
-   "title": "美國晶片管制擬擴大",
-   "detail": "三星、SK海力士輸中設備許可年底到期，續證添變數；SK海力士一度重挫6%，設備商恐首當其衝，輝達與超微短期影響有限。",
-   "impact": "利空",
+   "title": "PCE偏強，早盤晶片股走弱",
+   "detail": "早盤報導指通膨超預期，費半一度跌0.4%至1%，那指開低。終場那指漲0.83%、費半漲0.57%，盤中跌幅已收復。",
+   "impact": "中性",
    "sources": [
     {
      "n": 4,
-     "title": "美升級晶片管制！三星、SK海力士輸中設備許可年底到期 「續證」添變數",
-     "url": "https://news.cnyes.com/news/id/6702061",
+     "title": "〈美股早盤〉聖誕行情卡關？通膨超預期、晶片股走弱 那指開低",
+     "url": "https://news.cnyes.com/news/id/6702990",
      "source": "鉅亨網"
     },
     {
-     "n": 15,
+     "n": 5,
+     "title": "美股早盤／PCE 續強 費半跌0.4% 稀土股逆漲 | 美股動態 | 國際",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBWeTRaLVBQNHJ3RkMtY1c3M2YxZm5UVUU0bHd6N3FYV1NWaFZmXzlNNkpaYW1VNzhPWk9OVVFzZzk0SjJPbzZSNWZYc01DRDZ2T1p2M0p1aEhwTURYWTMyUVppU3BHRzNDNHZuM0lLMVBsbk5MMGJTag?oc=5",
+     "source": "經濟日報"
+    },
+    {
+     "n": 11,
+     "title": "美股早盤／PCE續強費半跌1% 稀土股逆漲| 全球財經| 全球",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fSjhzbGJQdjdFZlJSUDBCZ0tjWDRITWgyTGw4WWpKNUd2NWxqNW02RU80dTRMU20tby0yejdaTHpiSURVYmNZZkRfdGVGWm5tdzJHUFFOOU5DVGNjbWl4bkJRN2o4VlNQNjlmYVJfY2tFZlF6YUJwVlZFRQ?oc=5",
+     "source": "udn"
+    },
+    {
+     "n": 38,
+     "title": "Wall Street, dollar higher after US inflation report as AI doubts linger",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
+     "source": "Reuters"
+    }
+   ]
+  },
+  {
+   "title": "美債殖利率與美元偏高",
+   "detail": "10年期美債殖利率5.03%、美元指數106.36，兩者同步走高。報導提到市場對AI的疑慮仍在，高利率環境對科技股評價有壓力。",
+   "impact": "利空",
+   "sources": [
+    {
+     "n": 38,
+     "title": "Wall Street, dollar higher after US inflation report as AI doubts linger",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
+     "source": "Reuters"
+    },
+    {
+     "n": 22,
+     "title": "比通膨更棘手！全球央行明年迎5大考驗 AI退燒、Fed變法入列",
+     "url": "https://news.cnyes.com/news/id/6702513",
+     "source": "鉅亨網"
+    }
+   ]
+  },
+  {
+   "title": "晶片出口管制與川普表態添變數",
+   "detail": "美國擬擴大晶片出口管制，設備商恐首當其衝，輝達與超微短期影響有限。川普對晶片法案表態也增加不確定性。",
+   "impact": "利空",
+   "sources": [
+    {
+     "n": 23,
      "title": "美晶片出口管制擬擴大 設備商恐首當其衝 輝達與超微短期影響有限",
      "url": "https://news.cnyes.com/news/id/6702299",
      "source": "鉅亨網"
     },
     {
-     "n": 37,
-     "title": "SK hynix Sinks 6% on 331-0 China Chip Bill: “China Can’t Buy the Best Chips”",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQjhlNEJJSzd5cGlCZGhOZTRxd0FaYWhMTzEya09UM1p3MWthYXl1bDgyUWxGWEZDNm1mYVZ4Q3VOdXd4TTlwRWZRZDRVRjFkdE5neWhCVnRHRlc1eHVlV1lHT0NWYXJfNFNwUFRFTjFlaGJqV3doaXVqVVZ1d1lxaEtseVFiUHY4SWRkZDlB?oc=5",
-     "source": "Yahoo Finance"
+     "n": 18,
+     "title": "U.S. Stocks Tick Up After Trump Casts Uncertainty Over Chip Bill",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNUVOZTlBMGwzRHczaTkyTktxMHBaT09nR3pSMi1tUHI0STRRRXFpS3R0UHl6RzJROUtRSUptcDJrb05xSXpHTzFncDZycjFRWEx4NDhqcTJzR1pJWnIySFY0NWJqTk1Rd0htV2Y0a1psZUczVFQ3SERWUHJELVBLVWYxX1o4OUFucUhfREdTVEo2cFBEUG9oX1JQWTBVU1lpbGc?oc=5",
+     "source": "WSJ"
+    },
+    {
+     "n": 36,
+     "title": "Trump on chip-export controls; PCE data ahead - what’s moving markets",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSzhDczBRZTJiWmw5dkp3cHVGQWtYTEQ5SVVOcDZPVWY5Y3QwX3ZyRkNkNXBacG4xRzQ0LXdxdmRZYzNrdW9QMXBteXVjQmhhMExVZ2FQR01fSkdYS3czemxibk51bnNyZEgycmpMLXBOeWVaMDgySFU5bWl4eXUxc011RUVRV3dJbGtoV0xURkZwb05scmJoRTRPaTQxZTZWYVBaTXpjRlcyclc4T21vcVZQbFFGTkVi?oc=5",
+     "source": "Investing.com"
     }
    ]
   },
   {
-   "title": "DDR5現貨價跌破合約價",
-   "detail": "報導稱AI記憶體熱潮首現裂痕，另有報導指美光毛利率卡在87%、市場關注循環是否見頂，記憶體族群承壓。",
+   "title": "記憶體出現降溫訊號",
+   "detail": "DDR5現貨價跌破合約價，被視為AI記憶體熱潮首現裂痕。TrendForce預期2027年NAND輕微過剩、DRAM供給改善。",
    "impact": "利空",
    "sources": [
     {
-     "n": 13,
+     "n": 21,
      "title": "DDR5現貨價跌破合約價 AI記憶體熱潮首現裂痕",
      "url": "https://news.cnyes.com/news/id/6702917",
      "source": "鉅亨網"
     },
     {
-     "n": 35,
+     "n": 39,
+     "title": "TrendForce forecasts mild NAND flash oversupply and improving DRAM supply in 2027 — stricter US government rules against remote AI GPU access from China squeeze cloud service provider revenues, tightening spending plans",
+     "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxNeGdGOFhhZlk0dVFmYS1xcGlrU0prbWg5Nm13b0lpRkdVd2lPenUyaTd0OWVYN2hzMUFZeGZrSklzVmcxWW1HVkVGSWxpaTEwODd5aERYWnZzWllEQ2pPcWpvY256VEp4QkJDZlk0ZjgydDBxMHNNWDNGdkNiYmowajUxQlN5OGc5V2xINVdicGRsdTlrUnROc3hoTkxad09ubXVUOU9kU2xKYjVOWFVZQjhTbWlDLWgta0xYbHFaTXc3d2ZLRVZLUXh3YVBxZUlKdmstQVlkUnI4OTJZWENGQWJQOFdOamV5M3k0Mm9TeDgtc3lfelZrM25SQ2w5ZmJVckFFSFNNSDQ2czZ1dHNZdWR3ekV1d0hvR19KTU9meDNyLXRJendoYnkyOU9FcTV3bHY3YWlOMW1PSnRsaTdJd0ZocW04UmdyUk9WemdaUkc3YUtSU3F3Q1NWSS1QVUhyYXFxQS01NWxZYVppamZTVjZpY0gzSTg5dm1fbg?oc=5",
+     "source": "Tom's Hardware"
+    },
+    {
+     "n": 37,
      "title": "記憶體循環見頂了嗎？美光毛利率卡在87%，南亞科、華邦電2027 關鍵時程一次看｜產業熱話｜豐雲學堂2026 年 12 月",
      "url": "https://news.google.com/rss/articles/CBMimwRBVV95cUxOOUp2ODVRZ3lWd2RfbnktZmk2dFk2R210ejh2OXg5STRNYWs5VXFfazlsSjRaTktXamU3VTZKM3FTUnVZTC1scXg4dDF2STBCRG9HZXFMRVlfcTd2cEkyZFV5dk5zTG5VSTlNS040Z1NBczh6cDh5WFRiSnhRNVVRZG9fZTlqUUw1NC1vcUpkc05tMEd3WENkZUozalMtM0hfeUV5ZGw2eHdiRzFKWVRxQjBZUzE3RDlKVHpfUmVvQUdzakItRmdkeDZmRnk1VlJ5TlR6My15WUZUaXpJZjVPbERpN3JRcXY4NlVLaDdFOFJ1eEJzejY4OGUxYXAtVU9Ob19NOXZ0UkVIUFZSQmFobGZnRDJtUFZZZENhT2JNRWF0SFVTQ3JMT1ZuM1lPcDJ0b1Y0ZmRlSkl5WnpEOWRTZ0dQYmhzOFAxSGxDM09aNjc4ZXl0ZFBvV3J1cm41Ql92cVBIVHQ2RzliN2xLbDBXc0JLU1NjRVV4V0JQeTdBNjQzbGgwY2hnLTdUUFVMYVYtc3FlcTA5czJsNnV5ZDNiclBza0RxdGlOQUU0S0g4ZzN5NzhDQldMd0pWS3gzTnNoVkplMnhjNUgySUFJREkyU1g1alZWVW1HRWlXUl8tVG1OakJ1eFFlYVpjNHFvX2RGS2dNcWNMOF9ORWRsNWkwWm1VRXEwM0NlZFEzV19rVHVGbEh6bDJpNW4xbw?oc=5",
      "source": "永豐金證券"
@@ -48,65 +104,27 @@
    ]
   },
   {
-   "title": "輝達遭降評、AI泡沫疑慮",
-   "detail": "期指前報導輝達遭降評走弱，路透指AI疑慮仍是市場焦點；科技巨頭影子負債達3.8兆美元。",
-   "impact": "利空",
+   "title": "AI支出與資產負債表受關注",
+   "detail": "六大科技巨頭影子負債升至3.8兆美元，市場持續討論AI是否過熱。花旗點名Meta、亞馬遜與谷歌為明年網路板塊首選。",
+   "impact": "中性",
    "sources": [
     {
-     "n": 11,
-     "title": "美股期指微升，聯準會通膨指標將出爐；輝達遭降評走弱，中東遇襲油價大漲",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBDUlI3b2xTaE9wdTNZeWZrR0dNTllWc25RUXZYQ2dNRDBkbmtPNGh2dENXQzdrbTd4SDU4cWMyX1NLOC1EcE9ocjZVZ2U3bzRqS0hLbHlYMjFGclJRYjl3TWhCX3laVnBjaGgtQnNEV29fUGdsZklZUzBB?oc=5",
-     "source": "BigGo 財經"
-    },
-    {
-     "n": 38,
-     "title": "US stock futures steady before inflation data; AI worries in focus",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
-     "source": "Reuters"
-    },
-    {
-     "n": 9,
+     "n": 15,
      "title": "美六大科技巨頭「影子負債」衝上3.8兆美元",
      "url": "https://news.cnyes.com/news/id/6702563",
      "source": "鉅亨網"
-    }
-   ]
-  },
-  {
-   "title": "PCE與利率壓力",
-   "detail": "今晚21:30公布核心PCE，預期月增0.2%；美債10年殖利率5.01%、美元走強，Fed面臨通膨難題。",
-   "impact": "中性",
-   "sources": [
-    {
-     "n": 11,
-     "title": "美股期指微升，聯準會通膨指標將出爐；輝達遭降評走弱，中東遇襲油價大漲",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBDUlI3b2xTaE9wdTNZeWZrR0dNTllWc25RUXZYQ2dNRDBkbmtPNGh2dENXQzdrbTd4SDU4cWMyX1NLOC1EcE9ocjZVZ2U3bzRqS0hLbHlYMjFGclJRYjl3TWhCX3laVnBjaGgtQnNEV29fUGdsZklZUzBB?oc=5",
-     "source": "BigGo 財經"
     },
     {
-     "n": 38,
-     "title": "US stock futures steady before inflation data; AI worries in focus",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
-     "source": "Reuters"
+     "n": 6,
+     "title": "Is AI A Bubble? Ask Microsoft, Alphabet, Meta, Amazon",
+     "url": "https://www.trefis.com/stock/msft/articles/637962/is-ai-a-bubble-ask-microsoft-alphabet-meta-amazon/2026-12-23?.tsrc=rss",
+     "source": "Yahoo Finance"
     },
     {
-     "n": 40,
-     "title": "是否該上調至3%？美通膨連五年超2%目標 Fed進退兩難 華爾街憂放棄代價更大",
-     "url": "https://news.cnyes.com/news/id/6702570",
-     "source": "鉅亨網"
-    }
-   ]
-  },
-  {
-   "title": "韓國半導體出口仍看增",
-   "detail": "韓國2027半導體出口預計成長30%，但記憶體漲速放緩，是否續撐榮景受關注。",
-   "impact": "中性",
-   "sources": [
-    {
-     "n": 27,
-     "title": "6690億美元！韓2027半導體出口預計成長30% 記憶體漲速放緩還能撐起榮景？",
-     "url": "https://news.cnyes.com/news/id/6702509",
-     "source": "鉅亨網"
+     "n": 19,
+     "title": "花旗看好AI驅動增長，點名Meta、亞馬遜及谷歌A為明年互聯網板塊首選股",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWGhQMzN4UE5iTEEwTEtFSG4yc0dQTXFoNjFhTVpQTHItSFZBX3NvYXNvd3M3WE9LdERadGs2amlXWGxGX2N6TVZ4emlKbWpha3h6NEs2bFY2ODZZNUFjY19PZlVIbUY0ZGJNOGVzaEljVnpkM2gyUG5mdWtjUVhINUlrNnJ0NER4OEE?oc=5",
+     "source": "AASTOCKS.com"
     }
    ]
   }
@@ -114,63 +132,54 @@
  "holdings": [
   {
    "symbol": "DRAM",
-   "note": "記憶體ETF昨收-4.30%，受管制疑慮與DDR5現貨價跌破合約價拖累，盤前小漲0.23%。",
+   "note": "DRAM現貨價跌破合約價，TrendForce預期2027年DRAM供給改善，記憶體題材出現降溫訊號。該ETF收盤+0.81%。",
    "sources": [
     {
-     "n": 4,
-     "title": "美升級晶片管制！三星、SK海力士輸中設備許可年底到期 「續證」添變數",
-     "url": "https://news.cnyes.com/news/id/6702061",
-     "source": "鉅亨網"
-    },
-    {
-     "n": 13,
+     "n": 21,
      "title": "DDR5現貨價跌破合約價 AI記憶體熱潮首現裂痕",
      "url": "https://news.cnyes.com/news/id/6702917",
      "source": "鉅亨網"
     },
     {
-     "n": 37,
-     "title": "SK hynix Sinks 6% on 331-0 China Chip Bill: “China Can’t Buy the Best Chips”",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQjhlNEJJSzd5cGlCZGhOZTRxd0FaYWhMTzEya09UM1p3MWthYXl1bDgyUWxGWEZDNm1mYVZ4Q3VOdXd4TTlwRWZRZDRVRjFkdE5neWhCVnRHRlc1eHVlV1lHT0NWYXJfNFNwUFRFTjFlaGJqV3doaXVqVVZ1d1lxaEtseVFiUHY4SWRkZDlB?oc=5",
-     "source": "Yahoo Finance"
+     "n": 39,
+     "title": "TrendForce forecasts mild NAND flash oversupply and improving DRAM supply in 2027 — stricter US government rules against remote AI GPU access from China squeeze cloud service provider revenues, tightening spending plans",
+     "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxNeGdGOFhhZlk0dVFmYS1xcGlrU0prbWg5Nm13b0lpRkdVd2lPenUyaTd0OWVYN2hzMUFZeGZrSklzVmcxWW1HVkVGSWxpaTEwODd5aERYWnZzWllEQ2pPcWpvY256VEp4QkJDZlk0ZjgydDBxMHNNWDNGdkNiYmowajUxQlN5OGc5V2xINVdicGRsdTlrUnROc3hoTkxad09ubXVUOU9kU2xKYjVOWFVZQjhTbWlDLWgta0xYbHFaTXc3d2ZLRVZLUXh3YVBxZUlKdmstQVlkUnI4OTJZWENGQWJQOFdOamV5M3k0Mm9TeDgtc3lfelZrM25SQ2w5ZmJVckFFSFNNSDQ2czZ1dHNZdWR3ekV1d0hvR19KTU9meDNyLXRJendoYnkyOU9FcTV3bHY3YWlOMW1PSnRsaTdJd0ZocW04UmdyUk9WemdaUkc3YUtSU3F3Q1NWSS1QVUhyYXFxQS01NWxZYVppamZTVjZpY0gzSTg5dm1fbg?oc=5",
+     "source": "Tom's Hardware"
     }
    ]
   },
   {
    "symbol": "GOOG",
-   "note": "收盤持平，新聞多為AI安全、搜尋流量與FTC和解等；花旗列為2027年首選之一。",
+   "note": "花旗點名谷歌為明年網路板塊首選股，AI支出與現金流也受討論。收盤-0.26%。",
    "sources": [
     {
-     "n": 30,
-     "title": "《大行》花旗：北美互聯網2027年首選Meta、亞馬遜、Alphabet等看好AI創新帶動增長財經新聞Financial News",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNenBmSkE4OVJsbzg1cVl6U2hDRW9XbzEwYmFYc0tJLUxVbWExSmtDV25lRjRkR2FiaFEtSzZXWk1Sd2dJdVBDajZyZFNXN2wxSm5YZXlvMVh2UTNIYnlqb3pLd2MySHVUS3F6WEtHNGQ4WFpsWUpGVmtPaGxYQ3Y1bmVRT3Nhdw?oc=5",
+     "n": 19,
+     "title": "花旗看好AI驅動增長，點名Meta、亞馬遜及谷歌A為明年互聯網板塊首選股",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWGhQMzN4UE5iTEEwTEtFSG4yc0dQTXFoNjFhTVpQTHItSFZBX3NvYXNvd3M3WE9LdERadGs2amlXWGxGX2N6TVZ4emlKbWpha3h6NEs2bFY2ODZZNUFjY19PZlVIbUY0ZGJNOGVzaEljVnpkM2gyUG5mdWtjUVhINUlrNnJ0NER4OEE?oc=5",
      "source": "AASTOCKS.com"
     },
     {
-     "n": 23,
-     "title": "Weekly Recap: Alphabet agrees to $1 billion FTC settlement and faces Italian AI probe",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaG1nRnNjTjFpa0dMdE1oaWNpZFpFQWVmUFd0dDczR1l0d3dsNFlqS0Q4ckVIYXV5MUdHMTU3Znl1dkZlRWpBTV9tdXZnTTRNZTV0OHFFLVhXUjczanBlSUhVTElqMmZmdE1jR0I3NEVweG5mcktodENfdDkxUFVNclBOVGRIb21QenpkX1JjU1haWENDLVJSdUJ5SUE4Q2R0d2ZQNnFMcl8wb05HRzByWGNCWXN4M2sxdEFsSHZUQ2FfSzI1Y0o0UVFybEY5ZXVFSmhqVUdYekFqenltTkE?oc=5",
-     "source": "TradingView"
-    },
-    {
-     "n": 26,
-     "title": "Google刪掉的文章寫了什麼？坦言AI搜尋讓「更少人點網站」",
-     "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNRmpZVi00VUFJRWx5TkZwLXBuOGVCanlVeWlneHQ2SWkwd1Q4NWtzVExIVUJUM1JzMUxUczJqQVBpalJYTzZTWmgycUJ3LTNHQld1MXVnMHdEUUxjNWRGV2VsQmhGUFU1cFZuSmpFaklMOUNRMEtHVGcyaHdvXzhKTHRZTDdTeWNtbXhrb0I3SWdYNzl3QzdpOTZ1QnVCcTR6UkNBTmFRaXFQOXhNbHJjZ0VQT0pWbTdBQUlXT2s4SzBBc1lMRy0yZHR3WW5oa1BWT0VpajlmVHBVb2FkQkNXdEdBX2tBQkExdGdtalBVZkl2NGs0U3B0U3RuYnE5T0ZJUzM4aGJkZHlXYnFET1FJQUk4aG1jUmZJSEZBQVktWnlwOHZscFh1Tjl5ODJIRWZWa1B0bzc5NkdVSVllX2k0RnZTM2R1LXpjNmRyaDZWWlNSZVRB?oc=5",
-     "source": "TEEPR 亮新聞"
+     "n": 7,
+     "title": "Why Alphabet And Meta’s Cash Matters In AI Spending",
+     "url": "https://finance.yahoo.com/video/why-alphabet-meta-cash-matters-183409360.html?.tsrc=rss",
+     "source": "Yahoo Finance"
     }
    ]
   },
   {
    "symbol": "NOK",
-   "note": "所提供新聞中沒有直接相關消息，無法判斷收盤下跌的原因。",
-   "sources": []
+   "note": "新聞提到其網路產品創新與競爭力，收盤+1.10%。下次財報2027/1/28盤前。",
+   "sources": [
+    {
+     "n": 12,
+     "title": "Can Nokia's Latest Networking Innovations Boost Its Competitive Edge?",
+     "url": "https://finance.yahoo.com/technology/articles/nokias-latest-networking-innovations-boost-143200751.html?.tsrc=rss",
+     "source": "Yahoo Finance"
+    }
+   ]
   }
  ],
  "watch_next": [
-  {
-   "when": "12/23 21:30",
-   "what": "核心PCE月增率（預期0.2%）、GDP季增年率終值（預期4.3%）"
-  },
   {
    "when": "12/24 09:05",
    "what": "日本央行總裁植田和男談話"
@@ -180,15 +189,15 @@
    "what": "TrendForce DRAM／NAND合約價"
   },
   {
-   "when": "2027/1/1",
+   "when": "1/1",
    "what": "韓國出口數據（含半導體）"
   }
  ],
- "generated_at": "2026-12-23T13:10:57Z",
+ "generated_at": "2026-12-23T19:37:07Z",
  "model": "claude-sonnet-5-5",
  "news_count": 40,
  "usage": {
-  "input_tokens": 5897,
-  "output_tokens": 1056
+  "input_tokens": 5784,
+  "output_tokens": 1069
  }
 }
