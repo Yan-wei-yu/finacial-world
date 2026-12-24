@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T19:32:14Z",
+ "generated_at": "2026-12-24T19:41:50Z",
  "holdings": [
   {
    "symbol": "NOK",
@@ -162,8 +162,8 @@
    "market_state": "POST",
    "ext": {
     "label": "盤後",
-    "price": 8.27,
-    "change_pct": -0.12
+    "price": 8.26,
+    "change_pct": -0.24
    },
    "as_of": "2026-12-24T18:00:02Z",
    "high_52w": 17.45,
@@ -440,7 +440,7 @@
    "market_state": "POST",
    "ext": {
     "label": "盤後",
-    "price": 40.2004,
+    "price": 40.2006,
     "change_pct": -0.42
    },
    "as_of": "2026-12-24T18:00:00Z",
@@ -718,8 +718,8 @@
    "market_state": "POST",
    "ext": {
     "label": "盤後",
-    "price": 288.0,
-    "change_pct": -0.41
+    "price": 287.81,
+    "change_pct": -0.48
    },
    "as_of": "2026-12-24T18:00:01Z",
    "high_52w": 404.47,
@@ -2373,7 +2373,7 @@
    "currency": "USD",
    "market_state": "POST",
    "ext": null,
-   "as_of": "2026-12-24T19:17:14Z",
+   "as_of": "2026-12-24T19:26:44Z",
    "high_52w": 5.364,
    "low_52w": 3.956,
    "history": [
@@ -2651,7 +2651,7 @@
    "currency": "USD",
    "market_state": "POST",
    "ext": null,
-   "as_of": "2026-12-24T19:22:15Z",
+   "as_of": "2026-12-24T19:31:51Z",
    "high_52w": 106.65,
    "low_52w": 95.55,
    "history": [
@@ -2918,14 +2918,14 @@
   "TWD=X": {
    "symbol": "TWD=X",
    "name": "USD/TWD",
-   "price": 32.988,
+   "price": 32.989,
    "prev_close": 33.048,
-   "change": -0.06,
+   "change": -0.059,
    "change_pct": -0.18,
    "currency": "TWD",
    "market_state": "REGULAR",
    "ext": null,
-   "as_of": "2026-12-24T19:18:45Z",
+   "as_of": "2026-12-24T19:36:56Z",
    "high_52w": 33.299,
    "low_52w": 31.1187,
    "history": [
@@ -3191,7 +3191,7 @@
     },
     {
      "d": "2026-12-24",
-     "c": 32.988
+     "c": 32.989
     }
    ],
    "source": "info",
@@ -3208,8 +3208,8 @@
    "market_state": "POST",
    "ext": {
     "label": "盤後",
-    "price": 347.35,
-    "change_pct": -0.22
+    "price": 347.15,
+    "change_pct": -0.28
    },
    "as_of": "2026-12-24T18:00:02Z",
    "high_52w": 487.47,
@@ -4002,14 +4002,14 @@
   "KRW=X": {
    "symbol": "KRW=X",
    "name": "USD/KRW",
-   "price": 1333.29,
+   "price": 1333.38,
    "prev_close": 1336.89,
-   "change": -3.6,
-   "change_pct": -0.27,
+   "change": -3.51,
+   "change_pct": -0.26,
    "currency": "KRW",
    "market_state": "REGULAR",
    "ext": null,
-   "as_of": "2026-12-24T19:32:11Z",
+   "as_of": "2026-12-24T19:41:42Z",
    "high_52w": 1587.7,
    "low_52w": 1308.56,
    "history": [
@@ -4275,7 +4275,7 @@
     },
     {
      "d": "2026-12-24",
-     "c": 1333.29
+     "c": 1333.38
     }
    ],
    "source": "info",
@@ -4292,8 +4292,8 @@
    "market_state": "POST",
    "ext": {
     "label": "盤後",
-    "price": 140.8517,
-    "change_pct": -0.69
+    "price": 140.56,
+    "change_pct": -0.9
    },
    "as_of": "2026-12-24T18:00:00Z",
    "high_52w": 243.37,
@@ -4570,8 +4570,8 @@
    "market_state": "POST",
    "ext": {
     "label": "盤後",
-    "price": 757.87,
-    "change_pct": -0.31
+    "price": 757.61,
+    "change_pct": -0.34
    },
    "as_of": "2026-12-24T18:00:01Z",
    "high_52w": 1255.0,
@@ -4848,8 +4848,8 @@
    "market_state": "POST",
    "ext": {
     "label": "盤後",
-    "price": 447.4,
-    "change_pct": -0.28
+    "price": 447.2626,
+    "change_pct": -0.31
    },
    "as_of": "2026-12-24T18:00:00Z",
    "high_52w": 671.83,
@@ -5126,8 +5126,8 @@
    "market_state": "POST",
    "ext": {
     "label": "盤後",
-    "price": 124.23,
-    "change_pct": -0.16
+    "price": 124.14,
+    "change_pct": -0.23
    },
    "as_of": "2026-12-24T18:00:00Z",
    "high_52w": 199.87,
@@ -5399,7 +5399,7 @@
    "id": "adr-SKHY",
    "label": "SK 海力士 ADR 溢價",
    "note": "SKHY 相對首爾股價（1 ADR = 0.1 股）",
-   "value": 40.83,
+   "value": 40.84,
    "unit": "%",
    "adr_price": 124.43,
    "implied_price": 88.35,
@@ -5530,10 +5530,10 @@
    "id": "adr-TSM",
    "label": "台積電 ADR 溢價",
    "note": "TSM 相對台股（1 ADR = 5 股）",
-   "value": 8.33,
+   "value": 8.34,
    "unit": "%",
    "adr_price": 348.11,
-   "implied_price": 321.33,
+   "implied_price": 321.32,
    "history": [
     {
      "d": "2026-11-11",
@@ -5659,7 +5659,7 @@
   }
  ],
  "fx": {
-  "USDTWD": 32.988
+  "USDTWD": 32.989
  },
  "errors": []
 }
