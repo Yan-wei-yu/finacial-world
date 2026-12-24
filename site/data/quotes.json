@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T06:48:51Z",
+ "generated_at": "2026-12-24T13:11:27Z",
  "holdings": [
   {
    "symbol": "NOK",
@@ -159,11 +159,11 @@
    "change": 0.13,
    "change_pct": 1.59,
    "currency": "USD",
-   "market_state": "CLOSED",
+   "market_state": "PRE",
    "ext": {
-    "label": "盤後",
-    "price": 8.2678,
-    "change_pct": -0.27
+    "label": "盤前",
+    "price": 8.27,
+    "change_pct": -0.24
    },
    "as_of": "2026-12-23T21:00:02Z",
    "high_52w": 17.45,
@@ -437,11 +437,11 @@
    "change": 0.64,
    "change_pct": 1.59,
    "currency": "USD",
-   "market_state": "CLOSED",
+   "market_state": "PRE",
    "ext": {
-    "label": "盤後",
-    "price": 40.44,
-    "change_pct": -1.1
+    "label": "盤前",
+    "price": 40.55,
+    "change_pct": -0.83
    },
    "as_of": "2026-12-23T21:00:00Z",
    "high_52w": 81.34,
@@ -715,11 +715,11 @@
    "change": -0.52,
    "change_pct": -0.18,
    "currency": "USD",
-   "market_state": "CLOSED",
+   "market_state": "PRE",
    "ext": {
-    "label": "盤後",
-    "price": 285.035,
-    "change_pct": -0.16
+    "label": "盤前",
+    "price": 287.1999,
+    "change_pct": 0.6
    },
    "as_of": "2026-12-23T21:00:01Z",
    "high_52w": 404.47,
@@ -993,7 +993,7 @@
    "change": 282.983,
    "change_pct": 1.14,
    "currency": "USD",
-   "market_state": "CLOSED",
+   "market_state": "PRE",
    "ext": null,
    "as_of": "2026-12-23T22:15:59Z",
    "high_52w": 27722.75,
@@ -1267,7 +1267,7 @@
    "change": 168.63,
    "change_pct": 1.75,
    "currency": "USD",
-   "market_state": "CLOSED",
+   "market_state": "PRE",
    "ext": null,
    "as_of": "2026-12-23T22:15:59Z",
    "high_52w": 14655.29,
@@ -1541,7 +1541,7 @@
    "change": 29.28,
    "change_pct": 0.4,
    "currency": "USD",
-   "market_state": "CLOSED",
+   "market_state": "PRE",
    "ext": null,
    "as_of": "2026-12-23T21:31:24Z",
    "high_52w": 7844.52,
@@ -1810,14 +1810,14 @@
   "NQ=F": {
    "symbol": "NQ=F",
    "name": "Nasdaq 100 Mar 27",
-   "price": 28164.75,
+   "price": 28212.75,
    "prev_close": 28142.5,
-   "change": 22.25,
-   "change_pct": 0.08,
+   "change": 70.25,
+   "change_pct": 0.25,
    "currency": "USD",
    "market_state": "PRE",
    "ext": null,
-   "as_of": "2026-12-24T06:38:29Z",
+   "as_of": "2026-12-24T13:01:26Z",
    "high_52w": 31616.5,
    "low_52w": 22961.5,
    "history": [
@@ -2079,7 +2079,7 @@
     },
     {
      "d": "2026-12-24",
-     "c": 28164.75
+     "c": 28212.75
     }
    ],
    "source": "info",
@@ -2088,21 +2088,17 @@
   "^VIX": {
    "symbol": "^VIX",
    "name": "CBOE Volatility Index",
-   "price": 15.68,
-   "prev_close": 17.0,
-   "change": -1.32,
-   "change_pct": -7.76,
+   "price": 15.62,
+   "prev_close": 15.68,
+   "change": -0.06,
+   "change_pct": -0.38,
    "currency": "USD",
-   "market_state": "CLOSED",
+   "market_state": "REGULAR",
    "ext": null,
-   "as_of": "2026-12-23T21:15:01Z",
+   "as_of": "2026-12-24T12:56:16Z",
    "high_52w": 40.03,
-   "low_52w": 0.0,
+   "low_52w": 13.52,
    "history": [
-    {
-     "d": "2026-09-23",
-     "c": 15.18
-    },
     {
      "d": "2026-09-24",
      "c": 15.67
@@ -2362,6 +2358,10 @@
     {
      "d": "2026-12-23",
      "c": 15.68
+    },
+    {
+     "d": "2026-12-24",
+     "c": 15.62
     }
    ],
    "source": "info",
@@ -2379,7 +2379,7 @@
    "ext": null,
    "as_of": "2026-12-23T19:59:56Z",
    "high_52w": 5.364,
-   "low_52w": 3.956,
+   "low_52w": 0.0,
    "history": [
     {
      "d": "2026-09-23",
@@ -2648,14 +2648,14 @@
   "DX-Y.NYB": {
    "symbol": "DX-Y.NYB",
    "name": "ICE US Dollar Index - Index - C",
-   "price": 106.246,
+   "price": 106.227,
    "prev_close": 106.365,
-   "change": -0.119,
-   "change_pct": -0.11,
+   "change": -0.138,
+   "change_pct": -0.13,
    "currency": "USD",
    "market_state": "PRE",
    "ext": null,
-   "as_of": "2026-12-24T06:38:52Z",
+   "as_of": "2026-12-24T13:01:27Z",
    "high_52w": 106.65,
    "low_52w": 95.55,
    "history": [
@@ -2917,7 +2917,7 @@
     },
     {
      "d": "2026-12-24",
-     "c": 106.246
+     "c": 106.228
     }
    ],
    "source": "info",
@@ -2926,14 +2926,14 @@
   "TWD=X": {
    "symbol": "TWD=X",
    "name": "USD/TWD",
-   "price": 33.042,
+   "price": 32.985,
    "prev_close": 33.048,
-   "change": -0.006,
-   "change_pct": -0.02,
+   "change": -0.063,
+   "change_pct": -0.19,
    "currency": "TWD",
    "market_state": "REGULAR",
    "ext": null,
-   "as_of": "2026-12-24T06:48:41Z",
+   "as_of": "2026-12-24T13:11:10Z",
    "high_52w": 33.299,
    "low_52w": 31.1187,
    "history": [
@@ -3199,7 +3199,7 @@
     },
     {
      "d": "2026-12-24",
-     "c": 33.042
+     "c": 32.985
     }
    ],
    "source": "info",
@@ -3213,15 +3213,15 @@
    "change": 2.76,
    "change_pct": 0.8,
    "currency": "USD",
-   "market_state": "CLOSED",
+   "market_state": "PRE",
    "ext": {
-    "label": "盤後",
-    "price": 348.08,
-    "change_pct": -0.51
+    "label": "盤前",
+    "price": 350.4,
+    "change_pct": 0.16
    },
    "as_of": "2026-12-23T21:00:02Z",
    "high_52w": 487.47,
-   "low_52w": 296.23,
+   "low_52w": 298.52,
    "history": [
     {
      "d": "2026-09-24",
@@ -3495,7 +3495,7 @@
    "ext": null,
    "as_of": "2026-12-24T05:30:06Z",
    "high_52w": 2590.0,
-   "low_52w": 1485.0,
+   "low_52w": 1495.0,
    "history": [
     {
      "d": "2026-09-24",
@@ -3752,16 +3752,16 @@
   "000660.KS": {
    "symbol": "000660.KS",
    "name": "SK hynix",
-   "price": 1181000.0,
+   "price": 1178000.0,
    "prev_close": 1177000.0,
-   "change": 4000.0,
-   "change_pct": 0.34,
+   "change": 1000.0,
+   "change_pct": 0.08,
    "currency": "KRW",
-   "market_state": "POST",
+   "market_state": "CLOSED",
    "ext": null,
-   "as_of": "2026-12-24T06:19:59Z",
+   "as_of": "2026-12-24T06:30:03Z",
    "high_52w": 2987000.0,
-   "low_52w": 584000.0,
+   "low_52w": 588000.0,
    "history": [
     {
      "d": "2026-09-28",
@@ -4009,7 +4009,7 @@
     },
     {
      "d": "2026-12-24",
-     "c": 1181000.0
+     "c": 1178000.0
     }
    ],
    "source": "info",
@@ -4018,14 +4018,14 @@
   "KRW=X": {
    "symbol": "KRW=X",
    "name": "USD/KRW",
-   "price": 1336.08,
+   "price": 1334.53,
    "prev_close": 1336.89,
-   "change": -0.81,
-   "change_pct": -0.06,
+   "change": -2.36,
+   "change_pct": -0.18,
    "currency": "KRW",
    "market_state": "REGULAR",
    "ext": null,
-   "as_of": "2026-12-24T06:48:46Z",
+   "as_of": "2026-12-24T13:11:23Z",
    "high_52w": 1587.7,
    "low_52w": 1308.56,
    "history": [
@@ -4291,7 +4291,7 @@
     },
     {
      "d": "2026-12-24",
-     "c": 1336.08
+     "c": 1334.53
     }
    ],
    "source": "info",
@@ -4305,11 +4305,11 @@
    "change": 5.88,
    "change_pct": 4.36,
    "currency": "USD",
-   "market_state": "CLOSED",
+   "market_state": "PRE",
    "ext": {
-    "label": "盤後",
-    "price": 139.545,
-    "change_pct": -0.9
+    "label": "盤前",
+    "price": 140.05,
+    "change_pct": -0.54
    },
    "as_of": "2026-12-23T21:00:00Z",
    "high_52w": 243.37,
@@ -4583,15 +4583,15 @@
    "change": -2.885,
    "change_pct": -0.37,
    "currency": "USD",
-   "market_state": "CLOSED",
+   "market_state": "PRE",
    "ext": {
-    "label": "盤後",
-    "price": 763.525,
-    "change_pct": -0.97
+    "label": "盤前",
+    "price": 765.99,
+    "change_pct": -0.65
    },
    "as_of": "2026-12-23T21:00:01Z",
    "high_52w": 1255.0,
-   "low_52w": 277.25,
+   "low_52w": 278.5,
    "history": [
     {
      "d": "2026-09-24",
@@ -4861,11 +4861,11 @@
    "change": 7.83,
    "change_pct": 1.76,
    "currency": "USD",
-   "market_state": "CLOSED",
+   "market_state": "PRE",
    "ext": {
-    "label": "盤後",
-    "price": 448.28,
-    "change_pct": -0.75
+    "label": "盤前",
+    "price": 450.6075,
+    "change_pct": -0.24
    },
    "as_of": "2026-12-23T21:00:00Z",
    "high_52w": 671.83,
@@ -5139,11 +5139,11 @@
    "change": 2.15,
    "change_pct": 1.72,
    "currency": "USD",
-   "market_state": "CLOSED",
+   "market_state": "PRE",
    "ext": {
-    "label": "盤後",
-    "price": 125.6156,
-    "change_pct": -1.47
+    "label": "盤前",
+    "price": 125.7,
+    "change_pct": -1.4
    },
    "as_of": "2026-12-23T21:00:00Z",
    "high_52w": 199.87,
@@ -5415,10 +5415,10 @@
    "id": "adr-SKHY",
    "label": "SK 海力士 ADR 溢價",
    "note": "SKHY 相對首爾股價（1 ADR = 0.1 股）",
-   "value": 44.23,
+   "value": 44.43,
    "unit": "%",
    "adr_price": 127.49,
-   "implied_price": 88.39,
+   "implied_price": 88.27,
    "history": [
     {
      "d": "2026-11-11",
@@ -5546,10 +5546,10 @@
    "id": "adr-TSM",
    "label": "台積電 ADR 溢價",
    "note": "TSM 相對台股（1 ADR = 5 股）",
-   "value": 9.05,
+   "value": 8.87,
    "unit": "%",
    "adr_price": 349.85,
-   "implied_price": 320.8,
+   "implied_price": 321.36,
    "history": [
     {
      "d": "2026-11-11",
@@ -5675,7 +5675,7 @@
   }
  ],
  "fx": {
-  "USDTWD": 33.042
+  "USDTWD": 32.985
  },
  "errors": []
 }
