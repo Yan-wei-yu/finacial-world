@@ -1,11 +1,11 @@
 {
- "headline": "三大指數收高，費半逆勢跌，記憶體股尾盤重挫",
+ "headline": "那指收漲、費半回檔，記憶體股尾盤重挫拖累",
  "mood": "中性",
- "mood_reason": "那指與標普收漲，但費半下跌、記憶體股承壓，美債殖利率偏高。",
+ "mood_reason": "三大指數收高，但費半下跌、記憶體股受中國競爭疑慮拖累",
  "key_points": [
   {
    "title": "記憶體股尾盤重挫",
-   "detail": "報導指美股三大指數收高，但記憶體晶片股尾盤下挫，市場擔憂中國 CXMT 競爭。費半跌 0.90%，DRAM ETF 跌 1.27%。",
+   "detail": "美股三大指數收高，但記憶體晶片股尾盤下挫，報導指與中國 CXMT 競爭疑慮有關。費半跌 0.90%，DRAM ETF 跌 1.27%。",
    "impact": "利空",
    "sources": [
     {
@@ -24,7 +24,7 @@
   },
   {
    "title": "中國風險與美國晶片管制",
-   "detail": "TrendForce 指三星、SK 海力士、美光面臨中國需求與政策風險；美方加嚴晶片限制，也拖累中國股市情緒。中國半導體設備進口額則創新高。",
+   "detail": "TrendForce 提醒三星、SK 海力士、美光面臨中國需求與政策風險；中國股市因美國加嚴晶片管制承壓，中國設備進口額則創新高。",
    "impact": "利空",
    "sources": [
     {
@@ -54,21 +54,21 @@
    ]
   },
   {
-   "title": "記憶體供給偏緊的敘事仍在",
-   "detail": "有分析認為 2027 年供應鏈吃緊，美光定價能力將增強；也有報導討論記憶體循環是否見頂，美光毛利率卡在 87%。多空看法並存。",
+   "title": "記憶體供需仍偏緊",
+   "detail": "有評論認為 2027 年供應鏈吃緊、美光定價權增強，資誠也提到「記憶體通膨」。但也有報導質疑循環是否見頂，美光毛利率卡在 87%。",
    "impact": "中性",
    "sources": [
-    {
-     "n": 15,
-     "title": "Opinion: 2027 Brings “a Supply Chain Squeeze Unlike Anything We’ve Seen Yet,” per Beth Kindig. Micron’s Pricing Power Gets Stronger",
-     "url": "https://www.tikr.com/blog/opinion-2027-brings-a-supply-chain-squeeze-unlike-anything-weve-seen-yet-per-beth-kindig-microns-pricing-power-gets-stronger?ref=yahoofinance&tlnk=yf-261225-x9mfrrvv&.tsrc=rss",
-     "source": "Yahoo Finance"
-    },
     {
      "n": 12,
      "title": "AI晶片大洗牌！資誠預言「記憶體通膨」 GPU價值占比縮近2成",
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5udTFqdUVmU3VyRXBURFgzSjNMS1pVOHhyLXFqRkFPc2c1Wlc4VWZ2c2RrWmo2cUk1WjVEazA2aEtDSEgyUUN5V3BDMjhzNEFKR2fSAVBBVV95cUxOOXB6cXI3WHRzbThzSWt0bWVwTlpsdWE0Y0MtNklXRVU5S3RRdWozdlhpRENnRGJrelo2MHZvQmRkV0V6MVM0cWg1ZkIwcTc0eA?oc=5",
      "source": "ETtoday財經雲"
+    },
+    {
+     "n": 15,
+     "title": "Opinion: 2027 Brings “a Supply Chain Squeeze Unlike Anything We’ve Seen Yet,” per Beth Kindig. Micron’s Pricing Power Gets Stronger",
+     "url": "https://www.tikr.com/blog/opinion-2027-brings-a-supply-chain-squeeze-unlike-anything-weve-seen-yet-per-beth-kindig-microns-pricing-power-gets-stronger?ref=yahoofinance&tlnk=yf-261225-x9mfrrvv&.tsrc=rss",
+     "source": "Yahoo Finance"
     },
     {
      "n": 27,
@@ -79,16 +79,10 @@
    ]
   },
   {
-   "title": "Alphabet TPU 與 AI 投資話題",
-   "detail": "Alphabet 收漲 1.30%，盤後回落。報導談 TPU 可能成為新的 AWS，對輝達定價力構成壓力；也有檢討 AI 資本支出是否值得。",
+   "title": "Alphabet TPU 與 AI 資本支出",
+   "detail": "Google TPU 被視為可能成為新 AWS，並可能影響輝達定價權；大型科技 2026 年資本支出近乎倍增。Alphabet 收漲 1.30%，盤後小跌。",
    "impact": "中性",
    "sources": [
-    {
-     "n": 16,
-     "title": "Alphabet’s TPU Chips “Could Be the New AWS.” That’s Bad News for Nvidia’s Pricing Power",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVkJFazh0elV3bmZTMk1VQk1XZUZlMm9yZ3h2X1Bma0pieHBTc1h1dnlPb2diTk9OdFdNSl9pMFg5ZHp2djBvMlRUNmlTXzlDak4zb2xTSEg5Qk8wbk50Q3p6OTIwM3lDM05WTldWUGdfRFJoY3Vfc3I1ZVZGaTVVOG5CY1VHWFVERFFiVWdfX21sSm8?oc=5",
-     "source": "Yahoo Finance"
-    },
     {
      "n": 2,
      "title": "Big Tech Nearly Doubled Its Capital Spending In 2026. Was The AI Gold Rush Worth It?",
@@ -96,16 +90,22 @@
      "source": "Yahoo Finance"
     },
     {
-     "n": 3,
-     "title": "AI’s Build-Out Reaches “at Least 60% of the S&P 500,” per Steve Eisman. Index Holders Own the AI Trade Regardless",
-     "url": "https://www.tikr.com/blog/ais-build-out-reaches-at-least-60-of-the-sp-500-per-steve-eisman-index-holders-own-the-ai-trade-regardless?ref=yahoofinance&tlnk=yf-261225-wj398vc8&.tsrc=rss",
+     "n": 16,
+     "title": "Alphabet’s TPU Chips “Could Be the New AWS.” That’s Bad News for Nvidia’s Pricing Power",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVkJFazh0elV3bmZTMk1VQk1XZUZlMm9yZ3h2X1Bma0pieHBTc1h1dnlPb2diTk9OdFdNSl9pMFg5ZHp2djBvMlRUNmlTXzlDak4zb2xTSEg5Qk8wbk50Q3p6OTIwM3lDM05WTldWUGdfRFJoY3Vfc3I1ZVZGaTVVOG5CY1VHWFVERFFiVWdfX21sSm8?oc=5",
+     "source": "Yahoo Finance"
+    },
+    {
+     "n": 10,
+     "title": "Michael Burry is buying a chip supplier to Google",
+     "url": "https://www.thestreet.com/investing/michael-burry-buying-broadcom-google-chip-supplier?.tsrc=rss",
      "source": "Yahoo Finance"
     }
    ]
   },
   {
-   "title": "日本通膨升溫，日銀升息預期增",
-   "detail": "東京核心通膨創一年半新高，超過 3%，日銀持續升息的預期升溫。這可能影響全球資金與科技股評價。",
+   "title": "日本通膨升溫，日銀升息預期",
+   "detail": "東京核心通膨創一年半新高，日銀續升息預期升溫，可能牽動全球利率與資金。美債 10 年殖利率為 5.03%。",
    "impact": "利空",
    "sources": [
     {
@@ -125,20 +125,32 @@
      "title": "Tokyo Inflation Exceeds 3%, Keeping BOJ on Track for Hikes",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMGRwTlpBbkdLaXNxaWFWT0RYM2xROE12RzVZQUg2UzdRNUhhVmhIU0hjRERxT0F5VDI2X2YyMG1Hei1pVGVHN1ZiS0tva1RUTUtZTGVSWjBBaXYtcW5kaWpKOGhBSjF1V0N2SnVGTzdTbGZTb083SV9Tc0p6cm4tZHhLMndNRm10ajhhTUVabWhUaDZwSTZsek1qNEw1ZEpUdk9UdjBqM0hhdlFmWk9CbjBB?oc=5",
      "source": "Bloomberg.com"
-    },
-    {
-     "n": 40,
-     "title": "東京通膨加速日銀料續升息- 日報",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjSDN0OE5iYnRwaTBDeVBrTnR1MUFXRm9ibW5mdHl4YldzQ3l5dlVkOGJMN2pUSU1KZVY3VHNJMF81YjJPSlpNakI0RFROb29FcXR3djRvT2hSb0U0dko0?oc=5",
-     "source": "工商時報"
     }
    ]
   }
  ],
  "holdings": [
   {
+   "symbol": "DRAM",
+   "note": "記憶體股尾盤下挫，與中國 CXMT 競爭疑慮有關，收盤跌 1.27%，盤後 40.20。",
+   "sources": [
+    {
+     "n": 5,
+     "title": "memory chip stocks falling on China CXMT competition",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNklxbG5XQmNYLUl0alNFQVc1amNjaTdNMHJCSC1OeFlyRExHVlM4bnB3eUFUOU5WTG5MMlp3UGRpc1NGU0N6ZkVURlJCSHpDMDI3TERaQWR4Zk9jU3FBV1k1YzVUVDNUMl9icUtoVjBHRUJHZDRiV0VWMERsOUxrNS1uYktfODg2Qlkydg?oc=5",
+     "source": "Startup Fortune"
+    },
+    {
+     "n": 6,
+     "title": "All Three Major U.S. Stock Indexes Close Higher; Memory Chip Stocks Dive Late in Session; China Concept Stocks Rally Broadly",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pVHpFc0hIalVkZGpvcHdRVE5uTVJDSnlfNnJ5ajY3djFGTWR6WlJmRVN4MWsyTFFXNVUxN1d1cEV4d0lmOXBxTnVvSm93cjhMcTBqRkIxTTRSYTVCWWhrNnZDN19yWWIzZGduTHhOTjRpT05feFE?oc=5",
+     "source": "BigGo Finance"
+    }
+   ]
+  },
+  {
    "symbol": "GOOG",
-   "note": "收盤 +1.30%，盤後 -0.48%。TPU 被視為挑戰輝達的題材，AI 投資報酬的討論也持續。",
+   "note": "收盤漲 1.30%，盤後回落 0.48%；TPU 題材與 AI 支出話題受關注。",
    "sources": [
     {
      "n": 16,
@@ -155,32 +167,8 @@
    ]
   },
   {
-   "symbol": "DRAM",
-   "note": "收盤 -1.27%，盤後再跌 0.42%。中國 CXMT 競爭與中國風險是主要壓力。",
-   "sources": [
-    {
-     "n": 5,
-     "title": "memory chip stocks falling on China CXMT competition",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNklxbG5XQmNYLUl0alNFQVc1amNjaTdNMHJCSC1OeFlyRExHVlM4bnB3eUFUOU5WTG5MMlp3UGRpc1NGU0N6ZkVURlJCSHpDMDI3TERaQWR4Zk9jU3FBV1k1YzVUVDNUMl9icUtoVjBHRUJHZDRiV0VWMERsOUxrNS1uYktfODg2Qlkydg?oc=5",
-     "source": "Startup Fortune"
-    },
-    {
-     "n": 6,
-     "title": "All Three Major U.S. Stock Indexes Close Higher; Memory Chip Stocks Dive Late in Session; China Concept Stocks Rally Broadly",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pVHpFc0hIalVkZGpvcHdRVE5uTVJDSnlfNnJ5ajY3djFGTWR6WlJmRVN4MWsyTFFXNVUxN1d1cEV4d0lmOXBxTnVvSm93cjhMcTBqRkIxTTRSYTVCWWhrNnZDN19yWWIzZGduTHhOTjRpT05feFE?oc=5",
-     "source": "BigGo Finance"
-    },
-    {
-     "n": 31,
-     "title": "[Deep Dive] Demand and Policy Risks Mount: Mapping the China Footprints of Samsung, SK hynix, and Micron",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPc0FCMG1lUnUxdjVGcDJuQnFvVHVyb2ZLVHVkMExCQkJ5Qk5Ob2NtcjR2dUs3YjNhY19vd0N0SlM3dWRtY2loemxzQjNzdmRYdnlYbnJfQlFuQVRmdDhMTzltLUgtazExX09KX1hXRmVlbmhFczYwN3Bzam9kczlTNDI0NklKUVlTaU5jZ1lIbElpXzZTcmg1TzJodjFVdmsxTFpiam5BWFM4cWR6Y1kwNDZJYy0wbm9XeWdUSGdqTldoOFRfejNGNUlnWlM3M3Faa0oyQ3p3U2hicEE?oc=5",
-     "source": "TrendForce"
-    }
-   ]
-  },
-  {
    "symbol": "NOK",
-   "note": "收盤 -0.12%，盤後 -0.60%。新聞只提到諾基亞布局 6G、5G 與 AI，缺少明確的股價催化劑。",
+   "note": "新聞僅提到 6G 與 5G、AI 布局，無明確股價催化；盤後跌 0.60%。",
    "sources": [
     {
      "n": 21,
@@ -193,23 +181,23 @@
  ],
  "watch_next": [
   {
-   "when": "12/26（週六）至 12/28",
-   "what": "美股週末休市，留意中國晶片管制與 CXMT 的後續消息。"
+   "when": "12/31（週四）",
+   "what": "TrendForce DRAM／NAND 合約價公布"
   },
   {
-   "when": "12/31",
-   "what": "TrendForce 公布 DRAM／NAND 合約價，可檢驗記憶體報價動能。"
+   "when": "1/1（週五）",
+   "what": "韓國出口數據（含半導體）"
   },
   {
-   "when": "2027/1/1",
-   "what": "韓國出口數據（含半導體）。"
+   "when": "下週一開盤起",
+   "what": "留意記憶體股是否延續尾盤賣壓，以及中國相關消息"
   }
  ],
- "generated_at": "2026-12-25T19:20:02Z",
+ "generated_at": "2026-12-25T19:29:23Z",
  "model": "claude-sonnet-5-5",
  "news_count": 40,
  "usage": {
-  "input_tokens": 5819,
-  "output_tokens": 1161
+  "input_tokens": 14778,
+  "output_tokens": 2205
  }
 }
