@@ -1,11 +1,11 @@
 {
- "headline": "美中休戰推升大盤，費半尾盤收黑，記憶體股承壓",
+ "headline": "美中休戰推升大盤，費半尾盤翻黑，記憶體股受壓",
  "mood": "中性",
- "mood_reason": "那指與標普收漲，但費半下跌，記憶體與中國晶片戰風險升溫，10年期殖利率5.03%偏高。",
+ "mood_reason": "那指、標普收漲，但費半收跌，記憶體股尾盤重挫，10年期美債殖利率5.03%偏高",
  "key_points": [
   {
-   "title": "美中貿易休戰延長，道瓊大漲",
-   "detail": "美中延長休戰半年，道瓊上漲432點，帶動大盤走高。不過川普證實將簽署AI晶片管制法，費半尾盤翻黑，收跌0.90%。",
+   "title": "美中貿易休戰，但晶片管制添變數",
+   "detail": "美中貿易休戰推升道瓊上漲432點，那指收漲0.63%。川普證實將簽署AI晶片管制法，費半尾盤收黑，收盤跌0.90%。",
    "impact": "中性",
    "sources": [
     {
@@ -16,127 +16,109 @@
     },
     {
      "n": 36,
-     "title": "US-China extend trade truce, SK Hynix commits $10B to AI, SpaceX admits slowing Ukraine Starlink",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaV9FRFZibDhWWkNrOFYzV2RWbjFPNmxJVkVoS3FLdUF2TF9NT3UxVTF3Qm1QVGV1M1dKeV82WXJRLXVYMUdMLVpaWm9uRmFGb1ZLblhhUTRwZ2VVV0VaYTRuaEwwV04xWUpsYW4wdXJZRXdPcVdLYXFYa1NNT1o4bjlvWktPM0NjdnpGTnpmUk1TRFlITjJQbEM5eEw4UlBSbzJKRmNWcEVUWWdfNlFhSHF1X0pOODgzTGszVW9uZ1NrdGFBQWh4QlZFRWFSRnUxYnJxV1RDVQ?oc=5",
-     "source": "Yahoo Finance"
-    },
-    {
-     "n": 39,
      "title": "財經一週：美國通膨警訊再起、美中關稅休戰半年、日本新年度預算創新高",
      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9vSGFJbGlNREJpR0dNX2JMVEQxa29GdVRMRk1aMmViX0s2RkR0SjJXS3dYM1JBcnJNbGowR3VSMzhQZ0p4R3dMSDMybHJrQQ?oc=5",
      "source": "天下雜誌"
+    },
+    {
+     "n": 39,
+     "title": "Stock Market Rises Amid Inflation Data, China Trade News; Anthropic, SpaceX In Focus: Weekly Review",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVVNndHQ4cmd4SXJsSjZvUkpGa3ExWVFxNkh5SDBHaGVaaEJZbDFONko1ZWstM0lXaFBrNndmb3pueXlhZktnUXpOT0c5aGVJZ3JXLVFYV3Jnc3RKbDhjOVBNTmNCMjVVdjNGMVZnTHJFNFRMMlp4RkE5SEl5WmN1eGkzMGo1d3RXQWlQMy04ZzhRMDZfcEZRSFRoY2gyWHAxNk14ZnlYTQ?oc=5",
+     "source": "Investor's Business Daily"
     }
    ]
   },
   {
-   "title": "記憶體股受中國晶片戰與報價疑慮拖累",
-   "detail": "美光、SanDisk、SK海力士股價下滑；傳中國半導體龍頭砍記憶體長約，市場擔心DRAM報價反轉。另有報導提到美光毛利率高達87%，華爾街開始留意風險。",
+   "title": "記憶體股尾盤重挫",
+   "detail": "美光、SanDisk、SK海力士股價下滑，市場擔憂中國晶片戰衝擊記憶體供應鏈。TrendForce也提醒三星、SK海力士、美光的中國布局風險升高。",
    "impact": "利空",
    "sources": [
     {
-     "n": 4,
-     "title": "記憶體最好的賣點到了？美光毛利率衝87％、客戶瘋搶貨 華爾街先看見風險 | 個人理財 | 理財",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LbkEwTzBWLVp6bWlnazlRbFNPNTBWenNIU3RRTjEyVzhmbld1M3BPbE91Rmw4WHFiaEx6NDlsaVJZbEk3c2ZxX29LZGlUWlZRcDdMcXd2QjdkMXY0?oc=5",
-     "source": "經濟日報"
+     "n": 7,
+     "title": "All Three Major U.S. Stock Indexes Close Higher; Memory Chip Stocks Dive Late in Session; China Concept Stocks Rally Broadly",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pVHpFc0hIalVkZGpvcHdRVE5uTVJDSnlfNnJ5ajY3djFGTWR6WlJmRVN4MWsyTFFXNVUxN1d1cEV4d0lmOXBxTnVvSm93cjhMcTBqRkIxTTRSYTVCWWhrNnZDN19yWWIzZGduTHhOTjRpT05feFE?oc=5",
+     "source": "BigGo Finance"
     },
     {
-     "n": 10,
+     "n": 9,
      "title": "Micron, SanDisk and SK hynix Stocks Slide as China Chip War Threatens Memory Supply Chains",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVjZyNm4wbWxoak5qcW54aEJOb2VyWUw2RmxpeTN0dU45c0ZkU3h0T21tQ1JqaWRoTXBqQVdNUkJINUgzUzJRWWpOOWJkY1dtQmRDQVZoTnc3MWFaeFhITzB2alRPTkFlcldRcGx2N0dJSWw1XzBfMDdGWWRxS0lqWm5FbmY4YnhuS2R0Ymx0a29wX1ljaFZOaFFLM3dmajRIRWt3U0kyVFUwQmc4WVhtSzdTYmFaNFBQa3oxbXByYUJNdUNhUldaMm5iNThtcnFQSzVSbGJYSHk0YlFYTTYxUG9Fdw?oc=5",
      "source": "TradingView"
     },
     {
+     "n": 32,
+     "title": "[Deep Dive] Demand and Policy Risks Mount: Mapping the China Footprints of Samsung, SK hynix, and Micron",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPc0FCMG1lUnUxdjVGcDJuQnFvVHVyb2ZLVHVkMExCQkJ5Qk5Ob2NtcjR2dUs3YjNhY19vd0N0SlM3dWRtY2loemxzQjNzdmRYdnlYbnJfQlFuQVRmdDhMTzltLUgtazExX09KX1hXRmVlbmhFczYwN3Bzam9kczlTNDI0NklKUVlTaU5jZ1lIbElpXzZTcmg1TzJodjFVdmsxTFpiam5BWFM4cWR6Y1kwNDZJYy0wbm9XeWdUSGdqTldoOFRfejNGNUlnWlM3M3Faa0oyQ3p3U2hicEE?oc=5",
+     "source": "TrendForce"
+    },
+    {
      "n": 34,
-     "title": "傳中國半導體龍頭砍記憶體長約！陸行之示警韓廠危機 市場憂DRAM報價「這時」反轉下跌",
-     "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxPX3hRZGRzRmM0eUFrSXhPYW0tdXpCaTk1TnJsRy12TFZrWDk4U1VyOFlTM1E3UG45MzZYekluMWZjcW5LcThFWjRWb2tET1FJcTBlcmk0NVVOWk1JeGNPaU5mQ2hSTndfSV9oSjFELWNUSnQ1R0JTejRHQzRyLUFkc0VCTjdacVhFdV9CZVltdk9Tc0tKNG9oSE02WnBmNlJNdGtrTTZuTmcxQ2JjQmE4MmpxdVVkaWRtQm5PdXh5dk9jMzY2QlNLYUt6b0tRdm9XVUNlV0xrQUJ2QUxjYjljdGdUSWRKbGdJR3dIM254UDRxTk1iajVoOGQ4YUx2OHRidUxaVnlQc1RYX2dub0tOMDBnbl94NTlZcjNNLWtrX3l1SHFuUGJiQUMzQ0RFNjJRaGdaU0laVGw5bmxfUU9KcVY2SXdaRzZKXzhhOWlrSDEtbDZaeVZ3ZENJd1ZzaDNCTkNDMUpWSHBxc005anZlUWI0SUNwckRjVk9Pd3J1aGdPLXhzSEhiRURYbnh6SHpvTlJ4RHRwRU9XaUNtNXd0c0dfRkdnZmNwOHgxQ2FCSkRJWWF5ZE8xRUFVcmh3akdpWkVXX24xRVgzUDNxb0tmOGNERVl3elZ5NXJyUURid0NUeTdKUDA2YWdJMXp2OXI4T2NrMXln?oc=5",
-     "source": "Yahoo新聞"
+     "title": "TrendForce flags growing China risks for Samsung, SK Hynix and Micron",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mWm8yVHlXRWFRZXhiOE8weHhObm5JOEFkbEdfTDM2NmZya2pNSnpsWVFOUDAwaTBOc3c4ZUVzSTJFSHQ2YzJtN1JWeVZfTmxlUUV6akpLdWtna25xRUlwQjZxUXpsd040R2xtVVNFQVR1QkpINVlSQ0Q4dVNYdFU?oc=5",
+     "source": "Crypto Briefing"
     }
    ]
   },
   {
-   "title": "通膨與利率仍是壓力",
-   "detail": "報導提到核心PCE年增3.4%，市場關注聯準會升息與日銀動向。日銀總裁表示AI動向是升息的關鍵指標。美債10年期殖利率為5.03%。",
-   "impact": "利空",
-   "sources": [
-    {
-     "n": 33,
-     "title": "核心PCE飆到3.4%費半照樣漲！美中延長休戰半年、SK海力士再砸3,306億押注AI，連假前夕看懂台股「3大底牌」",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16VldkbUctNE5ZZUNBZFRVV09ocHJGdTNNWHItVUxoNV9YVzh1bkpzdVVkWVF4ajF2R3c5aDhQYlJ3U0psQ3I1TjNHd3dLRnZHWGphdG56TXluSkpBalHSAWNBVV95cUxQM0JLbUpmeVlDeVJRTG9neXdPX0NIcGJGNWEzeXZOZGxWTUZDV1NLZDBTVVpLdklaWThUaEhyOTRWenVfeVVxU1NiYWxXLVNVT1hHcVpXYjU2YV90U0kyay1VXzg?oc=5",
-     "source": "vocus.cc"
-    },
-    {
-     "n": 37,
-     "title": "聖誕行情保衛戰！費半止跌反彈1.75%，川普否決牌與Fed升息成跨年關注焦點｜豐雲學堂2026 年 12 月",
-     "url": "https://news.google.com/rss/articles/CBMi6ANBVV95cUxPQmFjR0o3cHM4c1kzT3VGZVNWQkxJc3hqTlUtOHA4WGJoLXBvYUxZdHloNkRKMm9uVVFPQ3p4VUo4MHVvNTBqU2dYeVQ4TGVKM1RfNFhtR0NQWlRPTkN3QWtVZUJsdTFMOXVkOWNBWW9CUlp2UmZaWHAzNzBhY29wWU9mc2xZSS0tSUd0NURETENOLWxxUlQwMjNvdjdYUEVHVEZLZTRCYmdMY1dqeG1LZDZVOFhrRkNGaFFaNUpyQXh6QVlXWmRrTmp5bWM0S0ViaDMybW1Tek12ZDFpNmYtT04wYWF2MzRhaVpkcWdtTHZvdVpHTXpLeDkxb1JEUEhPaXk5RWNFXzB6N0dKOGpaZ2UzN0U5bE15ZEpxcXM2aXpGWlNydHZiemdROXBjSDNGYjhyRnV6WnZZWEh0YTNZZjdUcUNpb1Q2Y1NJVUxTLWVuUDV2UXlhOHQ3YXR3S0hKU0xTdDYxaG9rMkhzdWFPS08xaTI5RVMxbFpjS21PNXMza0Q1ZDRHUklKU01RUklFYlRPLWpuLXJ4UjU0SHp5b0ZybWM5WlJxZkgyNTVmd2xVU0pyaEhwdTNUb3E0Y0xadGtZeHlYYUtBa3RCaUFrUUVDV3hGRUhyNXJ1V3lUZWo0MldSbUFMcQ?oc=5",
-     "source": "永豐金證券"
-    },
-    {
-     "n": 20,
-     "title": "日銀總裁：AI動向為升息關鍵指標 審慎評估經濟雙重效應",
-     "url": "https://news.cnyes.com/news/id/6703811",
-     "source": "鉅亨網"
-    },
-    {
-     "n": 21,
-     "title": "日銀升息也要看 AI 臉色？植田：短期推升通膨、長期卻可能抑制物價",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1abllOTS1YYXRJdHdDNGZEVGVVd0RHMmpsdlVyU21DNExPZFdGVVE3dVota3kzZ2gteFFQT2Q4TnZBQmlnUFQzQTU1OXFMS3lpdHFTT0JENEVzUdIBX0FVX3lxTE5KcGF1clJ3TFVaOW1HcC03NEJ5YnNKQzJpejlqUEJPZnRCbHNES3ZCSm92bGhvejc2aXE1Wks3TTNjd3RyVFVnSVVFTDU0WGozOWFiTmlDelZBSWt5Y25Z?oc=5",
-     "source": "經濟日報"
-    }
-   ]
-  },
-  {
-   "title": "Alphabet獲分析師看好，AI晶片題材延燒",
-   "detail": "Dan Ives維持優於大盤評等，目標價400美元，理由是雲端與TPU成長。Alphabet收盤上漲1.30%。但也有機構警告五大科技巨頭明年自由現金流缺口達1500億美元。",
-   "impact": "利多",
-   "sources": [
-    {
-     "n": 6,
-     "title": "Yorkville Ives maintains 'outperform' rating on Alphabet with $400 target as cloud and TPUs drive growth",
-     "url": "https://www.proactiveinvestors.com/companies/news/1104075/yorkville-ives-maintains-outperform-rating-on-alphabet-with-400-target-as-cloud-and-tpus-drive-growth-1104075.html?.tsrc=rss",
-     "source": "Yahoo Finance"
-    },
-    {
-     "n": 15,
-     "title": "Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRXVtVXNuc0hFSk04QkJfVVp1eUd0SGpxMkNiVUlCN3pVSVJSbkxhMHJtR2JQdnpMVjRqSHlOTGVfZEZZQ2xGLUl5RFltSnl4ZThsM3prZGtOVzlSME91OGpXaVAyVmZ6dURIbHI0TTE4TWFSazZxSnpabzNaeU9ZWVQ4b1VfcTFqczdEUzZZQ0c4N1ZMb3Y2WkJ5SjB1NFNYQzYzTC01VXVBU251LWdTVDhfc1d2Yk81V2VPVg?oc=5",
-     "source": "TradingView"
-    },
-    {
-     "n": 27,
-     "title": "Dan Ives Says Google Is Turning Its AI Chips Into ‘Merchant Silicon.’ Nvidia Should Pay Attention",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdFFFWTAtOTVjb1owRmxMOEtHbDR0SHIwMkxhakc2SHpJMzl4NS1ia2psd0Y0RlctUGRWeXA0dzVGUE5WSE53TDhjZzFGNWFpRVdjTTM5MTNubXJWMERGOFE4UzBKNzBtRE5weVA1WHk4ZERtZkV2dmk0d2VfYWRBeHNfampsWmJyblRxSmpzSi1mc0hqVG5xZ0tlbTFHdw?oc=5",
-     "source": "Benzinga"
-    },
-    {
-     "n": 11,
-     "title": "機構警示：五大科技巨頭明年面臨1500億美元自由現金流缺口",
-     "url": "https://news.cnyes.com/news/id/6704372",
-     "source": "鉅亨網"
-    }
-   ]
-  },
-  {
-   "title": "AI估值與資金面並存",
-   "detail": "2026年標普500回購規模達1.2兆美元，創歷史新高，提供資金支撐。同時也有報導點名2027年AI風險，並討論AI行情是否由算力轉向應用變現。",
+   "title": "記憶體循環是否見頂受關注",
+   "detail": "有報導指美光毛利率卡在87%，市場討論循環是否見頂。SK海力士ADR溢價達41.35%，顯示預期偏高。",
    "impact": "中性",
    "sources": [
     {
-     "n": 3,
-     "title": "2026年標普500回購規模1.2兆美元 創歷史新高",
-     "url": "https://news.cnyes.com/news/id/6704117",
+     "n": 21,
+     "title": "記憶體循環見頂了嗎？美光毛利率卡在87%，南亞科、華邦電2027 關鍵時程一次看｜產業熱話｜豐雲學堂2026 年 12 月",
+     "url": "https://news.google.com/rss/articles/CBMimwRBVV95cUxOOUp2ODVRZ3lWd2RfbnktZmk2dFk2R210ejh2OXg5STRNYWs5VXFfazlsSjRaTktXamU3VTZKM3FTUnVZTC1scXg4dDF2STBCRG9HZXFMRVlfcTd2cEkyZFV5dk5zTG5VSTlNS040Z1NBczh6cDh5WFRiSnhRNVVRZG9fZTlqUUw1NC1vcUpkc05tMEd3WENkZUozalMtM0hfeUV5ZGw2eHdiRzFKWVRxQjBZUzE3RDlKVHpfUmVvQUdzakItRmdkeDZmRnk1VlJ5TlR6My15WUZUaXpJZjVPbERpN3JRcXY4NlVLaDdFOFJ1eEJzejY4OGUxYXAtVU9Ob19NOXZ0UkVIUFZSQmFobGZnRDJtUFZZZENhT2JNRWF0SFVTQ3JMT1ZuM1lPcDJ0b1Y0ZmRlSkl5WnpEOWRTZ0dQYmhzOFAxSGxDM09aNjc4ZXl0ZFBvV3J1cm41Ql92cVBIVHQ2RzliN2xLbDBXc0JLU1NjRVV4V0JQeTdBNjQzbGgwY2hnLTdUUFVMYVYtc3FlcTA5czJsNnV5ZDNiclBza0RxdGlOQUU0S0g4ZzN5NzhDQldMd0pWS3gzTnNoVkplMnhjNUgySUFJREkyU1g1alZWVW1HRWlXUl8tVG1OakJ1eFFlYVpjNHFvX2RGS2dNcWNMOF9ORWRsNWkwWm1VRXEwM0NlZFEzV19rVHVGbEh6bDJpNW4xbw?oc=5",
+     "source": "永豐金證券"
+    }
+   ]
+  },
+  {
+   "title": "AI資本支出與現金流壓力",
+   "detail": "機構警示五大科技巨頭明年將有1500億美元自由現金流缺口。報導稱Alphabet與Meta上季暫停庫藏股，把現金投入AI。",
+   "impact": "利空",
+   "sources": [
+    {
+     "n": 10,
+     "title": "機構警示：五大科技巨頭明年面臨1500億美元自由現金流缺口",
+     "url": "https://news.cnyes.com/news/id/6704372",
      "source": "鉅亨網"
     },
     {
-     "n": 35,
-     "title": "科技股漲太猛！伊爾艾朗買到第4階段就停手 點名2027年最被低估的AI風險",
-     "url": "https://news.cnyes.com/news/id/6703385",
+     "n": 26,
+     "title": "Alphabet and Meta Reportedly Suspended Buybacks Last Quarter to Pour Cash Into AI. Shareholders Now Fund the Build",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNjc5WVlqVDdDMVdJX1dBdHNkeDktSHZnbi1ISi1rODUtUVdaQlZ4ak1zVGQ2amN6allIeUh3MFJkbUtXWFNzckhBMEk3LWFXZE5MUUNxRnZ1V3I0T1ZXZUhQYmhNbWZTSHpHb19aVVlOQ0o4ZVEtZTVZVjNuN1B3N09mOHJRTEt6YlhFblJPaG1KZFcyOVlrTWZIZktXaml0azlORjZQUjdYeV9z?oc=5",
+     "source": "Yahoo Finance"
+    },
+    {
+     "n": 30,
+     "title": "AI Ate the Buybacks: Alphabet and Meta Went From $66 Billion to Zero",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSUtfZ0xCQkkyLUlJSnFEWm1jS1ExY2gyOUphOWxReWpZdVZvNGV6ejNvd3Z4cHFiY0gydHloNVNZLWJMRjVkUHFVRmFRVUNlSHAxekM4N2RSdWg4bHNZcjhrQWZuX0tLVjdacFhYeG54NG5oalBLcGxlTjhxZG53QVdHS3VQRE1tZXNCMnUydDc3akpVNEQ4QTdR?oc=5",
+     "source": "Yahoo Finance"
+    }
+   ]
+  },
+  {
+   "title": "通膨與利率仍是2027年變數",
+   "detail": "華爾街對2027年看法分歧，AI泡沫與聯準會利率是最大變數。東京核心通膨創1年半新高，支持日本央行續升息。",
+   "impact": "中性",
+   "sources": [
+    {
+     "n": 31,
+     "title": "華爾街對2027年美股展望分歧大！標普500最高看9000點、AI泡沫與Fed利率成最大變數",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE16bFNrZVhpREM4MHFMMXpNbUhGeWlBLXRRdEhSMVF0cEVuUllmZXY4cXhvcVVZeWJDektBcG1IU1RGeFJtV091bzlEMVAwVVE?oc=5",
      "source": "鉅亨網"
     },
     {
-     "n": 13,
-     "title": "谷歌降本、微軟擴量：AI行情從算力轉向應用變現？",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE11OTFocVhUeXBXdmJMU0RGdFpZWDFsd2FsS181ekxJTEdkdDZOUzZxLU1qZTVXOG01MG9QMzhTNDlFRnI0NlFfWTIzdXBuYk0?oc=5",
-     "source": "鉅亨網"
+     "n": 38,
+     "title": "Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSEJJOVlfaHZPS0tDRkdlWGp1a3NITDVWRGtrUFVJUEhhNVRNUHlpclNvalF4WkdySzdrWDVScjg2M3V1RlVYSlAxSUNkeFZZSFJfOGpLanY5NTltd2FaRlJkOS1Mc29xTjc3WS02VlVPTmx3VVJkWDZqVW9hMnV2eVdCTlhLUVk0REpNSW03NUpTbHZRc2lSd2NxdGlRc01wSGh1dU5nUUlfNDFLNUlvWmF0SjJYRWhQZ3c?oc=5",
+     "source": "Reuters"
+    },
+    {
+     "n": 40,
+     "title": "AI-driven inflation, Fed policy are key 2027 wild cards: Fort Washington Investment Advisors' Carter",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTExaVGVma0MyaDJOUF8ybVQwN1JXeW1sTzgtOHY2TTZNYjJGM3dGZG42SjhnNl9DTDlDMk1GOXV1SVhSaXlaMFFiYjRIM1FDcGtTNWJDQ2xOY3NHYlo2bjFBcS13RU5SUG9fLW51WXpYNTY4SUtCMlhEaUI5NnpZYzUtVzVwTE5DT2FxWVdKazlJRTUzMnRreE02QUdSV1lnUWI2TmZZbTNhLXFfenZVeWtJRHNhc3VNZVpaMVg1RTA3ekdOcUV4RFhZaUtHbVE1ZGNXbDdQcw?oc=5",
+     "source": "CNBC"
     }
    ]
   }
@@ -144,22 +126,28 @@
  "holdings": [
   {
    "symbol": "GOOG",
-   "note": "收盤上漲1.30%，分析師看好雲端與TPU成長；盤後回落0.48%。另有10億美元兒童隱私和解案。",
+   "note": "收盤上漲1.30%，盤後回跌0.48%。Dan Ives看好AI晶片業務；但AI資本支出擠壓庫藏股，也有監管與和解消息。",
    "sources": [
     {
-     "n": 6,
-     "title": "Yorkville Ives maintains 'outperform' rating on Alphabet with $400 target as cloud and TPUs drive growth",
-     "url": "https://www.proactiveinvestors.com/companies/news/1104075/yorkville-ives-maintains-outperform-rating-on-alphabet-with-400-target-as-cloud-and-tpus-drive-growth-1104075.html?.tsrc=rss",
-     "source": "Yahoo Finance"
-    },
-    {
-     "n": 15,
+     "n": 12,
      "title": "Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRXVtVXNuc0hFSk04QkJfVVp1eUd0SGpxMkNiVUlCN3pVSVJSbkxhMHJtR2JQdnpMVjRqSHlOTGVfZEZZQ2xGLUl5RFltSnl4ZThsM3prZGtOVzlSME91OGpXaVAyVmZ6dURIbHI0TTE4TWFSazZxSnpabzNaeU9ZWVQ4b1VfcTFqczdEUzZZQ0c4N1ZMb3Y2WkJ5SjB1NFNYQzYzTC01VXVBU251LWdTVDhfc1d2Yk81V2VPVg?oc=5",
      "source": "TradingView"
     },
     {
-     "n": 24,
+     "n": 13,
+     "title": "Alphabet Stock: Dan Ives Sees $400 Ahead as Google's AI Chip Business Takes Off",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQm4xbVc4YThtOHlobUpiaDRudjUyY0dfS1RwQzlvYVIyZFB5WkVkQ3Zmby1VSHJHYXJRQS1Pb3ctT3ROVUlERWVGZTQ0U0tXSFdFRFpiWVJRcVNYNS1QZkpIVXdIMUtXWk4ybXpGMnhzZGYwcDNwSDhvcFpRRFpLektJZzZDUE5hTVNrVHZ1SHhaRzZTR1dpaTFVcWJqd2FXd1daaGlCalVwc0dFbjdyOHhiU3BuY3hCbVNIdTZlWVRzXzBJLTM0TjhGWWF3UGN5N04w?oc=5",
+     "source": "TradingView"
+    },
+    {
+     "n": 26,
+     "title": "Alphabet and Meta Reportedly Suspended Buybacks Last Quarter to Pour Cash Into AI. Shareholders Now Fund the Build",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNjc5WVlqVDdDMVdJX1dBdHNkeDktSHZnbi1ISi1rODUtUVdaQlZ4ak1zVGQ2amN6allIeUh3MFJkbUtXWFNzckhBMEk3LWFXZE5MUUNxRnZ1V3I0T1ZXZUhQYmhNbWZTSHpHb19aVVlOQ0o4ZVEtZTVZVjNuN1B3N09mOHJRTEt6YlhFblJPaG1KZFcyOVlrTWZIZktXaml0azlORjZQUjdYeV9z?oc=5",
+     "source": "Yahoo Finance"
+    },
+    {
+     "n": 14,
      "title": "Google砸10億美元和解兒童隱私指控 美校園獲准關閉AI搜尋功能",
      "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQbzRpXzFQVjJ4Tm1yYUJnVndtZWdPdnB4Yzd5eHlmNVZqUGo2S3RqTW10SzdtcldGeUtYTmdxcUtuelVXdm5EODhmZzBoTjhlNVNVX3pKd293aFpFM080MVV1LWN1WWlkb2tYUmFjSGVnQ0xUUDlsVkdhc3Fza3lPU0Fhdm5zb3YyMi1zcFJOZWpCbDRwVlhyZFNYQ2lQbF9OM3V5SHVPdEIxcmhqRVZwNTdiODNESVhNaXRha1BKNXIyU1hqZWhOc3Jnc3VRYlZzeTFva2dPamJ2eGN5RWhEQW9qbzBweDAwWVJULVJSZ1hrdXlBa1N0bWNkSjF1Ui1ScjdGVlJCTy1JMFZ5aGRna1RpRzBMelZ0UVlGSk9kblpHUzlhZ29Pa2Qyb09ZanliSEdpNWI1MW1fbDVZdWJBR0xjTGZrZmcySnN3OVloeUFqQklSRThNUjhxU2hqZEZwVkhaNnZNV01GS0NPUndJbTRoME5iRldjMEZZYzZ3?oc=5",
      "source": "Yahoo股市"
@@ -168,70 +156,60 @@
   },
   {
    "symbol": "DRAM",
-   "note": "記憶體ETF收盤下跌1.27%，受中國晶片戰與長約報價疑慮影響；SK海力士ADR溢價仍高達約41%。",
+   "note": "收盤跌1.27%。記憶體股尾盤重挫，中國晶片戰風險與循環見頂疑慮同時壓抑情緒。",
    "sources": [
     {
-     "n": 10,
+     "n": 7,
+     "title": "All Three Major U.S. Stock Indexes Close Higher; Memory Chip Stocks Dive Late in Session; China Concept Stocks Rally Broadly",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pVHpFc0hIalVkZGpvcHdRVE5uTVJDSnlfNnJ5ajY3djFGTWR6WlJmRVN4MWsyTFFXNVUxN1d1cEV4d0lmOXBxTnVvSm93cjhMcTBqRkIxTTRSYTVCWWhrNnZDN19yWWIzZGduTHhOTjRpT05feFE?oc=5",
+     "source": "BigGo Finance"
+    },
+    {
+     "n": 9,
      "title": "Micron, SanDisk and SK hynix Stocks Slide as China Chip War Threatens Memory Supply Chains",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVjZyNm4wbWxoak5qcW54aEJOb2VyWUw2RmxpeTN0dU45c0ZkU3h0T21tQ1JqaWRoTXBqQVdNUkJINUgzUzJRWWpOOWJkY1dtQmRDQVZoTnc3MWFaeFhITzB2alRPTkFlcldRcGx2N0dJSWw1XzBfMDdGWWRxS0lqWm5FbmY4YnhuS2R0Ymx0a29wX1ljaFZOaFFLM3dmajRIRWt3U0kyVFUwQmc4WVhtSzdTYmFaNFBQa3oxbXByYUJNdUNhUldaMm5iNThtcnFQSzVSbGJYSHk0YlFYTTYxUG9Fdw?oc=5",
      "source": "TradingView"
     },
     {
-     "n": 34,
-     "title": "傳中國半導體龍頭砍記憶體長約！陸行之示警韓廠危機 市場憂DRAM報價「這時」反轉下跌",
-     "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxPX3hRZGRzRmM0eUFrSXhPYW0tdXpCaTk1TnJsRy12TFZrWDk4U1VyOFlTM1E3UG45MzZYekluMWZjcW5LcThFWjRWb2tET1FJcTBlcmk0NVVOWk1JeGNPaU5mQ2hSTndfSV9oSjFELWNUSnQ1R0JTejRHQzRyLUFkc0VCTjdacVhFdV9CZVltdk9Tc0tKNG9oSE02WnBmNlJNdGtrTTZuTmcxQ2JjQmE4MmpxdVVkaWRtQm5PdXh5dk9jMzY2QlNLYUt6b0tRdm9XVUNlV0xrQUJ2QUxjYjljdGdUSWRKbGdJR3dIM254UDRxTk1iajVoOGQ4YUx2OHRidUxaVnlQc1RYX2dub0tOMDBnbl94NTlZcjNNLWtrX3l1SHFuUGJiQUMzQ0RFNjJRaGdaU0laVGw5bmxfUU9KcVY2SXdaRzZKXzhhOWlrSDEtbDZaeVZ3ZENJd1ZzaDNCTkNDMUpWSHBxc005anZlUWI0SUNwckRjVk9Pd3J1aGdPLXhzSEhiRURYbnh6SHpvTlJ4RHRwRU9XaUNtNXd0c0dfRkdnZmNwOHgxQ2FCSkRJWWF5ZE8xRUFVcmh3akdpWkVXX24xRVgzUDNxb0tmOGNERVl3elZ5NXJyUURid0NUeTdKUDA2YWdJMXp2OXI4T2NrMXln?oc=5",
-     "source": "Yahoo新聞"
-    },
-    {
-     "n": 4,
-     "title": "記憶體最好的賣點到了？美光毛利率衝87％、客戶瘋搶貨 華爾街先看見風險 | 個人理財 | 理財",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LbkEwTzBWLVp6bWlnazlRbFNPNTBWenNIU3RRTjEyVzhmbld1M3BPbE91Rmw4WHFiaEx6NDlsaVJZbEk3c2ZxX29LZGlUWlZRcDdMcXd2QjdkMXY0?oc=5",
-     "source": "經濟日報"
+     "n": 21,
+     "title": "記憶體循環見頂了嗎？美光毛利率卡在87%，南亞科、華邦電2027 關鍵時程一次看｜產業熱話｜豐雲學堂2026 年 12 月",
+     "url": "https://news.google.com/rss/articles/CBMimwRBVV95cUxOOUp2ODVRZ3lWd2RfbnktZmk2dFk2R210ejh2OXg5STRNYWs5VXFfazlsSjRaTktXamU3VTZKM3FTUnVZTC1scXg4dDF2STBCRG9HZXFMRVlfcTd2cEkyZFV5dk5zTG5VSTlNS040Z1NBczh6cDh5WFRiSnhRNVVRZG9fZTlqUUw1NC1vcUpkc05tMEd3WENkZUozalMtM0hfeUV5ZGw2eHdiRzFKWVRxQjBZUzE3RDlKVHpfUmVvQUdzakItRmdkeDZmRnk1VlJ5TlR6My15WUZUaXpJZjVPbERpN3JRcXY4NlVLaDdFOFJ1eEJzejY4OGUxYXAtVU9Ob19NOXZ0UkVIUFZSQmFobGZnRDJtUFZZZENhT2JNRWF0SFVTQ3JMT1ZuM1lPcDJ0b1Y0ZmRlSkl5WnpEOWRTZ0dQYmhzOFAxSGxDM09aNjc4ZXl0ZFBvV3J1cm41Ql92cVBIVHQ2RzliN2xLbDBXc0JLU1NjRVV4V0JQeTdBNjQzbGgwY2hnLTdUUFVMYVYtc3FlcTA5czJsNnV5ZDNiclBza0RxdGlOQUU0S0g4ZzN5NzhDQldMd0pWS3gzTnNoVkplMnhjNUgySUFJREkyU1g1alZWVW1HRWlXUl8tVG1OakJ1eFFlYVpjNHFvX2RGS2dNcWNMOF9ORWRsNWkwWm1VRXEwM0NlZFEzV19rVHVGbEh6bDJpNW4xbw?oc=5",
+     "source": "永豐金證券"
     }
    ]
   },
   {
    "symbol": "NOK",
-   "note": "收盤微跌。威爾1,150億美元收購案恐遭中國拖延，券商估成交率僅55%。",
+   "note": "收盤小跌0.12%。威爾1,150億美元收購案恐遭中國拖延，券商估成交率僅55%。",
    "sources": [
     {
-     "n": 19,
+     "n": 18,
      "title": "美中晶片戰燒向光通訊！？威爾1,150億美元收購案恐遭中國拖延 券商估成交率僅55%",
      "url": "https://news.cnyes.com/news/id/6703401",
      "source": "鉅亨網"
-    },
-    {
-     "n": 12,
-     "title": "Qualcomm Pays More and Earns More. Nokia Has the Momentum. Which Stock Is Better for Retirees?",
-     "url": "https://247wallst.com/investing/2026/12/24/qualcomm-pays-more-and-earns-more-nokia-has-the-momentum-which-stock-is-better-for-retirees/?.tsrc=rss",
-     "source": "Yahoo Finance"
     }
    ]
   }
  ],
  "watch_next": [
   {
-   "when": "12/25（週四）美股休市",
-   "what": "依資料無明確說明，美股聖誕節是否休市請自行確認，需留意期貨與亞股反應。"
+   "when": "12/25（週五）美股休市",
+   "what": "美股聖誕節休市，需留意其他市場對美中晶片管制消息的反應。"
   },
   {
    "when": "12/31",
-   "what": "TrendForce公布DRAM／NAND合約價，可驗證報價是否轉弱。"
+   "what": "TrendForce公布DRAM／NAND合約價，可檢視記憶體景氣。"
   },
   {
    "when": "1/1",
-   "what": "韓國12月出口數據（含半導體）。"
-  },
-  {
-   "when": "後續",
-   "what": "川普簽署AI晶片管制法的細節與中國回應。"
+   "what": "韓國出口數據（含半導體）公布。"
   }
  ],
- "generated_at": "2026-12-24T19:41:50Z",
+ "generated_at": "2026-12-25T07:05:12Z",
  "model": "claude-sonnet-5-5",
  "news_count": 40,
  "usage": {
-  "input_tokens": 5933,
-  "output_tokens": 1260
+  "input_tokens": 5890,
+  "output_tokens": 1144
  }
 }
