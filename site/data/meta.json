@@ -1,30 +1,30 @@
 {
- "last_full_run": "2026-12-25T07:05:12Z",
+ "last_full_run": "2026-12-25T13:11:15Z",
  "stages": {
   "quotes": {
    "ok": true,
    "message": "19/19 symbols updated",
-   "at": "2026-12-25T07:05:12Z"
+   "at": "2026-12-25T13:11:15Z"
   },
   "news": {
    "ok": true,
-   "message": "711 relevant of 824 fetched, 400 kept",
-   "at": "2026-12-25T07:05:12Z"
+   "message": "642 relevant of 736 fetched, 400 kept; failed feeds: gn-en-hynix, gn-zh-nok, gn-zh-semis",
+   "at": "2026-12-25T13:11:15Z"
   },
   "earnings": {
    "ok": true,
    "message": "21 upcoming, 3 recent",
-   "at": "2026-12-25T07:05:12Z"
+   "at": "2026-12-25T13:11:15Z"
   },
   "macro": {
    "ok": true,
    "message": "5 events this week, 11 upcoming",
-   "at": "2026-12-25T07:05:12Z"
+   "at": "2026-12-25T13:11:15Z"
   },
   "summary": {
    "ok": true,
    "message": "ok",
-   "at": "2026-12-25T07:05:12Z"
+   "at": "2026-12-25T13:11:15Z"
   }
  }
 }
