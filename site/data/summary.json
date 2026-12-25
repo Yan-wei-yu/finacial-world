@@ -1,26 +1,19 @@
 {
- "headline": "那指與標普收漲，費半尾盤翻黑，記憶體股走弱",
+ "headline": "三大指數收高，費半逆勢跌，記憶體股尾盤重挫",
  "mood": "中性",
- "mood_reason": "主要指數收高，但費半收黑、記憶體股尾盤重挫，且美債殖利率偏高。",
+ "mood_reason": "那指與標普收漲，但費半下跌、記憶體股承壓，美債殖利率偏高。",
  "key_points": [
   {
-   "title": "美中休戰撐盤，但晶片管制拖累費半",
-   "detail": "美中貿易休戰推升道瓊大漲432點，但川普證實將簽署AI晶片管制法，費半尾盤翻黑，收跌0.90%，那指仍漲0.63%。",
-   "impact": "中性",
-   "sources": [
-    {
-     "n": 1,
-     "title": "〈美股盤後〉美中貿易休戰推升道瓊漲432點！川普證實將簽AI晶片管制法 費半尾盤收黑",
-     "url": "https://news.cnyes.com/news/id/6704454",
-     "source": "鉅亨網"
-    }
-   ]
-  },
-  {
-   "title": "記憶體股尾盤急殺",
-   "detail": "美股三大指數收高，但記憶體晶片股尾盤大跌。DRAM ETF收跌1.27%，盤後再跌0.42%。SK海力士ADR溢價達41.77%。",
+   "title": "記憶體股尾盤重挫",
+   "detail": "報導指美股三大指數收高，但記憶體晶片股尾盤下挫，市場擔憂中國 CXMT 競爭。費半跌 0.90%，DRAM ETF 跌 1.27%。",
    "impact": "利空",
    "sources": [
+    {
+     "n": 5,
+     "title": "memory chip stocks falling on China CXMT competition",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNklxbG5XQmNYLUl0alNFQVc1amNjaTdNMHJCSC1OeFlyRExHVlM4bnB3eUFUOU5WTG5MMlp3UGRpc1NGU0N6ZkVURlJCSHpDMDI3TERaQWR4Zk9jU3FBV1k1YzVUVDNUMl9icUtoVjBHRUJHZDRiV0VWMERsOUxrNS1uYktfODg2Qlkydg?oc=5",
+     "source": "Startup Fortune"
+    },
     {
      "n": 6,
      "title": "All Three Major U.S. Stock Indexes Close Higher; Memory Chip Stocks Dive Late in Session; China Concept Stocks Rally Broadly",
@@ -30,130 +23,55 @@
    ]
   },
   {
-   "title": "中國風險與管制升溫",
-   "detail": "中國股市因美方加嚴晶片管制，走向兩個月來最差單週。TrendForce提醒三星、SK海力士與美光的中國曝險。中國晶片設備進口額則創新高。",
+   "title": "中國風險與美國晶片管制",
+   "detail": "TrendForce 指三星、SK 海力士、美光面臨中國需求與政策風險；美方加嚴晶片限制，也拖累中國股市情緒。中國半導體設備進口額則創新高。",
    "impact": "利空",
    "sources": [
     {
-     "n": 34,
-     "title": "China stocks head for worst week in two months as tighter US chip curbs hit sentiment",
-     "url": "https://www.cnbc.com/2026/12/25/china-stocks-head-for-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-.html",
-     "source": "CNBC"
+     "n": 31,
+     "title": "[Deep Dive] Demand and Policy Risks Mount: Mapping the China Footprints of Samsung, SK hynix, and Micron",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPc0FCMG1lUnUxdjVGcDJuQnFvVHVyb2ZLVHVkMExCQkJ5Qk5Ob2NtcjR2dUs3YjNhY19vd0N0SlM3dWRtY2loemxzQjNzdmRYdnlYbnJfQlFuQVRmdDhMTzltLUgtazExX09KX1hXRmVlbmhFczYwN3Bzam9kczlTNDI0NklKUVlTaU5jZ1lIbElpXzZTcmg1TzJodjFVdmsxTFpiam5BWFM4cWR6Y1kwNDZJYy0wbm9XeWdUSGdqTldoOFRfejNGNUlnWlM3M3Faa0oyQ3p3U2hicEE?oc=5",
+     "source": "TrendForce"
     },
     {
-     "n": 32,
+     "n": 33,
      "title": "TrendForce flags growing China risks for Samsung, SK Hynix and Micron",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mWm8yVHlXRWFRZXhiOE8weHhObm5JOEFkbEdfTDM2NmZya2pNSnpsWVFOUDAwaTBOc3c4ZUVzSTJFSHQ2YzJtN1JWeVZfTmxlUUV6akpLdWtna25xRUlwQjZxUXpsd040R2xtVVNFQVR1QkpINVlSQ0Q4dVNYdFU?oc=5",
      "source": "Crypto Briefing"
     },
     {
-     "n": 33,
+     "n": 34,
      "title": "中國半導體設備進口額創新高！蝕刻與薄膜沉積採購增、曝光機反降",
      "url": "https://news.cnyes.com/news/id/6704638",
      "source": "鉅亨網"
     },
     {
-     "n": 30,
-     "title": "[Deep Dive] Demand and Policy Risks Mount: Mapping the China Footprints of Samsung, SK hynix, and Micron",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPc0FCMG1lUnUxdjVGcDJuQnFvVHVyb2ZLVHVkMExCQkJ5Qk5Ob2NtcjR2dUs3YjNhY19vd0N0SlM3dWRtY2loemxzQjNzdmRYdnlYbnJfQlFuQVRmdDhMTzltLUgtazExX09KX1hXRmVlbmhFczYwN3Bzam9kczlTNDI0NklKUVlTaU5jZ1lIbElpXzZTcmg1TzJodjFVdmsxTFpiam5BWFM4cWR6Y1kwNDZJYy0wbm9XeWdUSGdqTldoOFRfejNGNUlnWlM3M3Faa0oyQ3p3U2hicEE?oc=5",
-     "source": "TrendForce"
-    }
-   ]
-  },
-  {
-   "title": "日本通膨升溫，日銀升息壓力增",
-   "detail": "東京核心通膨創一年半新高，日銀升息預期升溫。美債10年殖利率5.03%，利率環境仍是科技股評價的壓力。",
-   "impact": "利空",
-   "sources": [
-    {
      "n": 35,
-     "title": "日本拍板史上最大 151.7 兆日圓預算案！東京核心通膨創一年半新高，日銀升息壓力再升溫",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBNQXB0TzhPYk1JT0wyZ0R0UGx2Y0szaXVLTTdPZFNZbGRiZWlwYmgwbG1pazBUeU03QW1xQUFiQkdPVnhFT25JN2Z2X21CX00?oc=5",
-     "source": "鉅亨網"
-    },
-    {
-     "n": 37,
-     "title": "Tokyo Inflation Exceeds 3%, Keeping BOJ on Track for Hikes",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMGRwTlpBbkdLaXNxaWFWT0RYM2xROE12RzVZQUg2UzdRNUhhVmhIU0hjRERxT0F5VDI2X2YyMG1Hei1pVGVHN1ZiS0tva1RUTUtZTGVSWjBBaXYtcW5kaWpKOGhBSjF1V0N2SnVGTzdTbGZTb083SV9Tc0p6cm4tZHhLMndNRm10ajhhTUVabWhUaDZwSTZsek1qNEw1ZEpUdk9UdjBqM0hhdlFmWk9CbjBB?oc=5",
-     "source": "Bloomberg.com"
-    },
-    {
-     "n": 38,
-     "title": "Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSEJJOVlfaHZPS0tDRkdlWGp1a3NITDVWRGtrUFVJUEhhNVRNUHlpclNvalF4WkdySzdrWDVScjg2M3V1RlVYSlAxSUNkeFZZSFJfOGpLanY5NTltd2FaRlJkOS1Mc29xTjc3WS02VlVPTmx3VVJkWDZqVW9hMnV2eVdCTlhLUVk0REpNSW03NUpTbHZRc2lSd2NxdGlRc01wSGh1dU5nUUlfNDFLNUlvWmF0SjJYRWhQZ3c?oc=5",
-     "source": "Reuters"
+     "title": "China stocks head for worst week in two months as tighter US chip curbs hit sentiment",
+     "url": "https://www.cnbc.com/2026/12/25/china-stocks-head-for-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-.html",
+     "source": "CNBC"
     }
    ]
   },
   {
-   "title": "AI投資熱度與2027展望分歧",
-   "detail": "大型科技股資本支出2026年幾乎翻倍。華爾街對2027年看法分歧，花旗預期AI投資放緩，聯準會可能2027年下半年才降息。",
+   "title": "記憶體供給偏緊的敘事仍在",
+   "detail": "有分析認為 2027 年供應鏈吃緊，美光定價能力將增強；也有報導討論記憶體循環是否見頂，美光毛利率卡在 87%。多空看法並存。",
    "impact": "中性",
    "sources": [
     {
-     "n": 2,
-     "title": "Big Tech Nearly Doubled Its Capital Spending In 2026. Was The AI Gold Rush Worth It?",
-     "url": "https://www.ibtimes.com/big-tech-ai-spending-free-cash-flow-decline-3811203?.tsrc=rss",
-     "source": "Yahoo Finance"
-    },
-    {
-     "n": 29,
-     "title": "華爾街對2027年美股展望分歧大！標普500最高看9000點、AI泡沫與Fed利率成最大變數",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE16bFNrZVhpREM4MHFMMXpNbUhGeWlBLXRRdEhSMVF0cEVuUllmZXY4cXhvcVVZeWJDektBcG1IU1RGeFJtV091bzlEMVAwVVE?oc=5",
-     "source": "鉅亨網"
-    },
-    {
-     "n": 40,
-     "title": "花旗最新预测：AI投资放缓，美联储或在2027年下半年降息",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VT01ydXBWbmtUcmZzRFBKblp4ZjR3UkN5U3JrcmFURklVWUkwcXhxM0VMX2pDN1RHUjlXcUtUZFhTM1p6WFRCS2JtakF6cW93Ykt6dGd3VlFKcy10clpIMXY3THQxQQ?oc=5",
-     "source": "TradingView"
-    }
-   ]
-  }
- ],
- "holdings": [
-  {
-   "symbol": "GOOG",
-   "note": "收盤上漲1.30%，盤後回落0.48%。Dan Ives看好TPU晶片業務，市場也在討論TPU對輝達定價權的影響。",
-   "sources": [
-    {
-     "n": 9,
-     "title": "Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRXVtVXNuc0hFSk04QkJfVVp1eUd0SGpxMkNiVUlCN3pVSVJSbkxhMHJtR2JQdnpMVjRqSHlOTGVfZEZZQ2xGLUl5RFltSnl4ZThsM3prZGtOVzlSME91OGpXaVAyVmZ6dURIbHI0TTE4TWFSazZxSnpabzNaeU9ZWVQ4b1VfcTFqczdEUzZZQ0c4N1ZMb3Y2WkJ5SjB1NFNYQzYzTC01VXVBU251LWdTVDhfc1d2Yk81V2VPVg?oc=5",
-     "source": "TradingView"
-    },
-    {
-     "n": 10,
-     "title": "Alphabet Stock: Dan Ives Sees $400 Ahead as Google's AI Chip Business Takes Off",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQm4xbVc4YThtOHlobUpiaDRudjUyY0dfS1RwQzlvYVIyZFB5WkVkQ3Zmby1VSHJHYXJRQS1Pb3ctT3ROVUlERWVGZTQ0U0tXSFdFRFpiWVJRcVNYNS1QZkpIVXdIMUtXWk4ybXpGMnhzZGYwcDNwSDhvcFpRRFpLektJZzZDUE5hTVNrVHZ1SHhaRzZTR1dpaTFVcWJqd2FXd1daaGlCalVwc0dFbjdyOHhiU3BuY3hCbVNIdTZlWVRzXzBJLTM0TjhGWWF3UGN5N04w?oc=5",
-     "source": "TradingView"
-    },
-    {
-     "n": 14,
-     "title": "Alphabet’s TPU Chips “Could Be the New AWS.” That’s Bad News for Nvidia’s Pricing Power",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVkJFazh0elV3bmZTMk1VQk1XZUZlMm9yZ3h2X1Bma0pieHBTc1h1dnlPb2diTk9OdFdNSl9pMFg5ZHp2djBvMlRUNmlTXzlDak4zb2xTSEg5Qk8wbk50Q3p6OTIwM3lDM05WTldWUGdfRFJoY3Vfc3I1ZVZGaTVVOG5CY1VHWFVERFFiVWdfX21sSm8?oc=5",
-     "source": "Yahoo Finance"
-    }
-   ]
-  },
-  {
-   "symbol": "DRAM",
-   "note": "記憶體股尾盤重挫，ETF收跌1.27%。長線有2027年供應吃緊的看法，但也有人質疑循環是否見頂，短線震盪偏大。",
-   "sources": [
-    {
-     "n": 6,
-     "title": "All Three Major U.S. Stock Indexes Close Higher; Memory Chip Stocks Dive Late in Session; China Concept Stocks Rally Broadly",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pVHpFc0hIalVkZGpvcHdRVE5uTVJDSnlfNnJ5ajY3djFGTWR6WlJmRVN4MWsyTFFXNVUxN1d1cEV4d0lmOXBxTnVvSm93cjhMcTBqRkIxTTRSYTVCWWhrNnZDN19yWWIzZGduTHhOTjRpT05feFE?oc=5",
-     "source": "BigGo Finance"
-    },
-    {
-     "n": 13,
+     "n": 15,
      "title": "Opinion: 2027 Brings “a Supply Chain Squeeze Unlike Anything We’ve Seen Yet,” per Beth Kindig. Micron’s Pricing Power Gets Stronger",
      "url": "https://www.tikr.com/blog/opinion-2027-brings-a-supply-chain-squeeze-unlike-anything-weve-seen-yet-per-beth-kindig-microns-pricing-power-gets-stronger?ref=yahoofinance&tlnk=yf-261225-x9mfrrvv&.tsrc=rss",
      "source": "Yahoo Finance"
     },
     {
-     "n": 26,
+     "n": 12,
+     "title": "AI晶片大洗牌！資誠預言「記憶體通膨」 GPU價值占比縮近2成",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5udTFqdUVmU3VyRXBURFgzSjNMS1pVOHhyLXFqRkFPc2c1Wlc4VWZ2c2RrWmo2cUk1WjVEazA2aEtDSEgyUUN5V3BDMjhzNEFKR2fSAVBBVV95cUxOOXB6cXI3WHRzbThzSWt0bWVwTlpsdWE0Y0MtNklXRVU5S3RRdWozdlhpRENnRGJrelo2MHZvQmRkV0V6MVM0cWg1ZkIwcTc0eA?oc=5",
+     "source": "ETtoday財經雲"
+    },
+    {
+     "n": 27,
      "title": "記憶體循環見頂了嗎？美光毛利率卡在87%，南亞科、華邦電2027 關鍵時程一次看｜產業熱話｜豐雲學堂2026 年 12 月",
      "url": "https://news.google.com/rss/articles/CBMimwRBVV95cUxOOUp2ODVRZ3lWd2RfbnktZmk2dFk2R210ejh2OXg5STRNYWs5VXFfazlsSjRaTktXamU3VTZKM3FTUnVZTC1scXg4dDF2STBCRG9HZXFMRVlfcTd2cEkyZFV5dk5zTG5VSTlNS040Z1NBczh6cDh5WFRiSnhRNVVRZG9fZTlqUUw1NC1vcUpkc05tMEd3WENkZUozalMtM0hfeUV5ZGw2eHdiRzFKWVRxQjBZUzE3RDlKVHpfUmVvQUdzakItRmdkeDZmRnk1VlJ5TlR6My15WUZUaXpJZjVPbERpN3JRcXY4NlVLaDdFOFJ1eEJzejY4OGUxYXAtVU9Ob19NOXZ0UkVIUFZSQmFobGZnRDJtUFZZZENhT2JNRWF0SFVTQ3JMT1ZuM1lPcDJ0b1Y0ZmRlSkl5WnpEOWRTZ0dQYmhzOFAxSGxDM09aNjc4ZXl0ZFBvV3J1cm41Ql92cVBIVHQ2RzliN2xLbDBXc0JLU1NjRVV4V0JQeTdBNjQzbGgwY2hnLTdUUFVMYVYtc3FlcTA5czJsNnV5ZDNiclBza0RxdGlOQUU0S0g4ZzN5NzhDQldMd0pWS3gzTnNoVkplMnhjNUgySUFJREkyU1g1alZWVW1HRWlXUl8tVG1OakJ1eFFlYVpjNHFvX2RGS2dNcWNMOF9ORWRsNWkwWm1VRXEwM0NlZFEzV19rVHVGbEh6bDJpNW4xbw?oc=5",
      "source": "永豐金證券"
@@ -161,8 +79,108 @@
    ]
   },
   {
+   "title": "Alphabet TPU 與 AI 投資話題",
+   "detail": "Alphabet 收漲 1.30%，盤後回落。報導談 TPU 可能成為新的 AWS，對輝達定價力構成壓力；也有檢討 AI 資本支出是否值得。",
+   "impact": "中性",
+   "sources": [
+    {
+     "n": 16,
+     "title": "Alphabet’s TPU Chips “Could Be the New AWS.” That’s Bad News for Nvidia’s Pricing Power",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVkJFazh0elV3bmZTMk1VQk1XZUZlMm9yZ3h2X1Bma0pieHBTc1h1dnlPb2diTk9OdFdNSl9pMFg5ZHp2djBvMlRUNmlTXzlDak4zb2xTSEg5Qk8wbk50Q3p6OTIwM3lDM05WTldWUGdfRFJoY3Vfc3I1ZVZGaTVVOG5CY1VHWFVERFFiVWdfX21sSm8?oc=5",
+     "source": "Yahoo Finance"
+    },
+    {
+     "n": 2,
+     "title": "Big Tech Nearly Doubled Its Capital Spending In 2026. Was The AI Gold Rush Worth It?",
+     "url": "https://www.ibtimes.com/big-tech-ai-spending-free-cash-flow-decline-3811203?.tsrc=rss",
+     "source": "Yahoo Finance"
+    },
+    {
+     "n": 3,
+     "title": "AI’s Build-Out Reaches “at Least 60% of the S&P 500,” per Steve Eisman. Index Holders Own the AI Trade Regardless",
+     "url": "https://www.tikr.com/blog/ais-build-out-reaches-at-least-60-of-the-sp-500-per-steve-eisman-index-holders-own-the-ai-trade-regardless?ref=yahoofinance&tlnk=yf-261225-wj398vc8&.tsrc=rss",
+     "source": "Yahoo Finance"
+    }
+   ]
+  },
+  {
+   "title": "日本通膨升溫，日銀升息預期增",
+   "detail": "東京核心通膨創一年半新高，超過 3%，日銀持續升息的預期升溫。這可能影響全球資金與科技股評價。",
+   "impact": "利空",
+   "sources": [
+    {
+     "n": 36,
+     "title": "Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSEJJOVlfaHZPS0tDRkdlWGp1a3NITDVWRGtrUFVJUEhhNVRNUHlpclNvalF4WkdySzdrWDVScjg2M3V1RlVYSlAxSUNkeFZZSFJfOGpLanY5NTltd2FaRlJkOS1Mc29xTjc3WS02VlVPTmx3VVJkWDZqVW9hMnV2eVdCTlhLUVk0REpNSW03NUpTbHZRc2lSd2NxdGlRc01wSGh1dU5nUUlfNDFLNUlvWmF0SjJYRWhQZ3c?oc=5",
+     "source": "Reuters"
+    },
+    {
+     "n": 37,
+     "title": "日本拍板史上最大 151.7 兆日圓預算案！東京核心通膨創一年半新高，日銀升息壓力再升溫",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBNQXB0TzhPYk1JT0wyZ0R0UGx2Y0szaXVLTTdPZFNZbGRiZWlwYmgwbG1pazBUeU03QW1xQUFiQkdPVnhFT25JN2Z2X21CX00?oc=5",
+     "source": "鉅亨網"
+    },
+    {
+     "n": 39,
+     "title": "Tokyo Inflation Exceeds 3%, Keeping BOJ on Track for Hikes",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMGRwTlpBbkdLaXNxaWFWT0RYM2xROE12RzVZQUg2UzdRNUhhVmhIU0hjRERxT0F5VDI2X2YyMG1Hei1pVGVHN1ZiS0tva1RUTUtZTGVSWjBBaXYtcW5kaWpKOGhBSjF1V0N2SnVGTzdTbGZTb083SV9Tc0p6cm4tZHhLMndNRm10ajhhTUVabWhUaDZwSTZsek1qNEw1ZEpUdk9UdjBqM0hhdlFmWk9CbjBB?oc=5",
+     "source": "Bloomberg.com"
+    },
+    {
+     "n": 40,
+     "title": "東京通膨加速日銀料續升息- 日報",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjSDN0OE5iYnRwaTBDeVBrTnR1MUFXRm9ibW5mdHl4YldzQ3l5dlVkOGJMN2pUSU1KZVY3VHNJMF81YjJPSlpNakI0RFROb29FcXR3djRvT2hSb0U0dko0?oc=5",
+     "source": "工商時報"
+    }
+   ]
+  }
+ ],
+ "holdings": [
+  {
+   "symbol": "GOOG",
+   "note": "收盤 +1.30%，盤後 -0.48%。TPU 被視為挑戰輝達的題材，AI 投資報酬的討論也持續。",
+   "sources": [
+    {
+     "n": 16,
+     "title": "Alphabet’s TPU Chips “Could Be the New AWS.” That’s Bad News for Nvidia’s Pricing Power",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVkJFazh0elV3bmZTMk1VQk1XZUZlMm9yZ3h2X1Bma0pieHBTc1h1dnlPb2diTk9OdFdNSl9pMFg5ZHp2djBvMlRUNmlTXzlDak4zb2xTSEg5Qk8wbk50Q3p6OTIwM3lDM05WTldWUGdfRFJoY3Vfc3I1ZVZGaTVVOG5CY1VHWFVERFFiVWdfX21sSm8?oc=5",
+     "source": "Yahoo Finance"
+    },
+    {
+     "n": 2,
+     "title": "Big Tech Nearly Doubled Its Capital Spending In 2026. Was The AI Gold Rush Worth It?",
+     "url": "https://www.ibtimes.com/big-tech-ai-spending-free-cash-flow-decline-3811203?.tsrc=rss",
+     "source": "Yahoo Finance"
+    }
+   ]
+  },
+  {
+   "symbol": "DRAM",
+   "note": "收盤 -1.27%，盤後再跌 0.42%。中國 CXMT 競爭與中國風險是主要壓力。",
+   "sources": [
+    {
+     "n": 5,
+     "title": "memory chip stocks falling on China CXMT competition",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNklxbG5XQmNYLUl0alNFQVc1amNjaTdNMHJCSC1OeFlyRExHVlM4bnB3eUFUOU5WTG5MMlp3UGRpc1NGU0N6ZkVURlJCSHpDMDI3TERaQWR4Zk9jU3FBV1k1YzVUVDNUMl9icUtoVjBHRUJHZDRiV0VWMERsOUxrNS1uYktfODg2Qlkydg?oc=5",
+     "source": "Startup Fortune"
+    },
+    {
+     "n": 6,
+     "title": "All Three Major U.S. Stock Indexes Close Higher; Memory Chip Stocks Dive Late in Session; China Concept Stocks Rally Broadly",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pVHpFc0hIalVkZGpvcHdRVE5uTVJDSnlfNnJ5ajY3djFGTWR6WlJmRVN4MWsyTFFXNVUxN1d1cEV4d0lmOXBxTnVvSm93cjhMcTBqRkIxTTRSYTVCWWhrNnZDN19yWWIzZGduTHhOTjRpT05feFE?oc=5",
+     "source": "BigGo Finance"
+    },
+    {
+     "n": 31,
+     "title": "[Deep Dive] Demand and Policy Risks Mount: Mapping the China Footprints of Samsung, SK hynix, and Micron",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPc0FCMG1lUnUxdjVGcDJuQnFvVHVyb2ZLVHVkMExCQkJ5Qk5Ob2NtcjR2dUs3YjNhY19vd0N0SlM3dWRtY2loemxzQjNzdmRYdnlYbnJfQlFuQVRmdDhMTzltLUgtazExX09KX1hXRmVlbmhFczYwN3Bzam9kczlTNDI0NklKUVlTaU5jZ1lIbElpXzZTcmg1TzJodjFVdmsxTFpiam5BWFM4cWR6Y1kwNDZJYy0wbm9XeWdUSGdqTldoOFRfejNGNUlnWlM3M3Faa0oyQ3p3U2hicEE?oc=5",
+     "source": "TrendForce"
+    }
+   ]
+  },
+  {
    "symbol": "NOK",
-   "note": "收盤小跌0.12%，盤後跌0.60%。新聞提到公司布局6G，同時聚焦5G與AI。1/28盤前公布財報。",
+   "note": "收盤 -0.12%，盤後 -0.60%。新聞只提到諾基亞布局 6G、5G 與 AI，缺少明確的股價催化劑。",
    "sources": [
     {
      "n": 21,
@@ -175,23 +193,23 @@
  ],
  "watch_next": [
   {
-   "when": "12/25 22:30起（美股聖誕節休市，依實際公告為準）",
-   "what": "留意晶片管制法簽署後的細節，以及記憶體股能否止穩"
+   "when": "12/26（週六）至 12/28",
+   "what": "美股週末休市，留意中國晶片管制與 CXMT 的後續消息。"
   },
   {
-   "when": "12/31（週四）",
-   "what": "TrendForce公布DRAM／NAND合約價"
+   "when": "12/31",
+   "what": "TrendForce 公布 DRAM／NAND 合約價，可檢驗記憶體報價動能。"
   },
   {
-   "when": "1/1（週五）",
-   "what": "韓國出口數據（含半導體）公布"
+   "when": "2027/1/1",
+   "what": "韓國出口數據（含半導體）。"
   }
  ],
- "generated_at": "2026-12-25T13:11:15Z",
+ "generated_at": "2026-12-25T19:20:02Z",
  "model": "claude-sonnet-5-5",
  "news_count": 40,
  "usage": {
-  "input_tokens": 5850,
-  "output_tokens": 1167
+  "input_tokens": 5819,
+  "output_tokens": 1161
  }
 }
