@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T19:29:23Z",
+ "generated_at": "2026-12-26T06:47:44Z",
  "upcoming": [
   {
    "symbol": "TSM",
@@ -292,6 +292,20 @@
    "eps_low": -0.06,
    "eps_high": -0.05,
    "rev_est": 9232330.0,
+   "rev_currency": "USD",
+   "is_holding": false
+  },
+  {
+   "symbol": "CIEN",
+   "name_zh": "Ciena",
+   "group": "peer",
+   "date": "2027-03-11",
+   "datetime": "2027-03-11T13:00:00Z",
+   "session": "盤前",
+   "eps_est": 2.36324,
+   "eps_low": 2.22,
+   "eps_high": 2.54,
+   "rev_est": 1856483280.0,
    "rev_currency": "USD",
    "is_holding": false
   }

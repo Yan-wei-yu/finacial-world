@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T19:29:23Z",
+ "generated_at": "2026-12-26T06:47:44Z",
  "holdings": [
   {
    "symbol": "NOK",
@@ -2089,7 +2089,7 @@
    "change": 0.0,
    "change_pct": 0.0,
    "currency": "USD",
-   "market_state": "REGULAR",
+   "market_state": "CLOSED",
    "ext": null,
    "as_of": "2026-12-24T18:15:00Z",
    "high_52w": 40.03,
@@ -2914,21 +2914,17 @@
   "TWD=X": {
    "symbol": "TWD=X",
    "name": "USD/TWD",
-   "price": 32.984,
+   "price": 32.983,
    "prev_close": 32.984,
-   "change": 0.0,
-   "change_pct": 0.0,
+   "change": -0.001,
+   "change_pct": -0.0,
    "currency": "TWD",
-   "market_state": "REGULAR",
+   "market_state": "CLOSED",
    "ext": null,
-   "as_of": "2026-12-25T19:11:36Z",
+   "as_of": "2026-12-26T04:31:18Z",
    "high_52w": 33.299,
    "low_52w": 31.1187,
    "history": [
-    {
-     "d": "2026-09-25",
-     "c": 31.8062
-    },
     {
      "d": "2026-09-28",
      "c": 31.7787
@@ -3186,8 +3182,8 @@
      "c": 33.0537
     },
     {
-     "d": "2026-12-25",
-     "c": 32.984
+     "d": "2026-12-26",
+     "c": 32.983
     }
    ],
    "source": "info",
@@ -4006,21 +4002,17 @@
   "KRW=X": {
    "symbol": "KRW=X",
    "name": "USD/KRW",
-   "price": 1335.52,
+   "price": 1332.78,
    "prev_close": 1332.98,
-   "change": 2.54,
-   "change_pct": 0.19,
+   "change": -0.2,
+   "change_pct": -0.02,
    "currency": "KRW",
-   "market_state": "REGULAR",
+   "market_state": "CLOSED",
    "ext": null,
-   "as_of": "2026-12-25T19:27:55Z",
+   "as_of": "2026-12-26T04:31:18Z",
    "high_52w": 1587.7,
    "low_52w": 1308.56,
    "history": [
-    {
-     "d": "2026-09-25",
-     "c": 1367.36
-    },
     {
      "d": "2026-09-28",
      "c": 1354.51
@@ -4278,8 +4270,8 @@
      "c": 1336.25
     },
     {
-     "d": "2026-12-25",
-     "c": 1335.52
+     "d": "2026-12-26",
+     "c": 1332.78
     }
    ],
    "source": "info",
@@ -5403,10 +5395,10 @@
    "id": "adr-SKHY",
    "label": "SK 海力士 ADR 溢價",
    "note": "SKHY 相對首爾股價（1 ADR = 0.1 股）",
-   "value": 41.07,
+   "value": 40.78,
    "unit": "%",
    "adr_price": 124.43,
-   "implied_price": 88.21,
+   "implied_price": 88.39,
    "history": [
     {
      "d": "2026-11-12",
@@ -5537,7 +5529,7 @@
    "value": 8.32,
    "unit": "%",
    "adr_price": 348.11,
-   "implied_price": 321.37,
+   "implied_price": 321.38,
    "history": [
     {
      "d": "2026-11-12",
@@ -5663,7 +5655,7 @@
   }
  ],
  "fx": {
-  "USDTWD": 32.984
+  "USDTWD": 32.983
  },
  "errors": []
 }
