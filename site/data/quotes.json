@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T13:11:21Z",
+ "generated_at": "2026-12-27T18:29:33Z",
  "holdings": [
   {
    "symbol": "NOK",
@@ -989,8 +989,8 @@
    "symbol": "^IXIC",
    "name": "NASDAQ Composite",
    "price": 25187.15,
-   "prev_close": 25028.963,
-   "change": 158.187,
+   "prev_close": 25029.0,
+   "change": 158.15,
    "change_pct": 0.63,
    "currency": "USD",
    "market_state": "CLOSED",
@@ -1263,8 +1263,8 @@
    "symbol": "^SOX",
    "name": "PHLX Semiconductor",
    "price": 9743.253,
-   "prev_close": 9831.265,
-   "change": -88.012,
+   "prev_close": 9831.26,
+   "change": -88.007,
    "change_pct": -0.9,
    "currency": "USD",
    "market_state": "CLOSED",
@@ -1810,10 +1810,10 @@
   "NQ=F": {
    "symbol": "NQ=F",
    "name": "Nasdaq 100 Mar 27",
-   "price": 28246.5,
+   "price": 28272.5,
    "prev_close": 28272.5,
-   "change": -26.0,
-   "change_pct": -0.09,
+   "change": 0.0,
+   "change_pct": 0.0,
    "currency": "USD",
    "market_state": "REGULAR",
    "ext": null,
@@ -2071,7 +2071,7 @@
     },
     {
      "d": "2026-12-24",
-     "c": 28246.5
+     "c": 28272.5
     }
    ],
    "source": "info",
@@ -2906,14 +2906,14 @@
   "TWD=X": {
    "symbol": "TWD=X",
    "name": "USD/TWD",
-   "price": 32.983,
+   "price": 33.018,
    "prev_close": 32.984,
-   "change": -0.001,
-   "change_pct": -0.0,
+   "change": 0.034,
+   "change_pct": 0.1,
    "currency": "TWD",
    "market_state": "CLOSED",
    "ext": null,
-   "as_of": "2026-12-26T04:31:18Z",
+   "as_of": "2026-12-27T17:55:38Z",
    "high_52w": 33.299,
    "low_52w": 31.1187,
    "history": [
@@ -3174,8 +3174,8 @@
      "c": 33.0537
     },
     {
-     "d": "2026-12-26",
-     "c": 32.983
+     "d": "2026-12-27",
+     "c": 33.018
     }
    ],
    "source": "info",
@@ -3737,7 +3737,7 @@
    "ext": null,
    "as_of": "2026-12-24T06:30:03Z",
    "high_52w": 2987000.0,
-   "low_52w": 625000.0,
+   "low_52w": 0.0,
    "history": [
     {
      "d": "2026-09-28",
@@ -4001,7 +4001,7 @@
    "currency": "KRW",
    "market_state": "CLOSED",
    "ext": null,
-   "as_of": "2026-12-26T04:31:18Z",
+   "as_of": "2026-12-27T17:25:45Z",
    "high_52w": 1587.7,
    "low_52w": 1308.56,
    "history": [
@@ -4262,7 +4262,7 @@
      "c": 1336.25
     },
     {
-     "d": "2026-12-26",
+     "d": "2026-12-27",
      "c": 1332.78
     }
    ],
@@ -5518,10 +5518,10 @@
    "id": "adr-TSM",
    "label": "台積電 ADR 溢價",
    "note": "TSM 相對台股（1 ADR = 5 股）",
-   "value": 8.32,
+   "value": 8.43,
    "unit": "%",
    "adr_price": 348.11,
-   "implied_price": 321.38,
+   "implied_price": 321.04,
    "history": [
     {
      "d": "2026-11-12",
@@ -5647,7 +5647,7 @@
   }
  ],
  "fx": {
-  "USDTWD": 32.983
+  "USDTWD": 33.018
  },
  "errors": []
 }
