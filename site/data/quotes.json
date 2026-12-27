@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T18:28:29Z",
+ "generated_at": "2026-12-27T06:40:22Z",
  "holdings": [
   {
    "symbol": "NOK",
@@ -1810,21 +1810,17 @@
   "NQ=F": {
    "symbol": "NQ=F",
    "name": "Nasdaq 100 Mar 27",
-   "price": 28272.5,
+   "price": 28246.5,
    "prev_close": 28272.5,
-   "change": 0.0,
-   "change_pct": 0.0,
+   "change": -26.0,
+   "change_pct": -0.09,
    "currency": "USD",
-   "market_state": "CLOSED",
+   "market_state": "REGULAR",
    "ext": null,
    "as_of": "2026-12-24T18:14:59Z",
    "high_52w": 31616.5,
    "low_52w": 22961.5,
    "history": [
-    {
-     "d": "2026-09-25",
-     "c": 30889.25
-    },
     {
      "d": "2026-09-28",
      "c": 30566.25
@@ -2075,7 +2071,7 @@
     },
     {
      "d": "2026-12-24",
-     "c": 28272.5
+     "c": 28246.5
     }
    ],
    "source": "info",
@@ -2640,21 +2636,17 @@
   "DX-Y.NYB": {
    "symbol": "DX-Y.NYB",
    "name": "ICE US Dollar Index - Index - C",
-   "price": 106.064,
+   "price": 106.124,
    "prev_close": 106.064,
-   "change": 0.0,
-   "change_pct": 0.0,
+   "change": 0.06,
+   "change_pct": 0.06,
    "currency": "USD",
-   "market_state": "CLOSED",
+   "market_state": "REGULAR",
    "ext": null,
    "as_of": "2026-12-24T23:04:34Z",
    "high_52w": 106.65,
    "low_52w": 95.55,
    "history": [
-    {
-     "d": "2026-09-25",
-     "c": 100.97
-    },
     {
      "d": "2026-09-28",
      "c": 101.2
