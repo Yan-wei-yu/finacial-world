@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T18:29:33Z",
+ "generated_at": "2026-12-27T18:37:03Z",
  "holdings": [
   {
    "symbol": "NOK",
@@ -1810,10 +1810,10 @@
   "NQ=F": {
    "symbol": "NQ=F",
    "name": "Nasdaq 100 Mar 27",
-   "price": 28272.5,
+   "price": 28246.5,
    "prev_close": 28272.5,
-   "change": 0.0,
-   "change_pct": 0.0,
+   "change": -26.0,
+   "change_pct": -0.09,
    "currency": "USD",
    "market_state": "REGULAR",
    "ext": null,
@@ -2071,7 +2071,7 @@
     },
     {
      "d": "2026-12-24",
-     "c": 28272.5
+     "c": 28246.5
     }
    ],
    "source": "info",
