@@ -1,130 +1,118 @@
 {
- "headline": "那指收漲、費半回檔，AI支出與記憶體高點疑慮壓抑半導體",
- "mood": "中性",
- "mood_reason": "那指與標普收紅，費半跌0.9%，10年期殖利率5.03%，AI與通膨疑慮並存。",
+ "headline": "費半走弱、那指期貨下挫，晶片出口法案與高利率壓抑科技股",
+ "mood": "偏空",
+ "mood_reason": "那指期貨跌1.2%，亞洲晶片股重挫，美債殖利率5.03%偏高",
  "key_points": [
   {
-   "title": "費半走弱，AI與戰事疑慮再起",
-   "detail": "費半收跌0.90%，那指仍漲0.63%，走勢分歧。華爾街日報指AI與戰爭擔憂重現。資料未說明那指上漲的完整原因。",
+   "title": "晶片出口法案生效，亞洲晶片股承壓",
+   "detail": "川普未否決半導體出口法案，使其成為法律。韓股開盤一度跌1.4%，三星、SK海力士同步下滑。費半前一盤收跌0.90%，弱於那指。",
    "impact": "利空",
    "sources": [
-    {
-     "n": 20,
-     "title": "U.S. Stocks Fall as AI, War Worries Return",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOW5VUlN4MHM5RTVVYXZ5WDhQSWN0MzZsQmE4TlEyOUpaNGtKMlFpcWFENW5nQk9pVU92YmtCS3dydU9kUUNBSDBzc1JxV2ZVc2VLNGdLQ01FVFJrRk8tc0RSSTgxb0I0WGhIMExURVNIdzFRT2lPYk9EcFI1ZWoxZko2MW10clJaUXpQMg?oc=5",
-     "source": "WSJ"
-    },
     {
      "n": 28,
-     "title": "費半兩階段重挫，成因大不同 記憶體領跌時台股還能創高，AI疑慮升溫才是重擊",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nRTF2VXdJX2tWeW9rYWpKdFdrcVVBSVQzZ2xxa0ZzMEgyd21zVjNYbFVaR3lQa3U0Rk9uTktYQWhFS0RoZWFxRzd3dmxtTGV6T0VhOVlR?oc=5",
-     "source": "優分析 UAnalyze"
-    }
-   ]
-  },
-  {
-   "title": "記憶體股面臨高點疑慮",
-   "detail": "報導指記憶體股是2026年AI行情主力，如今面臨考驗，也有券商提醒「見頂」風險。SK海力士ADR溢價達40.78%，顯示熱度高。",
-   "impact": "利空",
-   "sources": [
-    {
-     "n": 25,
-     "title": "Memory Chip Stocks Led AI Gains in 2026. Now Comes the Hard Part.",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tNjlVNzdQWUVLT003bTdaSDlGdkNyRmpIanhZT01LRGZZSW5MUWVjWXZZeFd0RWtZU0xKYUFGVlY0TVF4dUtiejVyeWp3TUhSc2FQUTVZTVNyNUpBcVRHM0tFSU9JdElSSzhrVkRQbUlMNnRUSUE?oc=5",
+     "title": "Trump Declines to Veto Semiconductor Bill; KOSPI Opens Down 1.4% as Samsung Electronics, SK Hynix Slide Together",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZQVAyQVlCQ3ZWT1ZBRUpkSElkcms0d2UxcEFxd3lBbUV4N01VOXRQTUhDQzZMZ185bHJFSGk5MWNPYWxtanoya2p3VGVoZFF4aGFZbWZqVURseHl0QWIzMFp1US04amtLTGR2ckNvYnotbHJMNlE?oc=5",
      "source": "BigGo Finance"
+    },
+    {
+     "n": 36,
+     "title": "Asian chip stocks sink as Trump lets export bill become law",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSXozSnN3dGsydld5WkJkTGk3Q3NZZzRYMTNnaTlFSnhxMkc3cnRheDV2LVlrVE1Fai1nZXNPblItYi1RekVIT0dGZ0xhNjVuMnFwbDhCNklZbDUwbm45d2NzUEhjZk5PVFloMWRPS3gxTnpVc2NZSDEyVDU0SFAxd0JfWkJReGZ2X2xBR3kxY2RjYklLRmpYRktweTF2X3hzQm41OC1nQkFnNFnSAa8BQVVfeXFMT0dDUUpIWWQ2dUp0eDBjNXVHbGxyOG9NajduSDdRblozRlVNT1V0UFZvcGpNMDl6YWJmRmZoSHF1alJPakdEWnQ1NWliZnRoWUUyaG91cGM2OFNfYXlrVTUtbkVsdmZIQlpxWkFteFd0ZHpraENBU3FLUkl5LWMtVjdHNGdnN0pkNnRFVnpTM2c0cnROa08tcmg2UHcxWGpPWnh1XzhwSkUzQ0tTSUQzbw?oc=5",
+     "source": "Kuwait Times"
     },
     {
      "n": 27,
-     "title": "Warning Bells Ring for Memory Chip 'Peak-Out'…iM Securities: \"Build Cash Instead of Chasing the Rally\"",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80ejFZTUw2SFZNMTV2OEFsREQtZ1ZJX01xSDkxc1RXZnUwOXpTQWxsQl9UNTlvcUhWVTREdXNCVEFyUThxSEJYU1ZmSmlTeEdjTEgwNlc4ZFBRWUFtc3B0YkYzTnVaS1NYQTZvVkNpMnNmaExpSEE?oc=5",
-     "source": "BigGo Finance"
-    },
-    {
-     "n": 29,
-     "title": "Micron, SK hynix, Sandisk: After a 2026-27 rally, why memory stocks could face a tough year in 2028",
-     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQMWhyWWxOSjZLcHpZbnR2WjVXTDVkdXJPajN3VzgtWUhkZkZMcWZ0Yi1ZcXE3VGR4dFFBUGJYcjliVHZmUWtCVExlMXFrdXlFQ3ZaVHczN3JyTU1yTzByZUVkVkpBYTV1RVQ5MWI3X280NWRnNnFHZWYzekJ0NEp5ajd1bnNCbnctbDdScjJQT21pVEZka3FBZUtFdkE4a3FJSzBXMUdrRUZTZllXWVdyOXc4aU1ITFJtNTRNZXlBUTEzM2FpRDdLTWc0dWlFNUJiQTBkWVpKY2FhTUZjcDhDSGVhOXNSZnU3am5zeUtEMHcyUHk5cGxHatIB_gFBVV95cUxOR0x0NlpHbWtkN3otWUxWZXRCZHBjNTVxMWpPWk5YR01wZFZNZzlYZy04ZTI0WGVROXh5NngxS244a0lKQkJjUHVvR1NhNnFXd1otcmdUYmw2RFl0MDY3X3ZuUExjTWVmTzc1czBfUmNkcDNKc1RPREVOWDR1VklLVllyVk5MUlJoZGp0b0t3Uld3NFF6WEhISGRkQXJ1bXlxU0gzRUNhcDJaVjk1NVlESHQteW9HMzBqVlIxUmd5cXd6aGJ2SW15LThkYzlqSmNCblZoV3NMUWdEOTVuc1otRjc4ZUpSRk50RDU4SWFCeDhJQ1dpakNLcFotVWtVdw?oc=5",
-     "source": "Livemint"
+     "title": "United States Dollar Index rises on FOMC caution, US-China chip tensions",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS0t4cFpsV3ZfT1ZESVJQamN3bUh3TXNWaEVqdzVWWHVjQUQ4NDZHVXFpSUU0S1dfQ0piR2toSGtnVFV5MGdKc3ZfNlFmVVhwVUNWNWFBY0RQazBGLXBFT1lwbmR1b3ZBTElJRlRjZUNfWFdYQzhWR2hQUTlsVmFfX0N1V19jS0d1cmo1QlVEa3k4LUdsV1hzWjlkV0ZYaTM4V3M4M0tlSmpNYTRtcXZDckdhc2M?oc=5",
+     "source": "FXStreet"
     }
    ]
   },
   {
-   "title": "SK海力士提前量產HBM4E",
-   "detail": "SK海力士提前開始量產HBM4E，與三星競爭加劇，是記憶體技術面的正面消息。HBM需求也逐漸分散、不再只靠輝達。",
-   "impact": "利多",
+   "title": "期貨走弱，AI與戰爭疑慮再起",
+   "detail": "那指期貨跌1.20%。CNBC報導美股期貨在2026年最後交易週前下跌，WSJ指出AI與戰爭擔憂重返市場。",
+   "impact": "利空",
    "sources": [
     {
-     "n": 21,
-     "title": "AI Memory Race Heats Up as SK Hynix Starts HBM4E Output Early",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR3FFYlFQRmxvY1ZIODIwb0UtZW95eTZGck1LWlkxWXZsQzZtTk40N08wc0JxbW1leHFuU29hb21vdkVmNnl6b1BXNHZtWVBGZjRHbmZvMmd1MU5qRXR4WU1wTkdPbFRtTUNLS09ubXliTzJnWVBNOXZVX0I2WmJRVFlTWVhhcmsxWDdfQ1otbl9LRWk0VHZENGJjblItR1JwQ2pjVk1Bd0p4LXd0S2JHY2hn?oc=5",
-     "source": "Bloomberg.com"
-    },
-    {
-     "n": 22,
-     "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZjFrMnYwak9zWV9VUDN4WHU1TUpNU2pxcnZHazZfOUFmeDlFRV9xMjRDVzNCVk43MTN0MDNhcDNXdktSZEtjai00SzlfbndNXzBfcUVLdENXSERrMHl0WVRqSVRiMFpJN09Sa2hGQjVTZzhqN1E2dS1fbnl5WWJMcE5IWUxVM2M2VElCeTRWUlNhNW9UWENKZUdIY05FMmltNkpFX0FmMlpNNTU0ZWgzOHlKMU1ZWldfWmpmZmp5bElka1IxbWNiNUJ5ZmpNRUZDMHhFTA?oc=5",
-     "source": "TradingView"
-    },
-    {
-     "n": 23,
-     "title": "SK Hynix begins mass production of next-generation HBM4E chips",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRWluSGR6QUdHQXJDc2dSOVp3RFcxMUVtNERUYjBCSE9IdUhlUEN5RjNnaFZjemgyaGdIeUt2b21sd25RYk1UVE5lOFZ0ckJ1MS1DOUpaNkdZUUc2bTFKRGk0OUh6M0hkaDRTOVh2cnp6RC1Id0YzbVUwU3BhQzFCTGxsSkdjelFORWE1VG0wN2huZXpLX0JYVXpDeGhaWGVmVlNnckZxbjBtQUdSaEttcl9DY3lYeERWSGc?oc=5",
-     "source": "Investing.com"
-    },
-    {
      "n": 33,
-     "title": "HBM需求分散逐漸擺脫對輝達的依賴- 國際",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Cd05HaDlEX0U0dEVtQ1hJLTRaOUZuaVRYeUowSVk3d1R6dlRCY3hNZXo0S0ViOTYxUm5DbjI1b3ZzQTNPempIVmdob2RTLVV2TXJtSWloTWpOcnpybmlV?oc=5",
-     "source": "工商時報"
+     "title": "Stock futures fall ahead of final trading week of 2026: Live updates",
+     "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
+     "source": "CNBC"
+    },
+    {
+     "n": 34,
+     "title": "U.S. Stocks Fall as AI, War Worries Return",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOW5VUlN4MHM5RTVVYXZ5WDhQSWN0MzZsQmE4TlEyOUpaNGtKMlFpcWFENW5nQk9pVU92YmtCS3dydU9kUUNBSDBzc1JxV2ZVc2VLNGdLQ01FVFJrRk8tc0RSSTgxb0I0WGhIMExURVNIdzFRT2lPYk9EcFI1ZWoxZko2MW10clJaUXpQMg?oc=5",
+     "source": "WSJ"
     }
    ]
   },
   {
-   "title": "AI算力版圖轉向ASIC，Google受關注",
-   "detail": "小摩指ASIC方案合計占逾5成，輝達合作占比僅28%。傳Meta考慮採用Google TPU。Alphabet 2月公布的2027年AI支出規模是市場焦點。",
+   "title": "高利率與成長放緩疑慮壓抑成長股",
+   "detail": "美債10年期殖利率5.03%，美元指數上揚。報導提到AI增長放緩擔憂與利率走高，讓價值股今年相對成長股表現創2000年以來最佳。",
+   "impact": "利空",
+   "sources": [
+    {
+     "n": 35,
+     "title": "AI增長放緩擔憂升温、利率走高，美股價值股相對成長股創2000年以來最佳年度表現",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORGlzZ0lBQ3FQd0x3TUcyZGVTLTZOUDRaWkxvQXM2Tzh0MGxwNFB5dGt4M3pHSlNXbDZBLTd3UUpfNnZGOU1GY1hRVWhKb3NSeVdxT2tra3hCenNLeXA0ZXhnMC1ja2VoQUNxWUR6SGN4YjhWRDhPUjlBdDU0OEFkaXBnZzRsSG91TEE?oc=5",
+     "source": "AASTOCKS.com"
+    },
+    {
+     "n": 27,
+     "title": "United States Dollar Index rises on FOMC caution, US-China chip tensions",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS0t4cFpsV3ZfT1ZESVJQamN3bUh3TXNWaEVqdzVWWHVjQUQ4NDZHVXFpSUU0S1dfQ0piR2toSGtnVFV5MGdKc3ZfNlFmVVhwVUNWNWFBY0RQazBGLXBFT1lwbmR1b3ZBTElJRlRjZUNfWFdYQzhWR2hQUTlsVmFfX0N1V19jS0d1cmo1QlVEa3k4LUdsV1hzWjlkV0ZYaTM4V3M4M0tlSmpNYTRtcXZDckdhc2M?oc=5",
+     "source": "FXStreet"
+    }
+   ]
+  },
+  {
+   "title": "聯準會議題升溫，川普再批聯準會",
+   "detail": "FOMC會議紀要將於12/31 03:00公布。川普批評聯準會，並要求全球最低利率。美元指數因FOMC謹慎氣氛走強。",
+   "impact": "中性",
+   "sources": [
+    {
+     "n": 38,
+     "title": "川普重砲批聯準會是「比中俄更危險的敵人」 喊話要求全球最低利率",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByTkt1Mk9qZEtDbEVFN2JPcXFPUG9JdFVqNU5xWWh0SEVwNTk0cDd0bGdQNWRXTEZNeFRSNFdwbmJvbUxUM1Y5ekxWS2o0MFU?oc=5",
+     "source": "鉅亨網"
+    },
+    {
+     "n": 27,
+     "title": "United States Dollar Index rises on FOMC caution, US-China chip tensions",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS0t4cFpsV3ZfT1ZESVJQamN3bUh3TXNWaEVqdzVWWHVjQUQ4NDZHVXFpSUU0S1dfQ0piR2toSGtnVFV5MGdKc3ZfNlFmVVhwVUNWNWFBY0RQazBGLXBFT1lwbmR1b3ZBTElJRlRjZUNfWFdYQzhWR2hQUTlsVmFfX0N1V19jS0d1cmo1QlVEa3k4LUdsV1hzWjlkV0ZYaTM4V3M4M0tlSmpNYTRtcXZDckdhc2M?oc=5",
+     "source": "FXStreet"
+    },
+    {
+     "n": 26,
+     "title": "本週操盤筆記：美國聯準會公布紀要與亞洲經濟數據",
+     "url": "https://news.cnyes.com/news/id/6705661",
+     "source": "鉅亨網"
+    }
+   ]
+  },
+  {
+   "title": "Google限制Gemini破解加密，Alphabet話題量高",
+   "detail": "Google為Gemini新模型加裝密碼學防護，並被報導與Meta TPU需求、ASIC成長等題材連動。資料未顯示對股價的直接衝擊。",
    "impact": "中性",
    "sources": [
     {
      "n": 2,
-     "title": "AI算力版圖洗牌！小摩：輝達合作占比僅28%、ASIC方案合計逾5成",
-     "url": "https://news.cnyes.com/news/id/6705441",
-     "source": "鉅亨網"
+     "title": "Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street",
+     "url": "https://finance.yahoo.com/technology/ai/articles/google-rolls-gemini-safeguards-ai-230009879.html?.tsrc=rss",
+     "source": "Yahoo Finance"
     },
     {
      "n": 4,
+     "title": "AI推論帶動明年ASIC出貨量超越GPU？瑞穗：博通將成最大贏家",
+     "url": "https://news.cnyes.com/news/id/6705356",
+     "source": "鉅亨網"
+    },
+    {
+     "n": 24,
      "title": "Meta Eyes 375 MW of Google TPUs as Nvidia Faces Rival",
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mQjZDNWhQbWQ0MkFVQVNWQUJrR2N0R0x1QzN3TXpVbWwteThJcUY5dnlhTzhmUkM4WHJjTVJmZWptTXFoMGdjcWM3OFYxcDJDa2hXS2lJaEhQdjBZZGZfcW9WSENrbjdZdlBvSFlyYko3V3NWUF9fSDYxa0U?oc=5",
      "source": "shattered.io"
-    },
-    {
-     "n": 6,
-     "title": "Alphabet's $9.1 Billion Cash Burn Sets Up a February Reckoning on 2027 AI Spending",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xS1ZLQTJHenNLOTEtZElPUWFyTGgtN2NSQmNsa2xZVGJuZUM4SmNKUklzMTd3ZmxNa1VKSXg2aWYtdEg0c3JjVWhRSldQdWp2RVM2T1FKQnk1dWNDdzFwQ0t0VVRGUGtzOEdHeTlmdXVfYTFZQ3c?oc=5",
-     "source": "BigGo Finance"
-    }
-   ]
-  },
-  {
-   "title": "總經與利率壓力",
-   "detail": "10年期美債殖利率5.03%。市場關注聯準會會議紀要。價值股相對成長股創2000年以來最佳年度表現。德銀估AI投資若急凍，GDP成長恐剩1%。",
-   "impact": "利空",
-   "sources": [
-    {
-     "n": 9,
-     "title": "本週操盤筆記：美國聯準會公布紀要與亞洲經濟數據",
-     "url": "https://news.cnyes.com/news/id/6705661",
-     "source": "鉅亨網"
-    },
-    {
-     "n": 17,
-     "title": "AI投資若急凍將如何衝擊美國經濟？德銀估：GDP成長恐剩1%、Fed降息空間擴大",
-     "url": "https://news.cnyes.com/news/id/6705606",
-     "source": "鉅亨網"
-    },
-    {
-     "n": 26,
-     "title": "AI增長放緩擔憂升温、利率走高，美股價值股相對成長股創2000年以來最佳年度表現",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORGlzZ0lBQ3FQd0x3TUcyZGVTLTZOUDRaWkxvQXM2Tzh0MGxwNFB5dGt4M3pHSlNXbDZBLTd3UUpfNnZGOU1GY1hRVWhKb3NSeVdxT2tra3hCenNLeXA0ZXhnMC1ja2VoQUNxWUR6SGN4YjhWRDhPUjlBdDU0OEFkaXBnZzRsSG91TEE?oc=5",
-     "source": "AASTOCKS.com"
     }
    ]
   }
@@ -132,77 +120,69 @@
  "holdings": [
   {
    "symbol": "GOOG",
-   "note": "收盤漲1.30%，盤後回落0.48%。Meta可能採用TPU與ASIC趨勢偏正面，但AI現金消耗與2月支出指引是疑慮。",
+   "note": "收盤漲1.30%，盤後回落0.48%。新聞焦點是Gemini密碼學防護與TPU題材，但未見直接利空。",
    "sources": [
     {
      "n": 2,
-     "title": "AI算力版圖洗牌！小摩：輝達合作占比僅28%、ASIC方案合計逾5成",
-     "url": "https://news.cnyes.com/news/id/6705441",
-     "source": "鉅亨網"
+     "title": "Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street",
+     "url": "https://finance.yahoo.com/technology/ai/articles/google-rolls-gemini-safeguards-ai-230009879.html?.tsrc=rss",
+     "source": "Yahoo Finance"
     },
     {
-     "n": 4,
+     "n": 24,
      "title": "Meta Eyes 375 MW of Google TPUs as Nvidia Faces Rival",
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mQjZDNWhQbWQ0MkFVQVNWQUJrR2N0R0x1QzN3TXpVbWwteThJcUY5dnlhTzhmUkM4WHJjTVJmZWptTXFoMGdjcWM3OFYxcDJDa2hXS2lJaEhQdjBZZGZfcW9WSENrbjdZdlBvSFlyYko3V3NWUF9fSDYxa0U?oc=5",
      "source": "shattered.io"
-    },
-    {
-     "n": 6,
-     "title": "Alphabet's $9.1 Billion Cash Burn Sets Up a February Reckoning on 2027 AI Spending",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xS1ZLQTJHenNLOTEtZElPUWFyTGgtN2NSQmNsa2xZVGJuZUM4SmNKUklzMTd3ZmxNa1VKSXg2aWYtdEg0c3JjVWhRSldQdWp2RVM2T1FKQnk1dWNDdzFwQ0t0VVRGUGtzOEdHeTlmdXVfYTFZQ3c?oc=5",
-     "source": "BigGo Finance"
     }
    ]
   },
   {
    "symbol": "DRAM",
-   "note": "收盤跌1.27%，盤後再跌0.42%。HBM4E提前量產是利多，但記憶體見頂疑慮升溫。",
+   "note": "收盤跌1.27%，盤後再跌0.42%。韓國三星、SK海力士同步走弱，且出口法案生效，短線偏承壓。",
    "sources": [
     {
-     "n": 21,
-     "title": "AI Memory Race Heats Up as SK Hynix Starts HBM4E Output Early",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR3FFYlFQRmxvY1ZIODIwb0UtZW95eTZGck1LWlkxWXZsQzZtTk40N08wc0JxbW1leHFuU29hb21vdkVmNnl6b1BXNHZtWVBGZjRHbmZvMmd1MU5qRXR4WU1wTkdPbFRtTUNLS09ubXliTzJnWVBNOXZVX0I2WmJRVFlTWVhhcmsxWDdfQ1otbl9LRWk0VHZENGJjblItR1JwQ2pjVk1Bd0p4LXd0S2JHY2hn?oc=5",
-     "source": "Bloomberg.com"
-    },
-    {
-     "n": 27,
-     "title": "Warning Bells Ring for Memory Chip 'Peak-Out'…iM Securities: \"Build Cash Instead of Chasing the Rally\"",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80ejFZTUw2SFZNMTV2OEFsREQtZ1ZJX01xSDkxc1RXZnUwOXpTQWxsQl9UNTlvcUhWVTREdXNCVEFyUThxSEJYU1ZmSmlTeEdjTEgwNlc4ZFBRWUFtc3B0YkYzTnVaS1NYQTZvVkNpMnNmaExpSEE?oc=5",
+     "n": 28,
+     "title": "Trump Declines to Veto Semiconductor Bill; KOSPI Opens Down 1.4% as Samsung Electronics, SK Hynix Slide Together",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZQVAyQVlCQ3ZWT1ZBRUpkSElkcms0d2UxcEFxd3lBbUV4N01VOXRQTUhDQzZMZ185bHJFSGk5MWNPYWxtanoya2p3VGVoZFF4aGFZbWZqVURseHl0QWIzMFp1US04amtLTGR2ckNvYnotbHJMNlE?oc=5",
      "source": "BigGo Finance"
     },
     {
-     "n": 25,
-     "title": "Memory Chip Stocks Led AI Gains in 2026. Now Comes the Hard Part.",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tNjlVNzdQWUVLT003bTdaSDlGdkNyRmpIanhZT01LRGZZSW5MUWVjWXZZeFd0RWtZU0xKYUFGVlY0TVF4dUtiejVyeWp3TUhSc2FQUTVZTVNyNUpBcVRHM0tFSU9JdElSSzhrVkRQbUlMNnRUSUE?oc=5",
-     "source": "BigGo Finance"
+     "n": 36,
+     "title": "Asian chip stocks sink as Trump lets export bill become law",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSXozSnN3dGsydld5WkJkTGk3Q3NZZzRYMTNnaTlFSnhxMkc3cnRheDV2LVlrVE1Fai1nZXNPblItYi1RekVIT0dGZ0xhNjVuMnFwbDhCNklZbDUwbm45d2NzUEhjZk5PVFloMWRPS3gxTnpVc2NZSDEyVDU0SFAxd0JfWkJReGZ2X2xBR3kxY2RjYklLRmpYRktweTF2X3hzQm41OC1nQkFnNFnSAa8BQVVfeXFMT0dDUUpIWWQ2dUp0eDBjNXVHbGxyOG9NajduSDdRblozRlVNT1V0UFZvcGpNMDl6YWJmRmZoSHF1alJPakdEWnQ1NWliZnRoWUUyaG91cGM2OFNfYXlrVTUtbkVsdmZIQlpxWkFteFd0ZHpraENBU3FLUkl5LWMtVjdHNGdnN0pkNnRFVnpTM2c0cnROa08tcmg2UHcxWGpPWnh1XzhwSkUzQ0tTSUQzbw?oc=5",
+     "source": "Kuwait Times"
     }
    ]
   },
   {
    "symbol": "NOK",
-   "note": "提供的新聞中沒有直接相關報導。股價小幅走弱，1/28盤前公布財報。",
+   "note": "收盤小跌，盤後跌0.60%。提供的新聞未直接提到諾基亞，法說會訂於2027-01-28盤前。",
    "sources": []
   }
  ],
  "watch_next": [
+  {
+   "when": "12/28 晚間至 12/29 凌晨",
+   "what": "美股開盤，觀察那指期貨跌勢與費半能否止穩"
+  },
   {
    "when": "12/31 03:00",
    "what": "FOMC會議紀要公布"
   },
   {
    "when": "12/31",
-   "what": "TrendForce公布DRAM／NAND合約價"
+   "what": "TrendForce公布DRAM／NAND合約價，影響記憶體族群"
   },
   {
-   "when": "1/1",
-   "what": "韓國出口數據（含半導體）"
+   "when": "2027-01-01",
+   "what": "韓國出口數據（含半導體）公布"
   }
  ],
- "generated_at": "2026-12-27T18:37:03Z",
+ "generated_at": "2026-12-28T07:30:29Z",
  "model": "claude-sonnet-5-5",
  "news_count": 40,
  "usage": {
-  "input_tokens": 5594,
-  "output_tokens": 1121
+  "input_tokens": 5553,
+  "output_tokens": 1203
  }
 }
