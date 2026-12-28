@@ -1,27 +1,33 @@
 {
- "headline": "那指收紅但費半走弱，出口管制法案與高利率壓抑晶片股",
- "mood": "偏空",
- "mood_reason": "費半下跌、那指期貨跌近1%、VIX大漲，出口管制與利率疑慮升溫",
+ "headline": "晶片管制與美軍空襲古巴施壓，那指小跌、費半逆勢收高",
+ "mood": "中性",
+ "mood_reason": "那指收跌、費半收漲，但10年期殖利率5.04%、美元走強，加上政策消息壓抑風險偏好",
  "key_points": [
   {
-   "title": "出口管制法案推進，晶片股承壓",
-   "detail": "川普未否決半導體相關法案，使出口管制法案得以推進。費半收跌0.90%，韓國KOSPI開盤一度跌1.4%，三星與SK海力士同步走弱。",
+   "title": "晶片管制法案與古巴空襲雙重壓力",
+   "detail": "川普放行晶片管制法案，加上美軍空襲古巴，早盤主要指數開低。那指收跌0.38%，費半收漲0.84%，走勢分歧。期貨持平，隔夜情緒偏謹慎。",
    "impact": "利空",
    "sources": [
     {
-     "n": 35,
-     "title": "Chip stocks under pressure as Trump allows export control bill to advance (SOX)",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaFVFMG0yQ0tXNEhLWGlFa1J4dG1SNDJlV0NGQXRNOGllTzk2ZDdHeE5lWUZlcUZtQlFTaEQ3a0ZYTFd1b0NKQUF4SmNnUEVfcHhiRmpzVW5iX0g0WTl1U3c1TjlrZU9JMVRXTklXNmIyR2IzNjFidWZzSE1WTkE1V3ExX0tNdVhycXlVbHdrTEF3SzRnSVZBXzdGM1h0NXBaU2ZFR29tdmhhZk1IUVhCQg?oc=5",
-     "source": "Seeking Alpha"
+     "n": 4,
+     "title": "〈美股早盤〉川普空襲古巴、晶片管制雙重夾擊！主要指數開低 稀土股逆勢飆漲",
+     "url": "https://news.cnyes.com/news/id/6706850",
+     "source": "鉅亨網"
     },
     {
-     "n": 31,
-     "title": "Trump Declines to Veto Semiconductor Bill; KOSPI Opens Down 1.4% as Samsung Electronics, SK Hynix Slide Together",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZQVAyQVlCQ3ZWT1ZBRUpkSElkcms0d2UxcEFxd3lBbUV4N01VOXRQTUhDQzZMZ185bHJFSGk5MWNPYWxtanoya2p3VGVoZFF4aGFZbWZqVURseHl0QWIzMFp1US04amtLTGR2ckNvYnotbHJMNlE?oc=5",
-     "source": "BigGo Finance"
+     "n": 12,
+     "title": "US Chip Stocks Fall: Nvidia, AMD, Micron and Intel Slide as Trump Allows China Export Curbs to Become Law",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZkZUaVBOUFlnT25TNzQ2aTEyWW9ycGsxQ1UzN0EzOFBtdmxzdTU2bmpNc18teUxzVUk2Z3dXVzV2STFQMmlnQm9LSFU1MXZTYjNzdlBLVUFTM2NxYk9FcmdpdWZWVjBIaG5lck5wU2l0aXRXbmcxel9oejJadGRlVGF2ZEFCMDFISi1ZTGdjYThRdkU5YXcxQTJfVlZvZXc3NjNSczVldnN6ZjdBWlhZQTh4bDhWby02VlA1ck8zdERaWDFLZkVOVVFPTmpqQjhUZkY4UVphMEJicDNaTU9LV0tR?oc=5",
+     "source": "Kotak Neo"
     },
     {
-     "n": 2,
+     "n": 36,
+     "title": "〈美股盤後〉川普放行晶片管制法案 美軍空襲古巴 那指跌近0.4% 費半逆勢收漲",
+     "url": "https://news.cnyes.com/news/id/6707032",
+     "source": "鉅亨網"
+    },
+    {
+     "n": 5,
      "title": "Dow futures fall 200 points as traders weigh U.S. strike on Cuba; chip stocks decline: Live updates",
      "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
      "source": "CNBC"
@@ -29,96 +35,84 @@
    ]
   },
   {
-   "title": "輝達面臨三大利空",
-   "detail": "報導指輝達遭三大利空夾擊，年線恐4年來首度收黑，加深市場對AI龍頭的疑慮。具體內容新聞標題未詳述。",
+   "title": "長鑫存儲移出美軍方黑名單，記憶體股承壓",
+   "detail": "中國DRAM龍頭長鑫存儲被移出美軍方黑名單，市場擔心美光、SK海力士競爭加劇，兩者ADR下挫。記憶體相關ETF須留意後續消息。",
    "impact": "利空",
    "sources": [
     {
-     "n": 34,
-     "title": "輝達屋漏偏逢連夜雨！三大利空夾擊 年線恐4年來首度收黑",
-     "url": "https://news.cnyes.com/news/id/6706968",
+     "n": 10,
+     "title": "華府送中國記憶體大禮！長鑫存儲獲移出美軍方黑名單 美光、SK海力士ADR齊挫",
+     "url": "https://news.cnyes.com/news/id/6707215",
+     "source": "鉅亨網"
+    },
+    {
+     "n": 11,
+     "title": "美光、SK海力士壓力更大了？中國DRAM龍頭長鑫存儲獲美軍方除名",
+     "url": "https://news.cnyes.com/news/id/6707191",
      "source": "鉅亨網"
     }
    ]
   },
   {
-   "title": "高利率與通膨疑慮升溫",
-   "detail": "美債10年殖利率5.03%、美元指數上揚。有報導指美國通膨恐卡在3%，川普又砲轟聯準會，市場對FOMC會議紀要保持謹慎。",
+   "title": "升息押注與殖利率偏高壓抑科技股",
+   "detail": "美債10年期殖利率5.04%、美元指數106.42，市場押注聯準會升息。通膨恐卡在3%，Fed政策兩難。FOMC會議紀要將於12/31 03:00公布。",
    "impact": "利空",
    "sources": [
     {
-     "n": 10,
+     "n": 35,
+     "title": "聯準會升息押注推升美元 美中晶片戰升溫壓抑日圓跌破162",
+     "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQWHhnSE1FVUxjMXNaR2dxTXBnSWQzVDhsSlVtXzJGcTFiN3dVYWVPcWJ2LUtqay05cXhDS2NtcV9yUEIzX1VCZlZvNXZJb3VrQUt3QTVQWjBFYmZSMHlmQzNRS1hnRmRoYmtaMDdWZDk4VlF6VHBmakktY1JLRzQxUlZVcWFuZkJLVU9JY2FWTFp3dDAtSWI0bnR2RWtXLUdfckxMRll2NlJDYk50VURkQjBlOFpic3JQc0RXeW1iZ1lHUFZvRndneHNHMW5ud0xoLWtUbWtPSlJidGFsbWllZTdZQTMwMEg3dU5EUFI5Q0R6cnQ0c1Vla0VKSVdsWkd1YXc0V0dDcWJteWw4aGhSZ200cFNsUEI2UUJlTlVSZ1prUWdmN2xGUXF2ZGpNWWtjX1J4aWVEV0NXak82SFd3UlREZmEydUg4Sk5aUkxfT055bFQtb2JRX2I1ZWFueGtDejFBTlpmYWpHNXROMUllOWRpcW10UGhZb3hGUHpreEs?oc=5",
+     "source": "Yahoo股市"
+    },
+    {
+     "n": 18,
      "title": "美國通膨恐卡在3%！Fed傳聲筒揭政策兩難：容忍高通膨或冒險引爆衰退",
      "url": "https://news.cnyes.com/news/id/6706853",
      "source": "鉅亨網"
     },
     {
-     "n": 37,
-     "title": "川普重砲批聯準會是「比中俄更危險的敵人」 喊話要求全球最低利率",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByTkt1Mk9qZEtDbEVFN2JPcXFPUG9JdFVqNU5xWWh0SEVwNTk0cDd0bGdQNWRXTEZNeFRSNFdwbmJvbUxUM1Y5ekxWS2o0MFU?oc=5",
-     "source": "鉅亨網"
+     "n": 39,
+     "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+     "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+     "source": "MarketWatch"
     },
     {
-     "n": 30,
-     "title": "United States Dollar Index rises on FOMC caution, US-China chip tensions",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS0t4cFpsV3ZfT1ZESVJQamN3bUh3TXNWaEVqdzVWWHVjQUQ4NDZHVXFpSUU0S1dfQ0piR2toSGtnVFV5MGdKc3ZfNlFmVVhwVUNWNWFBY0RQazBGLXBFT1lwbmR1b3ZBTElJRlRjZUNfWFdYQzhWR2hQUTlsVmFfX0N1V19jS0d1cmo1QlVEa3k4LUdsV1hzWjlkV0ZYaTM4V3M4M0tlSmpNYTRtcXZDckdhc2M?oc=5",
-     "source": "FXStreet"
-    },
-    {
-     "n": 40,
-     "title": "川普：聯準會是美國頭號敵人！怒轟高利率摧毀財富- 國際",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTNlp4SWY0S21ZSGpscDkwY09tQ1hnc0JWU05HRFBtSUt4VUNzXzFPdjhRVzV4SlRJdS1nX2hUanRLTHVnOTBwVkp0djM3WUlMVDFtRTFjZldhbVZXTTZZ?oc=5",
-     "source": "工商時報"
+     "n": 9,
+     "title": "美股期指早盤走跌 科技股受晶片禁令與聯準會紀要雙重壓抑",
+     "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxOWHBhVjRhcFBjY2pLbktaeW1nQ1VvelZzWU15N3V3NjdVUUdaZWhTT0dSVlNuMGpVOWprZVd6LWc1MHBUWTcxT3VXSThmVG0tNGo1S3FmYW1DSGJXN1dSbU5HcVVuazdWWGJ5LWpuQmRldDYzZXlOSDRoOVpzSzZzdDVaZ2JPQXpieU9qaTlKMUR3ZjI3aGtHNjhjaHFXUHNvRjNqM1ctQVRjZmVvMFpia3dpM1FUU2F2cGw3U1RzS3Jac0MzZmt6X3VUYlkzT2ZMcWx3NGRPa3cxSnhSR2FBVG5FWTZyOWlVZ21VM1FkNlpib1U2U1RqWVExUXBxd1l3Xy1xZzVxUkgwUTZjVWdpZDRtcDdpNkZlejVVOTJHLWwwTlV6UFpfUzUyeVBGMzEyOTc2SWlvZV9yNkFyTVJxeE5faFczbXRhUWo2YmtkaVFRWmpPTHhDQU5meGxPbGMyTzBLRDZqT2czVXU1S1lnYnNyY014d01GODdRY3dCNGNiVm1yTjl1b3dUUjBKeVJYcHA2NnZMMk9HVFE?oc=5",
+     "source": "商傳媒 - SUN MEDIA"
     }
    ]
   },
   {
-   "title": "AI融資與獲利預期有雜音",
-   "detail": "紅杉前主管預期2027年AI融資將迎寒冬。標普500獲利成長高度仰賴輝達與美光，2027年是否延續仍待觀察。",
+   "title": "半導體股波動創紀錄",
+   "detail": "報導指今年半導體股波動創網路泡沫破裂以來最大。恐慌指數升至15.43（+4.12%），短線震盪可能加大。",
+   "impact": "中性",
+   "sources": [
+    {
+     "n": 20,
+     "title": "半導體股今年波動創新高！寫網路泡沫破裂以來最瘋狂紀錄",
+     "url": "https://news.cnyes.com/news/id/6707238",
+     "source": "鉅亨網"
+    }
+   ]
+  },
+  {
+   "title": "AI資金面疑慮",
+   "detail": "有前紅杉資本主管預期2027年AI融資趨冷，新興實驗室恐首當其衝。日本11月工業產值僅增0.2%，報導點出AI投資前景不明。",
    "impact": "利空",
    "sources": [
     {
-     "n": 6,
+     "n": 13,
      "title": "紅杉資本前主管：2027年AI融資將迎寒冬 新興實驗室恐首當其衝",
      "url": "https://news.cnyes.com/news/id/6706721",
      "source": "鉅亨網"
     },
     {
-     "n": 32,
-     "title": "標普500獲利成長靠輝達、美光撐場！2027還會一樣嗎？",
-     "url": "https://news.cnyes.com/news/id/6705605",
-     "source": "鉅亨網"
-    },
-    {
-     "n": 7,
+     "n": 14,
      "title": "AI投資前景不明 日本11月工業產值僅小幅成長0.2%",
      "url": "https://news.cnyes.com/news/id/6706418",
      "source": "鉅亨網"
-    }
-   ]
-  },
-  {
-   "title": "Alphabet 題材偏正面但盤前走弱",
-   "detail": "Google被評為AI強勢回歸，並與JCB合作測試AI代理支付。Gemini新增密碼學防護屬政策面消息。GOOG盤前仍下跌1.71%。",
-   "impact": "中性",
-   "sources": [
-    {
-     "n": 1,
-     "title": "Google just pulled off a surprising AI comeback. Here’s how.",
-     "url": "https://www.marketwatch.com/story/google-just-pulled-off-a-surprising-ai-comeback-heres-how-67907b40?mod=mw_rss_topstories",
-     "source": "MarketWatch"
-    },
-    {
-     "n": 11,
-     "title": "Japan's JCB and Google Cloud plan tests for AI agent payments",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBha2NLaWt6b3lJMnZ1a2Uxekk5LVNVRkRyTnhnVTktRGl6TjBkRG9BOUZ0M1BCS0JGZ2Jrc3lzZUhwM2paWjF2M1d6WWxyZG1aeU15d2tyMzhnR1I4NTRYVTM5eTYyQUhLcjVYSmh0eWJtZG43LTZKZmN3?oc=5",
-     "source": "TNGlobal"
-    },
-    {
-     "n": 5,
-     "title": "Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street",
-     "url": "https://finance.yahoo.com/technology/ai/articles/google-rolls-gemini-safeguards-ai-230009879.html?.tsrc=rss",
-     "source": "Yahoo Finance"
     }
    ]
   }
@@ -126,75 +120,81 @@
  "holdings": [
   {
    "symbol": "GOOG",
-   "note": "AI回歸與JCB合作題材偏正面，Gemini加設加密防護；收盤+1.30%，盤前回落1.71%。",
+   "note": "收盤跌1.19%，受地緣緊張與晶片規範拖累。另有Gemini防護、華爾街支持等消息，盤後小漲0.08%。",
    "sources": [
     {
-     "n": 1,
-     "title": "Google just pulled off a surprising AI comeback. Here’s how.",
-     "url": "https://www.marketwatch.com/story/google-just-pulled-off-a-surprising-ai-comeback-heres-how-67907b40?mod=mw_rss_topstories",
-     "source": "MarketWatch"
+     "n": 2,
+     "title": "Alphabet stock slips as geopolitical tensions and chip rules weigh",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRDBCQWhQazZNWk5nZW9jbDRrTFZRTkxVYW9GQ3ByN0JIelNicHkwenF4OWI2UjY2TGlic0EtdnhXdnA3NU5OYlluSmxNd0I5UWd6Ulg3WGlOUE1DcU50X0RJN2VHamQ0eU15R0dmbm4yYkJnLVZYX3pVV3Vja05CdlJ0clVjME1FZUlLbjUwdVF5UlRRYXdtbFhEU2prNXI3MWRFZUMzOXRKcmExU0U1Tk16cWNTWFBSRUIydA?oc=5",
+     "source": "StreetInsider"
     },
     {
-     "n": 11,
-     "title": "Japan's JCB and Google Cloud plan tests for AI agent payments",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBha2NLaWt6b3lJMnZ1a2Uxekk5LVNVRkRyTnhnVTktRGl6TjBkRG9BOUZ0M1BCS0JGZ2Jrc3lzZUhwM2paWjF2M1d6WWxyZG1aeU15d2tyMzhnR1I4NTRYVTM5eTYyQUhLcjVYSmh0eWJtZG43LTZKZmN3?oc=5",
-     "source": "TNGlobal"
-    },
-    {
-     "n": 5,
-     "title": "Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street",
-     "url": "https://finance.yahoo.com/technology/ai/articles/google-rolls-gemini-safeguards-ai-230009879.html?.tsrc=rss",
+     "n": 7,
+     "title": "Alphabet Stock Has Plenty of Wall Street Support. But There’s a Catch.",
+     "url": "https://247wallst.com/investing/2026/12/28/alphabet-stock-has-plenty-of-wall-street-support-but-theres-a-catch/?.tsrc=rss",
      "source": "Yahoo Finance"
+    },
+    {
+     "n": 22,
+     "title": "Alphabet Stock Could Surge 38% by 2027. Dan Ives Sees 2 Powerful AI Growth Engines.",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaGNPWjdfWVRkSXNHb2ZGVENHbE1pS1dOOVdPd3JKcWlOcHFVdjdlUmNPaGs2TURhN256dlRfcUEybU5Ic2ZwNjAyMGdwSDcwdUJKa21iNFVMcnVZMGJKcDItUWR5aEctbHZXYm5uSk85MlZLem5HZ1JXUG9OUllaMFI5QWFpV09kUnB3ZURCenBjUEMzOUpmdGVCM0RjUS1Fc1dWN1ZnYkU5MkVBbFdXWlBpQkppbTNFTTNsVk9QVlY3QQ?oc=5",
+     "source": "Barchart.com"
     }
    ]
   },
   {
    "symbol": "DRAM",
-   "note": "出口管制法案推進，三星與SK海力士同步走弱，記憶體族群承壓；盤前跌3.32%。",
+   "note": "收盤跌0.99%。長鑫存儲獲移出黑名單、美光與SK海力士ADR下挫，對記憶體族群情緒不利。盤後微漲0.12%。",
    "sources": [
     {
-     "n": 31,
-     "title": "Trump Declines to Veto Semiconductor Bill; KOSPI Opens Down 1.4% as Samsung Electronics, SK Hynix Slide Together",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZQVAyQVlCQ3ZWT1ZBRUpkSElkcms0d2UxcEFxd3lBbUV4N01VOXRQTUhDQzZMZ185bHJFSGk5MWNPYWxtanoya2p3VGVoZFF4aGFZbWZqVURseHl0QWIzMFp1US04amtLTGR2ckNvYnotbHJMNlE?oc=5",
-     "source": "BigGo Finance"
+     "n": 10,
+     "title": "華府送中國記憶體大禮！長鑫存儲獲移出美軍方黑名單 美光、SK海力士ADR齊挫",
+     "url": "https://news.cnyes.com/news/id/6707215",
+     "source": "鉅亨網"
     },
     {
-     "n": 35,
-     "title": "Chip stocks under pressure as Trump allows export control bill to advance (SOX)",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaFVFMG0yQ0tXNEhLWGlFa1J4dG1SNDJlV0NGQXRNOGllTzk2ZDdHeE5lWUZlcUZtQlFTaEQ3a0ZYTFd1b0NKQUF4SmNnUEVfcHhiRmpzVW5iX0g0WTl1U3c1TjlrZU9JMVRXTklXNmIyR2IzNjFidWZzSE1WTkE1V3ExX0tNdVhycXlVbHdrTEF3SzRnSVZBXzdGM1h0NXBaU2ZFR29tdmhhZk1IUVhCQg?oc=5",
-     "source": "Seeking Alpha"
+     "n": 11,
+     "title": "美光、SK海力士壓力更大了？中國DRAM龍頭長鑫存儲獲美軍方除名",
+     "url": "https://news.cnyes.com/news/id/6707191",
+     "source": "鉅亨網"
+    },
+    {
+     "n": 12,
+     "title": "US Chip Stocks Fall: Nvidia, AMD, Micron and Intel Slide as Trump Allows China Export Curbs to Become Law",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZkZUaVBOUFlnT25TNzQ2aTEyWW9ycGsxQ1UzN0EzOFBtdmxzdTU2bmpNc18teUxzVUk2Z3dXVzV2STFQMmlnQm9LSFU1MXZTYjNzdlBLVUFTM2NxYk9FcmdpdWZWVjBIaG5lck5wU2l0aXRXbmcxel9oejJadGRlVGF2ZEFCMDFISi1ZTGdjYThRdkU5YXcxQTJfVlZvZXc3NjNSczVldnN6ZjdBWlhZQTh4bDhWby02VlA1ck8zdERaWDFLZkVOVVFPTmpqQjhUZkY4UVphMEJicDNaTU9LV0tR?oc=5",
+     "source": "Kotak Neo"
     }
    ]
   },
   {
    "symbol": "NOK",
-   "note": "提供的新聞中沒有直接相關消息；盤前跌1.68%，1/28有財報。",
+   "note": "提供的新聞中沒有直接相關報導。收盤跌0.60%，大盤偏弱。1/28盤前將公布財報。",
    "sources": []
   }
  ],
  "watch_next": [
   {
    "when": "12/31 03:00",
-   "what": "FOMC會議紀要公布，觀察利率與通膨看法"
+   "what": "FOMC會議紀要，留意升息訊號"
   },
   {
-   "when": "12/31（週三）",
-   "what": "TrendForce公布DRAM／NAND合約價，影響記憶體族群"
+   "when": "12/31",
+   "what": "TrendForce公布DRAM／NAND合約價"
   },
   {
-   "when": "1/1（週五）",
-   "what": "韓國12月出口數據（含半導體）"
+   "when": "1/1",
+   "what": "韓國出口數據（含半導體）"
   },
   {
-   "when": "今晚美股盤中",
-   "what": "出口管制法案後續與美古巴局勢，留意費半與那指期貨"
+   "when": "持續",
+   "what": "晶片管制與長鑫存儲後續，以及美古巴局勢"
   }
  ],
- "generated_at": "2026-12-28T13:11:14Z",
+ "generated_at": "2026-12-28T23:23:27Z",
  "model": "claude-sonnet-5-5",
  "news_count": 40,
  "usage": {
-  "input_tokens": 5661,
-  "output_tokens": 1144
+  "input_tokens": 5737,
+  "output_tokens": 1213
  }
 }
