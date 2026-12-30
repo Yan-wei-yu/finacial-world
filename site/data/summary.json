@@ -1,141 +1,153 @@
 {
- "headline": "殖利率攀升、晶片戰與Google遭駭，費半重挫近2%",
+ "headline": "谷歌遭駭、美債殖利率升，費半重挫近2%",
  "mood": "偏空",
- "mood_reason": "費半跌近2%，10年期殖利率5.06%、美元走強，加上晶片出口與記憶體消息壓抑風險偏好。",
+ "mood_reason": "費半跌近2%、10年債殖利率5.06%、標普出現死亡交叉，AI與出口管制疑慮壓抑風險胃納。",
  "key_points": [
   {
-   "title": "殖利率攀升、晶片出口管制壓抑風險胃納",
-   "detail": "美債10年期殖利率升至5.06%，美元指數106.80。報導指晶片出口管制疑慮與地緣緊張，使華爾街開盤走低，費半收跌1.99%，跌幅大於那指。",
+   "title": "谷歌Gemini程式碼遭駭，AI族群承壓",
+   "detail": "Google表示駭客竊取兩款Gemini模型程式碼，Alphabet盤後與夜盤續跌，資安股走強，AI類股情緒轉謹慎。",
    "impact": "利空",
    "sources": [
     {
-     "n": 36,
-     "title": "晶片出口管制與美債殖利率攀升壓抑風險胃納，華爾街開盤走低",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0zLU1XQ3JMcDJyMUJydFlROW9BZ0VuOW5Db0x6ZXd5eHFsMVROaG81bFMtOGFPOUoxMjZUYThFanB4ZWROSER1ZEl0Y3ZTVXdkODhLdDZPVzVkbktmbnEzZTJMQTZibFdHN0NqaUl3ZkNkaEJ5UDk5WTlR?oc=5",
-     "source": "BigGo 財經"
-    },
-    {
-     "n": 37,
-     "title": "US markets trade lower amid AI chip export concerns, rising Treasury yields and geopolitical tensions",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSW11NlRTQng1QldZRTNLbmF6ZWNMWExwN2pwWjhzUFNnUEZQNWRTUGVwWDFZV1E2c3Fha3V3Rkc3dVhkVC0xaW5UNVFsdGpPMkc0UVU1WUJrdVRqQnp5Ql9HS0hhb0ZoNTNzeTVULXdIcHRNTk5tWjFPOXg1TlRxU2d0cVBmSzBQdGRoY1NRR25Vc0lIMUZETU4zVzZLTzVJUmk0bk83Ym9pWW9fUlI4M0FEbHBQR0hkM2hSQkNSbk5DcDZVSzhTRjdqXzFwcDFOOVdXYnhrUnAzZEJUd2ljMlR1UW9kY2s?oc=5",
-     "source": "ANI News"
-    },
-    {
-     "n": 38,
-     "title": "〈美股早盤〉聖誕行情再遇逆風！美債殖利率攀升、晶片戰陰影籠罩 主要指數開低",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB2SUlJR3VSNTBzZ3pFelRqUFFwem5teWhZQVkxZVpmVExmcER6RWprOEhhcEY2SkdCdWI2SDhYay1Vc21jZXp2a2tFZw?oc=5",
-     "source": "鉅亨網"
-    }
-   ]
-  },
-  {
-   "title": "中國DRAM廠移出軍事名單，記憶體股承壓",
-   "detail": "五角大廈將長鑫存儲移出中國軍事企業名單，美光、SK海力士股價下滑。傑富瑞預期長鑫2027年可能重回名單。DRAM ETF收盤跌2.54%。",
-   "impact": "利空",
-   "sources": [
-    {
-     "n": 35,
-     "title": "Micron, SK Hynix Shares Slide as Pentagon Removes Chinese Biggest DRAM Chipmaker CXMT From Military Blacklist",
-     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNWtPUFpkUVZsMjRHM05RSlBDdDVxUXFBSThldXBEdUhDRWg4akkzMnEtaGROT3hNWDh2dTBhdUhzZHo3c29GMExSeHZqSVo4LXdNVmhhNU9CcGM5aVNGLU05RHhUVmJoZkJfU2VyMjFrVXVjQm5kQldLSDBKWUhmZnNzZlZwM3I3Nm5uZGhqa1Q2dmpocVJCbnV3UXNNUHFWaWNHYnNvVDk5RW1ZaE0wY29yekdfd2ZmQnlTbUcyNWdjMnBwS0R0RWQ1bGk5YkswbWFOQTBMYm4yTndlVDZaR3RNMl9oX21LNEpmNGpVVk15TEpmYnpkb0ZuZw?oc=5",
-     "source": "TradingView"
-    },
-    {
-     "n": 25,
-     "title": "因程序瑕疵移出「中國軍事企業名單」 傑富瑞預估長鑫存儲2027年將重回名單內",
-     "url": "https://news.cnyes.com/news/id/6708151",
+     "n": 2,
+     "title": "〈美股盤後〉AI資安風暴延燒！標普驚現死亡交叉 費半挫近2% 美光摔逾4%",
+     "url": "https://news.cnyes.com/news/id/6708224",
      "source": "鉅亨網"
     },
     {
-     "n": 21,
-     "title": "記憶體要降價了？中國DRAM龍頭獲美軍方除名 美光還握有兩張王牌",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAybDdBQTRpLWFYTGt1Nlo0Q3VYa1RzbmtQQUtKdFRvZk14bUdNNVM4VzRwNVdPd0NFNzdXOTZReFI1S3VVYnNDeUc4QQ?oc=5",
-     "source": "鉅亨網"
-    },
-    {
-     "n": 22,
-     "title": "【美股夜盤】川普打古巴拖累美股收黑 美光夜盤跌深反彈",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mQWkzOU54SlNtbUw4S3dmMUItYTJ4cW5ZTUtXOWE1aVY3NVlVMVFGcGJQSUw0SjNDaEdsci1VTXpzVFBDaVV6TVgwSQ?oc=5",
-     "source": "三立新聞"
-    }
-   ]
-  },
-  {
-   "title": "Google披露Gemini模型程式碼遭竊",
-   "detail": "Alphabet表示Google Cloud測試環境遭入侵，兩款Gemini模型程式碼被竊。Invezz報導其股價下跌，GOOG收盤跌1.33%。資安股則因此事走強。",
-   "impact": "利空",
-   "sources": [
-    {
-     "n": 13,
-     "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcHJVN3RXek1YMVRxemduUG11djU0QlNQRUE4dzRnalI4VlJJT0ljSV81REhTT0V4SkdEd3dSQzVKZVRoSzU0Vm9JbU04bUJWYUY2YW5mWThfS2hDUGRKbFd4UnplN1NaalRGWnM4cWxmdFpXMEJoOWdySGpkdG1RdzNTTTFLNjU0Z0RxclR2NncwMU9sRldSUjJWNGVFeUVLcUhFMlhQY9IBrAFBVV95cUxONUk0dUQwYkxmcXhMTlAyU0hjX1Mwd09ZMUV2VkE5a1cyWGZjZlNLSEpYb2ZMVWtPUWlDOTJLelJjUTFmWEVkUDNkT0VDbk0ydHJpajNOclZhM1RrU0lWOThYaUx3OGpRaFBQRm00UFdvcU9uR1FYcUxZcXRtSHNVRW9pQTlVNHBtcWZ0VzVyeENMZElITjdrdXNTckNXTWZCSTB0QVYzU2NubDl0?oc=5",
-     "source": "CNBC"
-    },
-    {
-     "n": 18,
+     "n": 10,
      "title": "Google says hacker stole code of two Gemini AI models in data breach",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
      "source": "Reuters"
     },
     {
-     "n": 26,
-     "title": "Alphabet Discloses Cyber Breach at Google Cloud Testing Environment Hosting Gemini AI Models",
-     "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-discloses-cyber-breach-google-202947420.html?.tsrc=rss",
-     "source": "Yahoo Finance"
+     "n": 12,
+     "title": "【美股盤後】美古局勢添變數、谷歌遭駭 四大指數齊跌、費半挫近2%",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnbjRnUWtHVW00eUlRaDJvNmVHejZacmRvOXg0czNnMzBsTUJZYWZtUTlEdXQzeEFIQkJYM09ZdjVvbzEzYzl5cWdkM0JDbE1IUFFrYjg4MEs2MjF5eUlhYQ?oc=5",
+     "source": "非凡新聞台"
     },
     {
-     "n": 32,
-     "title": "Alphabet stock falls as Google reveals theft of code from two Gemini AI models",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOalJUZHVKNTRhTU8tTW1jcV9hYlQ5MzdrNnhjQzU2Z3lmRDkxNjI1Ny0tUlJ1NFVwMWttdXMxendLdm0xVXlzWGRJNUxmR0QxTFA3M3lBM25kNlpUWThnbXJ1cWZxR2d4NmM3XzV6ckpneHlmZWN1UTFSQkpzLU00MW5wT1NuUHJpVjZXVWJaS1JzeU9JQXBOZjZwbEhaOWtOY0FsYnU4QTFQZTlLZzYxdTN1MTc?oc=5",
-     "source": "Invezz"
+     "n": 13,
+     "title": "【美股夜盤】Google AI程式碼遭駭！Alphabet夜盤續跌",
+     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNZ29hVjhTVGF5RTVtREx1RWFrdEFmSU1CcU5FUFk4QzhRZ0lPbjZReTdncUFCT1pwQlBmN3haWFhiclZ6dkd4c05xcUFDZ0k1RDdkbU96WVBzT3hfczBmS05oaDBHSmNSY2d1TWVZdVpFZ0YzcUZMUWM2UExMTXZwVFhKQ3pqTEltZHA4UGktb2ZsaWI3emdBWkh1YmpFV0E4MTRBT1JYb2JoR0xxc0pBZTBtUG9IVENrSmx2MWdhZzA4Rms4Y0hHazZEc0kwZS1NN1ZOYXhWWWhwRmI3OVg0YUxHbEtUcnk0aXhtc2tTVFhkaW5iZWZuSU1GUXhfbW1MV2FjVHJqTEg?oc=5",
+     "source": "Yahoo新聞"
     }
    ]
   },
   {
-   "title": "高盛示警2027年至少一次明顯回檔",
-   "detail": "高盛提醒2027年美股至少有一次顯著回檔，認為四大利多轉弱，AI投資可能是雙面刃。市場也關注輝達的聖誕行情與AI競爭格局。",
+   "title": "美債殖利率攀升壓抑科技股",
+   "detail": "10年期殖利率來到5.06%，美債拍賣疲弱，早盤主要指數開低；標普500出現死亡交叉，技術面轉弱。",
    "impact": "利空",
    "sources": [
     {
-     "n": 39,
-     "title": "高盛示警2027美股至少一次顯著回檔！四大利多轉弱、AI投資恐成雙面刃",
-     "url": "https://news.cnyes.com/news/id/6707487",
+     "n": 2,
+     "title": "〈美股盤後〉AI資安風暴延燒！標普驚現死亡交叉 費半挫近2% 美光摔逾4%",
+     "url": "https://news.cnyes.com/news/id/6708224",
      "source": "鉅亨網"
+    },
+    {
+     "n": 36,
+     "title": "谷歌遭駭促資安議題增溫，美債拍賣疲弱利率走高",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Kd3NYTjhBcVhfbU1xY0xHZTdaQWVVZ2o5eERxODlvd0xnZ2pWSU1mU09DbnFMT1lqdjhUcjBfZ1lwUllTTzBOLVVqR2wyYlVTd005N3FDYnlPX0pvUHZWb240NW93aEp6d3B0bk5PVnJnRXZ1YkFMSnlpQQ?oc=5",
+     "source": "玉山銀行"
     },
     {
      "n": 40,
-     "title": "輝達恐與聖誕行情說再見！這回攪局的不是黃仁勳",
-     "url": "https://news.cnyes.com/news/id/6708243",
+     "title": "〈美股早盤〉聖誕行情再遇逆風！美債殖利率攀升、晶片戰陰影籠罩 主要指數開低",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB2SUlJR3VSNTBzZ3pFelRqUFFwem5teWhZQVkxZVpmVExmcER6RWprOEhhcEY2SkdCdWI2SDhYay1Vc21jZXp2a2tFZw?oc=5",
      "source": "鉅亨網"
     },
     {
-     "n": 8,
-     "title": "Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout",
-     "url": "https://stocktwits.com/news-articles/markets/equity/google-amd-reportedly-gain-ground-on-nvidia-as-huang-faces-washington-fallout/cNdDcoKRafJ?.tsrc=rss",
+     "n": 17,
+     "title": "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZGlhb2Voc2pOMU1tZ19HSC01ZEtFYU43MzBGNjh0bGl5WC0zZHphOFdDRkZyd1ZQbXUwblk2V3ZOQnphRmlieF9ieEVBNjJqWE53SG1Wa3g3cFdFNG1EWU9lNnBoMDF0VURWTDVxM2N6cEtRb0tEaFRTV1pzckwwOGl2WXFNRTVMQy13S3lHR25Eb1Fk?oc=5",
      "source": "Yahoo Finance"
     }
    ]
   },
   {
-   "title": "Google自研晶片產量預期追平輝達",
-   "detail": "報導稱Google預計2027年晶片產量規模可比肩輝達，AI晶片競爭加劇。晶片股連跌後，也有美媒提醒不必急著看衰。",
-   "impact": "中性",
+   "title": "晶片出口管制與中國減單疑慮",
+   "detail": "美國晶片管制元旦生效，傳三星、SK海力士遭中國客戶減單，並拖累半導體風險胃納。",
+   "impact": "利空",
    "sources": [
     {
-     "n": 19,
-     "title": "谷歌預計2027年晶片產量將比肩英偉達",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE05QU5DajNHMkRXcEpFS3c5bzByWHdLQWlvTFlFNWtqb2p5d2ZHZk5QQnlpM2NJQVdZVUdremlvU1pmR0pScEVRMmtEUURJMHc?oc=5",
+     "n": 37,
+     "title": "三星、SK海力士傳遭中國客戶減單 美晶片管制元旦生效恐加重衝擊",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RWVJ3eU5raVJPSkw5dEZRTTA4NkY5cXRQYUlYSVk3RlF4YkxjYi0zWFhTSXdnLXNtZGpuZFBaV2puR2xwZjhobi1QZlRqYjBHT0hHTUFR?oc=5",
+     "source": "優分析 UAnalyze"
+    },
+    {
+     "n": 38,
+     "title": "晶片出口管制與美債殖利率攀升壓抑風險胃納，華爾街開盤走低",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0zLU1XQ3JMcDJyMUJydFlROW9BZ0VuOW5Db0x6ZXd5eHFsMVROaG81bFMtOGFPOUoxMjZUYThFanB4ZWROSER1ZEl0Y3ZTVXdkODhLdDZPVzVkbktmbnEzZTJMQTZibFdHN0NqaUl3ZkNkaEJ5UDk5WTlR?oc=5",
+     "source": "BigGo 財經"
+    },
+    {
+     "n": 39,
+     "title": "US markets trade lower amid AI chip export concerns, rising Treasury yields and geopolitical tensions",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSW11NlRTQng1QldZRTNLbmF6ZWNMWExwN2pwWjhzUFNnUEZQNWRTUGVwWDFZV1E2c3Fha3V3Rkc3dVhkVC0xaW5UNVFsdGpPMkc0UVU1WUJrdVRqQnp5Ql9HS0hhb0ZoNTNzeTVULXdIcHRNTk5tWjFPOXg1TlRxU2d0cVBmSzBQdGRoY1NRR25Vc0lIMUZETU4zVzZLTzVJUmk0bk83Ym9pWW9fUlI4M0FEbHBQR0hkM2hSQkNSbk5DcDZVSzhTRjdqXzFwcDFOOVdXYnhrUnAzZEJUd2ljMlR1UW9kY2s?oc=5",
+     "source": "ANI News"
+    }
+   ]
+  },
+  {
+   "title": "記憶體股領跌，AI支出疑慮升溫",
+   "detail": "美光跌逾4%領跌科技股，Wedbush示警AI支出放緩恐使記憶體陷下行週期；不過美光HBM產能傳已售罄。",
+   "impact": "利空",
+   "sources": [
+    {
+     "n": 2,
+     "title": "〈美股盤後〉AI資安風暴延燒！標普驚現死亡交叉 費半挫近2% 美光摔逾4%",
+     "url": "https://news.cnyes.com/news/id/6708224",
      "source": "鉅亨網"
     },
     {
-     "n": 30,
-     "title": "谷歌明年晶片生產規模料將追平輝達",
-     "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNaUExSmxxQ2VNOW1NRzZOSkdnNVdfNUV0OUJYc1lRcmZXblh4aUZ1Zkg5cERRTnNMWXNWMTRQbWVwaXJubk1EUFFPN1dFbkdPV3FJN05SV0JhbXo2Q2pEaUhRY0lDYkU5ZXgza1NpMUtNdWhDbTlGUEUxRms4RXNKQ09ybG85cnpSd1BBLXNKMzd3QnJCVUUzRm1xRTNZUmNJYS1tUlJhUENOaUFlM2Q0OUlrTHZwZnlUU3BaNFFZQmJ3M0VUaUZ4dkp6YjFmejRoeVFsRE5SSGx1VDlwcEJheEZYdVJkbnFoVjZuN05TN3JjaVFDNU5VUmZFc29hVUZhYzZhWDZqQ1dYWmZHaW1GZ1RfOWFtZktzaHVlY0dTRQ?oc=5",
-     "source": "信報網站"
+     "n": 17,
+     "title": "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZGlhb2Voc2pOMU1tZ19HSC01ZEtFYU43MzBGNjh0bGl5WC0zZHphOFdDRkZyd1ZQbXUwblk2V3ZOQnphRmlieF9ieEVBNjJqWE53SG1Wa3g3cFdFNG1EWU9lNnBoMDF0VURWTDVxM2N6cEtRb0tEaFRTV1pzckwwOGl2WXFNRTVMQy13S3lHR25Eb1Fk?oc=5",
+     "source": "Yahoo Finance"
     },
     {
-     "n": 3,
-     "title": "晶片股又跌了！美媒提醒別急著看衰 4檔個股曾上演大逆轉",
-     "url": "https://news.cnyes.com/news/id/6708442",
+     "n": 34,
+     "title": "美光成AI需求疑慮縮影！Wedbush示警：AI支出若放緩 記憶體恐陷下行週期",
+     "url": "https://news.cnyes.com/news/id/6707807",
+     "source": "鉅亨網"
+    },
+    {
+     "n": 15,
+     "title": "輝達、Google明年恐包辦全球75% HBM需求！美光產能全數售罄",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkZC1xaWswZTR2a3NYYVd2bmNkTGxIbmdZVWZDVGZyeTRTWGJmd1pBUmZ6SE83enNGXzhzRWZoRFU1emxfNDFHTEVWMzJCSU0?oc=5",
+     "source": "鉅亨網"
+    }
+   ]
+  },
+  {
+   "title": "輝達面臨Google、AMD競爭",
+   "detail": "報導稱Google 2027年晶片產量可能追平輝達，輝達與Google合計恐占HBM需求75%，AI晶片競爭格局生變。",
+   "impact": "中性",
+   "sources": [
+    {
+     "n": 14,
+     "title": "分析師：英偉達和谷歌明年合計將佔全球HBM需求75%美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcy15WGdaeWhtZU5lTnhrZjhWaGN6b0JOUDhETlFjMmJNUURXZzVwZ2dCR3NTaFNldkIxVFpwdmg0Y3lSX3B1eGkzLUZvXzg4ZFFmTDRnVl9jV2NmTGgzQjBQa2kxTkxlRnNVeGg3NTItbmR2MDBJVFZ5NUtyejZRTW9uZjd3WjFFenc?oc=5",
+     "source": "AASTOCKS.com"
+    },
+    {
+     "n": 15,
+     "title": "輝達、Google明年恐包辦全球75% HBM需求！美光產能全數售罄",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkZC1xaWswZTR2a3NYYVd2bmNkTGxIbmdZVWZDVGZyeTRTWGJmd1pBUmZ6SE83enNGXzhzRWZoRFU1emxfNDFHTEVWMzJCSU0?oc=5",
+     "source": "鉅亨網"
+    },
+    {
+     "n": 18,
+     "title": "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters",
+     "url": "https://finance.yahoo.com/technology/articles/nvidia-faces-rising-chip-competition-213003484.html?.tsrc=rss",
+     "source": "Yahoo Finance"
+    },
+    {
+     "n": 29,
+     "title": "谷歌預計2027年晶片產量將比肩英偉達",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE05QU5DajNHMkRXcEpFS3c5bzByWHdLQWlvTFlFNWtqb2p5d2ZHZk5QQnlpM2NJQVdZVUdremlvU1pmR0pScEVRMmtEUURJMHc?oc=5",
      "source": "鉅亨網"
     }
    ]
@@ -144,22 +156,22 @@
  "holdings": [
   {
    "symbol": "GOOG",
-   "note": "Gemini程式碼遭竊的資安事件引發賣壓，收盤跌1.33%。同時有Google晶片產量追平輝達的報導。",
+   "note": "收盤跌1.40%，Gemini程式碼遭駭是主要壓力，盤後仍小跌0.20%；晶片產量追平輝達的報導屬題材面支撐。",
    "sources": [
     {
+     "n": 10,
+     "title": "Google says hacker stole code of two Gemini AI models in data breach",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
+     "source": "Reuters"
+    },
+    {
      "n": 13,
-     "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcHJVN3RXek1YMVRxemduUG11djU0QlNQRUE4dzRnalI4VlJJT0ljSV81REhTT0V4SkdEd3dSQzVKZVRoSzU0Vm9JbU04bUJWYUY2YW5mWThfS2hDUGRKbFd4UnplN1NaalRGWnM4cWxmdFpXMEJoOWdySGpkdG1RdzNTTTFLNjU0Z0RxclR2NncwMU9sRldSUjJWNGVFeUVLcUhFMlhQY9IBrAFBVV95cUxONUk0dUQwYkxmcXhMTlAyU0hjX1Mwd09ZMUV2VkE5a1cyWGZjZlNLSEpYb2ZMVWtPUWlDOTJLelJjUTFmWEVkUDNkT0VDbk0ydHJpajNOclZhM1RrU0lWOThYaUx3OGpRaFBQRm00UFdvcU9uR1FYcUxZcXRtSHNVRW9pQTlVNHBtcWZ0VzVyeENMZElITjdrdXNTckNXTWZCSTB0QVYzU2NubDl0?oc=5",
-     "source": "CNBC"
+     "title": "【美股夜盤】Google AI程式碼遭駭！Alphabet夜盤續跌",
+     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNZ29hVjhTVGF5RTVtREx1RWFrdEFmSU1CcU5FUFk4QzhRZ0lPbjZReTdncUFCT1pwQlBmN3haWFhiclZ6dkd4c05xcUFDZ0k1RDdkbU96WVBzT3hfczBmS05oaDBHSmNSY2d1TWVZdVpFZ0YzcUZMUWM2UExMTXZwVFhKQ3pqTEltZHA4UGktb2ZsaWI3emdBWkh1YmpFV0E4MTRBT1JYb2JoR0xxc0pBZTBtUG9IVENrSmx2MWdhZzA4Rms4Y0hHazZEc0kwZS1NN1ZOYXhWWWhwRmI3OVg0YUxHbEtUcnk0aXhtc2tTVFhkaW5iZWZuSU1GUXhfbW1MV2FjVHJqTEg?oc=5",
+     "source": "Yahoo新聞"
     },
     {
-     "n": 32,
-     "title": "Alphabet stock falls as Google reveals theft of code from two Gemini AI models",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOalJUZHVKNTRhTU8tTW1jcV9hYlQ5MzdrNnhjQzU2Z3lmRDkxNjI1Ny0tUlJ1NFVwMWttdXMxendLdm0xVXlzWGRJNUxmR0QxTFA3M3lBM25kNlpUWThnbXJ1cWZxR2d4NmM3XzV6ckpneHlmZWN1UTFSQkpzLU00MW5wT1NuUHJpVjZXVWJaS1JzeU9JQXBOZjZwbEhaOWtOY0FsYnU4QTFQZTlLZzYxdTN1MTc?oc=5",
-     "source": "Invezz"
-    },
-    {
-     "n": 19,
+     "n": 29,
      "title": "谷歌預計2027年晶片產量將比肩英偉達",
      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE05QU5DajNHMkRXcEpFS3c5bzByWHdLQWlvTFlFNWtqb2p5d2ZHZk5QQnlpM2NJQVdZVUdremlvU1pmR0pScEVRMmtEUURJMHc?oc=5",
      "source": "鉅亨網"
@@ -168,54 +180,57 @@
   },
   {
    "symbol": "DRAM",
-   "note": "長鑫存儲移出軍事名單，美光與SK海力士承壓，ETF收盤跌2.54%。",
+   "note": "記憶體ETF收盤跌2.50%，受美光重挫、AI支出放緩與中國減單疑慮拖累，盤後小幅回升0.26%。",
    "sources": [
     {
-     "n": 35,
-     "title": "Micron, SK Hynix Shares Slide as Pentagon Removes Chinese Biggest DRAM Chipmaker CXMT From Military Blacklist",
-     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNWtPUFpkUVZsMjRHM05RSlBDdDVxUXFBSThldXBEdUhDRWg4akkzMnEtaGROT3hNWDh2dTBhdUhzZHo3c29GMExSeHZqSVo4LXdNVmhhNU9CcGM5aVNGLU05RHhUVmJoZkJfU2VyMjFrVXVjQm5kQldLSDBKWUhmZnNzZlZwM3I3Nm5uZGhqa1Q2dmpocVJCbnV3UXNNUHFWaWNHYnNvVDk5RW1ZaE0wY29yekdfd2ZmQnlTbUcyNWdjMnBwS0R0RWQ1bGk5YkswbWFOQTBMYm4yTndlVDZaR3RNMl9oX21LNEpmNGpVVk15TEpmYnpkb0ZuZw?oc=5",
-     "source": "TradingView"
+     "n": 2,
+     "title": "〈美股盤後〉AI資安風暴延燒！標普驚現死亡交叉 費半挫近2% 美光摔逾4%",
+     "url": "https://news.cnyes.com/news/id/6708224",
+     "source": "鉅亨網"
     },
     {
-     "n": 21,
-     "title": "記憶體要降價了？中國DRAM龍頭獲美軍方除名 美光還握有兩張王牌",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAybDdBQTRpLWFYTGt1Nlo0Q3VYa1RzbmtQQUtKdFRvZk14bUdNNVM4VzRwNVdPd0NFNzdXOTZReFI1S3VVYnNDeUc4QQ?oc=5",
+     "n": 34,
+     "title": "美光成AI需求疑慮縮影！Wedbush示警：AI支出若放緩 記憶體恐陷下行週期",
+     "url": "https://news.cnyes.com/news/id/6707807",
      "source": "鉅亨網"
+    },
+    {
+     "n": 37,
+     "title": "三星、SK海力士傳遭中國客戶減單 美晶片管制元旦生效恐加重衝擊",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RWVJ3eU5raVJPSkw5dEZRTTA4NkY5cXRQYUlYSVk3RlF4YkxjYi0zWFhTSXdnLXNtZGpuZFBaV2puR2xwZjhobi1QZlRqYjBHT0hHTUFR?oc=5",
+     "source": "優分析 UAnalyze"
     }
    ]
   },
   {
    "symbol": "NOK",
-   "note": "收盤8.23，小漲0.06%。報導將諾基亞列為2026年重新受散戶青睞的冷門股。",
-   "sources": [
-    {
-     "n": 16,
-     "title": "BlackBerry, Nokia, Rumble– How Three Forgotten Stocks Won Back Retail In 2026",
-     "url": "https://stocktwits.com/news-articles/markets/equity/black-berry-nokia-rumble-how-three-forgotten-stocks-won-back-retail-in-2026/cNdwoaiRaOQ?.tsrc=rss",
-     "source": "Yahoo Finance"
-    }
-   ]
+   "note": "提供的新聞中沒有直接相關報導，股價相對持穩；1/28盤前將公布財報。",
+   "sources": []
   }
  ],
  "watch_next": [
   {
    "when": "12/31 03:00",
-   "what": "FOMC會議紀要公布，觀察利率路徑與殖利率反應"
+   "what": "FOMC會議紀要公布，留意利率路徑與對殖利率的影響"
   },
   {
    "when": "12/31",
-   "what": "TrendForce公布DRAM／NAND合約價，影響記憶體族群"
+   "what": "TrendForce公布DRAM／NAND合約價，觀察記憶體漲價是否放緩"
   },
   {
    "when": "1/1",
-   "what": "韓國出口數據（含半導體）公布"
+   "what": "美國晶片管制生效，並公布韓國12月出口數據（含半導體）"
+  },
+  {
+   "when": "持續",
+   "what": "Google資安事件後續調查與美債殖利率動向"
   }
  ],
- "generated_at": "2026-12-29T20:58:56Z",
+ "generated_at": "2026-12-30T07:24:14Z",
  "model": "claude-sonnet-5-5",
  "news_count": 40,
  "usage": {
-  "input_tokens": 5613,
-  "output_tokens": 1205
+  "input_tokens": 5853,
+  "output_tokens": 1182
  }
 }
