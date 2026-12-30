@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T20:15:50Z",
+ "generated_at": "2026-12-30T20:28:18Z",
  "categories": {
   "holdings": "我的持股",
   "semis": "半導體／AI",
@@ -9,26 +9,26 @@
  },
  "items": [
   {
-   "id": "d45d0f152fd77b03",
-   "title": "2027年第一季DRAM合約價格漲幅趨緩，NAND快閃記憶體有降價趨勢",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPN2dZQ05UQlRsam5VM2h4TVBUWUo4S3hsdVpJSVIxbElOdjVNMzVMelNCR0l3a0w2enNKeHYxd2ZwMzEzdGJyMm5BaEVMdmlqMFBRZVVBNDRVSG1NU2diZ1V0aHZqbXh4Wkc4N3JjanF4bWM0d1VyWXZmMENMMXRpSzVrcW1ySldXLTBNSDlJT2k3TkdrMzFUYUhXc3EzT3dvQmUtNElLT2hnOHFTeERZMWMzdWtHTFBSZURFVmdEeFkzdTJMNTJQeG9R?oc=5",
-   "source": "4Gamers",
-   "published": "2026-12-30T20:12:29Z",
+   "id": "0f51ead6feda5eb3",
+   "title": "Alphabet discloses Gemini code theft but leaves business impact unclear",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPR3N4Qm5YUzN1YWt5M2k4S0xqLVFfTW5zaE5MX1hTLWM4ZGd0dl9tSzhtOG5HZi0za29Pbm9hM3hBUFZidlNsOUpJR3hRSzhxd2RSdS1SVEpsUFlFRm1vcGd6ZDZDeDlXdkpIQWROWmxhVDAta1FlZlBZMEZib2xvdXdKUVNEOG5xQTJKY1FhUUYzSzAtbm8wYTVsZw?oc=5",
+   "source": "The San Joaquin Valley Sun",
+   "published": "2026-12-30T20:16:07Z",
    "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-memory",
+   "lang": "en",
+   "feed": "gn-en-goog",
    "categories": [
     "holdings"
    ],
    "symbols": [
-    "DRAM"
+    "GOOG"
    ],
-   "base_score": 3.0,
+   "base_score": 6.0,
    "source_bonus": 0.0,
-   "score": 3.0,
+   "score": 6.0,
    "coverage": 1,
    "also": [],
-   "first_seen": "2026-12-30T20:15:50Z"
+   "first_seen": "2026-12-30T20:28:18Z"
   },
   {
    "id": "66c2f89b8b31908d",
@@ -51,24 +51,26 @@
    "first_seen": "2026-12-30T20:15:50Z"
   },
   {
-   "id": "6209b231eb538b69",
-   "title": "Fed Foresees Path to 2% Goal by 2029, Despite Persistent Inflation",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTHc3SFNJalUtU01Ed0VlYU9KTDRodXBuRlRvRlBrWTFTNlpiQWthWVZHc2hFYTJwUjR6N0JydThuY2NFUmh3U1NKbE1UelI3ZHVIOEZiNFhKUEoxNkFaME8tSjJtamxqVkIzMG5SS3otU0hwNjBMNWYyTnUtNXN5LVc5UEFvU21PX2czcUVoOWtxZGtHQ3NtNlhrRjBaS25QOW5LTFVqUWl3N1NMQlE?oc=5",
-   "source": "RISMedia",
-   "published": "2026-12-30T20:06:11Z",
+   "id": "6c3614a800fcbb87",
+   "title": "Google Works With the FBI After Hackers Took Code From Two Gemini 4 Models",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY1VQUUw3QkFJT0F1dUFqUVNPNEtIQ0F6UnRQNXhHZWtVbHpXSklqTnctSldZdFBvMFNqWWgtNC05THlsTFNnOUwzLVMxX1U5c0hKWGRoOEZXMVQ3OUVkYWxzQXFQeTJISlg5dnZUQ2djc0tpaTZXbldlTW1KMkRSWVFOODF3d1JCTjdxSDVWbnVTMFkzOUE?oc=5",
+   "source": "Android Headlines",
+   "published": "2026-12-30T20:04:53Z",
    "summary": "",
    "lang": "en",
-   "feed": "gn-en-macro",
+   "feed": "gn-en-goog",
    "categories": [
-    "macro"
+    "holdings"
    ],
-   "symbols": [],
-   "base_score": 3.0,
+   "symbols": [
+    "GOOG"
+   ],
+   "base_score": 6.0,
    "source_bonus": 0.0,
-   "score": 3.0,
+   "score": 6.0,
    "coverage": 1,
    "also": [],
-   "first_seen": "2026-12-30T20:15:50Z"
+   "first_seen": "2026-12-30T20:28:18Z"
   },
   {
    "id": "b220b15ad75ebcce",
@@ -134,26 +136,6 @@
    "first_seen": "2026-12-30T20:15:50Z"
   },
   {
-   "id": "7bca3ed1cac6811a",
-   "title": "Fed signals more US interest rate rises to keep inflation in check",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb2sxZmU5RmxSV2ltZGZjUzUzck0wWkJESzdVd0ItY3FrVHVHcXZzNzhZblhvUENBa1hBSVhpazkyYTBpVVo3X29UdkhmaFoycWRXZXFKd2drTkxqVF81ck9BSzBGcnh1dUNHMGo3R2NvSk1pNENxYk90RHVyOFRxWmdIck84bUFuUXlKQ081Y1FabHllU1ExRHpkUE83d0dOcEdvcHdiTmRUdDZ3ZGRqeVRlQ3A?oc=5",
-   "source": "The Times",
-   "published": "2026-12-30T20:00:00Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-macro",
-   "categories": [
-    "macro"
-   ],
-   "symbols": [],
-   "base_score": 3.0,
-   "source_bonus": 0.0,
-   "score": 3.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-30T20:15:50Z"
-  },
-  {
    "id": "89eb0927e597524b",
    "title": "Most Fed policymakers see progress on US inflation as 'stalled'",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNa3R1M1owMTNKZ0FDU2d5b2Q0QU5BWFdldDMwUXN5SzZmd2VYbUNjLXJDcGxCTTRXdlJMdTNIVlNDS2t5U2poT2t3SDZCaHBPLTFJemJqTVN6c3M1dzZGSEFoRU03VlVjU1hqclBncTI5ZDBxQzluMzBWZGFFSkgtd3NYRmRDajJRTC0w?oc=5",
@@ -168,51 +150,14 @@
    "symbols": [],
    "base_score": 3.0,
    "source_bonus": 0.0,
-   "score": 3.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-30T20:15:50Z"
-  },
-  {
-   "id": "973ed0ad91e41f2c",
-   "title": "Fed worries businesses are getting comfortable raising prices",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBuUVFoM1hVSFRFeFJ6cjVndVpvNXl5Q19UOXdRRGtFQVQtTUxwUGFPMHJrekdXOS14RmxiajZTQWRoUDA2OUgycjNZdlhkSFZzbFpuTGtjWTRxWVZZZ1h0MjdrMjV4Vnd3SE8xMzZtQWVGZzA?oc=5",
-   "source": "Axios",
-   "published": "2026-12-30T19:50:47Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-macro",
-   "categories": [
-    "macro"
+   "score": 3.5,
+   "coverage": 2,
+   "also": [
+    {
+     "source": "France 24",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZHRNYngybmtWMWpYQmdrbHJmTlRkLVFZVVczQjIzSHVoVnJDWHRuNFpfMjd2bm0wWVRMQlZRdkpBVlNDZ2s5WEtVazRGV1YwN1BUelBxQ1VQbUFOVWhIb3FnX1Y0d2xkV3ZCSmNJelZIc05yVDhORm1TTndqUXBSQnhkbXFaU0RTeHhlWW9xM0xFejdtU2RFT0N5WjBqSkQzZlhoaUZZMjdWcWpH?oc=5"
+    }
    ],
-   "symbols": [],
-   "base_score": 3.0,
-   "source_bonus": 0.0,
-   "score": 3.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-30T20:15:50Z"
-  },
-  {
-   "id": "29dbaf74a762563e",
-   "title": "YouTube TV delivers bad news to sports fans ahead of March Madness",
-   "url": "https://www.thestreet.com/entertainment/youtube-tv-no-longer-supporting-multiview-function-ahead-of-march-madness?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "published": "2026-12-30T19:48:44Z",
-   "summary": "A popular streaming feature is disappearing from select devices just as subscribers prepare to pay another $84 a year.",
-   "lang": "en",
-   "feed": "yh-goog",
-   "categories": [
-    "holdings"
-   ],
-   "symbols": [
-    "GOOG"
-   ],
-   "base_score": 3.0,
-   "source_bonus": 0.0,
-   "score": 3.0,
-   "coverage": 1,
-   "also": [],
    "first_seen": "2026-12-30T20:15:50Z"
   },
   {
@@ -234,26 +179,6 @@
    "base_score": 9.0,
    "source_bonus": 0.0,
    "score": 9.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-30T20:15:50Z"
-  },
-  {
-   "id": "b85a468ff9b9ca00",
-   "title": "聯準會 12 月 FOMC 紀要：多數認為通膨降溫停滯，幾乎所有與會者認為還要再升息",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYXVpVnBQVE52QkJwVENVTTNFekZ5RTlxcDh5RjNhMF9IVnZNdlRIVk1IaW8ySnQzZEZ2V3loeW1pTnN5QkZaQllORWg1QWZEUWxmMGZxRTJRdkNBVlc1bXNqMUQyUHZBYnJGR1hCSklpVDVSeGZhb1puXzJpeXZzYzFORQ?oc=5",
-   "source": "動區動趨",
-   "published": "2026-12-30T19:42:44Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-macro",
-   "categories": [
-    "macro"
-   ],
-   "symbols": [],
-   "base_score": 3.0,
-   "source_bonus": 0.0,
-   "score": 3.0,
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-30T20:15:50Z"
@@ -385,6 +310,52 @@
    "first_seen": "2026-12-30T20:15:50Z"
   },
   {
+   "id": "369279a6a9210b36",
+   "title": "Taxes of Alphabet Inc. Class C (GEM) – EURONEXT:1GOOG",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUF9BNzlWczNxeHI5a3ZfbmI2QVV2N1VQVVlsUFo5cGlwUzAzTmkyT1BCaE4wTmp2U0hFdTYzQVk4U2c2LTUtSzF5ckl0ay1ReHY4OV9ONEtkR2VIbmpyM2NHanVSdFl0dU9qRmxVc0RMTWlzQi1BbHdYbGxDdlZNbmxtWHp0Q3BYU0lVU3ROWVlIak1Z?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-30T19:39:35Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-goog",
+   "categories": [
+    "holdings"
+   ],
+   "symbols": [
+    "GOOG"
+   ],
+   "base_score": 6.0,
+   "source_bonus": 0.0,
+   "score": 6.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-30T20:28:18Z"
+  },
+  {
+   "id": "25ad9a9264015eb7",
+   "title": "Google’s Gemini AI code was stolen. Wall Street still doesn’t know how bad it is",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWTNydU5ISEloNWJZdGQ5TzBLXzlFai12MVpqY2czVDMzNVhBUVFuRDgzVnhlTThtTU9MVkNpTnI3dldIM1V1cEdIOWlrS2w4cnYyMFJYZjhlZEd2cW9WbGp3elpWeDlRMm1GSFBtRUVWb2JQLU0yOGlaN0M1NkVWY185Zy1URW5ZdG9OX0lIVVh6c3QwcHJiLWhqLWtXREljRWVwNi1tMmZ4ak54Z0hfVw?oc=5",
+   "source": "investingLive",
+   "published": "2026-12-30T19:39:29Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-goog",
+   "categories": [
+    "holdings",
+    "semis",
+    "market"
+   ],
+   "symbols": [
+    "GOOG"
+   ],
+   "base_score": 10.5,
+   "source_bonus": 0.0,
+   "score": 10.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-30T20:28:18Z"
+  },
+  {
    "id": "a483849990bd7710",
    "title": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeXdjSTBieGN6WXJybzJUSmZuVXVKdzBaOE10N0dPbDhCMjg5bmYwUjhIQ0llZVpfUUt1dW9XWXBCOHR5OGw1dkp1ZGNzQ1U5ZUM5MnBWZHVHX2pSZGt3MHhfQVFKM3czbDd0bHlReGtUOExYOHRaM1M2Q1RXRUZGYXB2dF9RWElud3JmRU5XU2xVT0VmREtXVDdBa3RkRzdvTWg1dDd3YXJtY3FpcGc?oc=5",
@@ -444,6 +415,26 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-30T20:15:50Z"
+  },
+  {
+   "id": "38ca9ad41ec245d6",
+   "title": "聯準會會議紀要：聯準會工作人員的通膨預測高於為10月會議準備的預測；對2026年和2027年GDP增長的展望略強",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kZWd3WXFrOHN1RnRUUTNvQVdPT2cwamNNZDN5THRFUFpJLWRsRVRPY2IzZnE0Z1RwclhQd19ZUGZpLVRHN1lYTVVjdVFRUlU?oc=5",
+   "source": "鉅亨網",
+   "published": "2026-12-30T19:35:35Z",
+   "summary": "",
+   "lang": "zh",
+   "feed": "gn-zh-macro",
+   "categories": [
+    "macro"
+   ],
+   "symbols": [],
+   "base_score": 3.0,
+   "source_bonus": 1.0,
+   "score": 4.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-30T20:28:18Z"
   },
   {
    "id": "75505f1979bb16f0",
@@ -521,26 +512,6 @@
    "base_score": 3.0,
    "source_bonus": 1.0,
    "score": 4.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-30T20:15:50Z"
-  },
-  {
-   "id": "41adac4afb3f5eef",
-   "title": "FOMC minutes show 'almost all' —but not all — officials see inflation risks tilted to upside",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdXlIS2FoU3QyVFRtc3A4QXhXc1dPMjRRV2didWo5OWlFanQtN2RvSmxaUDk3OFhGRFRZYVl0V3pBVE10WlBFX0pKRVBheTVQWUFDMmpvSFByTWY3RFczVjZpYlBKdTZHcXFMMTY2cHZYQjAxc2dCd0YzVTFVZExGUG45MlREc2t3MFR2NnBhZFZ0WURaUEk1a1Jid2pOQU5mTnU5cTdibklGVC1obmxhWjFhbFNyTURnQ0tHX1F4UWpTU0E?oc=5",
-   "source": "Seeking Alpha",
-   "published": "2026-12-30T19:26:02Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-macro",
-   "categories": [
-    "macro"
-   ],
-   "symbols": [],
-   "base_score": 3.0,
-   "source_bonus": 0.0,
-   "score": 3.0,
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-30T20:15:50Z"
@@ -727,68 +698,6 @@
    "first_seen": "2026-12-30T20:15:50Z"
   },
   {
-   "id": "2547a438f3263d10",
-   "title": "華強北記憶體報價跳水 南亞科、華邦電、威剛等後市承壓",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1tejc0SGI0ZTVBRzR6SlVEMFBxb3kwY3BkNXpXSlBLWUpoTE12Rm8xaTFPcDNqcWZfemRMZHgxc2hpRHdsVlp2bHp0TXFuUktt0gFWQVVfeXFMUGROYlJtLUhpSkEzSHJOLVBTdnpQcUlEX0RlRng1TTJJck0yZFJ2T2d3WGF0YW1VR3ExVGsyRFZBN1F2b1dhd291TkRwcHdmenU2ZTNRX2c?oc=5",
-   "source": "udn",
-   "published": "2026-12-30T19:10:32Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-memory",
-   "categories": [
-    "holdings"
-   ],
-   "symbols": [
-    "DRAM"
-   ],
-   "base_score": 3.0,
-   "source_bonus": 0.0,
-   "score": 3.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-30T20:15:50Z"
-  },
-  {
-   "id": "e9ef1fd2afbfaab0",
-   "title": "MORE FOMC MINUTES: 'ALMOST ALL PARTICIPANTS VIEWED INFLATION RISKS AS ELEVATED AND TILTED TO THE UPSIDE;' CLOSE TO MAXIMUM EMPLOYMENT",
-   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPZm0yZmFpSEJ3N25vX3Q3dmZWZzFHbUVCSXdjV0l2T09oUzhKeWIzRFM1eWc3MnlZWEE4a0dsTE1jWHcxY3BWQkJaVjdocTB4SWpOaHhnNXJ5aHpOQkMtSDU4YXVQbmlUamZSZnlFaklUdHRLSlhOTGhfX05xWUs2QVlVdTZPU2M4cWFMLXN0ZGllaVVBS0NTLXVHbmJjRjhyUEJ2ZS0zMFlVN0J5Z1ZZM2RUTWpGclBmRTRmQzNCTGVsWkN0SXBkVVRhMEM2Y0FVUWU4WGg4aDByanFJck1xQS16dGRsY295VTZOSHEwdHdPaVRTN0N1U09RR0IzWk0wU1dhVDBuc2tuTUZJNUF6ZHNLNHVlSFk?oc=5",
-   "source": "TradingView",
-   "published": "2026-12-30T19:10:00Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-macro",
-   "categories": [
-    "macro"
-   ],
-   "symbols": [],
-   "base_score": 3.0,
-   "source_bonus": 0.0,
-   "score": 3.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-30T20:15:50Z"
-  },
-  {
-   "id": "a877a8e445a4c61b",
-   "title": "Scientists create dense 16-state memory using tiny four-bit semiconductor pillars",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObUQxS05wR016TWt5UnhLdEN1VFdsd2o2aVY5bXcyZXcyZlZXZ2s1bDlUTGhDS3JmVFVvU01hSXNod1l5RGl1dno1d2xsM2FUS2E4MHkxZ1l3MDJYVkJsZk5heVhtdkJLcVZ1SGlsanYxTkQ3ZEU2NnZoRDdGa2FacHlIMjZnNjJ6WGo2QUVOUFFNdkk1ZXVwdUZuZ1dmeU5oY3c3OVVIaVJUZTVrdklnUFRLdFFjQmJKQXQ0eQ?oc=5",
-   "source": "The Brighter Side of News",
-   "published": "2026-12-30T19:07:00Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-semis",
-   "categories": [
-    "semis"
-   ],
-   "symbols": [],
-   "base_score": 3.0,
-   "source_bonus": 0.0,
-   "score": 3.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-30T20:15:50Z"
-  },
-  {
    "id": "def82bbd1c93f763",
    "title": "聯準會會議紀錄／幾乎全數官員認為仍須升息 AI投資推高物價",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VWGhRVWh4bUgtRnRIeG9iMHo1UjVBXzFuSFdXZmRPZFp0cy1oNUY3QU1aZmdUSGRWQm1Mc0t5WTVCeUhwdkltUkpHMXRwVkdFYWFVSmln?oc=5",
@@ -805,26 +714,6 @@
    "base_score": 6.0,
    "source_bonus": 0.0,
    "score": 6.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-30T20:15:50Z"
-  },
-  {
-   "id": "aeb480390c503437",
-   "title": "Fed Officials See More Rate Hikes As Inflation Progress Stalls",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX1YyOUpXMGVpeFY4MUMxMmdPMHZYa1lzUXI5UmlDM3ZMWEpaZU5HY2FkOUZYckY5cThIRlhicUQ4bGE5ZlhoaElCVFhLRGJJdmVPcS12VWNSUjZYR2M3dG1MVmV2UnN4d0hFQ0l5Z0d5QU9vVi1LNnVjSHIzc3pQb0EtZVpQU1FrdGwzRmJNYVM4ZkFMaktwOGlfYkR4TkZqcExUcUxqYlQwWHFxTVU2N1R3aDR6cFIzRnc?oc=5",
-   "source": "Forbes Middle East",
-   "published": "2026-12-30T19:04:24Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-macro",
-   "categories": [
-    "macro"
-   ],
-   "symbols": [],
-   "base_score": 3.0,
-   "source_bonus": 0.0,
-   "score": 3.0,
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-30T20:15:50Z"
@@ -891,6 +780,48 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-30T20:15:50Z"
+  },
+  {
+   "id": "0090dd29a7a3bc3f",
+   "title": "費半今年漲逾36％連4年收紅- 日報",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UTWRzU1NZLVgzQ1JJNmxPUUcza1VvMXN1VTl4a3kxY0pvcXpYVGRoa0pvdnlnWjJVU2hXV2piM3V1bjlsUmR4dlJtWjNxX2ZMbEh4SzE3QXB4VVlqeTRj?oc=5",
+   "source": "工商時報",
+   "published": "2026-12-30T19:00:00Z",
+   "summary": "",
+   "lang": "zh",
+   "feed": "gn-zh-semis",
+   "categories": [
+    "semis"
+   ],
+   "symbols": [],
+   "base_score": 3.0,
+   "source_bonus": 1.0,
+   "score": 4.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-30T20:28:18Z"
+  },
+  {
+   "id": "2745e53fc3f91c96",
+   "title": "Shares of cybersecurity companies surged following a breach in Google's cloud",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX3hTMmVIUG1vRXlMbWVEWER0SW8wSjRjWDF3RlBxZ1hMSWI4cFFRaUdQSmlyVWVzMVJDYkt6ZW4xYWkwN1BQUHJOUFo3SU9qZlRXQ2FlRGJ0eTBoWGlLbW1kZGF5RGI2YzhaOVpWMFBINmhqRE5hNkd2a1NZZG5JekJvSE9GbG9vdW9VTjlQNFZvLVk3QVcwQ0JOLWhubmRpLXo1bjBqRzA3S3N5dlE?oc=5",
+   "source": "Oninvest",
+   "published": "2026-12-30T18:56:10Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-goog",
+   "categories": [
+    "holdings"
+   ],
+   "symbols": [
+    "GOOG"
+   ],
+   "base_score": 6.0,
+   "source_bonus": 0.0,
+   "score": 6.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-30T20:28:18Z"
   },
   {
    "id": "d8763be14edd79f4",
@@ -1072,28 +1003,6 @@
    "first_seen": "2026-12-30T20:15:50Z"
   },
   {
-   "id": "579d154e21aa5995",
-   "title": "Google says the Gemini hack was material. It hasn’t said why",
-   "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
-   "source": "CNBC",
-   "published": "2026-12-30T18:24:15Z",
-   "summary": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
-   "lang": "en",
-   "feed": "cnbc-top",
-   "categories": [
-    "holdings"
-   ],
-   "symbols": [
-    "GOOG"
-   ],
-   "base_score": 6.0,
-   "source_bonus": 1.0,
-   "score": 7.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-30T20:15:50Z"
-  },
-  {
    "id": "e9477a233852074d",
    "title": "Google 商家即時通訊怎麼加 LINE 連結？新手跟著做的 6 步驟教學｜WOOSTX",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qLWxKbk5aeGlFVGpDbm81UnU1Ym9vZGtGeWJUNFV1UWpidHI0RU5MazRfeEQtUVdBRUg1d2k2b1liTzVuNVYzOEZvUFVRN1hNTUFYQjRYeEFfUng5V2fSAWNBVV95cUxPaU1YV3ZfQ0Q1MmhzVlNpbE5tUXNGRTk0Zkt1ZWpqVUp5NXJUbVdaaE9YRFRSSXFhenVKbElEN1hFS2M1TjNRV2ZEMXdtZmRrME40SWdzSFF2MGMwYWVNX0VLeW8?oc=5",
@@ -1137,6 +1046,28 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-30T20:15:50Z"
+  },
+  {
+   "id": "c9e97cf1c864d1a6",
+   "title": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVHc2OTd4b3AzQUhqb0t6dmpReE1EZVNHS05HMkpKOXNyMmpPQnZDZGJ4QXJLTi1tWVFNNXdXVUJRVFJHMkd1NTh0VnU5amZrYnh4WmZNbFhRWXNZM3BPSUhGZ0lBelUwemtYeUdMYnd0TllvUWlSNXBrOGJvX3g2UmpzYmV4OUlUYk9VbUlna0NKM2w0bGfSAZYBQVVfeXFMTVR3Njk3eG9wM0FIam9LenZqUXhNRGVTR0tORzJKSjlzcjJqT0J2Q2RieEFyS04tbVlRTTV3V1VCUVRSRzJHdTU4dFZ1OWpma2J4eFpmTWxYUVlzWTNwT0lIRmdJQXpVMHprWHlHTGJ3dE5Zb1FpUjVwazhib194NlJqc2JleDlJVGJPVW1JZ2tDSjNsNGxn?oc=5",
+   "source": "MarkTechPost",
+   "published": "2026-12-30T18:15:29Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-goog",
+   "categories": [
+    "holdings"
+   ],
+   "symbols": [
+    "GOOG"
+   ],
+   "base_score": 6.0,
+   "source_bonus": 0.0,
+   "score": 6.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-30T20:28:18Z"
   },
   {
    "id": "f07c92ddfa3b342b",
@@ -1470,6 +1401,29 @@
    "first_seen": "2026-12-30T20:15:50Z"
   },
   {
+   "id": "fd9a713e4f182114",
+   "title": "Google’s Gemini AI platform hacked over Christmas",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORElVYVlrSmNZdDRCLXlFWGRYdWVPY1pZOEc2Y184SzVDNm4xeEFsZTM2dFU4ODh0ZTJPY0JwbkQ2UThfTkdvZXpNSnRtODZNZnBzdW0wNWo1dWNjbnFNU3RiS2d6YTg3cjF4VHJOam9jbXlZOWFKaHRhNV9ZeHBxcXFpZUZPRmJn?oc=5",
+   "source": "SDxCentral",
+   "published": "2026-12-30T17:43:21Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-goog",
+   "categories": [
+    "holdings",
+    "semis"
+   ],
+   "symbols": [
+    "GOOG"
+   ],
+   "base_score": 9.0,
+   "source_bonus": 0.0,
+   "score": 9.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-30T20:28:18Z"
+  },
+  {
    "id": "409188b72e9ca485",
    "title": "Wall Street Sees 40% Upside in Amazon. Here’s Why.",
    "url": "https://247wallst.com/investing/2026/12/30/wall-street-sees-40-upside-in-amazon-heres-why/?.tsrc=rss",
@@ -1509,9 +1463,14 @@
    "symbols": [],
    "base_score": 4.5,
    "source_bonus": 0.0,
-   "score": 4.5,
-   "coverage": 1,
-   "also": [],
+   "score": 5.0,
+   "coverage": 2,
+   "also": [
+    {
+     "source": "Yahoo股市",
+     "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxOYmxLcTAxT2tOejV4YjBxZHFBYU1OeFNQT0FEeG55ZmN3REd1WGJtWkVJSkdkekNoX3ZacGZGOHNaRzhKcnNtNDJTY1BUWGw4RDFXeGM1VENGTmFiU1p3RVdUMDM0MUE3Y3ppRlhseGJ1b0plOUEycmhPT2F1X3FZVmZGNThpSWdZUWY5Vnc5SFRzd1B1cjVieldsbkp6dC1NTDFsTDNabHNKRWltQ1NFMDFLbDFPTldhNWJ4c2VPS2swWS00MnlPWnUwRUVGNUJFS08yN2pPQWdadTFKenRUeFQ4YS1QTXMtY3BBRV9hRHU1UWc1RjdfVDFHNWRuemRMdFFiSlpzTk0xSXRJQUl3bkhMZl9Hd09QZlBlR1FyOFJacHRjVVQyRWlrQm1DSHV5SkNMeGRQakR1YUh4X2lfeXpzTWFZaDdHb3BubzBySHlNRnlDYjlNZGVMNTlqaDJaeEo0LUZ6RURXRDdEQTZuWVVvX0VLWFdKX0tlS1ZrekpPQQ?oc=5"
+    }
+   ],
    "first_seen": "2026-12-30T20:15:50Z"
   },
   {
@@ -1584,6 +1543,28 @@
    "first_seen": "2026-12-30T20:15:50Z"
   },
   {
+   "id": "c2b1c9f429e83b5b",
+   "title": "Google says the Gemini hack was material. It hasn’t said why",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUnZtSzNpYjdRMEpVd0VTSjlKaGlxR2xzYjFJX1dQYXFnN1Nwcy04Q1BFaW9aZ2VDWkNkREJwSFNDZ3U1NG5aT3F3Z1VWMWRjLTd3TmFtdHJkeWVLMl9XM0JTblF4NEpaMm5zQlpTQUNSQVNwWVNjU0l5VWppR2FPc29qY2xmbEFmdFpLcHlUdzNlWGRWU0JYWnFQb9IBoAFBVV95cUxPMVktdUdyS2RUbG9USjlUMDd5SW9hd1o0My0zZ2NscUN2bVBGLWdic2VTekJFbnp6aE9zVnBaSHozM1U0YjBPdXc2Z1JJbFJpeExGNTRMa2xZRUdqSFhCNGdjajJCMUlkNWdyYnE1ZGFoV0phX0trd2lqaHhMaUlCNDNITi12VUFqanYwZWdWZEhia1drMm1tdm5MQTh2c3gw?oc=5",
+   "source": "CNBC",
+   "published": "2026-12-30T17:20:35Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-goog",
+   "categories": [
+    "holdings"
+   ],
+   "symbols": [
+    "GOOG"
+   ],
+   "base_score": 6.0,
+   "source_bonus": 1.0,
+   "score": 7.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-30T20:15:50Z"
+  },
+  {
    "id": "f853310ee7785526",
    "title": "Warren Buffett's Successor, Greg Abel, Has Been Betting Big on These 3 Stocks",
    "url": "https://www.fool.com/investing/2026/12/30/warren-buffett-s-successor-greg-abel-has-been-betting-big-on-these-3-stocks/?.tsrc=rss",
@@ -1605,6 +1586,29 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-30T20:15:50Z"
+  },
+  {
+   "id": "1073d54510f66639",
+   "title": "Hacker steals Google's powerful AI code, feds search for attacker",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLTVxdzFQYmphdllaUHB6b2xDWDU0MTN6a29CUzZZTWhvZm1kaU4tZkpxTkJ2bE9CcncxNkJ6emluT1RUZl85YXhJb0xCdkhHaEp4UjZQb0VqSUsyWDdERC15eFZqcHpqRXNnNmNDaVMweXktRHhXWnZDUFJTRnpQd0JSRzEwSXM1aGFIWV93R0h1dmlUcG9rZWRaSnBScUw0UWY0dFFSTjFXdlFx?oc=5",
+   "source": "NPR",
+   "published": "2026-12-30T17:16:54Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-goog",
+   "categories": [
+    "holdings",
+    "semis"
+   ],
+   "symbols": [
+    "GOOG"
+   ],
+   "base_score": 9.0,
+   "source_bonus": 0.0,
+   "score": 9.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-30T20:28:18Z"
   },
   {
    "id": "991fe191654ff10a",
@@ -1650,6 +1654,55 @@
    "first_seen": "2026-12-30T20:15:50Z"
   },
   {
+   "id": "1e3ddbfb5070a807",
+   "title": "Enterprise value to EBIT forward of Alphabet Inc. Class C (TAH) – EURONEXT:2GOOG",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVWZNUlpLNUhEMjVOQ05ndG9DOUNreFF1eXNnT3hwNWVUSjNNQVlXWmhJV0VjR01qUEV3cDZVSXNTUHVFeWtVWDN6eER2bmFzc3BZeVRKVTZYcVdDemFNMXV6eG1qd2RSeWh1Vm9pSzlyZE40cjVjN0tWb3lqUFdka00wc3dQbmlQWkxLUFdick5tdk83ejZpRVF1S3JleWtUTlduaWhWMk1MZ2E4S2Zn?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-30T17:08:31Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-goog",
+   "categories": [
+    "holdings"
+   ],
+   "symbols": [
+    "GOOG"
+   ],
+   "base_score": 6.0,
+   "source_bonus": 0.0,
+   "score": 6.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-30T20:28:18Z"
+  },
+  {
+   "id": "221547b3ccfb1f54",
+   "title": "Billionaire Investor Stanley Druckenmiller Eliminated His Fund's Position in Alphabet and Piled Into a Stock That Is Positioning Itself Like Shopify But for Videogames",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeGd6Q2RRM2dTancxUUxaN1FNVjI1WENXVl9qSVpIOEVEamJTZEMwVGhWRlFKQ0ZfSmZ0SG5KNWs1SExnZXZxSkZscERyZG12elpURElVT0RXaFlPUHlSalBoVnU3WXNCTHl5RmdOekUzYkxkWTZlSlFrVEIxTWRJcTNNVEJ2UEhrM0lrRXBlZmR1UjV0NVNuRk9UaVN6LUpEdnJmU0pxclUxb3poQ2c2eFRsN1FGdGNH?oc=5",
+   "source": "Nasdaq",
+   "published": "2026-12-30T17:05:00Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-goog",
+   "categories": [
+    "holdings"
+   ],
+   "symbols": [
+    "GOOG"
+   ],
+   "base_score": 6.0,
+   "source_bonus": 0.0,
+   "score": 6.5,
+   "coverage": 2,
+   "also": [
+    {
+     "source": "The Globe and Mail",
+     "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxNZ0s3a2VzOENtMTBOQ3FMNjhueVk0b3IwTmEzMVFjbnRIbEpXbE9kZkYzbzRaVmw2ODdFX3VXWi1YYjcta1MyTFhnWTZ4ekxoLUFQbHBnRG1qVURvR1V6dFFrdXBUeC1sRlZ5ZW5oRDhXR3FGTTFSQjY3R1dLSEVmeDM4UUxrOHJaNUtwZmlsby1McjZpQkxTSnE3YjV1ZTdBSGpELUxXS0taNkxyTXM1bHJBRWQxZEsyTjYyRU54U2xkdGdQN2JMU2pkaWtKVEtqdng3SnFvUFg0eWUxcl95N0ZNMG1zNUF2WWF6UUluN0xtb0JLTkoxc1Q1VEJnM3c4ZXl0OHRtVU52YXRhZ0dpQWhOQ2RoV1ZkbjhvV3pYRWloc2dfcFRfenpfZU5oLVFhbndoY05BWmZfVjBUbHlvX1ZyWlF0bnZTSXhmVllwd29fbEFzVDJOTHpNbU9EZ3F3SEZBWlRsNzc4QW1tRkFR?oc=5"
+    }
+   ],
+   "first_seen": "2026-12-30T20:28:18Z"
+  },
+  {
    "id": "7282511713aae72d",
    "title": "Nigeria central bank sees faster growth, lower inflation in 2027",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNczRHZHM2dFM3bmdnNUlWYllXd3FSNjdjcXpfWFlRU00wVk9kbk1oa0RTM0tJakYzY2hqUEs3NGpxOVZ6UjM2QTJjMDFuNDVRV0lBVHBiTndtRlZhelh1cVhoU2ZWX21oTVFoYVc5YkM0WWlKRlNWR0NrSVlEOUd2VWlKY1FKRVYwSkNhWHd2czFyaHNwVGYxU01Qdm1WRjVlNnpPTGdWaGdOb19FaEE?oc=5",
@@ -1668,6 +1721,52 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-30T20:15:50Z"
+  },
+  {
+   "id": "8e03bbf8fd47ada9",
+   "title": "Watch Cybersecurity Stocks Lift Tech After Google Gemini Hack",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV0hKRTZMc2VwanhObnVUcktWSkFkYXkyaFJNdHJhSWRzQmdEZm4xTktRWHNZMi1OYmFCa1BiMTFlTVkwejRNN2VSR2VCal8tZ0dOWnpBVnFRTVdqSU9NWUwzQng0cnZ4anNjS1JLVlBIMlRnLXpaSURLN2RTWnJNdVJqNHJjN055OWZYclFkQmFUdw?oc=5",
+   "source": "Bloomberg",
+   "published": "2026-12-30T16:55:26Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-goog",
+   "categories": [
+    "holdings",
+    "market"
+   ],
+   "symbols": [
+    "GOOG"
+   ],
+   "base_score": 7.5,
+   "source_bonus": 1.0,
+   "score": 8.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-30T20:28:18Z"
+  },
+  {
+   "id": "e094e10d0e4577e4",
+   "title": "TrendForce Sees NAND Prices Falling 3% to 8% and a 2027 Oversupply. Sandisk Feels It Before Micron’s AI Memory Does",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcVBlWnEyZmt0N0V5YU1SR2lpMlpSTGZucHdPV2JBUTVtUjhZMVo1X0U2MEF4THdENW8tWXB5TjZ6M2hrZ2owT3l0SG50WDhScGtrLUZwcE5DY0JZY0s1NVU0cjJMNGNRYmlrYUVxS0VsWGdqdlFELWRwdVJXbE84ckZEZkxXTHA5Q1AwekFjY19WeVZiNTRHanlwVGpEc2lSaDA5eG16NlNGU3FuVTRFY2R1XzRvN252LTJVUkZyN1h6Vk4zdmJZZm1HakF0N0hUOHNTTQ?oc=5",
+   "source": "TIKR.com",
+   "published": "2026-12-30T16:51:02Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-memory",
+   "categories": [
+    "holdings",
+    "semis"
+   ],
+   "symbols": [
+    "DRAM"
+   ],
+   "base_score": 6.0,
+   "source_bonus": 0.0,
+   "score": 6.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-30T20:28:18Z"
   },
   {
    "id": "7a60116e51a5e28e",
@@ -1883,6 +1982,28 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-30T20:15:50Z"
+  },
+  {
+   "id": "2cc9e43002872c74",
+   "title": "Cybersecurity Industry Reacts to Google Gemini Code Stolen in Employee Credential Exploit",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNejlyTDJwUzRTNmpNWnRqcmUzQnNvaHZYZF9jSG1EVWtHRzVQcnhDandyOXBKcFZyZHlZTXh3Q2MwWDBHcjd0Y1pBTWc4MEhnX0d5bDlkWVRxRU52cmJlV0JORUdZbHE5UUZnNHJ6d05sUkM2YzFkbjJaaVhGcE5DUy1VdEZpTmdtT1pvS2FCbnVaQnlxRzl6akVnZk9qc0tKYnNCeHRrcndiVFpHX1BrZWU4bjA1Y1E4TlZ0NUw5SU91emI5S1BRV1FhVDZwYXNJemhZdQ?oc=5",
+   "source": "Crowdfund Insider",
+   "published": "2026-12-30T16:20:35Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-goog",
+   "categories": [
+    "holdings"
+   ],
+   "symbols": [
+    "GOOG"
+   ],
+   "base_score": 6.0,
+   "source_bonus": 0.0,
+   "score": 6.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-30T20:28:18Z"
   },
   {
    "id": "17b269b0124e3e3e",
@@ -2163,6 +2284,28 @@
    "first_seen": "2026-12-30T20:15:50Z"
   },
   {
+   "id": "e18cc6947f2e7ada",
+   "title": "How Alphabet Stacks Up Against Meta Platforms And Reddit",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZXFhRmR1ZDNmZk44NnFFRl9zQlZoVm9FQnNSRVFJQU1UM3E3SkZ6UGItRTNWV1FvektPR3BqYk5jRjVBUElickNlaGhRSnYwOVRBQzBLSjBLa1E3ZnF3bkVwWWN1a00wUlo5dXdqektoLVhjaHpRV3kwaVVSS2loMTAyWG9ndWZBdlRiMkQ4c1dWa3lJVFBJYzkzRzBEUHdUSy1n?oc=5",
+   "source": "Benzinga",
+   "published": "2026-12-30T15:30:17Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-goog",
+   "categories": [
+    "holdings"
+   ],
+   "symbols": [
+    "GOOG"
+   ],
+   "base_score": 6.0,
+   "source_bonus": 0.0,
+   "score": 6.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-30T20:28:18Z"
+  },
+  {
    "id": "efd9a8be9cfe9bd3",
    "title": "德銀：聯準會12月會議紀要料無太多新資訊，預計明年初再升息50個基點後按兵不動",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDUV9sZXZGNU5IT1pYMUtFNXJMeXpyYlF5S0ZUTzdGUm5yVThhUm1fMnlxOElMVnhpWlhCSktTLVU0UVR4aXU2MkU1Y0xQNG8?oc=5",
@@ -2380,6 +2523,28 @@
    "first_seen": "2026-12-30T20:15:50Z"
   },
   {
+   "id": "ddd52925db8d7745",
+   "title": "Hacker steals code from two Google Gemini models in Christmas cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQ21SUEY2Q0I4N292bzhIbGU4X2p0ZkxKQ0hMSk5sLU9kR2xMTGVsZHROdUxtcUhpQW4tZ0ZDSl9uTFExRzh1SjVXbUxzUW1wbFhiUlhHR094TGdmRmQwNkFnQlUxbHJLSzE4QnJUUEpwMEZZVWJ0ZXEtMEJmSjU3OXhTbjVfVUZHSDJ4U2p3ZWJMVVFta0ZkaTRjUEhVUERFcUpqQ2ZscWwwc3ZPaVVGMGZRT1BVdm40QzM3a2VyVURHbXJ5ZzhURWYxTTBHZWJVUVF2T0prZ2trZ0Qz?oc=5",
+   "source": "Proactive financial news",
+   "published": "2026-12-30T14:52:00Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-goog",
+   "categories": [
+    "holdings"
+   ],
+   "symbols": [
+    "GOOG"
+   ],
+   "base_score": 6.0,
+   "source_bonus": 0.0,
+   "score": 6.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-30T20:28:18Z"
+  },
+  {
    "id": "b8b97bc26dbf3b32",
    "title": "美股開盤／台積電ADR漲逾1％、輝達開高後急殺！Google遭駭 資安股逆勢噴逾7％",
    "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxNeV95c183VzROSWRFM050NERjZ3RqSzV2d1otdEU3WFdteEx0RndnbzJqdnJQR0NiVlJpaTM3eElTYzJmRFV1XzNzSUNycFMyd3loaWJ2cDRlekRzM0ZFUlpmMjNqNjlFajk5Wi1CSGl2TEdLR0NhM254eUNtaExMOUFHa3MtV2VPVS1PUnAyczFvb2kwbC1MX0U1TDlhS3I1T2FGck01U0dQU3lfbFFDaFlnUWVna1o3Wk1OelZwbnpDbEVoR0VSVDhkajJCUzRNbzJuM19PTTNUSlhRVEZra3NydzNvekdjdWFuTVp4eGxTN0J2UHoxYWV0eEd5Wk5RYk5CSDh1QXZ4M1lfUFNlRGNtcHNzamFXXzJKZVVZSUhiVVVpQzRjM2tweENvRk0xQW10VmdwbWtKVExPNjN0T1lXNlZETEdTejNEdVB4MHpwTFBfYWtNd1EtaGcySklTczROR0NsUThPS2VldmhXUzNHVXpnUEVxMGhMczA0cGxtS1RJWGZQVlVxTksxcnBmbnVMazhjalQ2d1E?oc=5",
@@ -2514,6 +2679,29 @@
    "first_seen": "2026-12-30T20:15:50Z"
   },
   {
+   "id": "783c892eac067259",
+   "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTTlsdHZHN3RBVXZWX2VhV213b2I2QUdFbWJsQlY5eVE1WENyTjhfLXhCMmhuMlU2eEZSRHVTN3NUeEhYdWkxQmVPcW11VlltNlFyb1VwN3BzYzVCMERSZk5VS3kyclZkSDJlZmtzTGRXUFkyOF9SWkxpYWZ3U2lIR0hlejRDckxDZzdJVVBR?oc=5",
+   "source": "The Verge",
+   "published": "2026-12-30T14:28:47Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-goog",
+   "categories": [
+    "holdings",
+    "semis"
+   ],
+   "symbols": [
+    "GOOG"
+   ],
+   "base_score": 9.0,
+   "source_bonus": 0.0,
+   "score": 9.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-30T20:28:18Z"
+  },
+  {
    "id": "e76f62a369683b0d",
    "title": "佳邦HBM電感量產出貨 瞄準Wi-Fi 7、低軌衛星天線商機",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZdHFtMldGZWJJdlZ5TFZWN2JmVXhqLTMtamtoNk1Vdk92bWR0OFp4LUZHZGRJM1N4bXhkOS0yMHgzTDYxNWFULUNvbnRVQ2oyS2fSAVBBVV95cUxPUDBDUmxHdFR1QnJtLWNSWVNiS0VsdnJHV3NsU0ZjVEt1YkVqQVBBOGZoSnRHb0dFNTBxRmstWHZqc0pzbTdCaTIzcG1mSlZVRw?oc=5",
@@ -2535,6 +2723,29 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-30T20:15:50Z"
+  },
+  {
+   "id": "290121d9560994a6",
+   "title": "Jim Cramer: “Many Think” DRAM Prices “Are Peaking.” Micron’s Long-Term Contracts Have to Stop Another 2023",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZmhyQjYyd3ZLeUpQeGdYa09URXhrNG83WWRQeFY4QWt6ajlvQW5jakxJSExmbW9PcFY2MlpKSmJZWUlacmZWbk1CV1hsWVhsLUtpeU9kU3RxMXNrcVhpSXdMNVpQeGdnc1RTYTJ6VzZPYlNlQzZXN3FjeUExZWgxbGdwSHdpaVljUmJaeGdUYmdLQXF1RHRsYXAteVZ5WG1kTk1SNDNDV3pzX2ZUS1I2bi1XWkdLRXhjYTRBVWg2X2hUUU03?oc=5",
+   "source": "TIKR.com",
+   "published": "2026-12-30T14:26:49Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-memory",
+   "categories": [
+    "holdings",
+    "semis"
+   ],
+   "symbols": [
+    "DRAM"
+   ],
+   "base_score": 6.0,
+   "source_bonus": 0.0,
+   "score": 6.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-30T20:28:18Z"
   },
   {
    "id": "7a79e518b5e40af8",
@@ -2692,6 +2903,50 @@
    "first_seen": "2026-12-30T20:15:50Z"
   },
   {
+   "id": "7f5067f384938561",
+   "title": "Own Alphabet? Watch Its Cash, Not The Gemini Breach",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMUFVUDh1X2Rid0d2T29nd1dvTWxWYkUzSWpVWWl2Q2FpYXlDWm4tNWl6V0NIbGM3UHRzaWVmMHdXTzd3ZUpuRFJkRVZUeUxlMkN5WmQtZGZvbEVTMXdDVkNnQ0ZDenlWWnpUQklYcXl2NVdzeDF0dHVoSWl0TkI5X2VIQWNnQVlVSHRqNGRIZXh3ZF9zUXZmVlhUOElLOV85aVd6VE15WEdyZW1wQkVr?oc=5",
+   "source": "Trefis",
+   "published": "2026-12-30T13:56:15Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-goog",
+   "categories": [
+    "holdings"
+   ],
+   "symbols": [
+    "GOOG"
+   ],
+   "base_score": 6.0,
+   "source_bonus": 0.0,
+   "score": 6.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-30T20:28:18Z"
+  },
+  {
+   "id": "7fa9c1c390f3d36c",
+   "title": "Berkshire Holds Its Alphabet Stake Through the Slide",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNV9HdldtZlotdWFibVJ6MVJJMjl0a1R2WWxtX3dvNTI1MnhMV3A3bXAwdm1JeVhWalhQOVBkSm1PeU94TFhVTXE1R1gxOHZhOTFDb21zbF9KX1VvRUdmMGhPMHJiMm9GVF9KNkNGS0NsODFYZkdJdzdwT1FsNmFpY2tld1JTdW5LZnlqNHpzRHowaWYxNFNMODRqX1lwNVRyV001Mlc3Mlo3eHBPWUlMNEFwbVA?oc=5",
+   "source": "Quantisnow",
+   "published": "2026-12-30T13:55:13Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-goog",
+   "categories": [
+    "holdings"
+   ],
+   "symbols": [
+    "GOOG"
+   ],
+   "base_score": 6.0,
+   "source_bonus": 0.0,
+   "score": 6.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-30T20:28:18Z"
+  },
+  {
    "id": "4b491efe497167e3",
    "title": "Chip Stocks Recover As Wall Street Awaits Fed Minutes",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMFVwSHNiWmIwMmZPQTBhUmxBMElxUllNM1Y3UWxSWUVTZE9YQlVkTGIwV090RlhUN3poMmJXYUp5WlBReVcxOGdSWGtZdDhYV0FvbGNyclBWWUItdUxtZXlqb2dYWlE2dThHLUh0dE1BR1d3MWVWZzlBbXFxTmxmY0JWMjhqNlJsaHc?oc=5",
@@ -2712,6 +2967,29 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-30T20:15:50Z"
+  },
+  {
+   "id": "47e4ccf28fc8d9b4",
+   "title": "Applied Materials, KLA Corp may benefit as 3D-stacked DRAM usage rises: Wedbush (AMAT)",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRGJrUlFkQUtnWVhVTUNON0F6dk9GeGtFUlMybVRYaDA2Y19iTGEtRGotNHRXS3piak52ZGhETll5R05rS0F0SWQ0RjhXcEFmaFhzVVNyM1ZxeHE4bG5iMnBvMHlsV0ZrZWt0RVZEcnoyc0pzcUIwQ2hZVFNsWi0xYk9tT1FvemUtYmVkTWhBeGVlQjE2UnlxQXBFYWJONmpLNXlubGtEcWlFYmJfWTV0b3ZxX3phdw?oc=5",
+   "source": "Seeking Alpha",
+   "published": "2026-12-30T13:42:30Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-memory",
+   "categories": [
+    "holdings",
+    "semis"
+   ],
+   "symbols": [
+    "DRAM"
+   ],
+   "base_score": 6.0,
+   "source_bonus": 0.0,
+   "score": 6.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-30T20:28:18Z"
   },
   {
    "id": "79cf3e92e6731cb7",
@@ -2735,6 +3013,49 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-30T20:15:50Z"
+  },
+  {
+   "id": "d69c6dd3721145f5",
+   "title": "Apple Reportedly Agrees to Pay 30% More for Samsung’s Mobile DRAM Chips",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObmpFMmpwdlBXOGZQVWROOU1GUEpwVGxTUFM3dWVsTGlIcFY2VEJ5cmNXWnpBN2JnSks2XzlST0tJNDk3QkpXTHJ2NS1qcVp3ZGYyUUI2TnZqbE1rY0E1REZlb1BMT3NkNUtxc21mWDFYbTNReVlqR0R2bzk0dDI4OVNvZFBPNVBkT3dqbnZtV21TTkVkdjZLTA?oc=5",
+   "source": "Android Headlines",
+   "published": "2026-12-30T13:39:35Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-memory",
+   "categories": [
+    "holdings",
+    "semis"
+   ],
+   "symbols": [
+    "DRAM"
+   ],
+   "base_score": 6.0,
+   "source_bonus": 0.0,
+   "score": 6.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-30T20:28:18Z"
+  },
+  {
+   "id": "6caf9a25f2a884c8",
+   "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+   "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+   "source": "CNBC",
+   "published": "2026-12-30T13:33:31Z",
+   "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
+   "lang": "en",
+   "feed": "cnbc-top",
+   "categories": [
+    "semis"
+   ],
+   "symbols": [],
+   "base_score": 3.0,
+   "source_bonus": 1.0,
+   "score": 4.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-30T20:28:18Z"
   },
   {
    "id": "acb75bcbacced971",
@@ -2798,10 +3119,39 @@
    "symbols": [],
    "base_score": 10.0,
    "source_bonus": 1.0,
-   "score": 11.0,
+   "score": 11.5,
+   "coverage": 2,
+   "also": [
+    {
+     "source": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LX0p1WEVWVi1ONjJmV2Y4NW95cTlwMWVQYnhjRkNnNVgzSkhOUWoxaGNqTHQ3czRaSTF2YVowNTRQS1V6bUxucFFwVm0zQ1l3TS0zNTNVd2xYMGdUX3plVUZ4Z3o?oc=5"
+    }
+   ],
+   "first_seen": "2026-12-30T20:15:50Z"
+  },
+  {
+   "id": "a2602a6a966a85dc",
+   "title": "China's Innosilicon demos shipping DRAM-on-Logic chip with 32 TB/s of bandwidth, matches 16 stacks of HBM4 — mystery client and application kept under wraps",
+   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNQkNIUUU0Y2NuX3BHekJfZG1CSVRBVzVYdHBjTWFmNWxMOExBVWVsei1adTVTN2YtRnZmVHA0S1V6WHpaWER0djEwWDU3YmR5XzJhRDRCMmFQTWoyQnU2cW1sck5FXzVfR093SGo2RlpHdVQ2YzEwdDZFOXp5ZEM2blA5YlRJWW5OOEhpZEhBWjBqSTg3QjNBT1h5TGFFU29hWHJDSTF1YVctVDhQME13LXhtdGJvaV85MzVOMGp3SXhpYmhJYS1ZSWI4RGNSb2V4NklRTC0zT3hHWHNaemtNZVVweGJJTVE2dXRQYzBDOHE2aG5Xbl9PZG9hR0Z5a19FMzhrYnR3MTNXS1JLTjhTUElSZ1hSRnotWG5DajVXdWE2bER1NHZv?oc=5",
+   "source": "Tom's Hardware",
+   "published": "2026-12-30T13:20:00Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-memory",
+   "categories": [
+    "holdings",
+    "semis",
+    "world"
+   ],
+   "symbols": [
+    "DRAM"
+   ],
+   "base_score": 8.5,
+   "source_bonus": 0.0,
+   "score": 8.5,
    "coverage": 1,
    "also": [],
-   "first_seen": "2026-12-30T20:15:50Z"
+   "first_seen": "2026-12-30T20:28:18Z"
   },
   {
    "id": "48b329d3c39f2557",
@@ -2989,26 +3339,6 @@
    "first_seen": "2026-12-30T13:11:05Z"
   },
   {
-   "id": "5fbe7441effc8393",
-   "title": "城堡投資CEO：AI泡沫難避免 破裂後倖存者將主導市場數十年",
-   "url": "https://news.cnyes.com/news/id/6709387",
-   "source": "鉅亨網",
-   "published": "2026-12-30T12:50:07Z",
-   "summary": "Griffin稱AI部分領域幾乎肯定有泡沫，但如鐵路、網際網路，泡沫後存活公司將主導市場。 他警示GPU恐供給過剩、價格急跌，惟AI仍能將金融團隊數週工作縮至數天。",
-   "lang": "zh",
-   "feed": "cnyes-us",
-   "categories": [
-    "semis"
-   ],
-   "symbols": [],
-   "base_score": 3.0,
-   "source_bonus": 1.0,
-   "score": 4.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-30T13:11:05Z"
-  },
-  {
    "id": "8a861b8fc223e05d",
    "title": "Micron falls 4.5% as memory and storage stocks decline",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9QTGI2bnJDZDJrNmhmN204UGRNZ05ZVTlIdUM2alhmR2lxSDFNYzMyY0lFY3NES0FFSDJVaUtDN0c4a3p3Zy0xYVAyWHhZeE1lczV4Q1lPTVo0Wk9IX2xoSG8yWWlzWHZOQVJOdllQVHJsMzFBckx0aGlIUQ?oc=5",
@@ -3117,26 +3447,6 @@
    "first_seen": "2026-12-30T13:11:05Z"
   },
   {
-   "id": "2bd4db665fac3af5",
-   "title": "Spanish Inflation Cools to Nine-Month Low on Lower Fuel Prices",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTk5XRUlzYmZhSWwtNGlCOGY3NGNaaldiNXFxOEhLR0VFb0EydHdiRGxyWGVlSXJYNW11aXVUNzdycjlsNEtVLUE0LXpiMmV2RWFnUXNOdElmaUdyVW8wUVZWb2J1Q0RkbGx6XzVtbjVFUGhhS2tSbjI4S3V0bkFuOFZkSENnR2dENnJ0VDFNdFFkQ1dJVmNWd1ZiOGprRHk2MmFFaWlsamVvdw?oc=5",
-   "source": "WSJ",
-   "published": "2026-12-30T12:38:00Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-macro",
-   "categories": [
-    "macro"
-   ],
-   "symbols": [],
-   "base_score": 3.0,
-   "source_bonus": 1.0,
-   "score": 4.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-30T20:15:50Z"
-  },
-  {
    "id": "63d1a3380e2a187e",
    "title": "AI Hacks Keep Powering One of the Stock Market’s Few Sure Bets",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONU9Ma0luU1o5MGpON2JzUkgwRmxjamFfNEUyTVpjTHBaQVJKQ1RpYTVmam5xM0xRcUVHTEo4Q1lJMFZZdlZLemNNUnA3VDE4U2FaYVJUMWhJMDU0UVFlZ1AxTXN0ZGc1T3M5TzBYUjlmQlFjb0M5Nm5uYmhpdUNqUQ?oc=5",
@@ -3158,27 +3468,26 @@
    "first_seen": "2026-12-30T13:11:05Z"
   },
   {
-   "id": "da35c74d7dc3fe91",
-   "title": "Alphabet Stock's Bigger Risk Is Spending, Not Stolen Code",
-   "url": "https://www.trefis.com/stock/googl/articles/640224/alphabet-stock-s-bigger-risk-is-spending-not-stolen-code/2026-12-30?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "published": "2026-12-30T12:35:34Z",
-   "summary": "When a hacker steals code from an AI company, the natural worry is that the company's lead walks out the door with it. Alphabet said on Tuesday that an attacker had copied code for two of its Gemini AI models. What was taken, though, came from versions of two widely available mo…",
+   "id": "4808b344a2224b5f",
+   "title": "Google Stock Falls 1.6% as Alphabet Reports Gemini Theft",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1taVBvSXA2VDBoTzBpcmdBSVVOSUx3SXlmSEhJUU92VWdGRjBybW0tMllsRzVNLTdNdUF5TDFBbGVBVmpFMjIwanhXc2o5eHc3ZTU1UXBNX1g2VlNWdWVJMURBWFBwLU80YmtwTm5HT0lnVGQ0ZmhWdjFHcw?oc=5",
+   "source": "FinanceFeeds",
+   "published": "2026-12-30T12:34:47Z",
+   "summary": "",
    "lang": "en",
-   "feed": "yh-goog",
+   "feed": "gn-en-goog",
    "categories": [
-    "holdings",
-    "semis"
+    "holdings"
    ],
    "symbols": [
     "GOOG"
    ],
-   "base_score": 9.0,
+   "base_score": 6.0,
    "source_bonus": 0.0,
-   "score": 9.0,
+   "score": 6.0,
    "coverage": 1,
    "also": [],
-   "first_seen": "2026-12-30T13:11:05Z"
+   "first_seen": "2026-12-30T20:28:18Z"
   },
   {
    "id": "f536ae883d96f5f2",
@@ -3226,6 +3535,29 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-30T13:11:05Z"
+  },
+  {
+   "id": "3dd7fa8b8e7e4b99",
+   "title": "Google’s Gemini Breach Shows Why AI Security Can’t Stop at Login",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQamlwQjVXU3ZkWDR4VkxuTjFZb0d6cGMtSTh3MU9sMGlNZzZZSTFyLWJlcExQM0xmLV9PY2UzTmxMTnY5TnpwRFlNUVZhbjhmNDNDcTNWc1JQeXJVbFJkQ1lpTlplTHFqaEtleVpCTERCeE1IWTlublUybmtPVlFBQmRxNnBNM3ZwbWI0bzZzS0tPZU5ZdGd1MDhLSm8wbi1YWnVZdE9xaHE?oc=5",
+   "source": "Clearance Jobs",
+   "published": "2026-12-30T12:30:32Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-goog",
+   "categories": [
+    "holdings",
+    "semis"
+   ],
+   "symbols": [
+    "GOOG"
+   ],
+   "base_score": 9.0,
+   "source_bonus": 0.0,
+   "score": 9.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-30T20:28:18Z"
   },
   {
    "id": "e1eb58963e8d7d7e",
@@ -3345,26 +3677,6 @@
     }
    ],
    "first_seen": "2026-12-30T13:11:05Z"
-  },
-  {
-   "id": "7ae267b624034dad",
-   "title": "Spanish Inflation Slows to Nine-Month Low in Final 2026 Take",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSHV5MlZ3aXZWTEdwVE5nbGdHUDdQN0JjTmJzMjE4aUU2WFlmMEFEWTZpS0E0S2d5aXhSRnUzS2VGNjNfcjFLajA0Z2xSdzJpc1dXMlBtNUQ3Zlg3LWtCb21rRVlMTmNtc1hjeDg2ZDdVUURZR0hZY3Z4ZmdHUXA1enNuRVMzMWdfWjZWSHQ5UU9GUmRRWFFSMlMxSVN6QmJHc0pmOGI4eHVfVmFLZHNqckRSYVc?oc=5",
-   "source": "Bloomberg",
-   "published": "2026-12-30T12:17:20Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-macro",
-   "categories": [
-    "macro"
-   ],
-   "symbols": [],
-   "base_score": 3.0,
-   "source_bonus": 1.0,
-   "score": 4.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-30T20:15:50Z"
   },
   {
    "id": "0278ba25814577f6",
@@ -3624,26 +3936,6 @@
    "first_seen": "2026-12-30T13:11:05Z"
   },
   {
-   "id": "95d7c0dba1f595aa",
-   "title": "The Fed may be finished hiking rates sooner than markets think. Why this strategist sees a dovish pivot coming.",
-   "url": "https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-30T11:47:00Z",
-   "summary": "Tom Lee forecast the Federal Reserve becoming neutral in 2027 before starting to loosen monetary policy.",
-   "lang": "en",
-   "feed": "mw-top",
-   "categories": [
-    "macro"
-   ],
-   "symbols": [],
-   "base_score": 3.0,
-   "source_bonus": 1.0,
-   "score": 4.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-30T13:11:05Z"
-  },
-  {
    "id": "ab5790e088636476",
    "title": "Alphabet Stock Slips as FBI Probes Theft of Gemini 4 Code",
    "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-stock-slips-fbi-probes-114534201.html?.tsrc=rss",
@@ -3799,6 +4091,28 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-30T13:11:05Z"
+  },
+  {
+   "id": "63e5b165fb41f9c9",
+   "title": "Alphabet Stock Has Multiple Growth Catalysts. Analysts See Upside in 2027.",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPLWRzMGlLekhyV056b0xiTGxHUVNfbGM1dTNQZHBFUlN2Q0tnMTMwZnZPNUg0MUZvdjJlRzY4SzREVVRldUlSLTBPejE2Z0Fjc1FaNXFfVGgxMzBZcE43dlB5RW9OTVRBU1dTdTVtdzlkVzB1X3FVR29ZT1FfYlBwWGk3OGozYi1QTThkZEZFWldzTjBXRXpnQjZtX0NMRzY2MXpOeVpDbkEyczFLaTVUTUY2YXUxekE?oc=5",
+   "source": "Barchart.com",
+   "published": "2026-12-30T11:30:07Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-goog",
+   "categories": [
+    "holdings"
+   ],
+   "symbols": [
+    "GOOG"
+   ],
+   "base_score": 6.0,
+   "source_bonus": 0.0,
+   "score": 6.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-30T20:28:18Z"
   },
   {
    "id": "ec2135c128ec8ae2",
@@ -4003,9 +4317,14 @@
    ],
    "base_score": 6.0,
    "source_bonus": 0.0,
-   "score": 6.0,
-   "coverage": 1,
-   "also": [],
+   "score": 6.5,
+   "coverage": 2,
+   "also": [
+    {
+     "source": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbXRVaXYzRXlzeVN1dlVaVnQyN3dWaWdDc1BrS0RsTTZMUWZGM29JOXYzRFZpbGZ3X3BBNUY0LVFwd2txOTNFVzhxdmhUZUJqTVljYm1Dc0xBc3diZDRNSmJBSXV6ZWsyUkMxaHZyRHN4U1hfRHVvdTZLOUhNNzJRSzdPcWNfWGFrdVlyTUpZNG9GZw?oc=5"
+    }
+   ],
    "first_seen": "2026-12-30T13:11:05Z"
   },
   {
@@ -4100,6 +4419,29 @@
    "first_seen": "2026-12-30T13:11:05Z"
   },
   {
+   "id": "dcc600b55a97a657",
+   "title": "Google's Gemini AI code stolen by unknown hacker on Christmas",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc2JLM09uQm5SVlQ2ekthTWsxeFl3U2sydlY2TlRGMXQ1VnRSUzNnRmdDRjhsVURrN0JQcHRaYWJZUUxnU0tocDZRSFJaMW5ESGduZVpwRnRISFFfSVZYcWR0NmFUelBSbkdqQlpEdG9vUnh2SEpkZS1XZjBiYXJhVm1jZmJBS3PSAYcBQVVfeXFMTmxWTHpfZVZuS3ltTzdYRTBxTm9GWGpwN2RZVGR5dE9mSzlROW5vel83emYzLTdxbVZKNVI2a05QNlA0c0QtR251bTRXaHhrc1Y0N2U0aEgtN2JZTVd4VFVSZ3g2MTFkRVBRRFE2VVVORHNsNXNILUkxZm03QVZZTjFQOFJVVDlZ?oc=5",
+   "source": "DW.com",
+   "published": "2026-12-30T10:36:34Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-goog",
+   "categories": [
+    "holdings",
+    "semis"
+   ],
+   "symbols": [
+    "GOOG"
+   ],
+   "base_score": 9.0,
+   "source_bonus": 0.0,
+   "score": 9.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-30T20:28:18Z"
+  },
+  {
    "id": "23fe368f9914b1a6",
    "title": "2027年前買入Alphabet是好主意嗎？是也不是",
    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPRTR4RnhQOUZnOVU0c04tNC1DNVREaGQ1Slc3VUw2d0tFRVpHRVl5S08yVTdqV01lSlZzeXVzQUt4Rng1cGtsOTFmZUUzV0NteU5HVVNLeER1b0V3ZF83WVhzdVhSYkl0V1NiUXJKOWNRYWxKX0RXTi1SUlhQWE1HTXJndml4VTNDMEpYZmZqOFg4ZFN5RXhPdjRRSWJlZWgxWDBmdEVpSHd3Njh4WUZ6amRBOUVnalI3NzFESU96X1Y1aFNOLXFlbEdDaEVlcmo2Tm8teE94SUtfLXZDR2xwNnBxbk1ValQwanNzYk1PRjRSeGVYanVPMGhrelFoR1JQeGtKUnB4a0VReU0?oc=5",
@@ -4120,6 +4462,27 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-30T13:11:05Z"
+  },
+  {
+   "id": "5d774186b7156698",
+   "title": "美股均線死亡交叉 10年美債殖利率衝5.105%",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQWHZOOVFkbGJKRS1oR3l5aVRqMjJ0RGhDdmZkNkE5b0FkWkZyNHgzaVYyaHRVeDdGNFNPSjFFYkZ4MDFzLWRjdm1aLTMxZkt1VmE1SEpLSGdBUFlPY3lZOUp1ZGt0UXJyVU85a3UtTm1oMzI3V0g2M0o1d1NwQ3EtWTlva3hMNno0TVJlZV9LM3VkZmV2aHQ2TDFMNl9JNHBxRmhYcEZRVS1KT0FkdTBwbkc4UExVY2NkelctTm9fZjJSaWpYZkFlQ01RekM2VVNmTUpkTVlQcE16U1gwdF9QSXp4LXNQbF9uNzR5SFJwNXlORTE3blJpSU1CRUdKVUFDYm41b09XMmV5bUlocE5XOEJSUWcyY1EtNVE?oc=5",
+   "source": "Yahoo股市",
+   "published": "2026-12-30T10:33:00Z",
+   "summary": "",
+   "lang": "zh",
+   "feed": "gn-zh-market",
+   "categories": [
+    "macro",
+    "market"
+   ],
+   "symbols": [],
+   "base_score": 4.5,
+   "source_bonus": 0.0,
+   "score": 4.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-30T20:28:18Z"
   },
   {
    "id": "93b2bb2c72631e75",
@@ -4192,6 +4555,34 @@
    "first_seen": "2026-12-30T13:11:05Z"
   },
   {
+   "id": "da35c74d7dc3fe91",
+   "title": "Alphabet Stock's Bigger Risk Is Spending, Not Stolen Code",
+   "url": "https://www.trefis.com/stock/googl/articles/640224/alphabet-stock-s-bigger-risk-is-spending-not-stolen-code/2026-12-30?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "published": "2026-12-30T10:24:38Z",
+   "summary": "When a hacker steals code from an AI company, the natural worry is that the company's lead walks out the door with it. Alphabet said on Tuesday that an attacker had copied code for two of its Gemini AI models. What was taken, though, came from versions of two widely available mo…",
+   "lang": "en",
+   "feed": "yh-goog",
+   "categories": [
+    "holdings",
+    "semis"
+   ],
+   "symbols": [
+    "GOOG"
+   ],
+   "base_score": 9.0,
+   "source_bonus": 0.0,
+   "score": 9.5,
+   "coverage": 2,
+   "also": [
+    {
+     "source": "Trefis",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdXhiWVdfdVVrNGo5d04zZksxdVM5bGlmLTJCNGhCWDNhQ3lmWE1ZbndnVzB6ejFDWFdaQUg3SHRGNWM5TWJKaG01QjlOUXBlR2hfTFd3YTJPdVFVOUdYZE5pWjBNekNyLS1kcG9MZ1hUbXg3NS1vbW9lOXAzaDNoaUtLNWloUERaQVcteGo4SnN5c095d1VHMmxVbk14YnA0U1ZnNWxmSlN0SUJhRS1fUnZhTzQ5aVlGNmc?oc=5"
+    }
+   ],
+   "first_seen": "2026-12-30T13:11:05Z"
+  },
+  {
    "id": "1f0f6ed1e91af222",
    "title": "Stanley Druckenmiller and Dozens of Other Big Funds Bought Internet Stocks. Nebius Is Down 61% Since. Time to Buy?",
    "url": "https://www.tikr.com/blog/stanley-druckenmiller-and-dozens-of-other-big-funds-bought-internet-stocks-nebius-is-down-60-since-time-to-buy?ref=yahoofinance&tlnk=yf-261230-xx7vvjg8&.tsrc=rss",
@@ -4259,6 +4650,27 @@
    "first_seen": "2026-12-30T13:11:05Z"
   },
   {
+   "id": "91b85c5586b9c40d",
+   "title": "【美股盤前1230】 資安、晶片、古巴！2027年來臨前三大考驗｜豐雲學堂 2026 年 12 月",
+   "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxORzAzZjNzRVZyTWV4VGF5WFFSeXN1NjdrNzhTMWlqcTNzU2owU0szYVFmVmh4aVZXbl9tejRFSG1oZWxIODRNRGxPUTJRLWJaRzQ0dDhzVTlBWHc1OUdCOUNsaUlTU1hIaXF4akRHcmpOdHpIcnN4RDRaMkdQbU1XbE95Y2dpNl85UE5GN3cydFJxckhXTDVtNzBXV1lzclh4UUVNTXB0M2d3eGtIYTFIMVJIaXJYaXJqSFF0TlBWWFpUdm11Y3p3amllZjdVN0I2VTE2d054Q09tLXFZTHBZcDYwdV9Oa1AyU1lpNDlvYXdvenhYUGFaR3dVSElvdDhyNnpMZWw2MXYzU2pJaVpIOGYyLXZBejlLRjJPdFAySXJtMlV4TW1WTUttSloxNjhmeEFWZVJPbUZqR0ZDTzBRVmxUcEVSYjc5TTIzaEZIaUJ1TkhQcV9RbGN0cnZsOVV6UDlVdnY0SVZUY2dXU3BN?oc=5",
+   "source": "永豐金證券",
+   "published": "2026-12-30T10:16:55Z",
+   "summary": "",
+   "lang": "zh",
+   "feed": "gn-zh-market",
+   "categories": [
+    "semis",
+    "market"
+   ],
+   "symbols": [],
+   "base_score": 4.5,
+   "source_bonus": 0.0,
+   "score": 4.5,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-30T20:28:18Z"
+  },
+  {
    "id": "ce5031b61ddb9486",
    "title": "SK海力士砸69億美元採購艾司摩爾DUV設備 2年內分批交付",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vTURwLVMtRnBLWUZFRGl1SGo2aVBhLVJRTmV3cEt3VFhtRVBveFhDLTJqcVFBTW41T0ZwT3VZWmwtdGRfMWlXSGFibzhYUzhBa25wU0tMY3k0Z9IBX0FVX3lxTE1ybUxNSi1LNVB0RlRUcWJSajQwWHpobGlOeF9aenZrOXZRTUtoSUgyNTZseS1fTjdKR204X25jQ21TN3pIZFMzS3NQc0cyRWJFLVh4SGdtV0k2MS1VdVNB?oc=5",
@@ -4307,6 +4719,28 @@
     }
    ],
    "first_seen": "2026-12-30T13:11:05Z"
+  },
+  {
+   "id": "fadd8efe069bc204",
+   "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeVlIeVhLSHBqeDkzS2ZOWldObUphRmZkejVnWlJVMlhCYVJDemdBVE5aV1I3dlhJb0lhbGVKdTMwYzl6SUdhR3JCY3ZxM2FSdTdnUmM4QmxnTGZZTUZ5R3FSUVRMVHYyZjlSZVFZV0lvRUtZckFkcWw1aDE1cU4xWlVoVDdSb1FjamtHanNZcUw4ZF95cW5ybFd5VDJMNE1vWHJwcUFRNGc4SU41SUN5QkRzN3hmYjk2VWpyTFZn?oc=5",
+   "source": "The Decoder",
+   "published": "2026-12-30T10:08:23Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-goog",
+   "categories": [
+    "holdings"
+   ],
+   "symbols": [
+    "GOOG"
+   ],
+   "base_score": 6.0,
+   "source_bonus": 0.0,
+   "score": 6.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-30T20:28:18Z"
   },
   {
    "id": "d698c48a59590fb0",
@@ -4420,6 +4854,38 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-30T13:11:05Z"
+  },
+  {
+   "id": "4c6b64c5bba1079b",
+   "title": "Google says Gemini 4 AI code was stolen in Christmas Eve cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRUxlT3BmQzZKTEdGOFpwUUhmMGVlczFIYzF1SEdQdGg0emNvbmlucXNZMWYtVzhncG5uNVdwTTV5NlUyX0Z4ZmNMSWpMOU9uYUEwOE0zS0gyNVA3NHFMOFRDUlF2NVI3bXA3V1ZyUnlCQlBGWjNqYUJDTUdiSEUycW94NjNFaVVWcktOTDhoWk01bXI2UGxXckgtUzNwRGI5MlR1VjY4TlpZT0FlRXZtSVo1YkNZQdIBuwFBVV95cUxNcHFLZlNncmpOZDlRd2FONE9HRm5LbVdPMnBnd1BUU3U4U0dYR1Ffalp4Q3dQWmZ5YkNyWXZaQ0lUWnU3VmxYNGhIaEpfUHZ4STViazFab1ktVWtQVlZnM1I4VTdDUDk4dEFHdDQzaVVteGdTenlEZkpOZ29weW1OY3k1Q3NCRWZzVWpQVUZOOXc4LXN0d2s4WmpGWVJhVjUyQzVrODU0UlFiQTE3a1EwQXJPZElOZGNCdkNR?oc=5",
+   "source": "NewsNation",
+   "published": "2026-12-30T10:00:34Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-goog",
+   "categories": [
+    "holdings",
+    "semis"
+   ],
+   "symbols": [
+    "GOOG"
+   ],
+   "base_score": 9.0,
+   "source_bonus": 0.0,
+   "score": 10.0,
+   "coverage": 3,
+   "also": [
+    {
+     "source": "Fortune",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb1A5dG05bzVCRDZ5VFdwT0IwRnQxX0w4MFRBWUxmLW1JZk5Tb19Jbm80R183UWRjQW1VTFEwbE54UEZlMnNJYzRFSzdqTXc4Yi0yVXd6T0d5OE1qN2dsZDNQT3ZaajhFN0VOSXpldlpxTFJvQTRBZUllM2pIZTREbEhrWWJWc0EyWk1WLXI1c2x1QzJzenF3SE01TnllOW9KRDc4TDdyZ2s?oc=5"
+    },
+    {
+     "source": "The Hill",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRHlHSmtRbmZxWFRPUjdJYUNWN3Mzc0NqRnRSbUN6MHBBNmREWWswS0tBTnA2LWJ2QTJ2RFpVa2lJNndkSEVST2pjeWg1WUhLYnd4WER5aEVsSTFMdjJET29GSzVJak1sVmlONmFOdlhmNm13Z3F6UDNHYkl1c0JaZNIBhgFBVV95cUxPRWhBbW8zeWFPS3FkU1c1M0lzbFM5bWpQaUtHRVRlNFRCa2F0Ti1Kd2dZd0VMRHJhejRnenZpU2dwck9Zcl9McS1MbHdpRzI3ZDRpYzNXOEdpVnllc296dWJaRDVnT21Ec2N0X1lLRG91OUNUUklhS2pJdE9acHBfVS1rS1RoZw?oc=5"
+    }
+   ],
+   "first_seen": "2026-12-30T20:28:18Z"
   },
   {
    "id": "0b9d260fcaa4792b",
@@ -4724,27 +5190,6 @@
    "first_seen": "2026-12-30T13:11:05Z"
   },
   {
-   "id": "371b8598c6380a48",
-   "title": "美股異動︱台積電盤前漲1.8% 機構稱其全年營收可望達1760億美元，同比增長約44%",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU1ZST0J2NGNoRzFQbnlRVURKNjBfQnpuaFdwQS1rTkM0UHVycmNNWVhoOXlWazliVzlPeVZPZUszMXNIS0trSFlCdC1FWXpnMkdtWnhBOThBdUludUt5UGdLeWw1TWdTU3BsSlFvdWY5NkxDOEIzYlJPR1N6TEFST0xTbGZiWnVNNFE?oc=5",
-   "source": "AASTOCKS.com",
-   "published": "2026-12-30T09:08:00Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-market",
-   "categories": [
-    "semis",
-    "market"
-   ],
-   "symbols": [],
-   "base_score": 4.5,
-   "source_bonus": 0.0,
-   "score": 4.5,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-30T13:11:05Z"
-  },
-  {
    "id": "726bedede351c2aa",
    "title": "手機沒網路也能聊？Google 應用程式暗藏 Gemini「離線聊天」選項，可下載 Gemma 4",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMGhyRF85MHVWenRPZGx4N0xqaTNITERUNTl0WkV6bkJFVE1DT2F3bmVwRmtIdFVDaExzaEhzOTh4Mm1FS2lEZkZBN2ZVeW5BSjQyallpT3NpNlNwRFgtVl9KLXluc3I3OUp0S3laWlhFZ0FwUFVlenV0bS00OWFWLXZSSGZmOS1MRW95b25EMl9wZWVjNFIwMDJEWHFWTC1heVd6NHBHUUtzQQ?oc=5",
@@ -5009,29 +5454,6 @@
    "first_seen": "2026-12-30T13:11:05Z"
   },
   {
-   "id": "c83da1dd99ebdedd",
-   "title": "DRAM Contract Price Increases to Moderate in 1Q27; NAND Flash Prices Turn Downward Amid Tighter U.S. Export Controls and Weak Consumer Demand",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxONFE5U1Q5THNBUGZCclNXVWFLZjdtT3l3eUUtZElyd0QtVkhNMUs2T0JfTFBXeGRDNFdjUjRLZkMwTThFeGVXRGdNNG04T2VHcWtyQzdPeG9NSWw3eVJWcllWNmlkSXhoakpndHFEMDd5VFZidGFQTHVQMzZQZmRXNXcxTWY3aENqTG9Wd3JaeDVFejFVWjV4bkNaU2FOaEFCTWM3enJORnJYOXdYelVGYmIxSDNxcXZJTEd3REhXbjNlM21RMEJJRUs5OV9EMFQzNWp1N1J1R0xEWDQ1alFEV0h6V0k4cjBLaG5kcmtxcWZCTnM5bG1pNXVjSGZ1czNHVllEQ9IBigJBVV95cUxOOTM0WmQ3N2JkWG9tUXc5TGdMYmtXN3Y2dkk2dGh4UkhITXRuZDhIVnRiZ28zRVY4YjFEaUZXUUo1SUpJcjBTMU9UbHJYRHdyMXNGbndPcHl6ZjhRSFR6SWZFQTJvZkdzU1c2YS1uNV9NNHNwcmttbjFxVmNNcDYtWTItZHk3V0wzODBVdjJNSmwyWWFuRFJpTjMybTRvUDc5cHlKaUJIM3lsTGVaVHQ1akFOcElPNGlhU0N0LWx2MHRTOEpRSnk2WTVTcFdUcUNkVnRtOFpuSFpjdllibzFzMHFzTGZGV1RVNTUyR0ZfZGRTNnY2OElKNFdXN1RIMzQtM0NHdlNnaXZRdw?oc=5",
-   "source": "TechPowerUp",
-   "published": "2026-12-30T08:20:11Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-memory",
-   "categories": [
-    "holdings",
-    "semis"
-   ],
-   "symbols": [
-    "DRAM"
-   ],
-   "base_score": 6.0,
-   "source_bonus": 0.0,
-   "score": 6.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-30T13:11:05Z"
-  },
-  {
    "id": "1e033f4be167b985",
    "title": "Singapore hits Megaspeed—the company at the center of Nvidia’s China scandal—with criminal charges",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1SV2c0SF91UUZUQjV5UXI0MEMwVFUzMjM3YmZJdTQ4OFVZaXV6RnhDSzFEVFFScUJvM3ZIWDR0alBmSXRuVWc5djhYc2xFNTNqR1RsTmpZWEdKYUpZaGtkNEphT0N0ZTZIRU1yeGoxLURweWRMcGxz?oc=5",
@@ -5231,6 +5653,29 @@
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-30T07:24:14Z"
+  },
+  {
+   "id": "c343b012ebc78428",
+   "title": "48 DRAM Dies Stood on Edge Could Put 336GB on Top of a GPU, but the IntMOSAIC Prototype Is Still Dummy Silicon",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNVdnbzh1d0ZpeUg3YWNCWXVhV3ZDZ0ktNUp2VkdNQndCQkdWR29JMkxXSjFtZHZfNXE0ajBQSUg0ZUVfRVFfSGgwVTUyeTRjcVNvX0NyYTZaT0I2NmptUGpxLUhaeU44anJuNUU4Z2xZY05aRVVOd2ZFaFRJeG9Ib1lEUmNhSHBKcFVfbkJmd3JUUUhYMVpDRjNxMW4tVy1La2dqdC1DSTA2TlU3ZFpScDBkdk53R09HVElFVUJ5VWFzak9VeHZrZlNNUEI1THJiQUtF?oc=5",
+   "source": "Hardware Busters",
+   "published": "2026-12-30T07:08:43Z",
+   "summary": "",
+   "lang": "en",
+   "feed": "gn-en-memory",
+   "categories": [
+    "holdings",
+    "semis"
+   ],
+   "symbols": [
+    "DRAM"
+   ],
+   "base_score": 6.0,
+   "source_bonus": 0.0,
+   "score": 6.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-30T20:28:18Z"
   },
   {
    "id": "1822834e294ad566",
@@ -5691,9 +6136,14 @@
    ],
    "base_score": 7.5,
    "source_bonus": 1.0,
-   "score": 8.5,
-   "coverage": 1,
-   "also": [],
+   "score": 9.0,
+   "coverage": 2,
+   "also": [
+    {
+     "source": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kYlpkM2JqQnpHYnNlT0lZVUJ3alBnbl96OGRySEdzcElmMkRtT3U3aXlaZGc3QWMwemtJaElFMmZFUW5TNUZQUTRJY3k1RFNqTG5CaS1zanFEMHpabFUxQWQxTjM?oc=5"
+    }
+   ],
    "first_seen": "2026-12-30T07:24:14Z"
   },
   {
@@ -6649,48 +7099,6 @@
    "first_seen": "2026-12-30T07:24:14Z"
   },
   {
-   "id": "aaf9c5aaa234faa5",
-   "title": "AI投資已席捲整個股市 投資人卻還沒真正察覺風險",
-   "url": "https://news.cnyes.com/news/id/6708516",
-   "source": "鉅亨網",
-   "published": "2026-12-30T03:31:17Z",
-   "summary": "Vanguard估AI相關企業占美股市值一半、風險逾2/3，明年將貢獻獲利成長逾半 警告AI建設回收恐有時機落差，若轉型不順，未來3至5年美股年化報酬僅5%至8%",
-   "lang": "zh",
-   "feed": "cnyes-us",
-   "categories": [
-    "semis",
-    "market"
-   ],
-   "symbols": [],
-   "base_score": 4.5,
-   "source_bonus": 1.0,
-   "score": 5.5,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-30T07:24:14Z"
-  },
-  {
-   "id": "6e85d01d402fc9e3",
-   "title": "輝達RTX 5090遭走私中國！南韓成轉運管道、顯卡狂飆40萬天價 恐遭美國祭出口管制",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE56NlB4YnJKdDhEd3BPZllLVkdBVHhuMWM4NWExTTNmZHFWY0Y1SkwyVzVrenlXZjE0aDkzdS1mbjlTSTVuRllETFpCQQ?oc=5",
-   "source": "FTNN 新聞網",
-   "published": "2026-12-30T03:30:00Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-world",
-   "categories": [
-    "semis",
-    "world"
-   ],
-   "symbols": [],
-   "base_score": 5.5,
-   "source_bonus": 0.0,
-   "score": 5.5,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-30T07:24:14Z"
-  },
-  {
    "id": "b3ccfdd0e9cf8576",
    "title": "駭客從測試環境竊走Google Gemini 4 Hydrogen、Carbon部分版本的程式碼",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5CRjZkdUdUeFhaNFlrMm51T3ZEMTNWVkZ5UW5QOXEyVDVlTVQ5UEhVNm9pU0pZRFZiOVoxWnRkdzc3NHBmREFPbjdoMXdUZw?oc=5",
@@ -7197,27 +7605,6 @@
    "first_seen": "2026-12-30T07:24:14Z"
   },
   {
-   "id": "a1e46f055a15a2af",
-   "title": "2027年10大灰天鵝！FT示警AI泡沫破裂、美債殖利率恐飆至6%",
-   "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOdGtNQzBfd0RTd3NvMm9aT1IxQW1UUkVXcjdlV3d0X2xCN2hncENjM04xVHZlSXN5NVlHOXgwSXRST3VVSTlzS0ZDUkZsMG5CMW9xc3dLN25INXh0VHBUYTNXakphQ21qSkppMUxmYkR2NVhTckdQRHFDQ1RiZEZTdGxxRmdMLUtWT1V2UGJsOHV6SF85VzFqSGZrc1pydm5aNU1jNUpNLTN4aGcxZVlRWFFMUDFDTGx1bWZzenNsUk5EZnBKaHV6OWh6Z1psZmtJcWVYend2NnpFU2lnZEc1Znk2SlEyVG1wbU9hNWtzRGJYeW1EUnNiUy1YLUtSdHByZHZsc0F4Q0xxM3ZmSDFVeUFYUFVrYnFEVUNiYi1YQVBkVVNIa0QtdXZvREF3Qm0xc2tzeExMeHFXV0JrN3p1M2EtbGtSWEpa?oc=5",
-   "source": "Yahoo新聞",
-   "published": "2026-12-30T02:24:18Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-macro",
-   "categories": [
-    "semis",
-    "macro"
-   ],
-   "symbols": [],
-   "base_score": 6.0,
-   "source_bonus": 0.0,
-   "score": 6.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-30T07:24:14Z"
-  },
-  {
    "id": "b409d9b983d1e98d",
    "title": "〈台股開盤〉地緣政治+AI資安危機攪局 台股開盤下跌逾400點失守月線",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9WZFQ1MDNMNjFFZkMyQzZvTzNVeUE4bUVTTEJ0bFFrVlhKRS1rU0VjUmUtblZxdGEtUlZvUUJfV3laZlpDN0dxZ01lVktkR0E?oc=5",
@@ -7260,29 +7647,6 @@
    "first_seen": "2026-12-30T07:24:14Z"
   },
   {
-   "id": "2e7309f0b0a989da",
-   "title": "SK Hynix Begins HBM4E Mass Production: Is Micron Falling Behind?",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR05YalJ0VEwxc2s3T2RVZGhHa2RTcEtHbVdpOVQ1cVUxMEp3MDluZEp2cWJtNE5fTF9aU2EtYjROYmxiM3BjT0N0a1gzWWlJenhnbG9MazB1aGlMbDF6NkhWa05seF9SWllkcVVyYkc4bjdzdjNwWTctUnFILXpzelVXUTBzRWFSRjIxZFJUNzNwcG1LSHdB?oc=5",
-   "source": "Coinpaper",
-   "published": "2026-12-30T02:05:51Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-hynix",
-   "categories": [
-    "holdings",
-    "semis"
-   ],
-   "symbols": [
-    "DRAM"
-   ],
-   "base_score": 6.0,
-   "source_bonus": 0.0,
-   "score": 6.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-30T07:24:14Z"
-  },
-  {
    "id": "781eaaf203b6495b",
    "title": "《台股瞭望台》美債殖利率攀高 美股費半收黑等5則",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMzJCTFVQcFJKb2VvREJ2bVhHNEN3WDI4dlBUNFA2YUF5b3FSOEFFMHRrM000WlFSblJiZS01M214ekVkVWo5VFFwdXpmUENQRUIyck0ybjNyazU1T0FfNVp2N3dsSTdsbmhLeXZKYnJsNmtXejVJSi1BZUVkNkRzUGFfdVZkcFZQUVlQYVJLenc3dEczbXlpTzgtc2U?oc=5",
@@ -7300,29 +7664,6 @@
    "base_score": 7.5,
    "source_bonus": 0.0,
    "score": 7.5,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-30T07:24:14Z"
-  },
-  {
-   "id": "48f0591cbfd2b152",
-   "title": "US data center boom boosts DRAM outlook",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYV9DdTNxMDFBX3FGSE5UMlY4S2RfNEZZRmtGYldrYlpiQU9iNFhwaWlkXzJIUmhTTHFiOWVTRWgzNldzQ0RsNWdJNWF5TXBhNVFxdHA3LVJZQWJLemI4OS02c1ktbTBfek5nUWtxdlhDZzdxZVg5R1Q5V2l2ZzZSNXAwbXlOUlJ0bUI0SFZB?oc=5",
-   "source": "digitimes",
-   "published": "2026-12-30T01:35:00Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-memory",
-   "categories": [
-    "holdings",
-    "semis"
-   ],
-   "symbols": [
-    "DRAM"
-   ],
-   "base_score": 6.0,
-   "source_bonus": 0.0,
-   "score": 6.0,
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-30T07:24:14Z"
@@ -7418,73 +7759,6 @@
    "base_score": 8.5,
    "source_bonus": 1.0,
    "score": 9.5,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-30T07:24:14Z"
-  },
-  {
-   "id": "bc7f2860c295adca",
-   "title": "Google遭駭！2款Gemini 4程式碼被偷 官方回應用戶個資是否外洩",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5jelo2TnBlcmp3R2U0THphSFRZYm1xbWRtekVKU2NRblowbkx0R0g0d21abEdjcWJ3eEVzMGlKVVZwSUxHTjVF0gFMQVVfeXFMT0RKaGRhQXp2blV0RUpNTGMySG5KOW0tV3dGTXZaa21RdG9ySG1kU1RHU2hTYjhILWdLNEdPSlc0REpINE53OUlINjBDYg?oc=5",
-   "source": "自由電子報3C科技",
-   "published": "2026-12-30T01:20:00Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-goog",
-   "categories": [
-    "holdings"
-   ],
-   "symbols": [
-    "GOOG"
-   ],
-   "base_score": 6.0,
-   "source_bonus": 0.0,
-   "score": 6.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-30T07:24:14Z"
-  },
-  {
-   "id": "b6445846bdc24ee4",
-   "title": "Google爆資安漏洞！2款Gemini程式碼失竊 FBI介入調查",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54YVJCQm52cUs2NlZaUjlzQXFRMWlJeHh1R0FxOUs3VElFZlhrM3BWODk3cDhvaHQ0V0V4YmE5b2NLZFNfc2d3VEJCc0ZJYklxU0g4ZHg1WUFoUUU?oc=5",
-   "source": "Newtalk新聞",
-   "published": "2026-12-30T01:16:26Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-goog",
-   "categories": [
-    "holdings"
-   ],
-   "symbols": [
-    "GOOG"
-   ],
-   "base_score": 6.0,
-   "source_bonus": 0.0,
-   "score": 6.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-30T07:24:14Z"
-  },
-  {
-   "id": "c9834d1ffc796f9c",
-   "title": "台股開盤》記憶體、晶圓雙雄熄火 指數跌逾370點失守月線",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBWmxWeW96SHZkVmR2V0YtdmxZc20xQS1vX3ZiSVhPLWVEdFBCbzB0VHY5dWg4M1VOSDV4VEs4VUJhTndwaGx1RTAzRFpoSTNXVDZVUEtrZUk?oc=5",
-   "source": "自由時報",
-   "published": "2026-12-30T01:08:45Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-memory",
-   "categories": [
-    "holdings",
-    "semis"
-   ],
-   "symbols": [
-    "DRAM"
-   ],
-   "base_score": 6.0,
-   "source_bonus": 0.0,
-   "score": 6.0,
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-30T07:24:14Z"
@@ -7708,27 +7982,6 @@
    "base_score": 7.0,
    "source_bonus": 0.0,
    "score": 7.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-30T07:24:14Z"
-  },
-  {
-   "id": "f68c865330e29663",
-   "title": "被蘋果下架還翻倍成獨角獸！中國AI戀愛陪伴App估值破10億美元",
-   "url": "https://news.cnyes.com/news/id/6708553",
-   "source": "鉅亨網",
-   "published": "2026-12-29T23:50:03Z",
-   "summary": "Tipsy Chat完成約3,000萬美元融資，估值破10億美元、較前一輪翻倍，由5Y Capital領投、Makers Fund跟投。 蘋果10月將其自美國等主要市場App Store下架，因性暗示內容審查；目前僅剩Android與網頁版。",
-   "lang": "zh",
-   "feed": "cnyes-us",
-   "categories": [
-    "semis",
-    "world"
-   ],
-   "symbols": [],
-   "base_score": 5.5,
-   "source_bonus": 1.0,
-   "score": 6.5,
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-30T07:24:14Z"
@@ -8006,28 +8259,6 @@
    "first_seen": "2026-12-30T07:24:14Z"
   },
   {
-   "id": "0f536fd8085b95b9",
-   "title": "美股收盤》AI資安危機、地緣政治緊張！費半跌近2％ 台積電ADR走低",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YT01QQTdxVmJDcnJsSVo3YWs5WWVsYjNPaWJ2ZWFMV2RKeDhaNlNaVXlJTVRyZlhkOGJaOURfX21MQTFXTG5SNG5yUVhtSWRDRTR1ZEJHT0xoek9IeFFz0gFkQVVfeXFMTWNZby1yakpEMVNFNjBvY0R1aU1YVDJHWFExd19GQUxuUTRjd1B5dkNxa3VSS3JXQ0tFYmlXb2pHX19vemZFUGRaUnotTHYxZWgtMGRRU3BVa25aLWQ1aGtzekx1bg?oc=5",
-   "source": "自由財經",
-   "published": "2026-12-29T22:10:25Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-semis",
-   "categories": [
-    "semis",
-    "world",
-    "market"
-   ],
-   "symbols": [],
-   "base_score": 7.0,
-   "source_bonus": 0.0,
-   "score": 7.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-30T07:24:14Z"
-  },
-  {
    "id": "3ac3c8a50db0ce8e",
    "title": "〈美股盤後〉AI資安風暴延燒！標普驚現死亡交叉 費半挫近2% 美光摔逾4%",
    "url": "https://news.cnyes.com/news/id/6708224",
@@ -8269,28 +8500,6 @@
    "first_seen": "2026-12-29T20:47:54Z"
   },
   {
-   "id": "11167cfb91aebea0",
-   "title": "AI擔憂與美債殖利率攀升 美股收黑科技巨頭領跌",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQMnY5UVRYZ3Bmcm1IYmFUMjNaeGtwaXR4d1BPUFFvUE9sWHJ4LXd6ZjNHcjdJcUVEM2lVZmF0U2FPTVp1OFNXLTExaVVrZDdPaWxDb1dodjltc2JEam1oampFZklQdw?oc=5",
-   "source": "民視財經網",
-   "published": "2026-12-29T19:48:28Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-macro",
-   "categories": [
-    "semis",
-    "macro",
-    "market"
-   ],
-   "symbols": [],
-   "base_score": 7.5,
-   "source_bonus": 0.0,
-   "score": 7.5,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-29T20:47:54Z"
-  },
-  {
    "id": "ae43949eeeb74132",
    "title": "Hacker Steals 'Copies of Code' From 2 Recent Google Gemini AI Models",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaGhaX21KaGZJa1RTVktzdnQxY3NuRXo0YzJlZEhOaElabHQzRzN3b0FSRDMxd2xJTUxNQTJlN2k4Y2s4MVBqTHQwRTdtSjZyV2lwc3VMMmthLXhCT1BYSldQbFNoZTc3b2ZVYWdvcm9RVWlnZ0JzV3JzY2RhWk4tY3ZPRDRSNTZZS2RINGZqU2I3YTRWYllNaDA0a0QtQQ?oc=5",
@@ -8478,6 +8687,29 @@
     }
    ],
    "first_seen": "2026-12-29T20:47:54Z"
+  },
+  {
+   "id": "b64e2e618418ec42",
+   "title": "黑莓(BB.US)、諾基亞(NOK.US)和RUM Group(RUM.US)三隻“過氣股”靠AI翻身，誰是真轉型、誰在畫大餅？ 作者智通財經",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vRXRqLUEwR05HbWpPYkpNdUZfb1JvUHNEaDdZTVhmWDBsMS1BV2Q2cDZhc1RZTHpFV1BhTkYwRWZzbUtubzNGT2ZVdF9aS0d2Ti1oQk9TREJpc2FLajJGSF9Kd2RRRnZoVTk5eHRuazY?oc=5",
+   "source": "Investing.com 香港 - 股市報價& 財經新聞",
+   "published": "2026-12-29T18:47:16Z",
+   "summary": "",
+   "lang": "zh",
+   "feed": "gn-zh-nok",
+   "categories": [
+    "holdings",
+    "semis"
+   ],
+   "symbols": [
+    "NOK"
+   ],
+   "base_score": 9.0,
+   "source_bonus": 0.0,
+   "score": 9.0,
+   "coverage": 1,
+   "also": [],
+   "first_seen": "2026-12-30T20:28:18Z"
   },
   {
    "id": "ac1060eb498368b4",
@@ -8740,30 +8972,6 @@
    "first_seen": "2026-12-29T20:47:54Z"
   },
   {
-   "id": "75b63da1a6330d9a",
-   "title": "Micron Slips 1.8% as the Pentagon Drops China’s Top DRAM Maker From Its Blacklist",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLVRZQVB5UC1EXzk4elA0LUxtT25KVUtidWRVYUNROUY2OHpRdWlHY3owU0xBMzdVeVd3aG1ydExLU3BtdDJKNXZ2eW4xN3gwdnBISTBLcmdhd2NPbWt5dlREcC1QMkNueXNqRHNRd2pKcmZOeThFSjROUUg2UVJ3dDBiZ0JzLWlXWGl4NlFzNWpCYlgyWC1MVjFvLS1tSTR0czVqVzliRWg?oc=5",
-   "source": "TIKR.com",
-   "published": "2026-12-29T16:27:48Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-memory",
-   "categories": [
-    "holdings",
-    "semis",
-    "world"
-   ],
-   "symbols": [
-    "DRAM"
-   ],
-   "base_score": 8.5,
-   "source_bonus": 0.0,
-   "score": 8.5,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-29T20:47:54Z"
-  },
-  {
    "id": "eb57dd30be8c125e",
    "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYVpsbE43TE5iT2FOdVEtVl9oU3AyWkJ6TEdLZ1gwcVJwRjlaTUMxdzlaWWx6TGFIWDM3aXIxNG5vSFpzR2h3aUlxX0lpVXFCX184Y01aNTliaXFEYmRlTWtCRTZwRXd5cmM4MnB5OUczSHdBUl90TjE4N3hLd3dWTndBRHVpVDBWbVVhcGloWG5lT0lFWmNMYVZpa2ZDanNoTHRnY1ZBVzFLRF9IWVJzNHBiSDRsTmdfNU93?oc=5",
@@ -8824,52 +9032,6 @@
    "first_seen": "2026-12-29T20:47:54Z"
   },
   {
-   "id": "e242df8e5fd7d1d1",
-   "title": "Google表示兩款人工智慧模型的程式碼在聖誕節駭客攻擊中遭竊",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1xRkJnSHo2X0dyMzg0d2hWUmwtdkcxNlhPY3pTRHZFZWJOQTI2aHp0T210U2FhT0dxank1eEFWak5QcmdWTkd6dHJCM0RtM2FtMzBHcFViSQ?oc=5",
-   "source": "Business Insider Taiwan",
-   "published": "2026-12-29T15:28:48Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-goog",
-   "categories": [
-    "holdings",
-    "semis"
-   ],
-   "symbols": [
-    "GOOG"
-   ],
-   "base_score": 9.0,
-   "source_bonus": 0.0,
-   "score": 9.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-29T20:47:54Z"
-  },
-  {
-   "id": "f32e813b61e45454",
-   "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV0J5ZjQ3T3puRkJtYlNuYVBMVU4xY0hxdjBDX1E5ZWNrbGxibFg5ckVhMGctVUpUZW1TMXhfQjRhdEtSRmVZcG5yLTBLX1VNbHNmMTVTVndadmpSeWtHSkJCYVNkWWt0aFM5RWg4R1I0THNtRjgzbjY0NkZMcU9zVHktSkxwcTRfTlh6VDVGUGxHNDJjWlFERFctTk5uQU0xS1c4NjhSY0xzVGtEaFlVV3pyVWdNb19rSnk5a01Xd00?oc=5",
-   "source": "The Guardian",
-   "published": "2026-12-29T15:15:00Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-goog",
-   "categories": [
-    "holdings",
-    "semis"
-   ],
-   "symbols": [
-    "GOOG"
-   ],
-   "base_score": 9.0,
-   "source_bonus": 0.0,
-   "score": 9.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-29T20:47:54Z"
-  },
-  {
    "id": "5bb2db399b7f9c9d",
    "title": "記憶體漲價放緩就能壓低AI通膨？電容、矽晶圓恐接棒漲價",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45Sm1ua1FrMEhYblBTWHVsUXY3QThJOEtPV0kyd3ZyU2ZIQnlWZmRVOS1ZLWlnRllXWXU1SWtkb2xmUVJPUVQtVi1tNA?oc=5",
@@ -8889,75 +9051,6 @@
    "base_score": 9.0,
    "source_bonus": 1.0,
    "score": 10.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-29T20:47:54Z"
-  },
-  {
-   "id": "f37fa235f517fa4d",
-   "title": "Google Gemini 原始碼遭駭外洩：AI軍備競賽暴露資安黑洞",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR09yTGxtM1pQaUh2VmtaVGxYeUg5bWM1T3VTWFNwbmNFYkRGM0UySkhTSHlabGFLSHhBQ3dWNzZzSFhELU9VWW41V1B4MUNETktvckFveTRHejZmWUZ4OUs4c2FJWVlkQXBTeGx5M3RVeElfblBNa0RXckJ1SThEUEoxaGVaenRFWlQ5T2VrVmxReUQ3?oc=5",
-   "source": "美股放大鏡",
-   "published": "2026-12-29T15:00:20Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-goog",
-   "categories": [
-    "holdings",
-    "semis"
-   ],
-   "symbols": [
-    "GOOG"
-   ],
-   "base_score": 9.0,
-   "source_bonus": 0.0,
-   "score": 9.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-29T20:47:54Z"
-  },
-  {
-   "id": "455e144c695c4e75",
-   "title": "討論牆 | 諾基亞擴大採購磷化銦設備 擴充6吋光晶片產能，設備2027年交付",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zU1dycnNEaVlEeHk3WWRoLV91YWU0bThsWmJSVEloaWxwMk0wTVczcXJIQnVDcEZOcGZrbklnUldGWGxJTjI3YS1EZU5oZXVYZWx4eWZkVG03d0hwaEt1OEo3OUw?oc=5",
-   "source": "LINE TODAY",
-   "published": "2026-12-29T14:58:42Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-nok",
-   "categories": [
-    "holdings",
-    "semis"
-   ],
-   "symbols": [
-    "NOK"
-   ],
-   "base_score": 9.0,
-   "source_bonus": 0.0,
-   "score": 9.0,
-   "coverage": 1,
-   "also": [],
-   "first_seen": "2026-12-30T07:24:14Z"
-  },
-  {
-   "id": "3d3dcab12355c815",
-   "title": "Nokia Launches Four Affordable Feature Phones With AI Assistant",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTjgwcnEwZW0wd1l1VV9JcU5JaURub1ZETzhoRk9WUldxQVRmQk9PUVdDalhUUTVfSEdVR2daanlSNjBUbnF3Q19saXQzbDhONVBYZjBXbnZlam55WThwZmVYZHp3aGI1dzVjM0J6VGs2dldnSkJJQl9yZE9CaVRfMGZlSkNMX05DNm5GZDZXM1Y5TVU?oc=5",
-   "source": "TechJuice",
-   "published": "2026-12-29T14:54:57Z",
-   "summary": "",
-   "lang": "en",
-   "feed": "gn-en-nok",
-   "categories": [
-    "holdings",
-    "semis"
-   ],
-   "symbols": [
-    "NOK"
-   ],
-   "base_score": 9.0,
-   "source_bonus": 0.0,
-   "score": 9.0,
    "coverage": 1,
    "also": [],
    "first_seen": "2026-12-29T20:47:54Z"
@@ -8988,29 +9081,6 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTzRsTm5lVkp1SndjclNLMDdsUEl2aHF6TWstaFJIN1dDQnFQSXMtbUtkVFpua3lNdHhscjV0bGhzQUFKMGhzSk1hbTdsUmVncGNvWjZTY3IxY3RkSFFETmRQUEhkVm44MENZU2RYa1gtcWJLWnJBUEhsSmdjU2NhU0pCX2VjNHBLMzVJVjNNaHpWSlA0SFMzWGZJcUZydFFJNzVEemI0NTdid0hSaW5KeHRxVQ?oc=5"
     }
    ],
-   "first_seen": "2026-12-29T20:47:54Z"
-  },
-  {
-   "id": "8c91ea0e475f38fc",
-   "title": "谷歌靠不到10人小隊拚AI爆款 失敗專案「堆肥」再試",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA2dGxZaTJxM2RKcWJjei03MDJ3LUNMQkpCUVBRYjFNendYaDljb1lFVk1JYWxXSEM0eGRYQUROSmNnTzNiQmJxX29WdDY5T0RvR1BBVHdFZHd3YU0tampoNzVIbGJKbjdjSnhPVVo3RnJjenpMUnVFdDdB?oc=5",
-   "source": "BigGo 財經",
-   "published": "2026-12-29T14:35:00Z",
-   "summary": "",
-   "lang": "zh",
-   "feed": "gn-zh-goog",
-   "categories": [
-    "holdings",
-    "semis"
-   ],
-   "symbols": [
-    "GOOG"
-   ],
-   "base_score": 9.0,
-   "source_bonus": 0.0,
-   "score": 9.0,
-   "coverage": 1,
-   "also": [],
    "first_seen": "2026-12-29T20:47:54Z"
   },
   {
@@ -9173,9 +9243,5 @@
    "first_seen": "2026-12-29T13:11:07Z"
   }
  ],
- "feed_errors": {
-  "gn-en-goog": "HTTP 429",
-  "gn-en-memory": "HTTP 429",
-  "gn-zh-semis": "HTTP 429"
- }
+ "feed_errors": {}
 }
