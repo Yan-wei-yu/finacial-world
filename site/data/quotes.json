@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T13:11:05Z",
+ "generated_at": "2026-12-30T20:15:50Z",
  "holdings": [
   {
    "symbol": "NOK",
@@ -154,18 +154,14 @@
   "NOK": {
    "symbol": "NOK",
    "name": "Nokia Corporation Sponsored",
-   "price": 8.24,
-   "prev_close": 8.23,
-   "change": 0.01,
-   "change_pct": 0.12,
+   "price": 8.215,
+   "prev_close": 8.24,
+   "change": -0.025,
+   "change_pct": -0.3,
    "currency": "USD",
-   "market_state": "PRE",
-   "ext": {
-    "label": "盤前",
-    "price": 8.29,
-    "change_pct": 0.61
-   },
-   "as_of": "2026-12-29T21:00:02Z",
+   "market_state": "REGULAR",
+   "ext": null,
+   "as_of": "2026-12-30T20:15:36Z",
    "high_52w": 17.45,
    "low_52w": 6.06,
    "history": [
@@ -420,6 +416,10 @@
     {
      "d": "2026-12-29",
      "c": 8.24
+    },
+    {
+     "d": "2026-12-30",
+     "c": 8.215
     }
    ],
    "source": "info",
@@ -428,18 +428,14 @@
   "DRAM": {
    "symbol": "DRAM",
    "name": "Roundhill Memory ETF",
-   "price": 38.97,
-   "prev_close": 39.97,
-   "change": -1.0,
-   "change_pct": -2.5,
+   "price": 37.5734,
+   "prev_close": 38.2838,
+   "change": -0.7104,
+   "change_pct": -1.86,
    "currency": "USD",
-   "market_state": "PRE",
-   "ext": {
-    "label": "盤前",
-    "price": 38.74,
-    "change_pct": -0.59
-   },
-   "as_of": "2026-12-29T21:00:00Z",
+   "market_state": "REGULAR",
+   "ext": null,
+   "as_of": "2026-12-30T20:15:49Z",
    "high_52w": 81.34,
    "low_52w": 26.14,
    "history": [
@@ -694,6 +690,10 @@
     {
      "d": "2026-12-29",
      "c": 38.97
+    },
+    {
+     "d": "2026-12-30",
+     "c": 37.5734
     }
    ],
    "source": "info",
@@ -702,18 +702,14 @@
   "GOOG": {
    "symbol": "GOOG",
    "name": "Alphabet Inc.",
-   "price": 281.75,
-   "prev_close": 285.76,
-   "change": -4.01,
-   "change_pct": -1.4,
+   "price": 277.12,
+   "prev_close": 281.75,
+   "change": -4.63,
+   "change_pct": -1.64,
    "currency": "USD",
-   "market_state": "PRE",
-   "ext": {
-    "label": "盤前",
-    "price": 282.04,
-    "change_pct": 0.1
-   },
-   "as_of": "2026-12-29T21:00:00Z",
+   "market_state": "REGULAR",
+   "ext": null,
+   "as_of": "2026-12-30T20:15:51Z",
    "high_52w": 404.47,
    "low_52w": 255.825,
    "history": [
@@ -968,6 +964,10 @@
     {
      "d": "2026-12-29",
      "c": 281.75
+    },
+    {
+     "d": "2026-12-30",
+     "c": 277.11
     }
    ],
    "source": "info",
@@ -976,14 +976,14 @@
   "^IXIC": {
    "symbol": "^IXIC",
    "name": "NASDAQ Composite",
-   "price": 24936.332,
-   "prev_close": 25090.63,
-   "change": -154.298,
-   "change_pct": -0.61,
+   "price": 24623.543,
+   "prev_close": 24936.332,
+   "change": -312.789,
+   "change_pct": -1.25,
    "currency": "USD",
-   "market_state": "PRE",
+   "market_state": "REGULAR",
    "ext": null,
-   "as_of": "2026-12-29T22:15:59Z",
+   "as_of": "2026-12-30T20:15:50Z",
    "high_52w": 27722.75,
    "low_52w": 20690.25,
    "history": [
@@ -1238,6 +1238,10 @@
     {
      "d": "2026-12-29",
      "c": 24936.3301
+    },
+    {
+     "d": "2026-12-30",
+     "c": 24623.543
     }
    ],
    "source": "info",
@@ -1246,14 +1250,14 @@
   "^SOX": {
    "symbol": "^SOX",
    "name": "PHLX Semiconductor",
-   "price": 9634.797,
-   "prev_close": 9825.074,
-   "change": -190.277,
-   "change_pct": -1.94,
+   "price": 9448.53,
+   "prev_close": 9634.797,
+   "change": -186.267,
+   "change_pct": -1.93,
    "currency": "USD",
-   "market_state": "PRE",
+   "market_state": "REGULAR",
    "ext": null,
-   "as_of": "2026-12-29T22:15:59Z",
+   "as_of": "2026-12-30T20:15:51Z",
    "high_52w": 14655.29,
    "low_52w": 7082.65,
    "history": [
@@ -1508,6 +1512,10 @@
     {
      "d": "2026-12-29",
      "c": 9634.7998
+    },
+    {
+     "d": "2026-12-30",
+     "c": 9448.5303
     }
    ],
    "source": "info",
@@ -1516,14 +1524,14 @@
   "^GSPC": {
    "symbol": "^GSPC",
    "name": "S&P 500",
-   "price": 7393.4,
-   "prev_close": 7418.97,
-   "change": -25.57,
-   "change_pct": -0.34,
+   "price": 7309.42,
+   "prev_close": 7393.4,
+   "change": -83.98,
+   "change_pct": -1.14,
    "currency": "USD",
-   "market_state": "PRE",
+   "market_state": "REGULAR",
    "ext": null,
-   "as_of": "2026-12-29T21:36:57Z",
+   "as_of": "2026-12-30T20:15:53Z",
    "high_52w": 7844.52,
    "low_52w": 6316.91,
    "history": [
@@ -1778,6 +1786,10 @@
     {
      "d": "2026-12-29",
      "c": 7393.3999
+    },
+    {
+     "d": "2026-12-30",
+     "c": 7309.7598
     }
    ],
    "source": "info",
@@ -1786,14 +1798,14 @@
   "NQ=F": {
    "symbol": "NQ=F",
    "name": "Nasdaq 100 Mar 27",
-   "price": 28168.0,
+   "price": 27729.5,
    "prev_close": 28020.75,
-   "change": 147.25,
-   "change_pct": 0.53,
+   "change": -291.25,
+   "change_pct": -1.04,
    "currency": "USD",
    "market_state": "REGULAR",
    "ext": null,
-   "as_of": "2026-12-30T13:01:07Z",
+   "as_of": "2026-12-30T19:04:59Z",
    "high_52w": 31616.5,
    "low_52w": 22961.5,
    "history": [
@@ -2051,7 +2063,7 @@
     },
     {
      "d": "2026-12-30",
-     "c": 28147.5
+     "c": 27729.5
     }
    ],
    "source": "info",
@@ -2060,14 +2072,14 @@
   "^VIX": {
    "symbol": "^VIX",
    "name": "CBOE Volatility Index",
-   "price": 15.52,
+   "price": 17.28,
    "prev_close": 15.55,
-   "change": -0.03,
-   "change_pct": -0.19,
+   "change": 1.73,
+   "change_pct": 11.13,
    "currency": "USD",
    "market_state": "REGULAR",
    "ext": null,
-   "as_of": "2026-12-30T12:56:01Z",
+   "as_of": "2026-12-30T20:00:46Z",
    "high_52w": 40.03,
    "low_52w": 13.8,
    "history": [
@@ -2329,7 +2341,7 @@
     },
     {
      "d": "2026-12-30",
-     "c": 15.52
+     "c": 17.28
     }
    ],
    "source": "info",
@@ -2338,21 +2350,17 @@
   "^TNX": {
    "symbol": "^TNX",
    "name": "10-Year Bond",
-   "price": 5.064,
-   "prev_close": 5.036,
-   "change": 0.028,
-   "change_pct": 0.56,
+   "price": 5.056,
+   "prev_close": 5.064,
+   "change": -0.008,
+   "change_pct": -0.16,
    "currency": "USD",
    "market_state": "CLOSED",
    "ext": null,
-   "as_of": "2026-12-29T19:59:53Z",
+   "as_of": "2026-12-30T19:59:54Z",
    "high_52w": 5.364,
-   "low_52w": 0.0,
+   "low_52w": 3.956,
    "history": [
-    {
-     "d": "2026-09-29",
-     "c": 5.255
-    },
     {
      "d": "2026-09-30",
      "c": 5.293
@@ -2604,6 +2612,10 @@
     {
      "d": "2026-12-29",
      "c": 5.064
+    },
+    {
+     "d": "2026-12-30",
+     "c": 5.056
     }
    ],
    "source": "info",
@@ -2612,15 +2624,15 @@
   "DX-Y.NYB": {
    "symbol": "DX-Y.NYB",
    "name": "ICE US Dollar Index - Index - C",
-   "price": 106.933,
+   "price": 106.965,
    "prev_close": 106.806,
-   "change": 0.127,
-   "change_pct": 0.12,
+   "change": 0.159,
+   "change_pct": 0.15,
    "currency": "USD",
    "market_state": "REGULAR",
    "ext": null,
-   "as_of": "2026-12-30T13:01:06Z",
-   "high_52w": 106.937,
+   "as_of": "2026-12-30T20:05:52Z",
+   "high_52w": 107.02,
    "low_52w": 95.55,
    "history": [
     {
@@ -2877,7 +2889,7 @@
     },
     {
      "d": "2026-12-30",
-     "c": 106.933
+     "c": 106.965
     }
    ],
    "source": "info",
@@ -2886,14 +2898,14 @@
   "TWD=X": {
    "symbol": "TWD=X",
    "name": "USD/TWD",
-   "price": 33.074,
+   "price": 33.047,
    "prev_close": 33.001,
-   "change": 0.073,
-   "change_pct": 0.22,
+   "change": 0.046,
+   "change_pct": 0.14,
    "currency": "TWD",
    "market_state": "REGULAR",
    "ext": null,
-   "as_of": "2026-12-30T13:08:24Z",
+   "as_of": "2026-12-30T20:15:32Z",
    "high_52w": 33.299,
    "low_52w": 31.1187,
    "history": [
@@ -3155,7 +3167,7 @@
     },
     {
      "d": "2026-12-30",
-     "c": 33.074
+     "c": 33.047
     }
    ],
    "source": "info",
@@ -3164,18 +3176,14 @@
   "TSM": {
    "symbol": "TSM",
    "name": "Taiwan Semiconductor Manufactur",
-   "price": 342.59,
-   "prev_close": 348.03,
-   "change": -5.44,
-   "change_pct": -1.56,
+   "price": 340.5,
+   "prev_close": 342.59,
+   "change": -2.09,
+   "change_pct": -0.61,
    "currency": "USD",
-   "market_state": "PRE",
-   "ext": {
-    "label": "盤前",
-    "price": 350.48,
-    "change_pct": 2.3
-   },
-   "as_of": "2026-12-29T21:00:02Z",
+   "market_state": "REGULAR",
+   "ext": null,
+   "as_of": "2026-12-30T20:15:53Z",
    "high_52w": 487.47,
    "low_52w": 303.43,
    "history": [
@@ -3430,6 +3438,10 @@
     {
      "d": "2026-12-29",
      "c": 342.59
+    },
+    {
+     "d": "2026-12-30",
+     "c": 340.47
     }
    ],
    "source": "info",
@@ -3696,10 +3708,6 @@
     {
      "d": "2026-12-29",
      "c": 2140.0
-    },
-    {
-     "d": "2026-12-30",
-     "c": 2175.0
     }
    ],
    "source": "info",
@@ -3966,10 +3974,6 @@
     {
      "d": "2026-12-29",
      "c": 1157000.0
-    },
-    {
-     "d": "2026-12-30",
-     "c": 1124000.0
     }
    ],
    "source": "info",
@@ -3978,14 +3982,14 @@
   "KRW=X": {
    "symbol": "KRW=X",
    "name": "USD/KRW",
-   "price": 1332.76,
+   "price": 1335.4,
    "prev_close": 1331.13,
-   "change": 1.63,
-   "change_pct": 0.12,
+   "change": 4.27,
+   "change_pct": 0.32,
    "currency": "KRW",
    "market_state": "REGULAR",
    "ext": null,
-   "as_of": "2026-12-30T13:11:02Z",
+   "as_of": "2026-12-30T20:15:44Z",
    "high_52w": 1587.7,
    "low_52w": 1308.56,
    "history": [
@@ -4247,7 +4251,7 @@
     },
     {
      "d": "2026-12-30",
-     "c": 1332.76
+     "c": 1335.4
     }
    ],
    "source": "info",
@@ -4256,18 +4260,14 @@
   "NVDA": {
    "symbol": "NVDA",
    "name": "NVIDIA Corporation",
-   "price": 140.11,
-   "prev_close": 141.85,
-   "change": -1.74,
-   "change_pct": -1.23,
+   "price": 135.865,
+   "prev_close": 140.11,
+   "change": -4.245,
+   "change_pct": -3.03,
    "currency": "USD",
-   "market_state": "PRE",
-   "ext": {
-    "label": "盤前",
-    "price": 140.6392,
-    "change_pct": 0.38
-   },
-   "as_of": "2026-12-29T21:00:00Z",
+   "market_state": "REGULAR",
+   "ext": null,
+   "as_of": "2026-12-30T20:15:52Z",
    "high_52w": 243.37,
    "low_52w": 118.25,
    "history": [
@@ -4522,6 +4522,10 @@
     {
      "d": "2026-12-29",
      "c": 140.11
+    },
+    {
+     "d": "2026-12-30",
+     "c": 135.885
     }
    ],
    "source": "info",
@@ -4530,18 +4534,14 @@
   "MU": {
    "symbol": "MU",
    "name": "Micron Technology, Inc.",
-   "price": 712.35,
-   "prev_close": 746.26,
-   "change": -33.91,
-   "change_pct": -4.54,
+   "price": 696.25,
+   "prev_close": 712.35,
+   "change": -16.1,
+   "change_pct": -2.26,
    "currency": "USD",
-   "market_state": "PRE",
-   "ext": {
-    "label": "盤前",
-    "price": 719.05,
-    "change_pct": 0.94
-   },
-   "as_of": "2026-12-29T21:00:01Z",
+   "market_state": "REGULAR",
+   "ext": null,
+   "as_of": "2026-12-30T20:15:53Z",
    "high_52w": 1255.0,
    "low_52w": 284.18,
    "history": [
@@ -4796,6 +4796,10 @@
     {
      "d": "2026-12-29",
      "c": 712.35
+    },
+    {
+     "d": "2026-12-30",
+     "c": 696.175
     }
    ],
    "source": "info",
@@ -4804,18 +4808,14 @@
   "SMH": {
    "symbol": "SMH",
    "name": "VanEck Semiconductor ETF",
-   "price": 444.03,
-   "prev_close": 451.71,
-   "change": -7.68,
-   "change_pct": -1.7,
+   "price": 435.49,
+   "prev_close": 444.03,
+   "change": -8.54,
+   "change_pct": -1.92,
    "currency": "USD",
-   "market_state": "PRE",
-   "ext": {
-    "label": "盤前",
-    "price": 448.51,
-    "change_pct": 1.01
-   },
-   "as_of": "2026-12-29T21:00:00Z",
+   "market_state": "REGULAR",
+   "ext": null,
+   "as_of": "2026-12-30T20:15:50Z",
    "high_52w": 671.83,
    "low_52w": 359.86,
    "history": [
@@ -5070,6 +5070,10 @@
     {
      "d": "2026-12-29",
      "c": 444.03
+    },
+    {
+     "d": "2026-12-30",
+     "c": 435.49
     }
    ],
    "source": "info",
@@ -5078,18 +5082,14 @@
   "SKHY": {
    "symbol": "SKHY",
    "name": "SK hynix Inc.",
-   "price": 117.32,
-   "prev_close": 121.48,
-   "change": -4.16,
-   "change_pct": -3.42,
+   "price": 115.5933,
+   "prev_close": 117.32,
+   "change": -1.7267,
+   "change_pct": -1.47,
    "currency": "USD",
-   "market_state": "PRE",
-   "ext": {
-    "label": "盤前",
-    "price": 118.8747,
-    "change_pct": 1.33
-   },
-   "as_of": "2026-12-29T21:00:00Z",
+   "market_state": "REGULAR",
+   "ext": null,
+   "as_of": "2026-12-30T20:15:47Z",
    "high_52w": 199.87,
    "low_52w": 101.91,
    "history": [
@@ -5344,6 +5344,10 @@
     {
      "d": "2026-12-29",
      "c": 117.32
+    },
+    {
+     "d": "2026-12-30",
+     "c": 115.5933
     }
    ],
    "source": "info",
@@ -5355,10 +5359,10 @@
    "id": "adr-SKHY",
    "label": "SK 海力士 ADR 溢價",
    "note": "SKHY 相對首爾股價（1 ADR = 0.1 股）",
-   "value": 39.11,
+   "value": 37.33,
    "unit": "%",
-   "adr_price": 117.32,
-   "implied_price": 84.34,
+   "adr_price": 115.5933,
+   "implied_price": 84.17,
    "history": [
     {
      "d": "2026-11-16",
@@ -5486,10 +5490,10 @@
    "id": "adr-TSM",
    "label": "台積電 ADR 溢價",
    "note": "TSM 相對台股（1 ADR = 5 股）",
-   "value": 4.19,
+   "value": 3.47,
    "unit": "%",
-   "adr_price": 342.59,
-   "implied_price": 328.81,
+   "adr_price": 340.5,
+   "implied_price": 329.08,
    "history": [
     {
      "d": "2026-11-16",
@@ -5615,7 +5619,7 @@
   }
  ],
  "fx": {
-  "USDTWD": 33.074
+  "USDTWD": 33.047
  },
  "errors": []
 }
