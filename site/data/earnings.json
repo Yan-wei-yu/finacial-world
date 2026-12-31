@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T07:28:48Z",
+ "generated_at": "2026-12-31T13:11:27Z",
  "upcoming": [
   {
    "symbol": "TSM",
@@ -36,10 +36,10 @@
    "date": "2027-01-27",
    "datetime": "2027-01-27T10:00:00Z",
    "session": "盤前",
-   "eps_est": 16495.332,
-   "eps_low": 15142.863,
+   "eps_est": 16266.456,
+   "eps_low": 14206.569,
    "eps_high": 18498.37,
-   "rev_est": 221683447430000.0,
+   "rev_est": 221323804510000.0,
    "rev_currency": "KRW",
    "is_holding": false
   },
@@ -106,10 +106,10 @@
    "date": "2027-01-27",
    "datetime": "2027-01-27T21:00:00Z",
    "session": "盤後",
-   "eps_est": 8.93628,
-   "eps_low": 8.16583,
+   "eps_est": 8.86405,
+   "eps_low": 7.94914,
    "eps_high": 9.597,
-   "rev_est": 129819057060000.0,
+   "rev_est": 129698451740000.0,
    "rev_currency": "KRW",
    "is_holding": false
   },
