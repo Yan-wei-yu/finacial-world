@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T13:11:27Z",
+ "generated_at": "2026-12-31T14:57:24Z",
  "upcoming": [
   {
    "symbol": "TSM",
@@ -212,6 +212,20 @@
    "is_holding": false
   },
   {
+   "symbol": "SPCX",
+   "name_zh": "SpaceX",
+   "group": "holding",
+   "date": "2027-02-09",
+   "datetime": "2027-02-09T21:00:00Z",
+   "session": "盤後",
+   "eps_est": 0.36157,
+   "eps_low": 0.07,
+   "eps_high": 0.75029,
+   "rev_est": 22784265020.0,
+   "rev_currency": "USD",
+   "is_holding": true
+  },
+  {
    "symbol": "SNDK",
    "name_zh": "SanDisk",
    "group": "memory",
@@ -414,6 +428,24 @@
     "eps_est": 2.64,
     "eps_actual": 2.82,
     "surprise_pct": 6.78,
+    "suspect": false
+   }
+  ],
+  "SPCX": [
+   {
+    "datetime": "2026-10-20T20:00:00Z",
+    "date": "2026-10-20",
+    "eps_est": 0.16,
+    "eps_actual": 0.35,
+    "surprise_pct": 112.49,
+    "suspect": false
+   },
+   {
+    "datetime": "2026-08-04T20:00:00Z",
+    "date": "2026-08-04",
+    "eps_est": -0.29,
+    "eps_actual": -0.09,
+    "surprise_pct": 68.89,
     "suspect": false
    }
   ]
