@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T14:57:24Z",
+ "generated_at": "2026-12-31T20:33:43Z",
  "week": [
   {
    "title": "President Trump Speaks",
@@ -23,18 +23,6 @@
   }
  ],
  "upcoming": [
-  {
-   "id": "dram-contract",
-   "title": "DRAM／NAND 合約價（TrendForce）",
-   "date": "2026-12-31",
-   "datetime": null,
-   "kind": "indicator",
-   "approx": true,
-   "affects": [
-    "DRAM"
-   ],
-   "note": "約在月底公布當月合約價，觀察記憶體報價趨勢"
-  },
   {
    "id": "korea-exports",
    "title": "韓國出口數據（含半導體）",
