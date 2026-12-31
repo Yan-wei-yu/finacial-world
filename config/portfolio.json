@@ -50,6 +50,23 @@
         "自研 TPU AI 晶片與對外供應",
         "反壟斷官司與監管；季報在美股盤後公布"
       ]
+    },
+    {
+      "symbol": "SPCX",
+      "cost": null,
+      "name": "SpaceX",
+      "name_zh": "SpaceX 太空探索",
+      "kind": "Stock",
+      "exchange": "NASDAQ",
+      "tv_symbol": "NASDAQ:SPCX",
+      "aliases": ["SpaceX", "Space Exploration Technologies", "太空探索科技"],
+      "topics": ["Starlink", "星鏈", "Starship", "星艦", "Falcon 9", "獵鷹9號", "satellite internet", "衛星網路", "rocket launch", "火箭發射"],
+      "drivers": [
+        "星鏈（Starlink）用戶數、營收與毛利",
+        "星艦（Starship）試飛、發射頻率與量產進度",
+        "NASA 與美國國防部的發射、衛星合約",
+        "上市時間短、股價波動大：留意季報與內部人解禁"
+      ]
     }
   ]
 }

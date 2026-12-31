@@ -85,6 +85,15 @@ def test_classify_alphabet_news_maps_to_goog(rules):
     assert "GOOG" in by_topic["symbols"]
 
 
+def test_classify_spacex_news_maps_to_spcx(rules):
+    by_name = classify("SpaceX shares climb after record launch cadence", "", [], [], rules)
+    by_topic = classify("星鏈用戶突破千萬，衛星網路營收大增", "", [], [], rules)
+
+    assert by_name["symbols"][0] == "SPCX"
+    assert "holdings" in by_name["categories"]
+    assert "SPCX" in by_topic["symbols"]
+
+
 def test_classify_macro_and_case_sensitive_acronyms(rules):
     assert "macro" in classify("Fed signals rate cut as CPI cools", "", [], [], rules)["categories"]
     assert "macro" not in classify("Investors fed up with delays", "", [], [], rules)["categories"]
