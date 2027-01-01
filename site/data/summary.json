@@ -1,19 +1,13 @@
 {
- "headline": "油價飆升、殖利率衝5.2%，科技股走弱，費半跌1.6%",
+ "headline": "封關日美股走弱，費半跌1.6%，油價與利率壓力升溫",
  "mood": "偏空",
- "mood_reason": "油價與殖利率走高、升息疑慮升溫，那指期貨續跌1.25%，費半偏弱",
+ "mood_reason": "費半重挫、美債10年殖利率5.20%、那指期貨續跌，升息與油價疑慮壓抑風險偏好。",
  "key_points": [
   {
-   "title": "三大指數連四黑封關",
-   "detail": "美股2026封關日走弱，標普寫下罕見紀錄，美光連九跌。油價大漲加上殖利率走高，壓抑科技與記憶體類股。",
+   "title": "油價飆升、美光連9黑，封關四大指數走弱",
+   "detail": "報導指油價單日飆7%與記憶體族群弱勢夾擊，四大指數慘淡封關；美光連續9個交易日收黑，費半跌1.60%，跌幅大於那指。",
    "impact": "利空",
    "sources": [
-    {
-     "n": 1,
-     "title": "〈美股盤後〉三大指數連四黑封關！標普寫85年罕見紀錄 美光慘吞九連跌",
-     "url": "https://news.cnyes.com/news/id/6710487",
-     "source": "鉅亨網"
-    },
     {
      "n": 7,
      "title": "美股｜2大利空夾擊！四大指數慘淡封關 油價飆7％、美光苦吞連9黑",
@@ -23,90 +17,90 @@
    ]
   },
   {
-   "title": "伊朗局勢推升油價與殖利率",
-   "detail": "報導指 Trump 評估對伊朗採取新攻擊，油價與美債殖利率跳升。10年期殖利率報5.20%，對高估值科技股不利。",
+   "title": "利率預期偏鷹，美債10年殖利率升至5.20%",
+   "detail": "交易員預期聯準會6月前升息3次，通膨風險升高；也有機構預期2027年先升後降。殖利率走高壓抑科技股評價。",
    "impact": "利空",
    "sources": [
     {
      "n": 40,
-     "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPV0trMWVVMDNYblBMMklDU0dac3duNjR6RXY1QWhfZjNzdF9EbGVuNWY5cFRid09IajVuRUhPMjZSeW9lNkROeGUzeEVyYmRuY3IwQ1lsajRsVk9fZVl6TTMwRnlWRHhZME5iTmZwR05PT3ptWHhzQlA2R21NSk1sYmo2cXk?oc=5",
-     "source": "Financial Times"
-    },
-    {
-     "n": 7,
-     "title": "美股｜2大利空夾擊！四大指數慘淡封關 油價飆7％、美光苦吞連9黑",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBoWW12VC1nLTN2S2RXNC1GMVEzdGdhQmQ5NTZOYjBaNlpfc05XUUp4QzR2YkpQYk5aWEhFZlFhYnp5M01lMmFoZGNodWNYTmF2RVZQTlZ6M0hnSjJORjJZ?oc=5",
-     "source": "工商時報"
-    },
-    {
-     "n": 39,
-     "title": "美債拉響5%警報！Fed 2027年恐升息3次 經濟學家：遲早會出事",
-     "url": "https://news.cnyes.com/news/id/6710490",
-     "source": "鉅亨網"
-    }
-   ]
-  },
-  {
-   "title": "2027年升息疑慮升溫",
-   "detail": "交易員預期聯準會6月前可能升息3次，通膨風險升高；花旗與高盛則看2027年稍晚降息，市場對利率路徑分歧。",
-   "impact": "利空",
-   "sources": [
-    {
-     "n": 38,
      "title": "交易員預期聯準會6月前升息3次 通膨風險升高",
      "url": "https://news.cnyes.com/news/id/6710927",
      "source": "鉅亨網"
     },
     {
      "n": 39,
-     "title": "美債拉響5%警報！Fed 2027年恐升息3次 經濟學家：遲早會出事",
-     "url": "https://news.cnyes.com/news/id/6710490",
-     "source": "鉅亨網"
-    },
-    {
-     "n": 36,
      "title": "Fed先升後降恐成2027年最大意外！花旗看6月起降息三次 高盛估11月啟動",
      "url": "https://news.cnyes.com/news/id/6710943",
      "source": "鉅亨網"
+    },
+    {
+     "n": 37,
+     "title": "美股2026年回報勝全球 AI降溫與升息隱憂成後市變數",
+     "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQWndZV0ktVy1zd3MxSzI1VHRKZjRyc3p1YWdzMThyRHRZM1BiN0FJb25sZl9UanA3d1ZxWjU2elZyTXVNN1VJXzQzQ1kzYkFPeXpyVExiRnI1YnR6MWVnVTM0RVNWWGlBcU15ZWF4VVpRWEV5TmoxOVZlek1qcXNGeThRamJnRE15R21CTjdzbDYzaktoa1hJb1pSVzF4ME93U09OSF9fUHhHcVFCdzJpekl1cHE2T3JxWldBZEVWTkpXZjdWX0dqSmxQcmlkU2ZPZ3pXdHI0WTBYd3M4MWJvdGJFVi1uT0JXUXlSbG5Tby1WOE5qZUM2aU5tNTN2RE5CTWlMU2JLRTVnOTJjWE1yOWFDUlJnR05qM0VtYUhORzRxX0VVcFJ6bE0xQVdEQlgySFFzZEItX1J0aUlEcVVMSWhLRi12Ymx6cE9wM3gzMXBBc2k3?oc=5",
+     "source": "Yahoo股市"
     }
    ]
   },
   {
-   "title": "AI資本支出仰賴外部融資",
-   "detail": "報導指美光的大客戶愈來愈依賴信用市場，AI 資本支出的資金來源成為記憶體與半導體族群的疑慮。",
+   "title": "中東與地緣風險再受關注",
+   "detail": "川普稱暫無攻擊伊朗計畫，但美國仍考慮新一輪軍事打擊；另有報導將美伊衝突、AI網攻與中美科技博弈列為2027年三大風險。",
    "impact": "利空",
    "sources": [
     {
-     "n": 29,
-     "title": "AI Capex Is Now “More Dependent on External Financing.” Micron’s Biggest Buyers Are Leaning on Credit Markets",
-     "url": "https://www.tikr.com/blog/ai-capex-is-now-more-dependent-on-external-financing-microns-biggest-buyers-are-leaning-on-credit-markets?ref=yahoofinance&tlnk=yf-270101-xmhw49c7&.tsrc=rss",
-     "source": "Yahoo Finance"
+     "n": 34,
+     "title": "川普稱暫無攻擊伊朗計畫！美國考慮新一輪軍事打擊、中東戰事再受關注",
+     "url": "https://news.cnyes.com/news/id/6711385",
+     "source": "鉅亨網"
+    },
+    {
+     "n": 35,
+     "title": "美伊衝突、AI網絡攻擊與中美科技博弈構成2027年美股三大風險，美聯儲降息空間或受限",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQR2VyMEljWVEyVlYtOGNvbzZacy1wMk1meGUxcElvZ2FXU2dHMGU2WTlpR3BuMk9IZFR0UWpwOUFJSlFUZGIyWks0S1lsZk5Wak9RUE1HdFlwNGdyWlpibHFxdUpvOWthSlBja1FjaUdKbWUtQ3hiLXpEY0MwcGgyaHU5S2podkk4bmc?oc=5",
+     "source": "AASTOCKS.com"
     }
    ]
   },
   {
-   "title": "AI晶片競爭與需求話題不斷",
-   "detail": "Google TPU 2027年產量可能逼近輝達，ASML 取得 SK 海力士約70億美元 DUV 訂單，顯示設備與 AI 晶片需求仍在。",
-   "impact": "中性",
+   "title": "AI資本支出仰賴外部融資，記憶體族群承壓",
+   "detail": "報導指AI資本支出更依賴外部融資，美光主要客戶靠信貸市場。另有討論認為中國DRAM龍頭遭美軍方除名，可能影響記憶體價格走勢。",
+   "impact": "利空",
    "sources": [
     {
-     "n": 9,
-     "title": "Alphabet Could Make as Many AI Chips as Nvidia Next Year. Here's What That Could Mean for Nvidia Stock in 2027.",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcUdsSkxhamVVek9DNVVhckhwckVBQnJXdXJBSElwZWlkS2JiUUpNbzRpeTQtMmpzNkEwSEVvWEFqM2RsS2JzSkJyRVBYazl4NDI4Z2otMFdEZzNBa0RfVXJQS2ZVQTR5RGx4ZmwzRFJWLTBweDd5aE1OT3F1VGRyb3VCSnAwUDNqbG1jSE1wWG5OLXBQMUFJUzczT08xS253MUwzNmxWTnJxeTNzRlJ2c1pSQmVESk5SVV9aUGQtMA?oc=5",
-     "source": "Nasdaq"
-    },
-    {
-     "n": 20,
-     "title": "Forget Google: Broadcom Is the Real Winner if Google’s TPUs Match Nvidia’s Chip Volumes in 2027",
-     "url": "https://www.tikr.com/blog/forget-google-broadcom-is-the-real-winner-if-googles-tpus-match-nvidias-chip-volumes-in-2027?ref=yahoofinance&tlnk=yf-270101-j6ff5wxp&.tsrc=rss",
+     "n": 32,
+     "title": "AI Capex Is Now “More Dependent on External Financing.” Micron’s Biggest Buyers Are Leaning on Credit Markets",
+     "url": "https://www.tikr.com/blog/ai-capex-is-now-more-dependent-on-external-financing-microns-biggest-buyers-are-leaning-on-credit-markets?ref=yahoofinance&tlnk=yf-270101-xmhw49c7&.tsrc=rss",
      "source": "Yahoo Finance"
     },
     {
-     "n": 32,
-     "title": "Key facts: ASML's $7 billion DUV order from SK Hynix; U.S. rules threaten China shipments",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORmFDNHp6QVpXWGtRUjFUZG43NXIyZjdRSEJ0dTNZS1F4dGdsSk5hMV94dENvUEZwQ2Zkdlp0cW5hVWw2TVlfRlV5dWZrZ1AwTE41SWJSbUw3a291Y3RzdXBlQS1UUUtOYzJQa0dJQmNkVXJsTmZmNldtQ3V2bFpOOGYwb2Q0eFVpd1d5SzUxQUVOclhORE45U1lTdWt6clNpSlZhNU9ycWFXNWQzQXFzVTQ1WUxaR0tVYjBQZk41c1V1Ql9qZGtfSGdTSE1ZRHBEcENaQ2FfYUgzOXdwOFJzaA?oc=5",
-     "source": "TradingView"
+     "n": 33,
+     "title": "討論牆 | 記憶體要降價了？中國DRAM龍頭獲美軍方除名 美光還握有兩張王牌",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93dWZmdy14eVFzanc0MnZ0cVQwMVRuSUNLOVp3eXFyRmE5MkV0bTNsRVN4OEU0bjZzRmZraHdXLXRfR0hMcnh0bUlNQUVKSERqLXhlUnZxSjFpdjBtSExGNW5vVFg?oc=5",
+     "source": "LINE TODAY"
+    }
+   ]
+  },
+  {
+   "title": "Google TPU崛起，AI晶片競爭加劇",
+   "detail": "報導稱Google TPU明年投片量可能追平輝達，2026年中已占逾25%運算量，輝達仍逾62%。聯發科被點名受惠。",
+   "impact": "中性",
+   "sources": [
+    {
+     "n": 15,
+     "title": "挑戰 AI 一哥地位 Google TPU 明年投片量追平輝達 聯發科將成大贏家",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xeVlHYUs5VGhRU0RoQVhsd0dYUTlQOTRDSzdGZG1iWEVkdzduQWc4ZUEtVDBOOWFqWHJSQldEM1RSWXVwX1NZNXdGSDd3N3dpV0xIN2pYbE8wd9IBX0FVX3lxTE9RbWZHM3J6bkhveDlXWkhhV2FZOTljT0ZFZ1lIMXpOUzFjRXRmYy04MmxpdVpKSlNGWE9UMnY1MjBGc0YwZ0pNRFM0QWtDbDVqa0lUMllxQ1JUV0x3ZG1R?oc=5",
+     "source": "經濟日報"
+    },
+    {
+     "n": 29,
+     "title": "Google's TPUs emerge as Nvidia's chief rival in the AI race with over 25% of compute in mid-2026, report claims — the green team slid slightly but still provided over 62% of AI compute",
+     "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOclE0VkI2TXBMZEZvMTNpeW1DVnRucVMzZ0htR2VYR3VpR2xkTnFZR3BQZWM1RzRLRUtnbFM5cU9KTS1IUGJTcEdSWkNaY2dqQWd4QlNhT29NVDZyNG41X2pKRmhWZzZoWF9LOGhIU1FLaGUyZTZpRUZYaVZUZGVSbVkwUmx4TkJ3a0ZWWC1xdm9yNDRHVmlJVHlHMFo4a2hZb1Q1bU1UVnB2ZjNOWWZXY1RwdkhKNDlBcHcxMmZsNHdfNkxaWDNPQld0Y3A5SXFvZTBiZENDUzNxVjRRS1d6aWhMX1dUTDZVbnZ6T1IxT2dLbF9qTVBBbTVNUEVNWlFGQzd4eER4eV9oUU1Ra2hpa2dkNmtkMXFNaUFkYVF6Wk9vUDB3c0h6dFowbHdHRm5XMXNWYmo5OWxidjNpemdiZmdiSXk0SzhOYnQzYTNmQVlOLXJSaERnYl9qclpwTU8zWnBBdXRuUjBhcTdoMEI3clNIanVibGM?oc=5",
+     "source": "Tom's Hardware"
+    },
+    {
+     "n": 10,
+     "title": "Alphabet Could Make as Many AI Chips as Nvidia Next Year. Here's What That Could Mean for Nvidia Stock in 2027.",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcUdsSkxhamVVek9DNVVhckhwckVBQnJXdXJBSElwZWlkS2JiUUpNbzRpeTQtMmpzNkEwSEVvWEFqM2RsS2JzSkJyRVBYazl4NDI4Z2otMFdEZzNBa0RfVXJQS2ZVQTR5RGx4ZmwzRFJWLTBweDd5aE1OT3F1VGRyb3VCSnAwUDNqbG1jSE1wWG5OLXBQMUFJUzczT08xS253MUwzNmxWTnJxeTNzRlJ2c1pSQmVESk5SVV9aUGQtMA?oc=5",
+     "source": "Nasdaq"
     }
    ]
   }
@@ -114,19 +108,20 @@
  "holdings": [
   {
    "symbol": "NOK",
-   "note": "新聞清單中沒有直接相關的重點新聞，今日收盤跌1.21%，1/28 將公布財報。",
-   "sources": []
+   "note": "收盤跌1.21%；有報導稱AI基礎建設支撐股價強勢，1/28將公布財報。",
+   "sources": [
+    {
+     "n": 8,
+     "title": "Nokia Stock Rally Stays Super-Hot: Analysts See More Upside On AI Infra Strength",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWlVGUml4R25ZejV1NC1DVFpvTTFPUm9FZzBzTi1CNGRSd3o4MUlRdXJFRDNKRnFJT1l2WTJmQVo4Z1daS1NOU3hJSFRZU19RLWJBTTJpQjNYbUNDUVNaQ2hQczg0b2REczJURnJlOXl2UEJ6QkdfRkJEU1Q5a1BsalpOUVR2cjV6S1FOZkFJSWhzVnJ0THExTkpldGFDZ0pXcFdlSGk3Z3dOV2c1NE9wRnBVODRXYjFjY2UxZ0JGckFwaFladDh5NFNtNHVzVGVTSmQxdWRxZmhldVE?oc=5",
+     "source": "Stocktwits"
+    }
+   ]
   },
   {
    "symbol": "DRAM",
-   "note": "記憶體族群承壓，美光連九跌，且AI客戶依賴外部融資，對記憶體需求有疑慮。",
+   "note": "記憶體ETF收跌0.98%；美光連9黑與AI融資疑慮壓抑，1/31留意合約價。",
    "sources": [
-    {
-     "n": 1,
-     "title": "〈美股盤後〉三大指數連四黑封關！標普寫85年罕見紀錄 美光慘吞九連跌",
-     "url": "https://news.cnyes.com/news/id/6710487",
-     "source": "鉅亨網"
-    },
     {
      "n": 7,
      "title": "美股｜2大利空夾擊！四大指數慘淡封關 油價飆7％、美光苦吞連9黑",
@@ -134,49 +129,67 @@
      "source": "工商時報"
     },
     {
-     "n": 29,
+     "n": 32,
      "title": "AI Capex Is Now “More Dependent on External Financing.” Micron’s Biggest Buyers Are Leaning on Credit Markets",
      "url": "https://www.tikr.com/blog/ai-capex-is-now-more-dependent-on-external-financing-microns-biggest-buyers-are-leaning-on-credit-markets?ref=yahoofinance&tlnk=yf-270101-xmhw49c7&.tsrc=rss",
      "source": "Yahoo Finance"
+    },
+    {
+     "n": 33,
+     "title": "討論牆 | 記憶體要降價了？中國DRAM龍頭獲美軍方除名 美光還握有兩張王牌",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93dWZmdy14eVFzanc0MnZ0cVQwMVRuSUNLOVp3eXFyRmE5MkV0bTNsRVN4OEU0bjZzRmZraHdXLXRfR0hMcnh0bUlNQUVKSERqLXhlUnZxSjFpdjBtSExGNW5vVFg?oc=5",
+     "source": "LINE TODAY"
     }
    ]
   },
   {
    "symbol": "GOOG",
-   "note": "Google TPU 產量有望逼近輝達，AI Overviews 變現樂觀，股價僅小跌0.26%。",
+   "note": "小跌0.26%；TPU競爭力受關注，但AI監管與和解案為變數。",
    "sources": [
     {
-     "n": 9,
-     "title": "Alphabet Could Make as Many AI Chips as Nvidia Next Year. Here's What That Could Mean for Nvidia Stock in 2027.",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcUdsSkxhamVVek9DNVVhckhwckVBQnJXdXJBSElwZWlkS2JiUUpNbzRpeTQtMmpzNkEwSEVvWEFqM2RsS2JzSkJyRVBYazl4NDI4Z2otMFdEZzNBa0RfVXJQS2ZVQTR5RGx4ZmwzRFJWLTBweDd5aE1OT3F1VGRyb3VCSnAwUDNqbG1jSE1wWG5OLXBQMUFJUzczT08xS253MUwzNmxWTnJxeTNzRlJ2c1pSQmVESk5SVV9aUGQtMA?oc=5",
-     "source": "Nasdaq"
+     "n": 15,
+     "title": "挑戰 AI 一哥地位 Google TPU 明年投片量追平輝達 聯發科將成大贏家",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xeVlHYUs5VGhRU0RoQVhsd0dYUTlQOTRDSzdGZG1iWEVkdzduQWc4ZUEtVDBOOWFqWHJSQldEM1RSWXVwX1NZNXdGSDd3N3dpV0xIN2pYbE8wd9IBX0FVX3lxTE9RbWZHM3J6bkhveDlXWkhhV2FZOTljT0ZFZ1lIMXpOUzFjRXRmYy04MmxpdVpKSlNGWE9UMnY1MjBGc0YwZ0pNRFM0QWtDbDVqa0lUMllxQ1JUV0x3ZG1R?oc=5",
+     "source": "經濟日報"
     },
     {
-     "n": 17,
-     "title": "Google’s AI Overviews Will “Monetize Just as Well” as Core Search, Analyst Says. That’s Great News for Alphabet",
-     "url": "https://www.tikr.com/blog/googles-ai-overviews-will-monetize-just-as-well-as-core-search-analyst-says-thats-great-news-for-alphabet?ref=yahoofinance&tlnk=yf-270101-pf3r877v&.tsrc=rss",
+     "n": 16,
+     "title": "Schumer Calls AI Guardrails “a Top Priority” for the New Democratic Majority. That’s a Big Risk for Alphabet and Meta",
+     "url": "https://www.tikr.com/blog/schumer-calls-ai-guardrails-a-top-priority-for-the-new-democratic-majority-thats-a-big-risk-for-alphabet-and-meta?ref=yahoofinance&tlnk=yf-270101-fr5qw4qm&.tsrc=rss",
      "source": "Yahoo Finance"
+    },
+    {
+     "n": 24,
+     "title": "Is Alphabet (GOOGL) Facing A Turning Point After Its $1 Billion AI Settlement?",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY0E1WnlmUzk1TFFBTE9ySkVFU2haODhKRVRNSTFaX0RxemtmdlV4NUJzU241ZEZQSTlHQWFVWklCZkJ2X3p5Q0dGb2h1SHZvN2JERGE0ek1sYWdpeUFsQUxYRGNYa1FsODRZazB2Umk4YjJ1U0JxMXZydDZjaUtqQTFZaHJ3c1dyQ2tVRkJnTndrallJRXNrWWtFamkwNnNY?oc=5",
+     "source": "Yahoo Finance"
+    },
+    {
+     "n": 29,
+     "title": "Google's TPUs emerge as Nvidia's chief rival in the AI race with over 25% of compute in mid-2026, report claims — the green team slid slightly but still provided over 62% of AI compute",
+     "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOclE0VkI2TXBMZEZvMTNpeW1DVnRucVMzZ0htR2VYR3VpR2xkTnFZR3BQZWM1RzRLRUtnbFM5cU9KTS1IUGJTcEdSWkNaY2dqQWd4QlNhT29NVDZyNG41X2pKRmhWZzZoWF9LOGhIU1FLaGUyZTZpRUZYaVZUZGVSbVkwUmx4TkJ3a0ZWWC1xdm9yNDRHVmlJVHlHMFo4a2hZb1Q1bU1UVnB2ZjNOWWZXY1RwdkhKNDlBcHcxMmZsNHdfNkxaWDNPQld0Y3A5SXFvZTBiZENDUzNxVjRRS1d6aWhMX1dUTDZVbnZ6T1IxT2dLbF9qTVBBbTVNUEVNWlFGQzd4eER4eV9oUU1Ra2hpa2dkNmtkMXFNaUFkYVF6Wk9vUDB3c0h6dFowbHdHRm5XMXNWYmo5OWxidjNpemdiZmdiSXk0SzhOYnQzYTNmQVlOLXJSaERnYl9qclpwTU8zWnBBdXRuUjBhcTdoMEI3clNIanVibGM?oc=5",
+     "source": "Tom's Hardware"
     }
    ]
   },
   {
    "symbol": "SPCX",
-   "note": "Grok 5發布，但德州數據中心許可風險與Claude數據爭議並存，股價逆勢收漲0.89%。",
+   "note": "逆勢收漲0.89%；Grok 5發布與太空資料中心獲FCC核准受關注，但也有數據版權爭議。",
    "sources": [
     {
-     "n": 28,
+     "n": 5,
+     "title": "Trump’s FCC Clears a Second Data Center in Space. SpaceX’s 1 Million Modules Are Over 11x Starcloud’s 88,000",
+     "url": "https://www.tikr.com/blog/trumps-fcc-clears-a-second-data-center-in-space-spacexs-1-million-modules-are-over-11x-starclouds-88000?ref=yahoofinance&tlnk=yf-270101-jrwj2wg3&.tsrc=rss",
+     "source": "Yahoo Finance"
+    },
+    {
+     "n": 19,
      "title": "SpaceX正式發布Grok 5！，動用22萬顆NVIDIA GPU僅11天完成100兆Token訓練",
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sQ1Z2TjJWZlJDV1hVLVIyLUEzZ3d1cXJwUFd2Y2Q3VmlKaTRQOEJhTllkcGVUR29nZElKS013RTlZMlhEWUtpSUxackgyX1NHVnB6d2lNVGdQOWtzMXc?oc=5",
      "source": "mashdigi.com"
     },
     {
-     "n": 6,
-     "title": "Texas’s Governor-Elect Vows to Block Data Center Permits. That’s a Risk for SpaceX’s $24 Billion Starbase Campus",
-     "url": "https://www.tikr.com/blog/texass-governor-elect-vows-to-block-data-center-permits-thats-a-risk-for-spacexs-24-billion-starbase-campus?ref=yahoofinance&tlnk=yf-261231-662jm8wp&.tsrc=rss",
-     "source": "Yahoo Finance"
-    },
-    {
-     "n": 16,
+     "n": 17,
      "title": "SpaceX傳挪用Claude訓練Grok AI數據版權戰延燒同業",
      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxObzBYdFVLeGU5d29jaEczVDY0UGVrVVRWZnMwVnVsM2NJcURja1YyZ05zWWtjYm9KS2hhVVA0Uncycy0xRERVR2FzZmh4aXl1VmRXMHVDdG1sekZxeDUxbGlYeDdDTzlxVmZtSGFjdFVQMTRkbDcwOVJGRnh4RWlMam43WDVEenFHczB0bk9CSGFrVWJiLTh5MEJmZUV4SlJLUzh1OTlncWo4dk1TZEltSEpDMVh1cVhhWlBDTzlsdjVpSmhnQmV4cjU4Tk9ac0dUUmFlekNyN082QVcyTS1hM0pCLU1xNG1FWkp5Z3Z6QXlDX3J0YUZ6M2hNU1N4bTZ1R0JaRy10WHEzdnlnTUxVcnBHekpZd3Q3N1paRw?oc=5",
      "source": "Yahoo股市"
@@ -186,23 +199,23 @@
  ],
  "watch_next": [
   {
-   "when": "1/1 台灣時間",
-   "what": "韓國12月出口數據（含半導體）"
-  },
-  {
-   "when": "1/2 起",
-   "what": "美股新年開盤，留意油價、伊朗局勢與10年期殖利率是否續升"
+   "when": "1/2（週五美股休市後）至1/5",
+   "what": "觀察那指期貨與美債10年殖利率是否續高，以及油價走勢"
   },
   {
    "when": "1/10",
-   "what": "台積電月營收，1/14 另有法說會"
+   "what": "台積電12月營收公布"
+  },
+  {
+   "when": "1/11",
+   "what": "韓國前10天出口初值，觀察半導體出口"
   }
  ],
- "generated_at": "2027-01-01T13:11:01Z",
+ "generated_at": "2027-01-01T20:53:25Z",
  "model": "claude-sonnet-5-5",
  "news_count": 40,
  "usage": {
-  "input_tokens": 5786,
-  "output_tokens": 1142
+  "input_tokens": 5908,
+  "output_tokens": 1213
  }
 }
