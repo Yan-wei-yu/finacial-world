@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T20:42:58Z",
+ "generated_at": "2027-01-01T07:42:38Z",
  "upcoming": [
   {
    "symbol": "TSM",
@@ -142,16 +142,30 @@
    "is_holding": true
   },
   {
+   "symbol": "SNDK",
+   "name_zh": "SanDisk",
+   "group": "memory",
+   "date": "2027-01-28",
+   "datetime": "2027-01-28T21:00:00Z",
+   "session": "盤後",
+   "eps_est": 7.1233,
+   "eps_low": 7.0,
+   "eps_high": 7.51,
+   "rev_est": 12468370610.0,
+   "rev_currency": "USD",
+   "is_holding": false
+  },
+  {
    "symbol": "AMD",
    "name_zh": "超微",
    "group": "semis",
    "date": "2027-02-02",
    "datetime": "2027-02-02T21:00:00Z",
    "session": "盤後",
-   "eps_est": 2.93762,
+   "eps_est": 2.93647,
    "eps_low": 2.86,
    "eps_high": 3.05,
-   "rev_est": 17056738549.0,
+   "rev_est": 17054088220.0,
    "rev_currency": "USD",
    "is_holding": false
   },
@@ -226,20 +240,6 @@
    "is_holding": true
   },
   {
-   "symbol": "SNDK",
-   "name_zh": "SanDisk",
-   "group": "memory",
-   "date": "2027-02-10",
-   "datetime": "2027-02-10T21:00:00Z",
-   "session": "盤後",
-   "eps_est": 7.1233,
-   "eps_low": 7.0,
-   "eps_high": 7.51,
-   "rev_est": 12468370610.0,
-   "rev_currency": "USD",
-   "is_holding": false
-  },
-  {
    "symbol": "AMAT",
    "name_zh": "應用材料",
    "group": "semis",
@@ -291,7 +291,7 @@
    "eps_est": 3.82818,
    "eps_low": 3.53,
    "eps_high": 3.91,
-   "rev_est": 38800472370.0,
+   "rev_est": 38801644780.0,
    "rev_currency": "USD",
    "is_holding": false
   },
