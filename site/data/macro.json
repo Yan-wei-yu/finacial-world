@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T21:03:08Z",
+ "generated_at": "2027-01-02T07:16:24Z",
  "week": [
   {
    "title": "President Trump Speaks",
@@ -18,6 +18,16 @@
    "country_label": "美國",
    "impact": "High",
    "datetime": "2026-12-30T19:00:00Z",
+   "forecast": null,
+   "previous": null
+  },
+  {
+   "title": "President Trump Speaks",
+   "title_zh": "總統 Trump 談話",
+   "country": "USD",
+   "country_label": "美國",
+   "impact": "Medium",
+   "datetime": "2027-01-02T14:00:00Z",
    "forecast": null,
    "previous": null
   }

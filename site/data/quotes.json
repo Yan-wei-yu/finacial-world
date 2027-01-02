@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T21:03:08Z",
+ "generated_at": "2027-01-02T07:16:24Z",
  "holdings": [
   {
    "symbol": "NOK",
@@ -2383,7 +2383,7 @@
    "change": 0.0,
    "change_pct": 0.0,
    "currency": "USD",
-   "market_state": "REGULAR",
+   "market_state": "CLOSED",
    "ext": null,
    "as_of": "2026-12-31T21:15:01Z",
    "high_52w": 40.03,
@@ -3213,16 +3213,12 @@
    "change": 0.0,
    "change_pct": 0.0,
    "currency": "TWD",
-   "market_state": "REGULAR",
+   "market_state": "CLOSED",
    "ext": null,
    "as_of": "2026-12-31T23:18:56Z",
    "high_52w": 33.299,
    "low_52w": 31.1187,
    "history": [
-    {
-     "d": "2026-10-01",
-     "c": 31.8679
-    },
     {
      "d": "2026-10-02",
      "c": 31.8868
@@ -4313,16 +4309,12 @@
    "change": -3.5,
    "change_pct": -0.26,
    "currency": "KRW",
-   "market_state": "REGULAR",
+   "market_state": "CLOSED",
    "ext": null,
-   "as_of": "2027-01-01T10:30:20Z",
+   "as_of": "2027-01-02T03:30:32Z",
    "high_52w": 1587.7,
    "low_52w": 1308.56,
    "history": [
-    {
-     "d": "2026-10-01",
-     "c": 1356.84
-    },
     {
      "d": "2026-10-02",
      "c": 1360.59
@@ -4580,7 +4572,7 @@
      "c": 1333.61
     },
     {
-     "d": "2027-01-01",
+     "d": "2027-01-02",
      "c": 1326.8
     }
    ],
